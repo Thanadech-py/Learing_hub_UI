@@ -2,7 +2,7 @@ import { useLanguage } from '../../i18n/LanguageContext.jsx';
 import './LanguageSlider.css';
 
 /**
- * Top-bar animated sliding language switcher between English (ENG) and Thai (ไทย).
+ * Top-bar segmented language switcher between English (ENG) and Thai (ไทย).
  */
 export default function LanguageSlider() {
   const { lang, setLang, toggleLang } = useLanguage();
@@ -21,9 +21,8 @@ export default function LanguageSlider() {
         }
       }}
       tabIndex={0}
-      title={isThai ? 'Switch language to English' : 'เปลี่ยนภาษาอธิบายเป็นภาษาไทย (Thai)'}
+      title={isThai ? 'Switch language to English' : 'เปลี่ยนภาษาอธิบายเป็นภาษาไทย'}
     >
-      {/* Animated sliding thumb */}
       <span
         className={`lang-slider__thumb ${isThai ? 'lang-slider__thumb--th' : 'lang-slider__thumb--en'}`}
         aria-hidden="true"
@@ -38,8 +37,7 @@ export default function LanguageSlider() {
         }}
         aria-pressed={!isThai}
       >
-        <span className="lang-slider__flag" aria-hidden="true">🇬🇧</span>
-        <span className="lang-slider__code">ENG</span>
+        <span className="lang-slider__code">EN</span>
       </button>
 
       <button
@@ -51,7 +49,6 @@ export default function LanguageSlider() {
         }}
         aria-pressed={isThai}
       >
-        <span className="lang-slider__flag" aria-hidden="true">🇹🇭</span>
         <span className="lang-slider__code">ไทย</span>
       </button>
     </div>

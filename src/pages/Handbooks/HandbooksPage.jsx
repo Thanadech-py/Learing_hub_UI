@@ -9,6 +9,20 @@ import {
   resolveSubjectMeta,
 } from '../../services/googleDriveSync.js';
 import { useLanguage } from '../../i18n/LanguageContext.jsx';
+import SubjectIcon from '../../components/SubjectCard/SubjectIcon.jsx';
+import {
+  BookmarkIcon,
+  BookOpenIcon,
+  ChevronDownIcon,
+  DownloadIcon,
+  ExternalLinkIcon,
+  FileTextIcon,
+  FlaskIcon,
+  RefreshCwIcon,
+  SearchIcon,
+  ShieldCheckIcon,
+  XIcon,
+} from '../../components/Icons/UiIcons.jsx';
 import './HandbooksPage.css';
 
 const SUBJECT_ACCENTS = {
@@ -16,6 +30,13 @@ const SUBJECT_ACCENTS = {
   'linear-algebra': '#a78bfa',
   'com-prog': '#34d399',
   mathematics: '#f59e0b',
+};
+
+const SUBJECT_ICON_MAP = {
+  physics: 'atom',
+  mathematics: 'sigma',
+  'linear-algebra': 'matrix',
+  'com-prog': 'code',
 };
 
 const TOPIC_TITLES = {
@@ -61,11 +82,19 @@ const LA_SERIES_ROADMAP = [
   { code: 'LA-03', id: 'la-03-vector-spaces', labelEn: '03 Subspaces', labelTh: '03 ปริภูมิย่อย' },
   { code: 'LA-04', id: 'la-04-determinants', labelEn: '04 Determinants', labelTh: '04 ดีเทอร์มิแนนต์' },
   { code: 'LA-05', id: 'la-05-linear-transformations', labelEn: '05 Transforms', labelTh: '05 การแปลงเชิงเส้น' },
-  { code: 'LA-06', id: 'la-06-diagonalization', labelEn: '06 Diagonalization', labelTh: '06 เมทริกซ์ทแยงมุม', isNew: false},
+  { code: 'LA-06', id: 'la-06-diagonalization', labelEn: '06 Diagonalization', labelTh: '06 เมทริกซ์ทแยงมุม', isNew: false },
   { code: 'LA-07', id: 'la-07-symmetric-spectral', labelEn: '07 Symmetric & Spectral', labelTh: '07 เมทริกซ์สมมาตร', isNew: false },
   { code: 'LA-08', id: 'la-08-positive-definite', labelEn: '08 Positive Definite', labelTh: '08 โพซิตีฟเดฟินิต', isNew: false },
   { code: 'LA-09', id: 'la-09-svd', labelEn: '09 SVD & Pseudoinverse', labelTh: '09 ค่าเอกฐาน SVD', isNew: false },
 ];
+
+function renderSubjectTabIcon(subjectId) {
+  const iconName = SUBJECT_ICON_MAP[subjectId];
+  if (iconName) {
+    return <SubjectIcon name={iconName} size={15} />;
+  }
+  return <BookOpenIcon size={15} />;
+}
 
 export default function HandbooksPage() {
   const { lang, t } = useLanguage();
@@ -88,15 +117,13 @@ export default function HandbooksPage() {
   const subjectsFilterList = useMemo(() => {
     const allTab = {
       id: 'all',
-      icon: '📦',
-      labelEn: 'All Releases',
+      labelEn: 'All releases',
       labelTh: 'เอกสารทั้งหมด',
       count: catalog.length,
     };
 
     const dynamicTabs = discoveredSubjects.map((sub) => ({
       id: sub.id,
-      icon: sub.icon || '📁',
       labelEn: sub.labelEn,
       labelTh: sub.labelTh,
       count: catalog.filter((h) => h.subjectId === sub.id).length,
@@ -179,24 +206,27 @@ export default function HandbooksPage() {
       <nav className="handbooks-breadcrumb" aria-label="Breadcrumb">
         <Link to="/">{t('Home', 'หน้าหลัก')}</Link>
         <span aria-hidden="true">/</span>
-        <span aria-current="page">{t('Master Handbooks & Releases', 'คลังเอกสารสรุปและดาวน์โหลด')}</span>
+        <span aria-current="page">{t('Reference Handbooks', 'คลังเอกสารสรุป')}</span>
       </nav>
 
       {/* Hero Header */}
       <header className="handbooks-hero">
         <div className="handbooks-hero__top-row">
           <div className="handbooks-hero__badge">
-            <span>☁️ GOOGLE DRIVE CLOUD REPOSITORY • DIRECT DOWNLOAD LEDGER</span>
+            <FileTextIcon size={14} />
+            <span>{t('Google Drive archive · Direct PDF downloads', 'คลังเอกสาร Google Drive · ดาวน์โหลด PDF โดยตรง')}</span>
           </div>
           <div className="handbooks-telemetry">
             <span className="handbooks-telemetry__chip">
-              <strong>{summary.totalVolumes}</strong> {t('Volumes', 'เล่มหลัก')}
+              <strong>{summary.totalVolumes}</strong> {t('Volumes', 'เล่ม')}
             </span>
             <span className="handbooks-telemetry__chip handbooks-telemetry__chip--th">
-              🇹🇭 <strong>{summary.thCount}</strong> {t('Thai PDFs', 'ฉบับภาษาไทย')}
+              <span className="handbooks-lang-code">TH</span>
+              <strong>{summary.thCount}</strong> {t('Thai PDFs', 'ภาษาไทย')}
             </span>
             <span className="handbooks-telemetry__chip handbooks-telemetry__chip--en">
-              🇬🇧 <strong>{summary.enCount}</strong> {t('English PDFs', 'ฉบับภาษาอังกฤษ')}
+              <span className="handbooks-lang-code">EN</span>
+              <strong>{summary.enCount}</strong> {t('English PDFs', 'ภาษาอังกฤษ')}
             </span>
             <button
               type="button"
@@ -208,37 +238,39 @@ export default function HandbooksPage() {
                 'ซิงก์โฟลเดอร์วิชาและไฟล์ PDF ล่าสุดจาก Google Drive'
               )}
             >
-              <span aria-hidden="true">{isSyncing ? '⏳' : '🔄'}</span>
+              <RefreshCwIcon size={14} />
               <span>
                 {isSyncing
-                  ? t('Syncing Drive...', 'กำลังซิงก์ Drive...')
-                  : t('Sync Drive', 'ซิงก์ข้อมูล Drive')}
+                  ? t('Syncing...', 'กำลังซิงก์...')
+                  : t('Sync Drive', 'ซิงก์ Drive')}
               </span>
             </button>
           </div>
         </div>
 
         <h1 className="handbooks-hero__title">
-          {t('Official Master Reference Handbooks', 'คลังเอกสารสรุปและคู่มืออ้างอิงมาตรฐาน')}
+          {t('Reference Handbooks', 'คลังเอกสารสรุปและคู่มืออ้างอิง')}
         </h1>
         <p className="handbooks-hero__subtitle">
           {t(
-            'Select and download synthesized university reference handbooks in Thai (TH) or English (EN). Hosted on Google Drive for zero-bloat instant direct-to-device downloads.',
-            'เลือกดาวน์โหลดเอกสารสรุปเนื้อหาหลักแยกตามรายวิชาและภาษา (ฉบับภาษาไทย TH / ฉบับภาษาอังกฤษ EN) เชื่อมต่อโดยตรงกับคลัง Google Drive กดดาวน์โหลดลงเครื่องได้ทันทีโดยไม่ต้องเปลี่ยนหน้า'
+            'Browse and download synthesized university reference handbooks in Thai (TH) or English (EN) directly from Google Drive.',
+            'เลือกดาวน์โหลดเอกสารสรุปเนื้อหาแยกตามรายวิชาและภาษา (TH / EN) เชื่อมต่อโดยตรงกับคลัง Google Drive เพื่อดาวน์โหลดลงเครื่อง'
           )}
         </p>
 
         {/* Copyright Safety Assurance Banner */}
         <div className="handbooks-copyright-banner">
-          <div className="handbooks-copyright-banner__icon">🛡️</div>
+          <div className="handbooks-copyright-banner__icon">
+            <ShieldCheckIcon size={18} />
+          </div>
           <div className="handbooks-copyright-banner__text">
             <strong>
-              {t('Copyright-Compliant Original Synthesis', 'เอกสารสังเคราะห์มาตรฐาน ปลอดภัยทางลิขสิทธิ์ 100%')}
+              {t('Original synthesized study guides', 'เอกสารสรุปที่เรียบเรียงและสังเคราะห์ขึ้นใหม่')}
             </strong>
             <p>
               {t(
-                'All documents in this release index are original synthesized study guides engineered for Learning Hub. Zero raw textbook scans or proprietary slides are distributed.',
-                'เอกสารทุกฉบับในรายการนี้เป็นคู่มือสรุปเนื้อหาที่สังเคราะห์และเรียบเรียงขึ้นใหม่สำหรับ Learning Hub โดยเฉพาะ ไม่มีการแจกจ่ายไฟล์สแกนตำราหรือสไลด์ต้นฉบับ'
+                'All documents in this index are original study guides compiled for Learning Space; no raw textbook scans or proprietary slides are redistributed.',
+                'เอกสารทุกฉบับเป็นคู่มือสรุปที่สังเคราะห์และเรียบเรียงขึ้นใหม่สำหรับ Learning Space ไม่มีการเผยแพร่ไฟล์สแกนตำราหรือสไลด์ต้นฉบับ'
               )}
             </p>
           </div>
@@ -248,15 +280,18 @@ export default function HandbooksPage() {
         {showLaRoadmap && (
           <div className="la-roadmap-card">
             <div className="la-roadmap-card__header">
-              <span className="la-roadmap-card__badge">📐 LINEAR ALGEBRA MASTER SERIES</span>
+              <span className="la-roadmap-card__badge">
+                <BookmarkIcon size={13} />
+                <span>Linear Algebra series</span>
+              </span>
               <h3 className="la-roadmap-card__title">
-                {t('Core Curriculum Volumes 01 → 10 Complete Roadmap', 'แผนผังหลักสูตรพีชคณิตเชิงเส้น เล่ม 01 ถึง 10 ครบวงจร พร้อมทั้งเอกสารเตรียมสอบ Final')}
+                {t('Volumes 01 to 09 and final exam review', 'แผนผังหลักสูตรพีชคณิตเชิงเส้น เล่ม 01–09 และชุดสรุปเตรียมสอบ Final')}
               </h3>
             </div>
             <p className="la-roadmap-card__desc">
               {t(
-                'Volumes 06 (Diagonalization), 07 (Symmetric & Spectral), 08 (Positive Definite), and 09 (Singular Value Decomposition) are newly published in both Thai and English. Click any volume below to jump directly to its download entry:',
-                'เล่มที่ 06 (การแปลงทแยงมุม), 07 (เมทริกซ์สมมาตรและสเปกตรัม), 08 (โพซิตีฟเดฟินิต) และ 09 (การแยกค่าเอกฐาน SVD) ได้รับการเพิ่มเข้ามาใหม่ทั้งฉบับภาษาไทยและอังกฤษ คลิกเล่มใดก็ได้เพื่อเลื่อนไปยังรายการดาวน์โหลด:'
+                'Select any volume below to scroll directly to its release entry and download files.',
+                'เลือกเล่มที่ต้องการเพื่อเลื่อนไปยังรายการดาวน์โหลด'
               )}
             </p>
             <div className="la-roadmap-chips">
@@ -270,7 +305,7 @@ export default function HandbooksPage() {
                 >
                   <span className="la-roadmap-chip__code">{item.code}</span>
                   <span className="la-roadmap-chip__label">{isThai ? item.labelTh : item.labelEn}</span>
-                  {item.isNew && <span className="la-roadmap-chip__new-tag">✨ NEW</span>}
+                  {item.isNew && <span className="la-roadmap-chip__new-tag">{t('New', 'ใหม่')}</span>}
                 </button>
               ))}
             </div>
@@ -278,10 +313,9 @@ export default function HandbooksPage() {
         )}
       </header>
 
-      {/* Toolbar: Subject Tabs + Language Selector + Search */}
+      {/* Toolbar: Subject Tabs + Search */}
       <div className="handbooks-toolbar">
         <div className="handbooks-toolbar__row">
-          {/* Subject Filter Pills (Dynamically updated when new subject folders are added on Drive) */}
           <div className="handbooks-subject-pills" role="tablist" aria-label="Filter by subject">
             {subjectsFilterList.map((sub) => (
               <button
@@ -292,7 +326,7 @@ export default function HandbooksPage() {
                 className={`handbooks-pill ${selectedSubject === sub.id ? 'handbooks-pill--active' : ''}`}
                 onClick={() => setSelectedSubject(sub.id)}
               >
-                <span aria-hidden="true">{sub.icon}</span>
+                {renderSubjectTabIcon(sub.id)}
                 <span>{isThai ? sub.labelTh : sub.labelEn}</span>
                 <span className="handbooks-pill__count">{sub.count}</span>
               </button>
@@ -302,13 +336,15 @@ export default function HandbooksPage() {
 
         <div className="handbooks-toolbar__row handbooks-toolbar__row--sub">
           <div className="handbooks-search-box">
-            <span className="handbooks-search-icon" aria-hidden="true">🔍</span>
+            <span className="handbooks-search-icon" aria-hidden="true">
+              <SearchIcon size={15} />
+            </span>
             <input
               type="search"
               className="handbooks-search-input"
               placeholder={t(
-                'Filter releases by code (e.g. LA-06, PHY-01), title, topic, or keyword...',
-                'ค้นหารหัสเอกสาร (เช่น LA-06, PHY-01), ชื่อเรื่อง, คำสำคัญ หรือหัวข้อ...'
+                'Filter by code, title, or tag',
+                'กรองตามรหัส (เช่น LA-06), ชื่อเรื่อง หรือคำสำคัญ'
               )}
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
@@ -320,7 +356,7 @@ export default function HandbooksPage() {
                 onClick={() => setSearchQuery('')}
                 aria-label="Clear search"
               >
-                ✕
+                <XIcon size={14} />
               </button>
             )}
           </div>
@@ -328,36 +364,39 @@ export default function HandbooksPage() {
           <div className="handbooks-toolbar__meta-actions">
             <span className="handbooks-result-count">
               {t(
-                `Showing ${filteredHandbooks.length} of ${catalog.length} releases`,
+                `Showing ${filteredHandbooks.length} of ${catalog.length}`,
                 `แสดง ${filteredHandbooks.length} จาก ${catalog.length} รายการ`
               )}
             </span>
             <button
               type="button"
-              className="handbooks-expand-all-btn"
+              className={`handbooks-expand-all-btn ${allFilteredExpanded ? 'handbooks-expand-all-btn--open' : ''}`}
               onClick={handleToggleAll}
             >
-              {allFilteredExpanded
-                ? t('▴ Collapse All Details', '▴ ย่อรายละเอียดทั้งหมด')
-                : t('▾ Expand All Details', '▾ ขยายรายละเอียดทั้งหมด')}
+              <ChevronDownIcon size={14} className="handbooks-expand-chevron" />
+              <span>
+                {allFilteredExpanded
+                  ? t('Collapse all', 'ย่อทั้งหมด')
+                  : t('Expand all', 'ขยายทั้งหมด')}
+              </span>
             </button>
           </div>
         </div>
       </div>
 
-      {/* Ubuntu-Style Release Strip Table */}
+      {/* Release Ledger Table */}
       {filteredHandbooks.length > 0 ? (
-        <div className="handbook-ledger" role="region" aria-label="Handbooks Release Table">
+        <div className="handbook-ledger" role="region" aria-label="Handbooks release table">
           {/* Table Column Header Strip */}
           <div className="handbook-ledger__head" aria-hidden="true">
             <div className="handbook-ledger__col handbook-ledger__col--doc">
-              {t('RELEASE / DOCUMENT TITLE', 'รหัส / ชื่อเอกสารคู่มืออ้างอิง')}
+              {t('Title & code', 'รหัสและชื่อเอกสาร')}
             </div>
             <div className="handbook-ledger__col handbook-ledger__col--meta">
-              {t('DISCIPLINE & TAGS', 'หมวดวิชาและหัวข้อสำคัญ')}
+              {t('Subject & tags', 'รายวิชาและหัวข้อ')}
             </div>
             <div className="handbook-ledger__col handbook-ledger__col--size">
-              {t('AVAILABLE EDITIONS & PAGES', 'ขนาดไฟล์และจำนวนหน้า')}
+              {t('Editions', 'ไฟล์และจำนวนหน้า')}
             </div>
             <div className="handbook-ledger__col handbook-ledger__col--actions" />
           </div>
@@ -402,7 +441,7 @@ export default function HandbooksPage() {
                       }
                     }}
                   >
-                    {/* Col 1: Code, Format Icon & Titles */}
+                    {/* Col 1: Code & Titles */}
                     <div className="handbook-strip__doc">
                       <div className="handbook-strip__code-box">
                         <span className="handbook-strip__format-badge">PDF</span>
@@ -413,7 +452,7 @@ export default function HandbooksPage() {
                           <h2 className="handbook-strip__title">{primaryTitle}</h2>
                           {handbook.isNew && (
                             <span className="handbook-strip__new-badge">
-                              ✨ {t('NEW', 'ใหม่')}
+                              {t('New', 'ใหม่')}
                             </span>
                           )}
                         </div>
@@ -444,13 +483,13 @@ export default function HandbooksPage() {
                     {/* Col 3: Available Editions, Pages & File Sizes */}
                     <div className="handbook-strip__sizes">
                       <div className={`handbook-strip__size-row ${thEd ? 'handbook-strip__size-row--th' : 'handbook-strip__size-row--muted'}`}>
-                        <span className="handbook-strip__lang-dot">🇹🇭 TH</span>
+                        <span className="handbook-strip__lang-dot">TH</span>
                         <span className="handbook-strip__size-val">
                           {thEd ? `${handbook.pages?.th ? `${handbook.pages.th}p · ` : ''}${thEd.fileSize}` : '—'}
                         </span>
                       </div>
                       <div className={`handbook-strip__size-row ${enEd ? 'handbook-strip__size-row--en' : 'handbook-strip__size-row--muted'}`}>
-                        <span className="handbook-strip__lang-dot">🇬🇧 EN</span>
+                        <span className="handbook-strip__lang-dot">EN</span>
                         <span className="handbook-strip__size-val">
                           {enEd ? `${handbook.pages?.en ? `${handbook.pages.en}p · ` : ''}${enEd.fileSize}` : '—'}
                         </span>
@@ -469,11 +508,11 @@ export default function HandbooksPage() {
                         aria-expanded={isExpanded}
                         title={
                           isExpanded
-                            ? t('Collapse release details', 'ย่อรายละเอียด')
-                            : t('Expand release details & files', 'ดูรายละเอียดและไฟล์เอกสาร')
+                            ? t('Collapse details', 'ย่อรายละเอียด')
+                            : t('Expand details and files', 'ดูรายละเอียดและไฟล์เอกสาร')
                         }
                       >
-                        <span>{isExpanded ? '▴' : '▾'}</span>
+                        <ChevronDownIcon size={16} className="handbook-expand-icon" />
                       </button>
                     </div>
                   </div>
@@ -485,14 +524,14 @@ export default function HandbooksPage() {
                         {/* Left: Synopsis & Citation */}
                         <div className="handbook-strip__drawer-info">
                           <h3 className="handbook-strip__drawer-heading">
-                            {t('Document Synopsis & Coverage', 'เนื้อหาครอบคลุมและรายละเอียดเอกสาร')}
+                            {t('Document synopsis & coverage', 'เนื้อหาครอบคลุมและรายละเอียดเอกสาร')}
                           </h3>
                           <p className="handbook-strip__drawer-desc">{desc}</p>
 
                           <div className="handbook-strip__citation">
-                            <span aria-hidden="true">📌</span>
+                            <BookmarkIcon size={14} />
                             <span>
-                              <strong>{t('Synthesis Source:', 'แหล่งอ้างอิงการสังเคราะห์:')}</strong> {author}
+                              <strong>{t('Source', 'แหล่งอ้างอิง')}</strong> · {author}
                             </span>
                           </div>
 
@@ -508,7 +547,7 @@ export default function HandbooksPage() {
                           {handbook.topicIds && handbook.topicIds.length > 0 && (
                             <div className="handbook-strip__labs">
                               <span className="handbook-strip__labs-label">
-                                {t('Connected Interactive Web Labs:', 'ห้องปฏิบัติการจำลองที่เชื่อมโยง:')}
+                                {t('Interactive labs', 'ห้องปฏิบัติการจำลอง')}
                               </span>
                               <div className="handbook-strip__labs-list">
                                 {handbook.topicIds.map((tid) => {
@@ -521,7 +560,7 @@ export default function HandbooksPage() {
                                       to={`/subjects/${handbook.subjectId}/${tid}`}
                                       className="handbook-strip__lab-link"
                                     >
-                                      <span aria-hidden="true">🧪</span>
+                                      <FlaskIcon size={13} />
                                       <span>{topicLabel}</span>
                                     </Link>
                                   );
@@ -531,18 +570,18 @@ export default function HandbooksPage() {
                           )}
                         </div>
 
-                        {/* Right: Ubuntu-Style Checksum / Edition Mirror Sub-table */}
+                        {/* Right: Edition Files Sub-table */}
                         <div className="handbook-strip__drawer-files">
                           <h3 className="handbook-strip__drawer-heading">
-                            {t('Direct Release Files (Select Language)', 'ไฟล์เอกสารแยกตามภาษา (เลือกดาวน์โหลดลงเครื่อง / เปิดอ่าน)')}
+                            {t('Release files', 'ไฟล์เอกสารแยกตามภาษา')}
                           </h3>
                           <div className="handbook-file-list">
                             {thEd && (
                               <div className="handbook-file-row">
                                 <div className="handbook-file-row__info">
                                   <span className="handbook-file-row__lang">
-                                    🇹🇭 ฉบับภาษาไทย (Thai Edition)
-                                    {handbook.pages?.th && ` • ${handbook.pages.th} หน้า`}
+                                    TH · {t('Thai edition', 'ฉบับภาษาไทย')}
+                                    {handbook.pages?.th && ` · ${handbook.pages.th} ${t('pages', 'หน้า')}`}
                                   </span>
                                   <code className="handbook-file-row__name">{thEd.filename}</code>
                                 </div>
@@ -554,7 +593,8 @@ export default function HandbooksPage() {
                                     onClick={(e) => triggerDirectDownload(e, thEd.downloadUrl)}
                                     className="handbook-file-row__btn handbook-file-row__btn--dl"
                                   >
-                                    📥 {t('Download', 'ดาวน์โหลด')}
+                                    <DownloadIcon size={14} />
+                                    <span>{t('Download', 'ดาวน์โหลด')}</span>
                                   </a>
                                   <a
                                     href={thEd.previewUrl || thEd.downloadUrl}
@@ -562,7 +602,8 @@ export default function HandbooksPage() {
                                     rel="noopener noreferrer"
                                     className="handbook-file-row__btn handbook-file-row__btn--view"
                                   >
-                                    👁️ {t('Open', 'เปิดอ่าน')}
+                                    <ExternalLinkIcon size={14} />
+                                    <span>{t('Open', 'เปิดอ่าน')}</span>
                                   </a>
                                 </div>
                               </div>
@@ -572,8 +613,8 @@ export default function HandbooksPage() {
                               <div className="handbook-file-row">
                                 <div className="handbook-file-row__info">
                                   <span className="handbook-file-row__lang">
-                                    🇬🇧 English Edition (ต้นฉบับภาษาอังกฤษ)
-                                    {handbook.pages?.en && ` • ${handbook.pages.en} pages`}
+                                    EN · {t('English edition', 'ฉบับภาษาอังกฤษ')}
+                                    {handbook.pages?.en && ` · ${handbook.pages.en} ${t('pages', 'หน้า')}`}
                                   </span>
                                   <code className="handbook-file-row__name">{enEd.filename}</code>
                                 </div>
@@ -585,7 +626,8 @@ export default function HandbooksPage() {
                                     onClick={(e) => triggerDirectDownload(e, enEd.downloadUrl)}
                                     className="handbook-file-row__btn handbook-file-row__btn--dl"
                                   >
-                                    📥 {t('Download', 'ดาวน์โหลด')}
+                                    <DownloadIcon size={14} />
+                                    <span>{t('Download', 'ดาวน์โหลด')}</span>
                                   </a>
                                   <a
                                     href={enEd.previewUrl || enEd.downloadUrl}
@@ -593,7 +635,8 @@ export default function HandbooksPage() {
                                     rel="noopener noreferrer"
                                     className="handbook-file-row__btn handbook-file-row__btn--view"
                                   >
-                                    👁️ {t('Open', 'เปิดอ่าน')}
+                                    <ExternalLinkIcon size={14} />
+                                    <span>{t('Open', 'เปิดอ่าน')}</span>
                                   </a>
                                 </div>
                               </div>
@@ -610,12 +653,14 @@ export default function HandbooksPage() {
         </div>
       ) : (
         <div className="handbooks-empty">
-          <div className="handbooks-empty__icon">📑</div>
+          <div className="handbooks-empty__icon" aria-hidden="true">
+            <FileTextIcon size={32} />
+          </div>
           <h3>{t('No matching handbooks found', 'ไม่พบเอกสารที่ตรงกับเงื่อนไขการค้นหา')}</h3>
           <p>
             {t(
-              'Try clearing your search query or switching the subject / language filter.',
-              'ลองล้างคำค้นหา หรือเปลี่ยนตัวกรองหมวดวิชาและภาษาด้านบน'
+              'Try clearing your search query or switching the subject filter.',
+              'ลองล้างคำค้นหา หรือเปลี่ยนตัวกรองหมวดวิชาด้านบน'
             )}
           </p>
           <button
@@ -627,7 +672,7 @@ export default function HandbooksPage() {
               setSearchQuery('');
             }}
           >
-            {t('Reset All Filters', 'แสดงเอกสารทั้งหมด')}
+            {t('Reset all filters', 'แสดงเอกสารทั้งหมด')}
           </button>
         </div>
       )}

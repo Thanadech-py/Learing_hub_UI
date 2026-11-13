@@ -7,6 +7,14 @@ import { localizeSubject, localizeTopicData } from '../../i18n/thaiTranslations.
 import LanguageSlider from '../LanguageSlider/LanguageSlider.jsx';
 import SubjectIcon from '../SubjectCard/SubjectIcon.jsx';
 import ErrorBoundary from '../ErrorBoundary/ErrorBoundary.jsx';
+import {
+  HomeIcon,
+  BookOpenIcon,
+  ChevronLeftIcon,
+  ChevronDownIcon,
+  PanelLeftIcon,
+  SearchIcon,
+} from '../Icons/UiIcons.jsx';
 import logoImg from '../logo/Logo.png';
 import './Layout.css';
 
@@ -75,11 +83,11 @@ export default function Layout() {
       >
         <div className="app-sidebar__top">
           <Link to="/" className="layout__logo" onClick={handleMobileNavClick}>
-            <img src={logoImg} alt="Learning Space Logo" className="layout__logo-img" />
+            <img src={logoImg} alt="Learning Space" className="layout__logo-img" />
             <div className="layout__logo-block">
               <span className="layout__logo-text">Learning Space</span>
               <span className="layout__logo-sub">
-                {t('Interactive STEM Lab', 'ห้องทดลอง STEM เชิงโต้ตอบ')}
+                {t('STEM Study Bench', 'ห้องทดลองเรียนรู้ STEM')}
               </span>
             </div>
           </Link>
@@ -89,46 +97,54 @@ export default function Layout() {
             className="sidebar-hide-btn"
             onClick={() => setIsSidebarOpen(false)}
             title={t('Hide navigation sidebar', 'ซ่อนแถบเมนูด้านข้าง')}
-            aria-label="Hide navigation sidebar"
+            aria-label={t('Hide navigation sidebar', 'ซ่อนแถบเมนูด้านข้าง')}
           >
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2">
-              <path d="M15 18l-6-6 6-6" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-            <span>{t('Hide', 'ซ่อน')}</span>
+            <ChevronLeftIcon size={16} />
           </button>
         </div>
 
         {/* Quick Topic Search Filter */}
         <div className="app-sidebar__search">
-          <input
-            type="search"
-            className="app-sidebar__search-input"
-            placeholder={t('Filter topics or chapters...', 'ค้นหาบทเรียนหรือหัวข้อ...')}
-            value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
-            aria-label="Filter topics"
-          />
+          <div className="app-sidebar__search-wrap">
+            <SearchIcon size={16} className="app-sidebar__search-icon" />
+            <input
+              type="search"
+              className="app-sidebar__search-input"
+              placeholder={t('Filter topics', 'ค้นหาบทเรียน')}
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              aria-label={t('Filter topics', 'ค้นหาบทเรียน')}
+            />
+          </div>
         </div>
 
         {/* Navigation Links Tree */}
         <nav className="app-sidebar__nav">
-          <Link
-            to="/"
-            className={`sidebar-home-link ${location.pathname === '/' ? 'sidebar-home-link--active' : ''}`}
-            onClick={handleMobileNavClick}
-          >
-            <span className="sidebar-home-link__icon" aria-hidden="true">🏠</span>
-            <span>{t('All Subjects Home', 'หน้าหลักรวมทุกวิชา')}</span>
-          </Link>
+          <div className="sidebar-primary-links">
+            <Link
+              to="/"
+              className={`sidebar-home-link ${location.pathname === '/' ? 'sidebar-home-link--active' : ''}`}
+              onClick={handleMobileNavClick}
+            >
+              <span className="sidebar-link-icon">
+                <HomeIcon size={16} />
+              </span>
+              <span>{t('All Subjects', 'หน้าหลักรวมทุกวิชา')}</span>
+            </Link>
 
-          <Link
-            to="/handbooks"
-            className={`sidebar-home-link ${location.pathname === '/handbooks' ? 'sidebar-home-link--active' : ''}`}
-            onClick={handleMobileNavClick}
-          >
-            <span className="sidebar-home-link__icon" aria-hidden="true">📑</span>
-            <span>{t('Reference Handbooks', 'คลังเอกสารสรุป')}</span>
-          </Link>
+            <Link
+              to="/handbooks"
+              className={`sidebar-home-link ${location.pathname === '/handbooks' ? 'sidebar-home-link--active' : ''}`}
+              onClick={handleMobileNavClick}
+            >
+              <span className="sidebar-link-icon">
+                <BookOpenIcon size={16} />
+              </span>
+              <span>{t('Reference Handbooks', 'คลังเอกสารสรุป')}</span>
+            </Link>
+          </div>
+
+          <div className="sidebar-section-label">{t('Disciplines', 'รายวิชา')}</div>
 
           <div className="sidebar-subjects-list">
             {subjects.map((rawSubj) => {
@@ -161,7 +177,7 @@ export default function Layout() {
                       onClick={handleMobileNavClick}
                     >
                       <span className="sidebar-subject-icon">
-                        <SubjectIcon name={subj.icon} />
+                        <SubjectIcon name={subj.icon} size={16} />
                       </span>
                       <span className="sidebar-subject-title">{subj.title}</span>
                       <span className="sidebar-subject-count">{subj.topics.length}</span>
@@ -171,8 +187,12 @@ export default function Layout() {
                       className="sidebar-subject-chevron"
                       onClick={() => toggleSubjectExpand(subj.id)}
                       aria-label={isExpanded ? `Collapse ${subj.title}` : `Expand ${subj.title}`}
+                      aria-expanded={isExpanded}
                     >
-                      <span className={`chevron-icon ${isExpanded ? 'chevron-icon--open' : ''}`}>▾</span>
+                      <ChevronDownIcon
+                        size={16}
+                        className={`chevron-icon ${isExpanded ? 'chevron-icon--open' : ''}`}
+                      />
                     </button>
                   </div>
 
@@ -203,25 +223,13 @@ export default function Layout() {
                               </span>
                               <span className="sidebar-topic-name">{topic.title}</span>
                               {topic.inDevelopment && (
-                                <span
-                                  style={{
-                                    marginLeft: 'auto',
-                                    fontSize: '0.62rem',
-                                    fontWeight: 700,
-                                    padding: '0.1rem 0.4rem',
-                                    borderRadius: '999px',
-                                    background: 'rgba(251, 191, 36, 0.14)',
-                                    color: '#fbbf24',
-                                    border: '1px solid rgba(251, 191, 36, 0.35)',
-                                    whiteSpace: 'nowrap',
-                                  }}
-                                >
-                                  {t('In Dev', 'กำลังพัฒนา')}
+                                <span className="sidebar-topic-status">
+                                  {t('Draft', 'กำลังพัฒนา')}
                                 </span>
                               )}
                             </Link>
 
-                            {/* Show sub-pages when topic is active or has subPages matching filter */}
+                            {/* Show sub-pages when topic is active */}
                             {subPages.length > 1 && isTopicActive && (
                               <ul className="sidebar-subpages-ul">
                                 {subPages.map((sp, spIdx) => {
@@ -241,8 +249,10 @@ export default function Layout() {
                                         className={`sidebar-subpage-link ${isSpActive ? 'sidebar-subpage-link--active' : ''}`}
                                         onClick={handleMobileNavClick}
                                       >
-                                        <span>{sp.icon || '•'}</span>
-                                        <span>{sp.title}</span>
+                                        <span className="sidebar-subpage-num">
+                                          {spIdx + 1}
+                                        </span>
+                                        <span className="sidebar-subpage-name">{sp.title}</span>
                                       </Link>
                                     </li>
                                   );
@@ -278,23 +288,20 @@ export default function Layout() {
               type="button"
               className="sidebar-toggle-btn"
               onClick={() => setIsSidebarOpen((open) => !open)}
-              title={isSidebarOpen ? 'Hide navigation sidebar' : 'Show navigation sidebar'}
+              title={isSidebarOpen ? t('Hide menu', 'ซ่อนเมนู') : t('Show menu', 'เปิดเมนู')}
               aria-expanded={isSidebarOpen}
             >
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2">
-                <rect x="3" y="3" width="18" height="18" rx="3" />
-                <line x1="9" y1="3" x2="9" y2="21" />
-              </svg>
+              <PanelLeftIcon size={16} />
               <span>
                 {isSidebarOpen
                   ? t('Hide Menu', 'ซ่อนเมนู')
-                  : t('Show Menu', 'เปิดเมนู')}
+                  : t('Menu', 'เมนู')}
               </span>
             </button>
 
             {!isSidebarOpen && (
               <Link to="/" className="layout__logo">
-                <img src={logoImg} alt="Learning Space Logo" className="layout__logo-img" />
+                <img src={logoImg} alt="Learning Space" className="layout__logo-img" />
                 <span className="layout__logo-text">Learning Space</span>
               </Link>
             )}
@@ -308,20 +315,22 @@ export default function Layout() {
                 <Link
                   key={s.id}
                   to={`/subjects/${s.id}`}
-                  className={`layout__top-pill ${active ? 'layout__top-pill--active' : ''}`}
+                  className={`layout__top-link ${active ? 'layout__top-link--active' : ''}`}
                   style={{ '--pill-accent': s.accent }}
                 >
-                  {s.title}
+                  <span className="layout__top-dot" aria-hidden="true" />
+                  <span>{s.title}</span>
                 </Link>
               );
             })}
 
             <Link
               to="/handbooks"
-              className={`layout__top-pill ${location.pathname === '/handbooks' ? 'layout__top-pill--active' : ''}`}
+              className={`layout__top-link ${location.pathname === '/handbooks' ? 'layout__top-link--active' : ''}`}
               style={{ '--pill-accent': '#38bdf8' }}
             >
-              📑 {t('Handbooks', 'เอกสารสรุป')}
+              <BookOpenIcon size={16} />
+              <span>{t('Handbooks', 'เอกสารสรุป')}</span>
             </Link>
 
             {/* Top-of-page ENG / ไทย Slide Language Switcher */}
@@ -338,7 +347,7 @@ export default function Layout() {
         <footer className="layout__footer">
           © {new Date().getFullYear()} Learning Space by Thxncdzch ·{' '}
           {t(
-            'Interactive 2D & 3D STEM Visualizations',
+            'Interactive 2D & 3D STEM Simulations',
             'สื่อการเรียนรู้และจำลองภาพโต้ตอบ 2D & 3D ทางวิทยาศาสตร์และวิศวกรรม'
           )}
         </footer>

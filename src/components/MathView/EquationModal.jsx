@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { createPortal } from 'react-dom';
 import katex from 'katex';
 import { useLanguage } from '../../i18n/LanguageContext.jsx';
+import { CheckIcon, CopyIcon, XIcon } from '../Icons/UiIcons.jsx';
 import './EquationModal.css';
 
 export default function EquationModal({
@@ -74,7 +75,7 @@ export default function EquationModal({
             onClick={onClose}
             aria-label={t('Close', 'ปิด')}
           >
-            ✕
+            <XIcon size={16} />
           </button>
         </header>
 
@@ -124,9 +125,15 @@ export default function EquationModal({
               onClick={handleCopy}
             >
               {copied ? (
-                <>✓ {t('Copied LaTeX', 'คัดลอกสำเร็จ')}</>
+                <>
+                  <CheckIcon size={15} />
+                  <span>{t('Copied LaTeX', 'คัดลอกสำเร็จ')}</span>
+                </>
               ) : (
-                <>📋 {t('Copy LaTeX', 'คัดลอก LaTeX')}</>
+                <>
+                  <CopyIcon size={15} />
+                  <span>{t('Copy LaTeX', 'คัดลอก LaTeX')}</span>
+                </>
               )}
             </button>
             <button

@@ -39,25 +39,27 @@ export default function SubjectPage() {
 
       <section className="subject-page__hero">
         <div className="subject-page__icon">
-          <SubjectIcon name={icon} />
+          <SubjectIcon name={icon} size={24} />
         </div>
-        <div>
-          <p className="eyebrow">{t('Subject', 'หมวดวิชา')}</p>
+        <div className="subject-page__hero-body">
+          <p className="eyebrow">
+            {t('Subject', 'หมวดวิชา')} · {topics.length}{' '}
+            {t(topics.length === 1 ? 'topic' : 'topics', 'บทเรียน')}
+          </p>
           <h1 className="subject-page__title">{title}</h1>
           <p className="subject-page__description">{description}</p>
-          <p className="subject-page__meta">
-            {t(
-              `${topics.length} ${topics.length === 1 ? 'topic' : 'topics'}`,
-              `ทั้งหมด ${topics.length} บทเรียน`
-            )}
-          </p>
         </div>
       </section>
 
       <section aria-labelledby="topics-heading" className="subject-page__topics">
-        <h2 id="topics-heading" className="section-title">
-          {t('Topics', 'บทเรียนในรายวิชานี้')}
-        </h2>
+        <div className="subject-page__topics-head">
+          <h2 id="topics-heading" className="section-title">
+            {t('Topics', 'บทเรียนในรายวิชานี้')}
+          </h2>
+          <span className="subject-page__count">
+            {topics.length} {t('entries', 'หัวข้อ')}
+          </span>
+        </div>
 
         {topics.length > 0 ? (
           <ol className="subject-page__list">
@@ -69,7 +71,7 @@ export default function SubjectPage() {
           </ol>
         ) : (
           <p className="subject-page__empty">
-            {t('No topics yet — coming soon.', 'ยังไม่มีบทเรียน — กำลังจะมาเร็วๆ นี้')}
+            {t('No topics yet.', 'ยังไม่มีบทเรียนในขณะนี้')}
           </p>
         )}
       </section>

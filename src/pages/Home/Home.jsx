@@ -1,41 +1,94 @@
+import { Link } from 'react-router-dom';
 import SubjectCard from '../../components/SubjectCard/SubjectCard.jsx';
 import subjects from '../../data/subjects/index.js';
+import { getHandbooksSummary } from '../../data/handbooksRegistry.js';
 import { useLanguage } from '../../i18n/LanguageContext.jsx';
 import { localizeSubject } from '../../i18n/thaiTranslations.js';
+import { ArrowRightIcon, BookOpenIcon } from '../../components/Icons/UiIcons.jsx';
 import './Home.css';
 
 export default function Home() {
   const { lang, t } = useLanguage();
+  const localizedSubjects = subjects.map((s) => localizeSubject(s, lang));
+  const totalTopics = localizedSubjects.reduce((acc, s) => acc + s.topics.length, 0);
+  const handbooksSummary = getHandbooksSummary();
 
   return (
-    <>
+    <div className="home">
       <section className="home__hero">
-        <p className="eyebrow">{t('Learn by seeing', 'เรียนรู้ผ่านการมองเห็นภาพจำลอง')}</p>
-        <h1 className="home__title">
-          {t('Understand every topic,', 'เข้าใจลึกซึ้งทุกบทเรียน')}
-          <br />
-          <span className="home__title-gradient">
-            {t('visualized.', 'ผ่านภาพจำลองโต้ตอบ 2D & 3D')}
-          </span>
-        </h1>
-        <p className="home__subtitle">
-          {t(
-            'This is the web pages made to clear explanations paired with interactive visualizations for each topic in every subject. Pick a subject to begin.',
-            'แพลตฟอร์มสรุปองค์ความรู้ทางฟิสิกส์ คณิตศาสตร์ พีชคณิตเชิงเส้น และการเขียนโปรแกรม พร้อมคำอธิบายละเอียดและห้องทดลองจำลองภาพโต้ตอบ เลือกวิชาด้านล่างเพื่อเริ่มต้นเรียนรู้'
-          )}
-        </p>
+        <div className="home__hero-copy">
+          <p className="eyebrow">
+            {t('STEM Study Bench · 2D / 3D / IDE', 'ห้องทดลองเรียนรู้ STEM · 2D / 3D / IDE')}
+          </p>
+          <h1 className="home__title">
+            {t(
+              'Interactive simulations and derivations for university STEM',
+              'เรียนรู้ฟิสิกส์ คณิตศาสตร์ และโปรแกรมมิงผ่านภาพจำลองโต้ตอบ'
+            )}
+          </h1>
+          <p className="home__subtitle">
+            {t(
+              'Structured explanations paired with 2D and 3D parameter labs, equation variable breakdowns, an in-browser code runner, and downloadable reference handbooks.',
+              'คำอธิบายเชิงลึกควบคู่กับห้องทดลองจำลองภาพ 2D และ 3D การวิเคราะห์ตัวแปรในสมการ ตัวรันโค้ดในเบราว์เซอร์ และคลังเอกสารสรุป PDF'
+            )}
+          </p>
+        </div>
+
+        <aside className="home__index-card" aria-label={t('Curriculum index', 'สารบัญหลักสูตร')}>
+          <div className="home__index-head">
+            <span className="home__index-title">{t('Curriculum index', 'โครงสร้างหลักสูตร')}</span>
+            <span className="home__index-total">
+              {totalTopics} {t('topics', 'บทเรียน')}
+            </span>
+          </div>
+
+          <ul className="home__index-list">
+            {localizedSubjects.map((subj, idx) => (
+              <li key={subj.id}>
+                <Link
+                  to={`/subjects/${subj.id}`}
+                  className="home__index-row"
+                  style={{ '--subj-accent': subj.accent }}
+                >
+                  <span className="home__index-num">{String(idx + 1).padStart(2, '0')}</span>
+                  <span className="home__index-dot" aria-hidden="true" />
+                  <span className="home__index-name">{subj.title}</span>
+                  <span className="home__index-mode">
+                    {subj.id === 'com-prog' ? 'IDE · 2D · 3D' : '2D · 3D'}
+                  </span>
+                  <span className="home__index-count">{subj.topics.length}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+
+          <Link to="/handbooks" className="home__index-footer">
+            <span className="home__index-footer-label">
+              <BookOpenIcon size={16} />
+              <span>
+                {t('Reference Handbooks', 'คลังเอกสารสรุป PDF')} ({handbooksSummary.totalVolumes})
+              </span>
+            </span>
+            <ArrowRightIcon size={16} />
+          </Link>
+        </aside>
       </section>
 
       <section className="home__subjects" aria-labelledby="subjects-heading">
-        <h2 id="subjects-heading" className="section-title">
-          {t('Subjects', 'รายวิชาทั้งหมด (Subjects)')}
-        </h2>
+        <div className="home__section-head">
+          <h2 id="subjects-heading" className="section-title">
+            {t('Subjects', 'รายวิชาทั้งหมด')}
+          </h2>
+          <span className="home__section-meta">
+            {localizedSubjects.length} {t('disciplines', 'หมวดวิชา')}
+          </span>
+        </div>
         <div className="home__grid">
-          {subjects.map((subject) => (
-            <SubjectCard key={subject.id} subject={localizeSubject(subject, lang)} />
+          {localizedSubjects.map((subject) => (
+            <SubjectCard key={subject.id} subject={subject} />
           ))}
         </div>
       </section>
-    </>
+    </div>
   );
 }

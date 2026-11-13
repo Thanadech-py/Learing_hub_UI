@@ -6,10 +6,26 @@ import CodeSyntaxInspector from '../CodeSyntaxInspector/CodeSyntaxInspector.jsx'
 import MarkdownReader from '../MarkdownReader/MarkdownReader.jsx';
 import TopicDownloadBtn from '../TopicDownloadBtn/TopicDownloadBtn.jsx';
 import { useLanguage } from '../../i18n/LanguageContext.jsx';
+import {
+  AlertTriangleIcon,
+  ArrowRightIcon,
+  BookOpenIcon,
+  CheckIcon,
+  ChevronLeftIcon,
+  ChevronRightIcon,
+  CopyIcon,
+  CpuIcon,
+  InfoIcon,
+  LightbulbIcon,
+  PlayIcon,
+  SearchIcon,
+  TerminalIcon,
+  ZapIcon,
+} from '../Icons/UiIcons.jsx';
 import './ComProgDocView.css';
 
 /**
- * Helper: renders inline backtick `code` segments as styled <code> pills.
+ * Helper: renders inline backtick `code` segments as styled <code> spans.
  */
 function renderInlineCode(text) {
   if (!text || typeof text !== 'string') return text;
@@ -36,7 +52,10 @@ function LectureDiagram({ diagram }) {
     return (
       <div className="w3doc-diagram">
         <div className="w3doc-diagram__header">
-          <span>🎓 {diagram.title}</span>
+          <span className="w3doc-diagram__title">
+            <BookOpenIcon size={15} />
+            <span>{diagram.title}</span>
+          </span>
           <span className="w3doc-diagram__badge">Hardware Byte Cells</span>
         </div>
         <div className="w3doc-mem-grid">
@@ -57,7 +76,10 @@ function LectureDiagram({ diagram }) {
     return (
       <div className="w3doc-diagram">
         <div className="w3doc-diagram__header">
-          <span>🎓 {diagram.title}</span>
+          <span className="w3doc-diagram__title">
+            <BookOpenIcon size={15} />
+            <span>{diagram.title}</span>
+          </span>
           <span className="w3doc-diagram__badge">IPO & ANSI Flowchart</span>
         </div>
         <div className="w3doc-ipo-grid">
@@ -66,17 +88,21 @@ function LectureDiagram({ diagram }) {
               <div className="w3doc-ipo-card__title">{ex.name}</div>
               <div className="w3doc-ipo-steps">
                 <div className="w3doc-ipo-step w3doc-ipo-step--in">
-                  <span>1. INPUT</span>
+                  <span>1. Input</span>
                   <strong>{ex.input}</strong>
                 </div>
-                <span className="w3doc-ipo-arrow">➔</span>
+                <span className="w3doc-ipo-arrow" aria-hidden="true">
+                  <ArrowRightIcon size={14} />
+                </span>
                 <div className="w3doc-ipo-step w3doc-ipo-step--proc">
-                  <span>2. PROCESS</span>
+                  <span>2. Process</span>
                   <strong>{ex.process}</strong>
                 </div>
-                <span className="w3doc-ipo-arrow">➔</span>
+                <span className="w3doc-ipo-arrow" aria-hidden="true">
+                  <ArrowRightIcon size={14} />
+                </span>
                 <div className="w3doc-ipo-step w3doc-ipo-step--out">
-                  <span>3. OUTPUT</span>
+                  <span>3. Output</span>
                   <strong>{ex.output}</strong>
                 </div>
               </div>
@@ -99,7 +125,10 @@ function LectureDiagram({ diagram }) {
     return (
       <div className="w3doc-diagram">
         <div className="w3doc-diagram__header">
-          <span>🎓 {diagram.title}</span>
+          <span className="w3doc-diagram__title">
+            <BookOpenIcon size={15} />
+            <span>{diagram.title}</span>
+          </span>
           <span className="w3doc-diagram__badge">Null-Terminated Char Array</span>
         </div>
         <div className="w3doc-string-arrays">
@@ -131,14 +160,17 @@ function LectureDiagram({ diagram }) {
     return (
       <div className="w3doc-diagram">
         <div className="w3doc-diagram__header">
-          <span>🎓 {diagram.title}</span>
+          <span className="w3doc-diagram__title">
+            <BookOpenIcon size={15} />
+            <span>{diagram.title}</span>
+          </span>
           <span className="w3doc-diagram__badge">Name → Heap PyObject</span>
         </div>
         <div className="w3doc-pyref-list">
           {diagram.bindings.map((b, i) => (
             <div key={i} className="w3doc-pyref-row">
               <div className="w3doc-pyref-name">
-                <span>Variable Name</span>
+                <span>Variable name</span>
                 <code>{b.varName}</code>
               </div>
               <span className="w3doc-pyref-arrow">{b.arrow}</span>
@@ -159,7 +191,7 @@ function LectureDiagram({ diagram }) {
 }
 
 /**
- * W3Schools + Handbook Documentation View for C Programming & Python Programming.
+ * Tutorial & Handbook Documentation View for C Programming & Python Programming.
  */
 export default function ComProgDocView({
   subjectId,
@@ -213,11 +245,13 @@ export default function ComProgDocView({
 
   return (
     <div className="w3doc-shell">
-      {/* Left W3Schools-Style Tutorial Chapter Sidebar */}
+      {/* Left Tutorial Chapter Sidebar */}
       <aside className={`w3doc-sidebar ${showChapterMenu ? 'w3doc-sidebar--open' : 'w3doc-sidebar--collapsed'}`}>
         <div className="w3doc-sidebar__top">
           <div className="w3doc-sidebar__brand">
-            <span className="w3doc-sidebar__lang-icon">{isPython ? '🐍' : '⚡'}</span>
+            <span className="w3doc-sidebar__lang-icon" aria-hidden="true">
+              {isPython ? <TerminalIcon size={18} /> : <CpuIcon size={18} />}
+            </span>
             <div>
               <h2 className="w3doc-sidebar__title">{rawTopicData.title}</h2>
               <span className="w3doc-sidebar__sub">
@@ -232,13 +266,14 @@ export default function ComProgDocView({
             className="w3doc-sidebar__toggle"
             onClick={() => setShowChapterMenu((v) => !v)}
             title={showChapterMenu ? 'Collapse tutorial chapters' : 'Expand tutorial chapters'}
+            aria-label={showChapterMenu ? 'Collapse tutorial chapters' : 'Expand tutorial chapters'}
           >
-            {showChapterMenu ? '❮' : '❯'}
+            {showChapterMenu ? <ChevronLeftIcon size={14} /> : <ChevronRightIcon size={14} />}
           </button>
         </div>
 
         {showChapterMenu && (
-          <nav className="w3doc-sidebar__nav" aria-label="Tutorial Chapters">
+          <nav className="w3doc-sidebar__nav" aria-label="Tutorial chapters">
             {partsList.map((group, gIdx) => (
               <div key={gIdx} className="w3doc-part-group">
                 <div className="w3doc-part-heading">{group.part}</div>
@@ -272,10 +307,15 @@ export default function ComProgDocView({
 
       {/* Main Documentation Article & Interactive IDE Column */}
       <div className="w3doc-main">
-        {/* Top W3Schools Navigation Bar */}
+        {/* Top Navigation Bar */}
         <div className="w3doc-nav-bar">
           <Link to={prevUrl} className="w3doc-nav-btn w3doc-nav-btn--prev">
-            ❮ {prevSubPage ? `${t('Prev', 'ก่อนหน้า')}: ${prevSubPage.title}` : t('Back to Com-Prog', 'กลับสู่การเขียนโปรแกรม')}
+            <ChevronLeftIcon size={15} />
+            <span>
+              {prevSubPage
+                ? `${t('Prev', 'ก่อนหน้า')}: ${prevSubPage.title}`
+                : t('Back to Com-Prog', 'กลับสู่การเขียนโปรแกรม')}
+            </span>
           </Link>
 
           <div className="w3doc-nav-meta">
@@ -288,30 +328,33 @@ export default function ComProgDocView({
                 className="w3doc-show-chapters-btn"
                 onClick={() => setShowChapterMenu(true)}
               >
-                📚 {t('Show Tutorial Index', 'แสดงสารบัญบทเรียน')}
+                <BookOpenIcon size={14} />
+                <span>{t('Show tutorial index', 'แสดงสารบัญบทเรียน')}</span>
               </button>
             )}
           </div>
 
           {nextUrl ? (
             <Link to={nextUrl} className="w3doc-nav-btn w3doc-nav-btn--next">
-              {t('Next', 'ถัดไป')}: {nextSubPage.title} ❯
+              <span>{t('Next', 'ถัดไป')}: {nextSubPage.title}</span>
+              <ChevronRightIcon size={15} />
             </Link>
           ) : (
             <Link to={`/subjects/${subjectId}`} className="w3doc-nav-btn w3doc-nav-btn--next">
-              {t('All Com-Prog Topics ❯', 'หัวข้อการเขียนโปรแกรมทั้งหมด ❯')}
+              <span>{t('All Com-Prog topics', 'หัวข้อการเขียนโปรแกรมทั้งหมด')}</span>
+              <ChevronRightIcon size={15} />
             </Link>
           )}
         </div>
 
-        {/* Document Handbook Header Banner (Matching CLI_WS/Document PDF style) */}
+        {/* Document Handbook Header Banner */}
         <header className="w3doc-hero">
           <div className="w3doc-hero__eyebrow-row">
             <span className="w3doc-hero__chapter-badge">
-              {docEntry?.chapterBadge || `CHAPTER ${subCurrentIndex + 1}`}
+              {docEntry?.chapterBadge || `Chapter ${subCurrentIndex + 1}`}
             </span>
             <span className="w3doc-hero__part-badge">
-              {docEntry?.partBadge || activeSubPage?.tag || 'COMPREHENSIVE MASTER HANDBOOK'}
+              {docEntry?.partBadge || activeSubPage?.tag || 'Reference handbook'}
             </span>
           </div>
 
@@ -325,14 +368,14 @@ export default function ComProgDocView({
 
           {/* Thai Chapter Explanation Banner when Thai language is selected */}
           {isThai && activeSubPage?.overview && (
-            <div className="w3doc-callout w3doc-callout--tip" style={{ marginTop: '14px', marginBottom: '12px' }}>
+            <div className="w3doc-callout w3doc-callout--tip w3doc-callout--thai-overview">
               <div className="w3doc-callout__title">
-                <span>🇹🇭</span>
+                <InfoIcon size={15} />
                 <strong>คำอธิบายสรุปเนื้อหาประจำบท (Thai Chapter Overview)</strong>
               </div>
               {(Array.isArray(activeSubPage.overview) ? activeSubPage.overview : [activeSubPage.overview]).map(
                 (para, idx) => (
-                  <p key={idx} className="w3doc-callout__body" style={{ marginTop: idx > 0 ? '8px' : 0 }}>
+                  <p key={idx} className="w3doc-callout__body">
                     {renderInlineCode(para)}
                   </p>
                 )
@@ -346,7 +389,7 @@ export default function ComProgDocView({
           {/* Quick Jump to Sections on This Page */}
           {docEntry?.sections?.length > 0 && (
             <div className="w3doc-jump-bar">
-              <span className="w3doc-jump-bar__label">{t('On this page:', 'ในหน้านี้:')}</span>
+              <span className="w3doc-jump-bar__label">{t('On this page', 'ในหน้านี้')}</span>
               {docEntry.sections.map((sec) => (
                 <button
                   key={sec.num}
@@ -354,7 +397,7 @@ export default function ComProgDocView({
                   onClick={() => scrollToSection(`doc-sec-${sec.num}`)}
                   className="w3doc-jump-chip"
                 >
-                  {sec.num} {sec.title.split('&')[0].trim()}
+                  <span>{sec.num} {sec.title.split('&')[0].trim()}</span>
                 </button>
               ))}
               <button
@@ -362,20 +405,22 @@ export default function ComProgDocView({
                 onClick={() => scrollToSection('interactive-lab')}
                 className="w3doc-jump-chip w3doc-jump-chip--ide"
               >
-                💻 {t('Interactive IDE & Visualizer', 'IDE และจำลองหน่วยความจำโต้ตอบ')}
+                <TerminalIcon size={13} />
+                <span>{t('Interactive IDE & visualizer', 'IDE และจำลองหน่วยความจำโต้ตอบ')}</span>
               </button>
               <button
                 type="button"
                 onClick={() => scrollToSection('equations-section')}
                 className="w3doc-jump-chip"
               >
-                🔍 {t('Syntax Reference', 'อ้างอิงไวยากรณ์ (Syntax)')}
+                <SearchIcon size={13} />
+                <span>{t('Syntax reference', 'อ้างอิงไวยากรณ์ (Syntax)')}</span>
               </button>
             </div>
           )}
         </header>
 
-        {/* Numbered Handbook Documentation Sections (1.1, 1.2, 1.3...) */}
+        {/* Numbered Handbook Documentation Sections */}
         <div className="w3doc-sections-flow">
           {docEntry?.sections?.map((sec) => (
             <section
@@ -431,12 +476,12 @@ export default function ComProgDocView({
                 </div>
               )}
 
-              {/* W3Schools-Style "Example" Box with "Try it Yourself »" */}
+              {/* Example Box */}
               {sec.example && (
                 <div className="w3doc-example-card">
                   <div className="w3doc-example-card__header">
                     <div className="w3doc-example-card__title">
-                      <span className="w3doc-example-card__dot" />
+                      <span className="w3doc-example-card__dot" aria-hidden="true" />
                       <span>{sec.example.title}</span>
                     </div>
                     <div className="w3doc-example-card__actions">
@@ -445,7 +490,17 @@ export default function ComProgDocView({
                         className="w3doc-copy-btn"
                         onClick={() => handleCopy(sec.example.code, sec.num)}
                       >
-                        {copiedId === sec.num ? t('✓ Copied', '✓ คัดลอกแล้ว') : t('📋 Copy', '📋 คัดลอก')}
+                        {copiedId === sec.num ? (
+                          <>
+                            <CheckIcon size={13} />
+                            <span>{t('Copied', 'คัดลอกแล้ว')}</span>
+                          </>
+                        ) : (
+                          <>
+                            <CopyIcon size={13} />
+                            <span>{t('Copy', 'คัดลอก')}</span>
+                          </>
+                        )}
                       </button>
                       <button
                         type="button"
@@ -458,7 +513,8 @@ export default function ComProgDocView({
                           )
                         }
                       >
-                        {t('Try it Yourself in IDE ❯', 'ทดลองรันใน IDE ❯')}
+                        <PlayIcon size={13} />
+                        <span>{t('Open in IDE', 'เปิดใน IDE')}</span>
                       </button>
                     </div>
                   </div>
@@ -470,7 +526,7 @@ export default function ComProgDocView({
                   {sec.example.output && (
                     <div className="w3doc-output-box">
                       <div className="w3doc-output-box__label">
-                        {t('SAMPLE EXECUTION OUTPUT', 'ผลลัพธ์การรันตัวอย่าง (SAMPLE OUTPUT)')}
+                        {t('Sample execution output', 'ผลลัพธ์การรันตัวอย่าง')}
                       </div>
                       <pre className="w3doc-output-box__pre">
                         <code>{sec.example.output}</code>
@@ -480,16 +536,18 @@ export default function ComProgDocView({
                 </div>
               )}
 
-              {/* Handbook Callout Box (Tip / Critical / Warning) */}
+              {/* Handbook Callout Box */}
               {sec.callout && (
                 <div className={`w3doc-callout w3doc-callout--${sec.callout.type}`}>
                   <div className="w3doc-callout__title">
-                    <span>
-                      {sec.callout.type === 'tip'
-                        ? '💡'
-                        : sec.callout.type === 'critical'
-                        ? '⚡'
-                        : '⚠️'}
+                    <span aria-hidden="true">
+                      {sec.callout.type === 'tip' ? (
+                        <LightbulbIcon size={15} />
+                      ) : sec.callout.type === 'critical' ? (
+                        <ZapIcon size={15} />
+                      ) : (
+                        <AlertTriangleIcon size={15} />
+                      )}
                     </span>
                     <strong>{sec.callout.title}</strong>
                   </div>
@@ -549,10 +607,15 @@ export default function ComProgDocView({
           </section>
         )}
 
-        {/* Bottom W3Schools Prev / Next Chapter Navigation Bar */}
+        {/* Bottom Prev / Next Chapter Navigation Bar */}
         <div className="w3doc-nav-bar w3doc-nav-bar--bottom">
           <Link to={prevUrl} className="w3doc-nav-btn w3doc-nav-btn--prev">
-            ❮ {prevSubPage ? `${t('Previous', 'บทก่อนหน้า')}: ${prevSubPage.title}` : t('Back to Com-Prog', 'กลับสู่การเขียนโปรแกรม')}
+            <ChevronLeftIcon size={15} />
+            <span>
+              {prevSubPage
+                ? `${t('Previous', 'บทก่อนหน้า')}: ${prevSubPage.title}`
+                : t('Back to Com-Prog', 'กลับสู่การเขียนโปรแกรม')}
+            </span>
           </Link>
 
           <span className="w3doc-nav-meta__pill">
@@ -561,11 +624,13 @@ export default function ComProgDocView({
 
           {nextUrl ? (
             <Link to={nextUrl} className="w3doc-nav-btn w3doc-nav-btn--next">
-              {t('Next Chapter', 'บทถัดไป')}: {nextSubPage.title} ❯
+              <span>{t('Next chapter', 'บทถัดไป')}: {nextSubPage.title}</span>
+              <ChevronRightIcon size={15} />
             </Link>
           ) : (
             <Link to={`/subjects/${subjectId}`} className="w3doc-nav-btn w3doc-nav-btn--next">
-              {t('Finish & Return to Com-Prog ❯', 'จบหลักสูตรและกลับสู่หน้าวิชา ❯')}
+              <span>{t('Return to Com-Prog', 'กลับสู่หน้าวิชา')}</span>
+              <ChevronRightIcon size={15} />
             </Link>
           )}
         </div>

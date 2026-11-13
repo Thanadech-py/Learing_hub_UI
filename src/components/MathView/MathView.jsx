@@ -2,6 +2,7 @@ import { useMemo, useState, useRef, useLayoutEffect } from 'react';
 import katex from 'katex';
 import EquationModal from './EquationModal.jsx';
 import { useLanguage } from '../../i18n/LanguageContext.jsx';
+import { MaximizeIcon } from '../Icons/UiIcons.jsx';
 import './MathView.css';
 
 /**
@@ -109,10 +110,10 @@ export default function MathView({
             type="button"
             className="math-view__expand-btn"
             onClick={() => setIsModalOpen(true)}
-            title={t('Expand equation to fullscreen (⤢)', 'ขยายสมการดูเต็มจอ (⤢)')}
+            title={t('Expand equation to fullscreen', 'ขยายสมการดูเต็มจอ')}
             aria-label={t('Expand equation', 'ขยายสมการ')}
           >
-            <span aria-hidden="true">⤢</span>
+            <MaximizeIcon size={14} />
           </button>
         )}
 

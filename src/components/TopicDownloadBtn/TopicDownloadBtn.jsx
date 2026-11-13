@@ -6,6 +6,12 @@ import {
 } from '../../data/handbooksRegistry.js';
 import { useDynamicHandbooks } from '../../services/googleDriveSync.js';
 import { useLanguage } from '../../i18n/LanguageContext.jsx';
+import {
+  ArrowRightIcon,
+  DownloadIcon,
+  ExternalLinkIcon,
+  FileTextIcon,
+} from '../Icons/UiIcons.jsx';
 import './TopicDownloadBtn.css';
 
 /**
@@ -41,7 +47,9 @@ export default function TopicDownloadBtn({ topicId, compact = false }) {
         className="topic-dl-btn topic-dl-btn--compact"
         title={`${t('Direct Download', 'ดาวน์โหลดลงเครื่องทันที')} ${title} (${preferredEd.fileSize})`}
       >
-        <span className="topic-dl-btn__icon" aria-hidden="true">📥</span>
+        <span className="topic-dl-btn__icon" aria-hidden="true">
+          <DownloadIcon size={14} />
+        </span>
         <span className="topic-dl-btn__text">
           {t('PDF Handbook', 'เอกสาร PDF')} ({preferredEd.shortLabel}: {preferredEd.fileSize})
         </span>
@@ -55,29 +63,32 @@ export default function TopicDownloadBtn({ topicId, compact = false }) {
         <div className="topic-dl-card__left">
           <div className="topic-dl-card__badge-row">
             <span className="topic-dl-card__badge">
-              📄 {handbook.code ? `${handbook.code} • ` : ''}{badge}
+              <FileTextIcon size={13} />
+              <span>{handbook.code ? `${handbook.code} · ` : ''}{badge}</span>
             </span>
             {handbook.isNew && (
               <span className="topic-dl-card__new-pill">
-                ✨ {t('NEW RELEASE', 'เอกสารอัปเดตใหม่')}
+                {t('New', 'อัปเดตใหม่')}
               </span>
             )}
             {thEd && (
               <span className="topic-dl-card__size">
-                🇹🇭 TH: {handbook.pages?.th ? `${handbook.pages.th}p · ` : ''}{thEd.fileSize}
+                <span className="topic-dl-lang-code">TH</span>
+                <span>{handbook.pages?.th ? `${handbook.pages.th}p · ` : ''}{thEd.fileSize}</span>
               </span>
             )}
             {enEd && (
               <span className="topic-dl-card__size">
-                🇬🇧 EN: {handbook.pages?.en ? `${handbook.pages.en}p · ` : ''}{enEd.fileSize}
+                <span className="topic-dl-lang-code">EN</span>
+                <span>{handbook.pages?.en ? `${handbook.pages.en}p · ` : ''}{enEd.fileSize}</span>
               </span>
             )}
           </div>
           <div className="topic-dl-card__title">{title}</div>
           <div className="topic-dl-card__desc">
             {t(
-              'Official synthesized university reference handbook hosted on Google Drive. Select your preferred language edition for instant download:',
-              'เอกสารสรุปเนื้อหาหลักและคู่มือเตรียมสอบมาตรฐานจากคลัง Google Drive สามารถเลือกดาวน์โหลดไฟล์แยกตามภาษาลงเครื่องได้ทันที:'
+              'Synthesized university reference handbook hosted on Google Drive. Select a language edition to download.',
+              'เอกสารสรุปเนื้อหาหลักและคู่มือเตรียมสอบจากคลัง Google Drive เลือกดาวน์โหลดฉบับภาษาที่ต้องการได้ทันที'
             )}
           </div>
         </div>
@@ -93,7 +104,7 @@ export default function TopicDownloadBtn({ topicId, compact = false }) {
               }`}
               title={`ดาวน์โหลดฉบับภาษาไทยลงเครื่องทันที (${thEd.fileSize})`}
             >
-              <span aria-hidden="true">📥 🇹🇭</span>
+              <DownloadIcon size={14} />
               <span>{t('Thai PDF', 'โหลดฉบับไทย')}</span>
               <span className="topic-dl-action-btn__size">{thEd.fileSize}</span>
             </a>
@@ -109,7 +120,7 @@ export default function TopicDownloadBtn({ topicId, compact = false }) {
               }`}
               title={`Direct Download English Edition (${enEd.fileSize})`}
             >
-              <span aria-hidden="true">📥 🇬🇧</span>
+              <DownloadIcon size={14} />
               <span>{t('English PDF', 'โหลดฉบับ EN')}</span>
               <span className="topic-dl-action-btn__size">{enEd.fileSize}</span>
             </a>
@@ -123,13 +134,14 @@ export default function TopicDownloadBtn({ topicId, compact = false }) {
               className="topic-dl-action-btn topic-dl-action-btn--ghost"
               title={t('Open PDF in browser tab', 'เปิดอ่านไฟล์บนเบราว์เซอร์')}
             >
-              <span aria-hidden="true">👁️</span>
+              <ExternalLinkIcon size={14} />
               <span>{t('Preview', 'เปิดอ่าน')}</span>
             </a>
           )}
 
           <Link to="/handbooks" className="topic-dl-card__hub-link">
-            {t('All Handbooks →', 'คลังเอกสารทั้งหมด →')}
+            <span>{t('All handbooks', 'คลังเอกสารทั้งหมด')}</span>
+            <ArrowRightIcon size={13} />
           </Link>
         </div>
       </div>
@@ -137,7 +149,7 @@ export default function TopicDownloadBtn({ topicId, compact = false }) {
       {secondaryHandbooks.length > 0 && (
         <div className="topic-dl-card__secondary-bar">
           <span className="topic-dl-card__secondary-label">
-            {t('Also synthesized in companion master guides:', 'ครอบคลุมเพิ่มเติมในคู่มือรวมเนื้อหา:')}
+            {t('Also covered in companion guides', 'ครอบคลุมเพิ่มเติมในคู่มือรวมเนื้อหา')}
           </span>
           <div className="topic-dl-card__secondary-chips">
             {secondaryHandbooks.map((sec) => {
@@ -157,7 +169,7 @@ export default function TopicDownloadBtn({ topicId, compact = false }) {
                         className="topic-dl-sec-btn"
                         title={secTh.filename}
                       >
-                        🇹🇭 TH ({secTh.fileSize})
+                        TH · {secTh.fileSize}
                       </a>
                     )}
                     {secEn && (
@@ -168,7 +180,7 @@ export default function TopicDownloadBtn({ topicId, compact = false }) {
                         className="topic-dl-sec-btn"
                         title={secEn.filename}
                       >
-                        🇬🇧 EN ({secEn.fileSize})
+                        EN · {secEn.fileSize}
                       </a>
                     )}
                   </div>

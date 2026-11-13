@@ -2,13 +2,13 @@ import { Link } from 'react-router-dom';
 import './IntegrationSeriesNav.css';
 
 export const INTEGRATION_SERIES_TOPICS = [
-  { id: 'integrals', title: 'Foundations & FTC', icon: '🏛️', tag: 'Riemann & FTC' },
-  { id: 'u-substitution', title: 'u-Substitution', icon: '🔄', tag: 'Chain Rule Reverse' },
-  { id: 'integration-by-parts', title: 'Integration by Parts', icon: '✂️', tag: 'Product Rule & DI' },
-  { id: 'trigonometric-integrals', title: 'Trig Integrals', icon: '📐', tag: 'Powers of Sin/Cos' },
-  { id: 'trigonometric-substitution', title: 'Trig Substitution', icon: '🔺', tag: 'Radicals & Triangles' },
-  { id: 'partial-fractions', title: 'Partial Fractions', icon: '🧩', tag: 'Rational Functions' },
-  { id: 'improper-integrals', title: 'Improper Integrals', icon: '♾️', tag: 'Infinite & Singular' },
+  { id: 'integrals', title: 'Foundations & FTC', tag: 'Riemann & FTC' },
+  { id: 'u-substitution', title: 'u-Substitution', tag: 'Chain Rule Reverse' },
+  { id: 'integration-by-parts', title: 'Integration by Parts', tag: 'Product Rule & DI' },
+  { id: 'trigonometric-integrals', title: 'Trig Integrals', tag: 'Powers of Sin/Cos' },
+  { id: 'trigonometric-substitution', title: 'Trig Substitution', tag: 'Radicals & Triangles' },
+  { id: 'partial-fractions', title: 'Partial Fractions', tag: 'Rational Functions' },
+  { id: 'improper-integrals', title: 'Improper Integrals', tag: 'Infinite & Singular' },
 ];
 
 export function isIntegrationTopic(topicId) {
@@ -21,14 +21,13 @@ export default function IntegrationSeriesNav({ currentTopicId, subjectId = 'math
   const currentIndex = INTEGRATION_SERIES_TOPICS.findIndex((t) => t.id === currentTopicId);
 
   return (
-    <nav className="integration-series-nav" aria-label="Integration Techniques Series">
+    <nav className="integration-series-nav" aria-label="Integration techniques series">
       <div className="integration-series-nav__header">
         <div className="integration-series-nav__badge">
-          <span className="integration-series-nav__pulse" aria-hidden="true" />
-          Integration Techniques Series
+          Integration techniques series
         </div>
         <span className="integration-series-nav__counter">
-          Step {currentIndex + 1} of {INTEGRATION_SERIES_TOPICS.length}
+          Step {String(currentIndex + 1).padStart(2, '0')} / {String(INTEGRATION_SERIES_TOPICS.length).padStart(2, '0')}
         </span>
       </div>
 
@@ -51,7 +50,6 @@ export default function IntegrationSeriesNav({ currentTopicId, subjectId = 'math
               title={`${item.title}: ${item.tag}`}
             >
               <span className="integration-step-chip__num">{idx + 1}</span>
-              <span className="integration-step-chip__icon" aria-hidden="true">{item.icon}</span>
               <span className="integration-step-chip__title">{item.title}</span>
             </Link>
           );

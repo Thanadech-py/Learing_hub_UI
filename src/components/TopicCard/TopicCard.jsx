@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../../i18n/LanguageContext.jsx';
 import { formatLevelBadge } from '../../i18n/thaiTranslations.js';
+import { ArrowRightIcon, WrenchIcon } from '../Icons/UiIcons.jsx';
 import './TopicCard.css';
 
 /**
@@ -11,6 +12,7 @@ export default function TopicCard({ topic, index, subjectId = 'physics' }) {
   const { lang, t } = useLanguage();
   const { id, title, description, level, inDevelopment, status } = topic;
   const number = String(index + 1).padStart(2, '0');
+  const levelClass = level ? `topic-card__level--${level.toLowerCase().replace(/\s+/g, '-')}` : '';
 
   return (
     <Link
@@ -27,12 +29,14 @@ export default function TopicCard({ topic, index, subjectId = 'physics' }) {
           <h3 className="topic-card__title">{title}</h3>
           {inDevelopment ? (
             <span className="topic-card__dev-badge">
-              🚧 {t(status || 'In Development', 'กำลังพัฒนา (In Development)')}
+              <WrenchIcon size={12} />
+              <span>{t(status || 'In Development', 'กำลังพัฒนา')}</span>
             </span>
           ) : (
             level && (
-              <span className={`topic-card__level topic-card__level--${level.toLowerCase()}`}>
-                {formatLevelBadge(level, lang)}
+              <span className={`topic-card__level ${levelClass}`}>
+                <span className="topic-card__level-dot" aria-hidden="true" />
+                <span>{formatLevelBadge(level, lang)}</span>
               </span>
             )
           )}
@@ -43,10 +47,10 @@ export default function TopicCard({ topic, index, subjectId = 'physics' }) {
       <div className="topic-card__action" aria-hidden="true">
         <span>
           {inDevelopment
-            ? t('In Development', 'กำลังพัฒนา')
-            : t('Explore', 'เริ่มเรียน')}
+            ? t('Draft', 'กำลังพัฒนา')
+            : t('Open', 'เปิด')}
         </span>
-        <span className="topic-card__arrow">{inDevelopment ? '🚧' : '→'}</span>
+        <ArrowRightIcon size={16} className="topic-card__arrow" />
       </div>
     </Link>
   );

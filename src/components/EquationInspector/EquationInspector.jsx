@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import MathView from '../MathView/MathView.jsx';
 import { useLanguage } from '../../i18n/LanguageContext.jsx';
+import { ZapIcon } from '../Icons/UiIcons.jsx';
 import './EquationInspector.css';
 
 /**
@@ -20,13 +21,13 @@ export default function EquationInspector({ equation, index }) {
       <header className="eq-card__header">
         <div className="eq-card__title-row">
           <span className="eq-card__badge">
-            {t('Equation', 'สมการที่')} {index != null ? `#${index + 1}` : ''}
+            {t('Equation', 'สมการ')} {index != null ? String(index + 1).padStart(2, '0') : ''}
           </span>
           <h3 className="eq-card__title">{name}</h3>
         </div>
         {conditions.length > 0 && (
           <div className="eq-card__conditions">
-            <span className="eq-card__cond-label">{t('Applies when:', 'เงื่อนไขการใช้งาน:')}</span>
+            <span className="eq-card__cond-label">{t('Applies when', 'เงื่อนไข')}</span>
             {conditions.map((cond, i) => (
               <span key={i} className="eq-card__cond-tag">{cond}</span>
             ))}
@@ -53,7 +54,8 @@ export default function EquationInspector({ equation, index }) {
         <div className="eq-card__example-box">
           <div className="eq-card__example-header">
             <span className="eq-card__example-badge">
-              {t('🧮 Worked Matrix / Vector Calculation', '🧮 ตัวอย่างการคำนวณเมทริกซ์ / เวกเตอร์')}
+              <ZapIcon size={14} />
+              <span>{t('Worked calculation', 'ตัวอย่างการคำนวณ')}</span>
             </span>
             {exampleDescription && <span className="eq-card__example-desc">{exampleDescription}</span>}
           </div>
@@ -62,7 +64,7 @@ export default function EquationInspector({ equation, index }) {
             block
             fit
             expandable
-            title={`${name || t('Worked Example', 'ตัวอย่างการคำนวณ')} — ${t('Worked Example', 'ตัวอย่างการคำนวณ')}`}
+            title={`${name || t('Worked example', 'ตัวอย่างการคำนวณ')} — ${t('Worked example', 'ตัวอย่างการคำนวณ')}`}
             description={exampleDescription}
             className="eq-card__example-math"
           />
@@ -73,7 +75,7 @@ export default function EquationInspector({ equation, index }) {
       <div className="eq-card__variables-section">
         <h4 className="eq-card__subheading">
           <span>
-            {t('Variable Breakdown & Interconnections', 'การแยกย่อยความหมายของตัวแปรและความเชื่อมโยง')}
+            {t('Variable breakdown & interconnections', 'การแยกย่อยความหมายของตัวแปรและความเชื่อมโยง')}
           </span>
           <span className="eq-card__count">
             {t(`${variables.length} variables`, `${variables.length} ตัวแปร`)}
@@ -100,7 +102,7 @@ export default function EquationInspector({ equation, index }) {
                     <span className="var-card__name">{v.name}</span>
                     {v.unit && (
                       <span className="var-card__unit">
-                        {t('Unit:', 'หน่วย:')} <MathView math={v.unit} />
+                        {t('Unit', 'หน่วย')} · <MathView math={v.unit} />
                       </span>
                     )}
                   </div>
@@ -111,7 +113,7 @@ export default function EquationInspector({ equation, index }) {
                 {v.connections && (
                   <div className="var-card__connections">
                     <span className="var-card__conn-label">
-                      {t('How it connects:', 'ความเชื่อมโยงกับตัวแปรอื่น:')}
+                      {t('Connections', 'ความเชื่อมโยง')}
                     </span>
                     <p className="var-card__conn-text">{v.connections}</p>
                   </div>

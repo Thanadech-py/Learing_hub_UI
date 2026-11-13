@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../../i18n/LanguageContext.jsx';
 import SubjectIcon from './SubjectIcon.jsx';
+import { ArrowRightIcon } from '../Icons/UiIcons.jsx';
 import './SubjectCard.css';
 
 // How many topic chips to preview on the Home card.
@@ -19,8 +20,13 @@ export default function SubjectCard({ subject }) {
       style={{ '--accent': accent }}
       aria-label={`Open ${title}`}
     >
-      <div className="subject-card__icon">
-        <SubjectIcon name={icon} />
+      <div className="subject-card__top">
+        <div className="subject-card__icon">
+          <SubjectIcon name={icon} size={18} />
+        </div>
+        <span className="subject-card__count">
+          {topics.length} {t(topics.length === 1 ? 'topic' : 'topics', 'บทเรียน')}
+        </span>
       </div>
 
       <h3 className="subject-card__title">{title}</h3>
@@ -32,13 +38,14 @@ export default function SubjectCard({ subject }) {
         ))}
         {remaining > 0 && (
           <li className="subject-card__more">
-            {t(`+${remaining} more`, `+อีก ${remaining} บทเรียน`)}
+            +{remaining} {t('more', 'เพิ่มเติม')}
           </li>
         )}
       </ul>
 
       <span className="subject-card__cta">
-        {t('Start learning', 'เข้าสู่บทเรียน')} <span aria-hidden="true">→</span>
+        <span>{t('Open subject', 'เข้าสู่บทเรียน')}</span>
+        <ArrowRightIcon size={16} className="subject-card__arrow" />
       </span>
     </Link>
   );

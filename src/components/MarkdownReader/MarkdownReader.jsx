@@ -4,14 +4,24 @@ import remarkMath from 'remark-math';
 import remarkGfm from 'remark-gfm';
 import rehypeKatex from 'rehype-katex';
 import 'katex/dist/katex.min.css';
+import {
+  AlertOctagonIcon,
+  AlertTriangleIcon,
+  CheckIcon,
+  CopyIcon,
+  InfoIcon,
+  LightbulbIcon,
+  PlayIcon,
+  ZapIcon,
+} from '../Icons/UiIcons.jsx';
 import './MarkdownReader.css';
 
 const ALERT_TYPES = {
-  '[!NOTE]': { label: 'Note', icon: 'ℹ️', className: 'md-alert--note' },
-  '[!TIP]': { label: 'Engineering Tip', icon: '💡', className: 'md-alert--tip' },
-  '[!IMPORTANT]': { label: 'Key Principle', icon: '⚡', className: 'md-alert--important' },
-  '[!WARNING]': { label: 'Common Pitfall', icon: '⚠️', className: 'md-alert--warning' },
-  '[!CAUTION]': { label: 'Critical Caution', icon: '🚨', className: 'md-alert--caution' },
+  '[!NOTE]': { label: 'Note', Icon: InfoIcon, className: 'md-alert--note' },
+  '[!TIP]': { label: 'Engineering tip', Icon: LightbulbIcon, className: 'md-alert--tip' },
+  '[!IMPORTANT]': { label: 'Key principle', Icon: ZapIcon, className: 'md-alert--important' },
+  '[!WARNING]': { label: 'Common pitfall', Icon: AlertTriangleIcon, className: 'md-alert--warning' },
+  '[!CAUTION]': { label: 'Critical caution', Icon: AlertOctagonIcon, className: 'md-alert--caution' },
 };
 
 export default function MarkdownReader({ content, sourceFile, onTryCodeInIDE }) {
@@ -30,7 +40,7 @@ export default function MarkdownReader({ content, sourceFile, onTryCodeInIDE }) 
       {sourceFile && (
         <div className="md-reader__db-badge">
           <span className="md-reader__db-dot" aria-hidden="true" />
-          <span className="md-reader__db-label">Mini-Database Record:</span>
+          <span className="md-reader__db-label">Source record</span>
           <code className="md-reader__db-path">{sourceFile}</code>
           <span className="md-reader__db-tag">YAML + Markdown</span>
         </div>
@@ -65,10 +75,11 @@ export default function MarkdownReader({ content, sourceFile, onTryCodeInIDE }) 
 
               if (matchedKey) {
                 const alertMeta = ALERT_TYPES[matchedKey];
+                const AlertIcon = alertMeta.Icon;
                 return (
                   <div className={`md-alert ${alertMeta.className}`}>
                     <div className="md-alert__header">
-                      <span aria-hidden="true">{alertMeta.icon}</span>
+                      <AlertIcon size={15} />
                       <strong>{alertMeta.label}</strong>
                     </div>
                     <div className="md-alert__content">{children}</div>
@@ -98,7 +109,17 @@ export default function MarkdownReader({ content, sourceFile, onTryCodeInIDE }) 
                           className="md-codeblock__btn"
                           onClick={() => handleCopy(codeString)}
                         >
-                          {isCopied ? '✓ Copied' : '📋 Copy'}
+                          {isCopied ? (
+                            <>
+                              <CheckIcon size={13} />
+                              <span>Copied</span>
+                            </>
+                          ) : (
+                            <>
+                              <CopyIcon size={13} />
+                              <span>Copy</span>
+                            </>
+                          )}
                         </button>
                         {onTryCodeInIDE && (lang === 'c' || lang === 'python' || lang === 'py') && (
                           <button
@@ -106,7 +127,8 @@ export default function MarkdownReader({ content, sourceFile, onTryCodeInIDE }) 
                             className="md-codeblock__btn md-codeblock__btn--try"
                             onClick={() => onTryCodeInIDE(codeString)}
                           >
-                            Try in IDE ❯
+                            <PlayIcon size={13} />
+                            <span>Open in IDE</span>
                           </button>
                         )}
                       </div>

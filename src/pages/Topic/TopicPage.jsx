@@ -19,6 +19,18 @@ import { getCodeSyntaxForTopic } from '../../data/comProgTopics/codeSyntaxRegist
 import TopicDownloadBtn from '../../components/TopicDownloadBtn/TopicDownloadBtn.jsx';
 import MathView from '../../components/MathView/MathView.jsx';
 import NotFound from '../NotFound/NotFound.jsx';
+import {
+  ArrowLeftIcon,
+  ArrowRightIcon,
+  BookOpenIcon,
+  BoxIcon,
+  ColumnsIcon,
+  LayersIcon,
+  LightbulbIcon,
+  RowsIcon,
+  TerminalIcon,
+  ZapIcon,
+} from '../../components/Icons/UiIcons.jsx';
 import './TopicPage.css';
 
 export default function TopicPage() {
@@ -142,7 +154,8 @@ export default function TopicPage() {
             )}
           </p>
           <Link to={`/subjects/${subject.id}`} className="not-found__link">
-            ← {t(`Back to ${subject.title}`, `กลับไปหน้า ${subject.title}`)}
+            <ArrowLeftIcon size={16} />
+            <span>{t(`Back to ${subject.title}`, `กลับไปหน้า ${subject.title}`)}</span>
           </Link>
         </section>
       </div>
@@ -212,8 +225,8 @@ export default function TopicPage() {
                     <p className="topic-section__desc">
                       {comProgVizMode === 'ide'
                         ? t(
-                            'Write, test, and execute code or click any "Try it Yourself in IDE ❯" button above to load and run examples.',
-                            'เขียน ทดสอบ และรันโค้ดได้ทันที หรือคลิกปุ่ม "ทดลองรันใน IDE ❯" จากตัวอย่างด้านบนเพื่อโหลดโค้ดมารัน'
+                            'Write, test, and run code or click "Open in IDE" in any example above.',
+                            'เขียน ทดสอบ และรันโค้ดได้ทันที หรือคลิกปุ่ม "เปิดใน IDE" จากตัวอย่างด้านบน'
                           )
                         : comProgVizMode === '3d'
                         ? t(
@@ -238,21 +251,24 @@ export default function TopicPage() {
                     className={`viz-dimension-btn ${comProgVizMode === 'ide' ? 'viz-dimension-btn--active' : ''}`}
                     onClick={() => setComProgVizMode('ide')}
                   >
-                    💻 {t('Interactive IDE', 'IDE ทดสอบโค้ด')}
+                    <TerminalIcon size={14} />
+                    <span>{t('Interactive IDE', 'IDE ทดสอบโค้ด')}</span>
                   </button>
                   <button
                     type="button"
                     className={`viz-dimension-btn ${comProgVizMode === '2d' ? 'viz-dimension-btn--active' : ''}`}
                     onClick={() => setComProgVizMode('2d')}
                   >
-                    📊 {t('Data & Memory', 'ข้อมูลและหน่วยความจำ')}
+                    <LayersIcon size={14} />
+                    <span>{t('Data & Memory', 'ข้อมูลและหน่วยความจำ')}</span>
                   </button>
                   <button
                     type="button"
                     className={`viz-dimension-btn ${comProgVizMode === '3d' ? 'viz-dimension-btn--active' : ''}`}
                     onClick={() => setComProgVizMode('3d')}
                   >
-                    🧊 {t('3D System', 'ระบบ 3 มิติ')}
+                    <BoxIcon size={14} />
+                    <span>{t('3D System', 'ระบบ 3 มิติ')}</span>
                   </button>
                 </div>
               </div>
@@ -284,7 +300,8 @@ export default function TopicPage() {
               className="topic-pagination-link topic-pagination-link--prev"
             >
               <span className="topic-pagination-dir">
-                ← {t('Previous Track', 'หลักสูตรก่อนหน้า')}
+                <ArrowLeftIcon size={14} />
+                <span>{t('Previous Track', 'หลักสูตรก่อนหน้า')}</span>
               </span>
               <span className="topic-pagination-title">{prevTopic.title}</span>
             </Link>
@@ -298,7 +315,8 @@ export default function TopicPage() {
               className="topic-pagination-link topic-pagination-link--next"
             >
               <span className="topic-pagination-dir">
-                {t('Next Track', 'หลักสูตรถัดไป')} →
+                <span>{t('Next Track', 'หลักสูตรถัดไป')}</span>
+                <ArrowRightIcon size={14} />
               </span>
               <span className="topic-pagination-title">{nextTopic.title}</span>
             </Link>
@@ -331,7 +349,8 @@ export default function TopicPage() {
       {hasSubPages && !isTopicHomePage && (
         <div className="subtopic-return-bar">
           <Link to={`/subjects/${subject.id}/${topicId}`} className="subtopic-return-btn">
-            ← {t(`Back to ${rawTopicData.title} Home Page`, `กลับสู่หน้าหลัก ${rawTopicData.title}`)}
+            <ArrowLeftIcon size={14} />
+            <span>{t(`Back to ${rawTopicData.title}`, `กลับสู่หน้าหลัก ${rawTopicData.title}`)}</span>
           </Link>
           <span className="subtopic-return-meta">
             {t(
@@ -379,15 +398,17 @@ export default function TopicPage() {
         <nav className="topic-subpages-bar" aria-label="Sub-topic chapters">
           <div className="topic-subpages-header">
             <span className="topic-subpages-header__title">
-              📚{' '}
-              {t(
-                `Chapters & Techniques in ${rawTopicData.title}`,
-                `บทเรียนย่อยและเทคนิคใน ${rawTopicData.title}`
-              )}
+              <BookOpenIcon size={15} />
+              <span>
+                {t(
+                  `Chapters & techniques in ${rawTopicData.title}`,
+                  `บทเรียนย่อยและเทคนิคใน ${rawTopicData.title}`
+                )}
+              </span>
             </span>
             <span className="topic-subpages-header__counter">
               {t(
-                `${rawTopicData.subPages.length} Connected Sub-Topics`,
+                `${rawTopicData.subPages.length} sub-topics`,
                 `ทั้งหมด ${rawTopicData.subPages.length} หัวข้อย่อย`
               )}
             </span>
@@ -405,8 +426,9 @@ export default function TopicPage() {
                   to={linkTarget}
                   className={`topic-subpage-tab ${isActive ? 'topic-subpage-tab--active' : ''}`}
                 >
-                  <span className="topic-subpage-tab__num">{idx + 1}</span>
-                  {sp.icon && <span aria-hidden="true">{sp.icon}</span>}
+                  <span className="topic-subpage-tab__num">
+                    {String(idx + 1).padStart(2, '0')}
+                  </span>
                   <span>{sp.title}</span>
                 </Link>
               );
@@ -421,14 +443,15 @@ export default function TopicPage() {
           {/* Visualization Option Toggle */}
           {isComProg ? (
             <div className="topic-layout-toggle" role="group" aria-label="Com-Prog workspace view mode">
-              <span className="topic-layout-toggle__label">Mode:</span>
+              <span className="topic-layout-toggle__label">{t('Mode', 'โหมด')}</span>
               <button
                 type="button"
                 className={`topic-layout-btn ${comProgVizMode === 'ide' ? 'topic-layout-btn--active' : ''}`}
                 onClick={() => setComProgVizMode('ide')}
                 title="Switch to Interactive Testing IDE"
               >
-                <span aria-hidden="true">💻</span> IDE Lab
+                <TerminalIcon size={14} />
+                <span>IDE Lab</span>
               </button>
               <button
                 type="button"
@@ -436,7 +459,8 @@ export default function TopicPage() {
                 onClick={() => setComProgVizMode('2d')}
                 title="Switch to Data & Memory Visualizer"
               >
-                <span aria-hidden="true">📊</span> Data Viz
+                <LayersIcon size={14} />
+                <span>Data Viz</span>
               </button>
               <button
                 type="button"
@@ -444,19 +468,21 @@ export default function TopicPage() {
                 onClick={() => setComProgVizMode('3d')}
                 title="Switch to 3D System Architecture View"
               >
-                <span aria-hidden="true">🧊</span> 3D View
+                <BoxIcon size={14} />
+                <span>3D View</span>
               </button>
             </div>
           ) : (
             <div className="topic-layout-toggle" role="group" aria-label="Visualization dimension mode">
-              <span className="topic-layout-toggle__label">{t('Visualizer:', 'โหมดแสดงผล:')}</span>
+              <span className="topic-layout-toggle__label">{t('Visualizer', 'แสดงผล')}</span>
               <button
                 type="button"
                 className={`topic-layout-btn ${vizDimension === '2d' ? 'topic-layout-btn--active' : ''}`}
                 onClick={() => handleDimensionSwitch('2d')}
                 title="Switch to 2D Interactive View"
               >
-                <span aria-hidden="true">📊</span> {t('2D View', 'มุมมอง 2D')}
+                <LayersIcon size={14} />
+                <span>{t('2D View', 'มุมมอง 2D')}</span>
               </button>
               <button
                 type="button"
@@ -464,21 +490,23 @@ export default function TopicPage() {
                 onClick={() => handleDimensionSwitch('3d')}
                 title="Switch to 3D Isometric View (Drag to Orbit)"
               >
-                <span aria-hidden="true">🧊</span> {t('3D View', 'มุมมอง 3D')}
+                <BoxIcon size={14} />
+                <span>{t('3D View', 'มุมมอง 3D')}</span>
               </button>
             </div>
           )}
 
           {/* Workbench Layout Switcher (Split vs Stacked/Expanded) */}
           <div className="topic-layout-toggle topic-layout-toggle--workspace" role="group" aria-label="Workbench layout mode">
-            <span className="topic-layout-toggle__label">{t('Layout:', 'มุมมอง:')}</span>
+            <span className="topic-layout-toggle__label">{t('Layout', 'มุมมอง')}</span>
             <button
               type="button"
               className={`topic-layout-btn ${layoutMode === 'split' ? 'topic-layout-btn--active' : ''}`}
               onClick={() => handleLayoutChange('split')}
               title={t('Side-by-side split view', 'มุมมองแบ่งสองฝั่ง (Split)')}
             >
-              <span aria-hidden="true">◧</span> {t('Split', 'แบ่งข้าง')}
+              <ColumnsIcon size={14} />
+              <span>{t('Split', 'แบ่งข้าง')}</span>
             </button>
             <button
               type="button"
@@ -486,7 +514,8 @@ export default function TopicPage() {
               onClick={() => handleLayoutChange('stacked')}
               title={t('Expanded stacked view — wide formula pane', 'มุมมองเต็มจอขยายช่องสมการ (Expanded)')}
             >
-              <span aria-hidden="true">☰</span> {t('Expanded', 'ขยายเต็ม')}
+              <RowsIcon size={14} />
+              <span>{t('Expanded', 'ขยายเต็ม')}</span>
             </button>
           </div>
         </div>
@@ -536,7 +565,8 @@ export default function TopicPage() {
                       onClick={() => setComProgVizMode('ide')}
                       title="Interactive IDE for testing code"
                     >
-                      💻 {t('Interactive IDE', 'IDE ทดสอบโค้ด')}
+                      <TerminalIcon size={14} />
+                      <span>{t('Interactive IDE', 'IDE ทดสอบโค้ด')}</span>
                     </button>
                     <button
                       type="button"
@@ -544,7 +574,8 @@ export default function TopicPage() {
                       onClick={() => setComProgVizMode('2d')}
                       title="Data & Memory Structure Visualizer"
                     >
-                      📊 {t('Data & Memory', 'ข้อมูลและหน่วยความจำ')}
+                      <LayersIcon size={14} />
+                      <span>{t('Data & Memory', 'ข้อมูลและหน่วยความจำ')}</span>
                     </button>
                     <button
                       type="button"
@@ -552,7 +583,8 @@ export default function TopicPage() {
                       onClick={() => setComProgVizMode('3d')}
                       title="3D Isometric Architecture View"
                     >
-                      🧊 {t('3D System', 'ระบบ 3 มิติ')}
+                      <BoxIcon size={14} />
+                      <span>{t('3D System', 'ระบบ 3 มิติ')}</span>
                     </button>
                   </div>
                 </div>
@@ -604,14 +636,16 @@ export default function TopicPage() {
                       className={`viz-dimension-btn ${vizDimension === '2d' ? 'viz-dimension-btn--active' : ''}`}
                       onClick={() => handleDimensionSwitch('2d')}
                     >
-                      📊 {t('2D Classic', '2D มาตรฐาน')}
+                      <LayersIcon size={14} />
+                      <span>{t('2D Classic', '2D มาตรฐาน')}</span>
                     </button>
                     <button
                       type="button"
                       className={`viz-dimension-btn ${vizDimension === '3d' ? 'viz-dimension-btn--active' : ''}`}
                       onClick={() => handleDimensionSwitch('3d')}
                     >
-                      🧊 {t('3D Isometric', '3D สามมิติ')}
+                      <BoxIcon size={14} />
+                      <span>{t('3D Isometric', '3D สามมิติ')}</span>
                     </button>
                   </div>
                 </div>
@@ -745,41 +779,49 @@ export default function TopicPage() {
               </div>
 
               <div className="topic-concepts-grid">
-                {currentContent.keyConcepts.map((concept, i) => (
-                  <article
-                    key={i}
-                    className={`concept-card ${concept.latex ? 'concept-card--with-calc' : ''}`}
-                  >
-                    <div className="concept-card__header-row">
-                      <span className="concept-card__icon" aria-hidden="true">💡</span>
-                      <h3 className="concept-card__title">{concept.title}</h3>
-                    </div>
-                    <p className="concept-card__content">{concept.content}</p>
-                    {concept.latex && (
-                      <div className="concept-card__calc-box">
-                        <span className="concept-card__calc-label">
-                          {concept.exampleLabel ||
-                            t(
-                              'Worked Calculation (Matrix / Vector Form)',
-                              'ตัวอย่างการคำนวณ (รูปเมทริกซ์ / เวกเตอร์)'
-                            )}
+                {currentContent.keyConcepts.map((concept, i) => {
+                  const isShortcut =
+                    concept.title?.startsWith('⚡') ||
+                    concept.exampleLabel?.toLowerCase().includes('shortcut');
+                  const cleanTitle = (concept.title || '').replace(/^⚡\s*/, '');
+                  return (
+                    <article
+                      key={i}
+                      className={`concept-card ${concept.latex ? 'concept-card--with-calc' : ''}`}
+                    >
+                      <div className="concept-card__header-row">
+                        <span className="concept-card__icon" aria-hidden="true">
+                          {isShortcut ? <ZapIcon size={16} /> : <LightbulbIcon size={16} />}
                         </span>
-                        <MathView
-                          math={concept.latex}
-                          block
-                          fit
-                          expandable
-                          title={concept.title}
-                          description={concept.exampleLabel}
-                          className="concept-card__formula"
-                        />
-                        {concept.exampleNote && (
-                          <p className="concept-card__calc-note">{concept.exampleNote}</p>
-                        )}
+                        <h3 className="concept-card__title">{cleanTitle}</h3>
                       </div>
-                    )}
-                  </article>
-                ))}
+                      <p className="concept-card__content">{concept.content}</p>
+                      {concept.latex && (
+                        <div className="concept-card__calc-box">
+                          <span className="concept-card__calc-label">
+                            {concept.exampleLabel ||
+                              t(
+                                'Worked calculation (matrix / vector form)',
+                                'ตัวอย่างการคำนวณ (รูปเมทริกซ์ / เวกเตอร์)'
+                              )}
+                          </span>
+                          <MathView
+                            math={concept.latex}
+                            block
+                            fit
+                            expandable
+                            title={cleanTitle}
+                            description={concept.exampleLabel}
+                            className="concept-card__formula"
+                          />
+                          {concept.exampleNote && (
+                            <p className="concept-card__calc-note">{concept.exampleNote}</p>
+                          )}
+                        </div>
+                      )}
+                    </article>
+                  );
+                })}
               </div>
             </section>
           )}
@@ -796,7 +838,8 @@ export default function TopicPage() {
                   }
                   className="subtopic-pagination__link"
                 >
-                  ← {t('Previous', 'ก่อนหน้า')}: {prevSubPage.title}
+                  <ArrowLeftIcon size={14} />
+                  <span>{t('Previous', 'ก่อนหน้า')}: {prevSubPage.title}</span>
                 </Link>
               ) : (
                 <div />
@@ -807,7 +850,8 @@ export default function TopicPage() {
                   to={`/subjects/${subject.id}/${topicId}/${nextSubPage.id}`}
                   className="subtopic-pagination__link"
                 >
-                  {t('Next', 'ถัดไป')}: {nextSubPage.title} →
+                  <span>{t('Next', 'ถัดไป')}: {nextSubPage.title}</span>
+                  <ArrowRightIcon size={14} />
                 </Link>
               )}
             </nav>
@@ -854,7 +898,7 @@ export default function TopicPage() {
                   <span className="subtopic-nav-card__tag">Foundations</span>
                 </div>
                 <h3 className="subtopic-nav-card__title">
-                  {rawTopicData.subPages[0].icon} {rawTopicData.subPages[0].title}
+                  {rawTopicData.subPages[0].title}
                 </h3>
                 <p className="subtopic-nav-card__desc">{rawTopicData.subPages[0].subtitle}</p>
                 <div className="subtopic-nav-card__footer">
@@ -863,7 +907,8 @@ export default function TopicPage() {
                     {t('Core Formulas', 'สมการหลัก')}
                   </span>
                   <span className="subtopic-nav-card__cta">
-                    ← {t('Back to Main Topic', 'กลับสู่หน้าหลัก')}
+                    <ArrowLeftIcon size={14} />
+                    <span>{t('Back to Main Topic', 'กลับสู่หน้าหลัก')}</span>
                   </span>
                 </div>
               </Link>
@@ -885,7 +930,6 @@ export default function TopicPage() {
                     {sp.tag && <span className="subtopic-nav-card__tag">{sp.tag}</span>}
                   </div>
                   <h3 className="subtopic-nav-card__title">
-                    {sp.icon && <span aria-hidden="true">{sp.icon} </span>}
                     {sp.title}
                   </h3>
                   <p className="subtopic-nav-card__desc">{sp.subtitle}</p>
@@ -900,7 +944,8 @@ export default function TopicPage() {
                       {t('Equations · 2D & 3D Lab', 'สมการ · ห้องทดลอง 2D & 3D')}
                     </span>
                     <span className="subtopic-nav-card__cta">
-                      {t('Open Page →', 'เปิดบทเรียน →')}
+                      <span>{t('Open chapter', 'เปิดบทเรียน')}</span>
+                      <ArrowRightIcon size={14} />
                     </span>
                   </div>
                 </Link>
@@ -918,7 +963,8 @@ export default function TopicPage() {
             className="topic-pagination-link topic-pagination-link--prev"
           >
             <span className="topic-pagination-dir">
-              ← {t('Previous Topic', 'บทเรียนก่อนหน้า')}
+              <ArrowLeftIcon size={14} />
+              <span>{t('Previous topic', 'บทเรียนก่อนหน้า')}</span>
             </span>
             <span className="topic-pagination-title">{prevTopic.title}</span>
           </Link>
@@ -932,7 +978,8 @@ export default function TopicPage() {
             className="topic-pagination-link topic-pagination-link--next"
           >
             <span className="topic-pagination-dir">
-              {t('Next Topic', 'บทเรียนถัดไป')} →
+              <span>{t('Next topic', 'บทเรียนถัดไป')}</span>
+              <ArrowRightIcon size={14} />
             </span>
             <span className="topic-pagination-title">{nextTopic.title}</span>
           </Link>

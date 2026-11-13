@@ -1,14 +1,12 @@
 .integration-series-nav {
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
-  padding: 0.9rem 1.25rem;
-  background: rgba(13, 20, 36, 0.75);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(167, 139, 250, 0.25);
-  border-radius: 16px;
-  margin-bottom: 2rem;
-  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+  gap: 12px;
+  padding: 16px 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  margin-bottom: 24px;
 }
 
 .integration-series-nav__header {
@@ -16,54 +14,31 @@
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: 0.5rem;
+  gap: 8px;
 }
 
 .integration-series-nav__badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  font-size: 0.76rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: #a78bfa;
-}
-
-.integration-series-nav__pulse {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #a78bfa;
-  box-shadow: 0 0 10px #a78bfa;
-  animation: pulse-integration 2s infinite ease-in-out;
-}
-
-@keyframes pulse-integration {
-  0%, 100% {
-    transform: scale(0.9);
-    opacity: 0.7;
-  }
-  50% {
-    transform: scale(1.2);
-    opacity: 1;
-  }
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text);
 }
 
 .integration-series-nav__counter {
-  font-size: 0.74rem;
-  font-weight: 600;
-  color: #94a3b8;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted);
 }
 
 .integration-series-nav__steps {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 8px;
   overflow-x: auto;
-  padding-bottom: 0.35rem;
+  padding-bottom: 4px;
   scrollbar-width: thin;
-  scrollbar-color: rgba(167, 139, 250, 0.3) transparent;
+  scrollbar-color: var(--border-strong) transparent;
 }
 
 .integration-series-nav__steps::-webkit-scrollbar {
@@ -71,65 +46,65 @@
 }
 
 .integration-series-nav__steps::-webkit-scrollbar-thumb {
-  background: rgba(167, 139, 250, 0.3);
+  background: var(--border-strong);
   border-radius: 4px;
 }
 
 .integration-step-chip {
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
-  padding: 0.45rem 0.85rem;
-  font-size: 0.8rem;
-  font-weight: 600;
-  border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  background: rgba(255, 255, 255, 0.03);
-  color: #cbd5e1;
+  gap: 8px;
+  padding: 6px 12px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-secondary);
   text-decoration: none;
   white-space: nowrap;
-  transition: all 0.2s ease;
   flex-shrink: 0;
+  transition: background-color 0.16s var(--ease-out), border-color 0.16s var(--ease-out),
+    color 0.16s var(--ease-out);
 }
 
 .integration-step-chip:hover {
-  background: rgba(167, 139, 250, 0.14);
-  border-color: rgba(167, 139, 250, 0.4);
-  color: #fff;
-  transform: translateY(-1px);
+  background: var(--surface-raised);
+  border-color: var(--border-strong);
+  color: var(--text);
 }
 
 .integration-step-chip__num {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 18px;
-  height: 18px;
-  border-radius: 50%;
-  font-size: 0.68rem;
-  font-weight: 700;
-  background: rgba(255, 255, 255, 0.08);
-  color: #94a3b8;
+  width: 20px;
+  height: 20px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  background: var(--surface-raised);
+  color: var(--text-muted);
 }
 
 .integration-step-chip--active {
-  background: rgba(167, 139, 250, 0.24);
-  border-color: #a78bfa;
-  color: #f5f3ff;
-  box-shadow: 0 0 14px -3px rgba(167, 139, 250, 0.45);
+  background: color-mix(in srgb, var(--accent, #38bdf8) 12%, var(--surface-raised));
+  border-color: var(--accent, #38bdf8);
+  color: var(--text);
 }
 
 .integration-step-chip--active .integration-step-chip__num {
-  background: #a78bfa;
-  color: #0b1020;
+  background: var(--accent, #38bdf8);
+  color: var(--accent-text);
 }
 
 .integration-step-chip--past {
-  border-color: rgba(34, 197, 94, 0.3);
-  background: rgba(34, 197, 94, 0.05);
+  border-color: color-mix(in srgb, var(--positive) 30%, var(--border));
 }
 
 .integration-step-chip--past .integration-step-chip__num {
-  background: rgba(34, 197, 94, 0.2);
-  color: #4ade80;
+  background: color-mix(in srgb, var(--positive) 16%, var(--surface-raised));
+  color: var(--positive);
 }

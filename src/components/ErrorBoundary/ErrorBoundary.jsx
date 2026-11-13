@@ -1,4 +1,5 @@
 import React from 'react';
+import { AlertTriangleIcon, RefreshCwIcon, HomeIcon } from '../Icons/UiIcons.jsx';
 import './ErrorBoundary.css';
 
 /**
@@ -34,7 +35,9 @@ export class ErrorBoundary extends React.Component {
       return (
         <div className="error-boundary-container">
           <div className="error-boundary-card">
-            <div className="error-boundary-icon">⚠️</div>
+            <div className="error-boundary-icon">
+              <AlertTriangleIcon size={24} />
+            </div>
             <h2 className="error-boundary-title">
               {isThai
                 ? 'เกิดข้อผิดพลาดในการแสดงผลหน้านี้'
@@ -43,13 +46,13 @@ export class ErrorBoundary extends React.Component {
             <p className="error-boundary-desc">
               {isThai
                 ? 'ระบบตรวจพบข้อผิดพลาดที่ไม่คาดคิดในคอมโพเนนต์นี้ แต่เราได้ป้องกันไม่ให้หน้าเว็บล่มทั้งหมด'
-                : 'The application encountered an unexpected issue in this component view. You can return home or reload the page.'}
+                : 'The application encountered an unexpected issue in this view. You can return home or reload the page.'}
             </p>
 
             {this.state.error && (
               <details className="error-boundary-details">
                 <summary>
-                  {isThai ? 'ดูรายละเอียดข้อผิดพลาด (Technical Details)' : 'View Error Details'}
+                  {isThai ? 'ดูรายละเอียดข้อผิดพลาด' : 'View error details'}
                 </summary>
                 <pre className="error-boundary-stack">
                   {this.state.error.toString()}
@@ -65,14 +68,16 @@ export class ErrorBoundary extends React.Component {
                 className="error-boundary-btn error-boundary-btn--primary"
                 onClick={() => window.location.reload()}
               >
-                🔄 {isThai ? 'โหลดหน้าใหม่ (Reload)' : 'Reload Page'}
+                <RefreshCwIcon size={16} />
+                <span>{isThai ? 'โหลดหน้าใหม่' : 'Reload page'}</span>
               </button>
               <button
                 type="button"
                 className="error-boundary-btn error-boundary-btn--secondary"
                 onClick={this.handleReset}
               >
-                🏠 {isThai ? 'กลับหน้าแรก (Back to Home)' : 'Back to Home'}
+                <HomeIcon size={16} />
+                <span>{isThai ? 'กลับหน้าแรก' : 'Back to Home'}</span>
               </button>
             </div>
           </div>
