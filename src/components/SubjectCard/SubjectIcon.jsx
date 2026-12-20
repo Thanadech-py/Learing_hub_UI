@@ -44,6 +44,23 @@ export default function SubjectIcon({ name, size = 18 }) {
         <path d="M13.5 4l-3 16" />
       </svg>
     ),
+    force: (
+      <svg {...common}>
+        <circle cx="6" cy="18" r="2" />
+        <path d="M7.5 16.5L19 5" />
+        <path d="M13 5h6v6" />
+        <path d="M8 18h12" />
+        <path d="M6 16V4" />
+      </svg>
+    ),
+    beam: (
+      <svg {...common}>
+        <path d="M5 5h14" />
+        <path d="M5 19h14" />
+        <path d="M12 5v14" />
+        <path d="M5 8h4M15 8h4M5 16h4M15 16h4" />
+      </svg>
+    ),
   };
 
   return icons[name] ?? null;

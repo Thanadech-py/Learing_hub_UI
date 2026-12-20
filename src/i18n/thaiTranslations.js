@@ -185,6 +185,20 @@ export const THAI_SUBJECT_META = {
       },
     },
   },
+
+  'engineering-mechanics': {
+    title: 'กลศาสตร์วิศวกรรม (Engineering Mechanics)',
+    description:
+      'สถิตยศาสตร์ พลศาสตร์ แผนภาพวัตถุอิสระ และสมดุลของวัตถุแข็งเกร็ง (เตรียมพื้นที่สำหรับเพิ่มบทเรียน)',
+    topics: {},
+  },
+
+  'mechanics-of-materials': {
+    title: 'กลศาสตร์วัสดุ (Mechanics of Materials)',
+    description:
+      'ความเค้น ความเครียด แรงตามแนวแกน การบิด การดัด และการเสียรูปของวัสดุ (เตรียมพื้นที่สำหรับเพิ่มบทเรียน)',
+    topics: {},
+  },
 };
 
 const ALL_THAI_TOPICS = {

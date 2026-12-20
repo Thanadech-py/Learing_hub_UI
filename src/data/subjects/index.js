@@ -15,8 +15,17 @@ import physics from './physics.js';
 import mathematics from './mathematics.js';
 import linearAlgebra from './linear-algebra.js';
 import comProg from './com-prog.js';
+import engineeringMechanics from './engineering-mechanics.js';
+import mechanicsOfMaterials from './mechanics-of-materials.js';
 
-const subjects = [physics, mathematics, linearAlgebra, comProg];
+const subjects = [
+  physics,
+  mathematics,
+  linearAlgebra,
+  comProg,
+  engineeringMechanics,
+  mechanicsOfMaterials,
+];
 
 /** Find a subject by its URL id, e.g. getSubjectById('physics'). */
 export function getSubjectById(id) {
