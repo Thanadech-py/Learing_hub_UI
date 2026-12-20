@@ -86,7 +86,7 @@ export default function TopicPage() {
     subjectId === 'linear-algebra' ? '3d' : '2d'
   );
   // Dedicated mode for Com-Prog: 'ide' (interactive test editor) | '2d' (data/memory viz) | '3d' (system architecture)
-  const [comProgVizMode, setComProgVizMode] = useState('ide');
+  const [comProgVizMode, setComProgVizMode] = useState(topicId === 'ros' ? '2d' : 'ide');
 
   const handleDimensionSwitch = (mode) => {
     setVizDimension(mode);
@@ -97,7 +97,7 @@ export default function TopicPage() {
   useEffect(() => {
     const canUse3D = supports3D(subjectId, topicId, subTopicId || null, null);
     setVizDimension(canUse3D && subjectId === 'linear-algebra' ? '3d' : '2d');
-    setComProgVizMode('ide');
+    setComProgVizMode(topicId === 'ros' ? '2d' : 'ide');
   }, [subjectId, topicId, subTopicId]);
 
   // Load topic details from unified data registry and localize for active language
@@ -119,15 +119,17 @@ export default function TopicPage() {
   const currentContent = activeSubPage || rawTopicData;
 
   const isComProg = subjectId === 'com-prog';
+  const isRosTopic = isComProg && topicId === 'ros';
+  const showVizPane = !isRosTopic || isTopicHomePage;
   const has3DSupport = supports3D(subjectId, topicId, activeSubPage?.id, currentContent);
   const show3D = has3DSupport && vizDimension === '3d';
-  const comProgSyntaxItems = isComProg
+  const comProgSyntaxItems = isComProg && topicId !== 'ros'
     ? getCodeSyntaxForTopic(topicId, activeSubPage?.id, currentContent, lang)
     : [];
 
   // Other sub-topics to display as navigation cards
   const otherSubTopicCards = hasSubPages
-    ? rawTopicData.subPages.filter((sp, idx) => (isTopicHomePage ? idx > 0 : sp.id !== activeSubPage?.id))
+    ? rawTopicData.subPages.filter((sp, idx) => idx > 0 && (isTopicHomePage || sp.id !== activeSubPage?.id))
     : [];
 
   // Find index for sub-page pagination inside the topic
@@ -191,7 +193,7 @@ export default function TopicPage() {
 
   const VizComponent = getSubjectVisualization(subjectId, topicId, activeSubPage?.id);
 
-  if (isComProg) {
+  if (isComProg && topicId !== 'ros') {
     return (
       <div className="topic-page" style={{ '--accent': subject.accent }}>
         {/* Breadcrumb Navigation */}
@@ -247,7 +249,7 @@ export default function TopicPage() {
                           )
                         : comProgVizMode === '3d'
                         ? t('3D System Architecture View', 'มุมมองสถาปัตยกรรมระบบ 3 มิติ')
-                        : t('Interactive Data & Memory Visualizer', 'จำลองโครงสร้างข้อมูลและหน่วยความจำเชิงโต้ตอบ')}
+                        : topicId === 'ros' ? t('ROS Pipeline & Architecture Diagrams', 'แผนภาพการไหลข้อมูลและสถาปัตยกรรม ROS') : t('Interactive Data & Memory Visualizer', 'จำลองโครงสร้างข้อมูลและหน่วยความจำเชิงโต้ตอบ')}
                     </h2>
                     <p className="topic-section__desc">
                       {comProgVizMode === 'ide'
@@ -453,17 +455,21 @@ export default function TopicPage() {
       {/* Quick Nav Anchors + 2D/3D Switcher + Layout & Reading Theme Controls */}
       <div className="topic-anchors-bar">
         <nav className="topic-anchors" aria-label={t('Jump to section', 'ข้ามไปยังส่วน')}>
-          <a href="#interactive-lab" className="topic-anchor-btn topic-anchor-btn--highlight">
-            {t('Lab', 'ทดลองโต้ตอบ')}
-          </a>
+          {showVizPane && (
+            <a href="#interactive-lab" className="topic-anchor-btn topic-anchor-btn--highlight">
+              {t('Lab', 'ทดลองโต้ตอบ')}
+            </a>
+          )}
           {currentContent.markdownBody && (
             <a href="#markdown-knowledge-section" className="topic-anchor-btn">
               {t('Lesson', 'เนื้อหา')}
             </a>
           )}
-          <a href="#equations-section" className="topic-anchor-btn">
-            {isComProg ? t('Syntax', 'ไวยากรณ์') : t('Equations', 'สมการ')}
-          </a>
+          {(isComProg ? comProgSyntaxItems.length > 0 : currentContent.equations?.length > 0) && (
+            <a href="#equations-section" className="topic-anchor-btn">
+              {isComProg ? t('Syntax', 'ไวยากรณ์') : t('Equations', 'สมการ')}
+            </a>
+          )}
           {currentContent.keyConcepts?.length > 0 && (
             <a href="#concepts-section" className="topic-anchor-btn">
               {t('Examples', 'ตัวอย่าง')}
@@ -473,18 +479,20 @@ export default function TopicPage() {
 
         <div className="topic-toolbar-controls">
           {/* Visualization Option Toggle */}
-          {isComProg ? (
+          {isComProg && !isRosTopic ? (
             <div className="topic-layout-toggle" role="group" aria-label="Com-Prog workspace view mode">
               <span className="topic-layout-toggle__label">{t('Mode', 'โหมด')}</span>
-              <button
-                type="button"
-                className={`topic-layout-btn ${comProgVizMode === 'ide' ? 'topic-layout-btn--active' : ''}`}
-                onClick={() => setComProgVizMode('ide')}
-                title="Switch to Interactive Testing IDE"
-              >
-                <TerminalIcon size={14} />
-                <span>IDE Lab</span>
-              </button>
+              {topicId !== 'ros' && (
+                <button
+                  type="button"
+                  className={`topic-layout-btn ${comProgVizMode === 'ide' ? 'topic-layout-btn--active' : ''}`}
+                  onClick={() => setComProgVizMode('ide')}
+                  title="Switch to Interactive Testing IDE"
+                >
+                  <TerminalIcon size={14} />
+                  <span>IDE Lab</span>
+                </button>
+              )}
               <button
                 type="button"
                 className={`topic-layout-btn ${comProgVizMode === '2d' ? 'topic-layout-btn--active' : ''}`}
@@ -520,6 +528,7 @@ export default function TopicPage() {
           ) : null}
 
           {/* Workbench Layout Switcher (Reading-First vs Split) */}
+          {showVizPane && (
           <div className="topic-layout-toggle topic-layout-toggle--workspace" role="group" aria-label="Workbench layout mode">
             <span className="topic-layout-toggle__label">{t('Layout', 'มุมมอง')}</span>
             <button
@@ -541,6 +550,7 @@ export default function TopicPage() {
               <span>{t('Split', 'แบ่งข้าง')}</span>
             </button>
           </div>
+          )}
 
           {/* Reading Surface Theme Switcher (Dark vs Paper Light) */}
           <div className="topic-layout-toggle" role="group" aria-label={t('Reading theme', 'ธีมหน้าอ่าน')}>
@@ -573,8 +583,9 @@ export default function TopicPage() {
       </div>
 
       {/* Main Workbench Layout: Wide Visualizer stays with explanations */}
-      <div className={`topic-workbench ${layoutMode === 'split' ? 'topic-workbench--split' : 'topic-workbench--stacked'}`}>
+      <div className={`topic-workbench ${showVizPane && layoutMode === 'split' ? 'topic-workbench--split' : 'topic-workbench--stacked'}`}>
         {/* Sticky Wide Visualizer Pane */}
+        {showVizPane && (
         <aside className="topic-workbench__viz-pane">
           <section id="interactive-lab" className="topic-section topic-section--viz">
             {isComProg ? (
@@ -588,7 +599,7 @@ export default function TopicPage() {
                           ? t('Integrated IDE & Code Execution Lab', 'ห้องปฏิบัติการรันโค้ดและ IDE แบบบูรณาการ')
                           : comProgVizMode === '3d'
                           ? t('3D System Architecture View', 'มุมมองสถาปัตยกรรมระบบ 3 มิติ')
-                          : t('Interactive Data & Memory Visualizer', 'จำลองโครงสร้างข้อมูลและหน่วยความจำเชิงโต้ตอบ')}
+                          : topicId === 'ros' ? t('ROS Pipeline & Architecture Diagrams', 'แผนภาพการไหลข้อมูลและสถาปัตยกรรม ROS') : t('Interactive Data & Memory Visualizer', 'จำลองโครงสร้างข้อมูลและหน่วยความจำเชิงโต้ตอบ')}
                       </h2>
                       <p className="topic-section__desc">
                         {comProgVizMode === 'ide'
@@ -601,6 +612,11 @@ export default function TopicPage() {
                               'Orbit in 3D space (drag to rotate, scroll to zoom) and inspect hardware architecture.',
                               'หมุนดูในปริภูมิ 3 มิติ (ลากเมาส์เพื่อหมุน เลื่อนลูกกลิ้งเพื่อซูม) เพื่อสำรวจสถาปัตยกรรมฮาร์ดแวร์'
                             )
+                          : isRosTopic
+                          ? t(
+                              'Click each node or topic in the diagram to inspect its role, or switch tabs to compare ROS 1 (roscore) vs ROS 2 (DDS).',
+                              'คลิกที่แต่ละส่วนในแผนภาพเพื่อดูหน้าที่ หรือสลับแท็บเทียบสถาปัตยกรรม ROS 1 (roscore) กับ ROS 2 (DDS)'
+                            )
                           : t(
                               'Inspect contiguous byte addresses, pointer arrows, heap allocations, and register bits in real time.',
                               'ตรวจสอบที่อยู่ไบต์ในหน่วยความจำ ลูกศรตัวชี้ การจองหน่วยความจำ Heap และบิตในรีจิสเตอร์แบบเรียลไทม์'
@@ -609,16 +625,19 @@ export default function TopicPage() {
                     </div>
                   </div>
 
+                  {!isRosTopic && (
                   <div className="viz-dimension-switch viz-dimension-switch--comprog" role="group" aria-label="Toggle IDE, Data Viz, or 3D">
-                    <button
-                      type="button"
-                      className={`viz-dimension-btn ${comProgVizMode === 'ide' ? 'viz-dimension-btn--active' : ''}`}
-                      onClick={() => setComProgVizMode('ide')}
-                      title="Interactive IDE for testing code"
-                    >
-                      <TerminalIcon size={14} />
-                      <span>{t('Interactive IDE', 'IDE ทดสอบโค้ด')}</span>
-                    </button>
+                    {topicId !== 'ros' && (
+                      <button
+                        type="button"
+                        className={`viz-dimension-btn ${comProgVizMode === 'ide' ? 'viz-dimension-btn--active' : ''}`}
+                        onClick={() => setComProgVizMode('ide')}
+                        title="Interactive IDE for testing code"
+                      >
+                        <TerminalIcon size={14} />
+                        <span>{t('Interactive IDE', 'IDE ทดสอบโค้ด')}</span>
+                      </button>
+                    )}
                     <button
                       type="button"
                       className={`viz-dimension-btn ${comProgVizMode === '2d' ? 'viz-dimension-btn--active' : ''}`}
@@ -629,9 +648,10 @@ export default function TopicPage() {
                       <span>{t('Data & Memory', 'ข้อมูลและหน่วยความจำ')}</span>
                     </button>
                   </div>
+                  )}
                 </div>
 
-                {comProgVizMode === 'ide' ? (
+                {comProgVizMode === 'ide' && topicId !== 'ros' ? (
                   <IntegratedIDE topicId={topicId} subTopicId={activeSubPage?.id} />
                 ) : VizComponent ? (
                   <VizComponent />
@@ -707,6 +727,7 @@ export default function TopicPage() {
             )}
           </section>
         </aside>
+        )}
 
         {/* Content & Explanations Pane (Editorial Reading Surface) */}
         <main
@@ -718,7 +739,7 @@ export default function TopicPage() {
           {currentContent.markdownBody && (
             <section id="markdown-knowledge-section" className="topic-section topic-section--article">
               <div className="topic-section__header">
-                <span className="topic-section__number">02</span>
+                <span className="topic-section__number">{showVizPane ? '02' : '01'}</span>
                 <div>
                   <h2 className="topic-section__title">
                     {t('Lesson Explanation & Derivations', 'คำอธิบายบทเรียนและที่มาของเนื้อหา')}
@@ -741,6 +762,7 @@ export default function TopicPage() {
 
           {/* Code Syntax Breakdown (Com-Prog) OR Equations & Variable Analysis */}
           {isComProg ? (
+            comProgSyntaxItems.length > 0 && (
             <section id="equations-section" className="topic-section topic-section--syntax">
               <div className="topic-section__header">
                 <span className="topic-section__number">{currentContent.markdownBody ? '03' : '02'}</span>
@@ -770,7 +792,8 @@ export default function TopicPage() {
                 ))}
               </div>
             </section>
-          ) : (
+            )
+          ) : currentContent.equations?.length > 0 ? (
             <section id="equations-section" className="topic-section">
               <div className="topic-section__header">
                 <span className="topic-section__number">{currentContent.markdownBody ? '03' : '02'}</span>
@@ -796,7 +819,7 @@ export default function TopicPage() {
                 ))}
               </div>
             </section>
-          )}
+          ) : null}
 
           {/* Section: Core Concepts & Worked Examples */}
           {currentContent.keyConcepts?.length > 0 && (
@@ -904,24 +927,29 @@ export default function TopicPage() {
       {hasSubPages && (
         <section id="subtopics-cards-section" className="topic-subtopics-directory">
           <div className="topic-section__header">
-            <span className="topic-section__number">04</span>
+            <span className="topic-section__number">{isRosTopic ? '→' : '04'}</span>
             <div>
               <h2 className="topic-section__title">
                 {isTopicHomePage
                   ? t(
                       `${rawTopicData.title} — Sub-Topics & Techniques`,
-                      `${rawTopicData.title} — บทเรียนย่อยและเทคนิคทั้งหมด`
+                      `${rawTopicData.title} — บทเรียนย่อยทั้งหมด`
                     )
                   : t(
                       `Explore More Chapters in ${rawTopicData.title}`,
-                      `เลือกศึกษาบทเรียนย่อยอื่นๆ ใน ${rawTopicData.title}`
+                      `เลือกอ่านบทเรียนอื่นใน ${rawTopicData.title}`
                     )}
               </h2>
               <p className="topic-section__desc">
-                {t(
-                  'Select any sub-topic card below to open its dedicated explanation, governing equations, and interactive 2D/3D visualization page.',
-                  'คลิกเลือกการ์ดหัวข้อย่อยด้านล่างเพื่อเปิดดูคำอธิบาย สมการหลัก และห้องทดลองจำลองภาพ 2D/3D ของหัวข้อนั้น'
-                )}
+                {isRosTopic
+                  ? t(
+                      'Select any chapter below to read the complete self-contained lesson right inside Learning-Hub.',
+                      'คลิกเลือกบทเรียนด้านล่างเพื่ออ่านเนื้อหาฉบับสมบูรณ์จบในเว็บได้เลย ไม่ต้องลิงก์ออกเว็บภายนอก'
+                    )
+                  : t(
+                      'Select any sub-topic card below to open its dedicated explanation, governing equations, and interactive 2D/3D visualization page.',
+                      'คลิกเลือกการ์ดหัวข้อย่อยด้านล่างเพื่อเปิดดูคำอธิบาย สมการหลัก และห้องทดลองจำลองภาพ 2D/3D ของหัวข้อนั้น'
+                    )}
               </p>
             </div>
           </div>
@@ -944,8 +972,9 @@ export default function TopicPage() {
                 <p className="subtopic-nav-card__desc">{rawTopicData.subPages[0].subtitle}</p>
                 <div className="subtopic-nav-card__footer">
                   <span>
-                    {rawTopicData.subPages[0].equations?.length || 0}{' '}
-                    {t('Core Formulas', 'สมการหลัก')}
+                    {isRosTopic
+                      ? t('SVG Diagrams', 'แผนภาพ SVG โต้ตอบ')
+                      : `${rawTopicData.subPages[0].equations?.length || 0} ${t('Core Formulas', 'สมการหลัก')}`}
                   </span>
                   <span className="subtopic-nav-card__cta">
                     <ArrowLeftIcon size={14} />
@@ -981,8 +1010,9 @@ export default function TopicPage() {
                   )}
                   <div className="subtopic-nav-card__footer">
                     <span>
-                      {sp.equations?.length || 0}{' '}
-                      {t('Equations · 2D & 3D Lab', 'สมการ · ห้องทดลอง 2D & 3D')}
+                      {isRosTopic
+                        ? t('Self-contained chapter', 'บทเรียนจบในเว็บ')
+                        : `${sp.equations?.length || 0} ${t('Equations · 2D & 3D Lab', 'สมการ · ห้องทดลอง 2D & 3D')}`}
                     </span>
                     <span className="subtopic-nav-card__cta">
                       <span>{t('Open chapter', 'เปิดบทเรียน')}</span>

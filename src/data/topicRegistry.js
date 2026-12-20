@@ -21,8 +21,8 @@ export function getTopicData(subjectId, topicId) {
     legacyTopic = getComProgTopicById(topicId);
   }
 
-  // If topic is explicitly disabled (e.g. mcu / ros "In Development"), return null
-  if (!legacyTopic && (topicId === 'mcu' || topicId === 'ros')) {
+  // If topic is explicitly disabled (e.g. mcu "In Development"), return null
+  if (!legacyTopic && topicId === 'mcu') {
     return null;
   }
 

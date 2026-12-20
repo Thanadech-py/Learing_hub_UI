@@ -183,9 +183,9 @@ export const THAI_SUBJECT_META = {
           'การเขียนโปรแกรมภาษา C/C++ สำหรับระบบฝังตัว รีจิสเตอร์ฮาร์ดแวร์ GPIO, Timer, PWM, Interrupt และ UART/I2C/SPI (กำลังพัฒนา)',
       },
       ros: {
-        title: 'ระบบปฏิบัติการหุ่นยนต์ (ROS & ROS2)',
+        title: 'ROS 1 และ ROS 2: จาก roscore สู่ DDS',
         description:
-          'สถาปัตยกรรมโหนด Topics, Publishers/Subscribers, Services, Actions และการแปลงพิกัด TF2 (กำลังพัฒนา)',
+          'ชุดบทเรียน 5 บทแบบจบในเว็บเอง: สถาปัตยกรรม (roscore vs DDS), Pub/Sub (Python/C++), QoS, Services/Actions/Params และ Workspace/Launch/TF2/Bag',
       },
     },
   },

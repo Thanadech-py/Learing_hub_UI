@@ -22,8 +22,7 @@ export default function Home() {
           </p>
           <h1 className="home__title">
             {t(
-              'Interactive simulations and derivations for university STEM',
-              'เรียนรู้ฟิสิกส์ คณิตศาสตร์ และโปรแกรมมิงผ่านภาพจำลองโต้ตอบ'
+              'Interactive simulations and derivations for university'
             )}
           </h1>
           <p className="home__subtitle">

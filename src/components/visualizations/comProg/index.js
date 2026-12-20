@@ -2,9 +2,10 @@ import CProgrammingViz from './CProgrammingViz.jsx';
 import PythonProgrammingViz from './PythonProgrammingViz.jsx';
 import McuViz from './McuViz.jsx';
 import RosViz from './RosViz.jsx';
+import RosCompareViz from './RosCompareViz.jsx';
 import IntegratedIDE from './IntegratedIDE.jsx';
 
-export { IntegratedIDE, CProgrammingViz, PythonProgrammingViz, McuViz, RosViz };
+export { IntegratedIDE, CProgrammingViz, PythonProgrammingViz, McuViz, RosViz, RosCompareViz };
 
 export function getComProgVisualization(topicId, subTopicId) {
   if (topicId === 'c-programming') {
@@ -17,7 +18,7 @@ export function getComProgVisualization(topicId, subTopicId) {
     return McuViz;
   }
   if (topicId === 'ros') {
-    return RosViz;
+    return RosCompareViz;
   }
   return null;
 }

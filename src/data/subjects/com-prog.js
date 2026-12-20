@@ -35,12 +35,10 @@ const comProg = {
     },
     {
       id: 'ros',
-      title: 'ROS & ROS2',
+      title: 'ROS 1 & ROS 2',
       description:
-        'Robot Operating System engineering: computational graph, DDS middleware, nodes, topics, publishers, subscribers, services, actions, and TF2 spatial transforms. Currently in development.',
-      level: 'Advanced',
-      inDevelopment: true,
-      status: 'In Development',
+        'ชุดบทเรียน ROS 5 บทแบบจบในเว็บเอง: สถาปัตยกรรม (roscore vs DDS), Nodes/Topics (เทียบโค้ด Python & C++), QoS, Services/Actions/Params และ Workspace/Launch/TF2/Bag',
+      level: 'Beginner',
     },
   ],
 };
