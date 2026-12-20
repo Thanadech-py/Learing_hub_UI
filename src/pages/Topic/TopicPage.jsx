@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, lazy, Suspense } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { getSubjectById } from '../../data/subjects/index.js';
 import { getTopicData, getAllTopicsForSubject } from '../../data/topicRegistry.js';
@@ -9,7 +9,11 @@ import {
   formatLevelBadge,
 } from '../../i18n/thaiTranslations.js';
 import { getSubjectVisualization } from '../../components/visualizations/index.js';
-import Universal3DViz from '../../components/visualizations/shared/Universal3DViz.jsx';
+import { supports3D } from '../../data/viz3dSupport.js';
+
+const Universal3DViz = lazy(() =>
+  import('../../components/visualizations/shared/Universal3DViz.jsx')
+);
 import EquationInspector from '../../components/EquationInspector/EquationInspector.jsx';
 import CodeSyntaxInspector from '../../components/CodeSyntaxInspector/CodeSyntaxInspector.jsx';
 import ComProgDocView from '../../components/ComProgDocView/ComProgDocView.jsx';
@@ -41,19 +45,39 @@ export default function TopicPage() {
   const [layoutMode, setLayoutMode] = useState(() => {
     if (typeof window !== 'undefined') {
       try {
-        return localStorage.getItem('preferred_topic_layout') || 'split';
+        return localStorage.getItem('preferred_topic_layout_v2') || 'stacked';
       } catch {
-        return 'split';
+        return 'stacked';
       }
     }
-    return 'split';
+    return 'stacked';
   });
 
   const handleLayoutChange = (mode) => {
     setLayoutMode(mode);
     if (typeof window !== 'undefined') {
       try {
-        localStorage.setItem('preferred_topic_layout', mode);
+        localStorage.setItem('preferred_topic_layout_v2', mode);
+      } catch {}
+    }
+  };
+
+  const [readingTheme, setReadingTheme] = useState(() => {
+    if (typeof window !== 'undefined') {
+      try {
+        return localStorage.getItem('preferred_reading_theme') || 'dark';
+      } catch {
+        return 'dark';
+      }
+    }
+    return 'dark';
+  });
+
+  const handleReadingThemeChange = (mode) => {
+    setReadingTheme(mode);
+    if (typeof window !== 'undefined') {
+      try {
+        localStorage.setItem('preferred_reading_theme', mode);
       } catch {}
     }
   };
@@ -69,11 +93,12 @@ export default function TopicPage() {
     window.dispatchEvent(new CustomEvent('viz-dimension-change', { detail: mode }));
   };
 
-  // Sync default dimension when switching subjects
+  // Sync default dimension when switching topics/subjects
   useEffect(() => {
-    setVizDimension(subjectId === 'linear-algebra' ? '3d' : '2d');
+    const canUse3D = supports3D(subjectId, topicId, subTopicId || null, null);
+    setVizDimension(canUse3D && subjectId === 'linear-algebra' ? '3d' : '2d');
     setComProgVizMode('ide');
-  }, [subjectId, topicId]);
+  }, [subjectId, topicId, subTopicId]);
 
   // Load topic details from unified data registry and localize for active language
   const baseTopicData = getTopicData(subjectId, topicId);
@@ -94,6 +119,8 @@ export default function TopicPage() {
   const currentContent = activeSubPage || rawTopicData;
 
   const isComProg = subjectId === 'com-prog';
+  const has3DSupport = supports3D(subjectId, topicId, activeSubPage?.id, currentContent);
+  const show3D = has3DSupport && vizDimension === '3d';
   const comProgSyntaxItems = isComProg
     ? getCodeSyntaxForTopic(topicId, activeSubPage?.id, currentContent, lang)
     : [];
@@ -262,25 +289,11 @@ export default function TopicPage() {
                     <LayersIcon size={14} />
                     <span>{t('Data & Memory', 'ข้อมูลและหน่วยความจำ')}</span>
                   </button>
-                  <button
-                    type="button"
-                    className={`viz-dimension-btn ${comProgVizMode === '3d' ? 'viz-dimension-btn--active' : ''}`}
-                    onClick={() => setComProgVizMode('3d')}
-                  >
-                    <BoxIcon size={14} />
-                    <span>{t('3D System', 'ระบบ 3 มิติ')}</span>
-                  </button>
                 </div>
               </div>
 
               {comProgVizMode === 'ide' ? (
                 <IntegratedIDE topicId={topicId} subTopicId={activeSubPage?.id} />
-              ) : comProgVizMode === '3d' ? (
-                <Universal3DViz
-                  subjectId={subjectId}
-                  topicId={topicId}
-                  subTopicId={activeSubPage?.id}
-                />
               ) : VizComponent ? (
                 <VizComponent />
               ) : (
@@ -437,8 +450,27 @@ export default function TopicPage() {
         </nav>
       )}
 
-      {/* Quick Nav Anchors + 2D/3D Switcher + Layout Mode Switcher */}
+      {/* Quick Nav Anchors + 2D/3D Switcher + Layout & Reading Theme Controls */}
       <div className="topic-anchors-bar">
+        <nav className="topic-anchors" aria-label={t('Jump to section', 'ข้ามไปยังส่วน')}>
+          <a href="#interactive-lab" className="topic-anchor-btn topic-anchor-btn--highlight">
+            {t('Lab', 'ทดลองโต้ตอบ')}
+          </a>
+          {currentContent.markdownBody && (
+            <a href="#markdown-knowledge-section" className="topic-anchor-btn">
+              {t('Lesson', 'เนื้อหา')}
+            </a>
+          )}
+          <a href="#equations-section" className="topic-anchor-btn">
+            {isComProg ? t('Syntax', 'ไวยากรณ์') : t('Equations', 'สมการ')}
+          </a>
+          {currentContent.keyConcepts?.length > 0 && (
+            <a href="#concepts-section" className="topic-anchor-btn">
+              {t('Examples', 'ตัวอย่าง')}
+            </a>
+          )}
+        </nav>
+
         <div className="topic-toolbar-controls">
           {/* Visualization Option Toggle */}
           {isComProg ? (
@@ -462,17 +494,8 @@ export default function TopicPage() {
                 <LayersIcon size={14} />
                 <span>Data Viz</span>
               </button>
-              <button
-                type="button"
-                className={`topic-layout-btn ${comProgVizMode === '3d' ? 'topic-layout-btn--active' : ''}`}
-                onClick={() => setComProgVizMode('3d')}
-                title="Switch to 3D System Architecture View"
-              >
-                <BoxIcon size={14} />
-                <span>3D View</span>
-              </button>
             </div>
-          ) : (
+          ) : has3DSupport ? (
             <div className="topic-layout-toggle" role="group" aria-label="Visualization dimension mode">
               <span className="topic-layout-toggle__label">{t('Visualizer', 'แสดงผล')}</span>
               <button
@@ -494,11 +517,20 @@ export default function TopicPage() {
                 <span>{t('3D View', 'มุมมอง 3D')}</span>
               </button>
             </div>
-          )}
+          ) : null}
 
-          {/* Workbench Layout Switcher (Split vs Stacked/Expanded) */}
+          {/* Workbench Layout Switcher (Reading-First vs Split) */}
           <div className="topic-layout-toggle topic-layout-toggle--workspace" role="group" aria-label="Workbench layout mode">
             <span className="topic-layout-toggle__label">{t('Layout', 'มุมมอง')}</span>
+            <button
+              type="button"
+              className={`topic-layout-btn ${layoutMode === 'stacked' ? 'topic-layout-btn--active' : ''}`}
+              onClick={() => handleLayoutChange('stacked')}
+              title={t('Reading-first layout with full-width lab above', 'โหมดอ่านสบายตา: Lab เต็มกว้างด้านบน + บทความกลางจอ')}
+            >
+              <RowsIcon size={14} />
+              <span>{t('Read', 'หน้าอ่าน')}</span>
+            </button>
             <button
               type="button"
               className={`topic-layout-btn ${layoutMode === 'split' ? 'topic-layout-btn--active' : ''}`}
@@ -508,14 +540,33 @@ export default function TopicPage() {
               <ColumnsIcon size={14} />
               <span>{t('Split', 'แบ่งข้าง')}</span>
             </button>
+          </div>
+
+          {/* Reading Surface Theme Switcher (Dark vs Paper Light) */}
+          <div className="topic-layout-toggle" role="group" aria-label={t('Reading theme', 'ธีมหน้าอ่าน')}>
+            <span className="topic-layout-toggle__label">{t('Reader', 'พื้นอ่าน')}</span>
             <button
               type="button"
-              className={`topic-layout-btn ${layoutMode === 'stacked' ? 'topic-layout-btn--active' : ''}`}
-              onClick={() => handleLayoutChange('stacked')}
-              title={t('Expanded stacked view — wide formula pane', 'มุมมองเต็มจอขยายช่องสมการ (Expanded)')}
+              className={`topic-layout-btn ${readingTheme === 'dark' ? 'topic-layout-btn--active' : ''}`}
+              onClick={() => handleReadingThemeChange('dark')}
+              title={t('High-contrast dark reading mode', 'โหมดอ่านพื้นมืด (คมชัด)')}
             >
-              <RowsIcon size={14} />
-              <span>{t('Expanded', 'ขยายเต็ม')}</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              </svg>
+              <span>{t('Dark', 'มืด')}</span>
+            </button>
+            <button
+              type="button"
+              className={`topic-layout-btn ${readingTheme === 'light' ? 'topic-layout-btn--active' : ''}`}
+              onClick={() => handleReadingThemeChange('light')}
+              title={t('Paper light reading mode (Medium style)', 'โหมดอ่านพื้นสว่างแบบกระดาษ (Medium)')}
+            >
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+              </svg>
+              <span>{t('Light', 'สว่าง')}</span>
             </button>
           </div>
         </div>
@@ -577,26 +628,11 @@ export default function TopicPage() {
                       <LayersIcon size={14} />
                       <span>{t('Data & Memory', 'ข้อมูลและหน่วยความจำ')}</span>
                     </button>
-                    <button
-                      type="button"
-                      className={`viz-dimension-btn ${comProgVizMode === '3d' ? 'viz-dimension-btn--active' : ''}`}
-                      onClick={() => setComProgVizMode('3d')}
-                      title="3D Isometric Architecture View"
-                    >
-                      <BoxIcon size={14} />
-                      <span>{t('3D System', 'ระบบ 3 มิติ')}</span>
-                    </button>
                   </div>
                 </div>
 
                 {comProgVizMode === 'ide' ? (
                   <IntegratedIDE topicId={topicId} subTopicId={activeSubPage?.id} />
-                ) : comProgVizMode === '3d' ? (
-                  <Universal3DViz
-                    subjectId={subjectId}
-                    topicId={topicId}
-                    subTopicId={activeSubPage?.id}
-                  />
                 ) : VizComponent ? (
                   <VizComponent />
                 ) : (
@@ -612,12 +648,12 @@ export default function TopicPage() {
                     <span className="topic-section__number">01</span>
                     <div>
                       <h2 className="topic-section__title">
-                        {vizDimension === '3d'
+                        {show3D
                           ? t('Interactive 3D Isometric Lab', 'ห้องปฏิบัติการจำลองภาพ 3 มิติ (3D Lab)')
                           : t('Interactive 2D Visualizer Lab', 'ห้องปฏิบัติการจำลองภาพ 2 มิติ (2D Lab)')}
                       </h2>
                       <p className="topic-section__desc">
-                        {vizDimension === '3d'
+                        {show3D
                           ? t(
                               'Orbit in 3D space (drag to rotate, scroll to zoom) and manipulate live parameters.',
                               'หมุนสำรวจในปริภูมิ 3 มิติ (คลิกค้างแล้วลากเพื่อหมุน เลื่อนลูกกลิ้งเพื่อซูม) และปรับค่าพารามิเตอร์แบบสด'
@@ -630,32 +666,36 @@ export default function TopicPage() {
                     </div>
                   </div>
 
-                  <div className="viz-dimension-switch" role="group" aria-label="Toggle 2D or 3D Visualization">
-                    <button
-                      type="button"
-                      className={`viz-dimension-btn ${vizDimension === '2d' ? 'viz-dimension-btn--active' : ''}`}
-                      onClick={() => handleDimensionSwitch('2d')}
-                    >
-                      <LayersIcon size={14} />
-                      <span>{t('2D Classic', '2D มาตรฐาน')}</span>
-                    </button>
-                    <button
-                      type="button"
-                      className={`viz-dimension-btn ${vizDimension === '3d' ? 'viz-dimension-btn--active' : ''}`}
-                      onClick={() => handleDimensionSwitch('3d')}
-                    >
-                      <BoxIcon size={14} />
-                      <span>{t('3D Isometric', '3D สามมิติ')}</span>
-                    </button>
-                  </div>
+                  {has3DSupport && (
+                    <div className="viz-dimension-switch" role="group" aria-label="Toggle 2D or 3D Visualization">
+                      <button
+                        type="button"
+                        className={`viz-dimension-btn ${vizDimension === '2d' ? 'viz-dimension-btn--active' : ''}`}
+                        onClick={() => handleDimensionSwitch('2d')}
+                      >
+                        <LayersIcon size={14} />
+                        <span>{t('2D Classic', '2D มาตรฐาน')}</span>
+                      </button>
+                      <button
+                        type="button"
+                        className={`viz-dimension-btn ${vizDimension === '3d' ? 'viz-dimension-btn--active' : ''}`}
+                        onClick={() => handleDimensionSwitch('3d')}
+                      >
+                        <BoxIcon size={14} />
+                        <span>{t('3D Isometric', '3D สามมิติ')}</span>
+                      </button>
+                    </div>
+                  )}
                 </div>
 
-                {vizDimension === '3d' && subjectId !== 'linear-algebra' ? (
-                  <Universal3DViz
-                    subjectId={subjectId}
-                    topicId={topicId}
-                    subTopicId={activeSubPage?.id}
-                  />
+                {show3D && subjectId !== 'linear-algebra' ? (
+                  <Suspense fallback={<div className="topic-viz-placeholder">{t('Loading 3D view...', 'กำลังโหลดมุมมอง 3 มิติ...')}</div>}>
+                    <Universal3DViz
+                      subjectId={subjectId}
+                      topicId={topicId}
+                      subTopicId={activeSubPage?.id}
+                    />
+                  </Suspense>
                 ) : VizComponent ? (
                   <VizComponent />
                 ) : (
@@ -668,13 +708,42 @@ export default function TopicPage() {
           </section>
         </aside>
 
-        {/* Content & Explanations Pane */}
-        <main className="topic-workbench__content-pane">
-          {/* Section 2: Code Syntax Breakdown (Com-Prog) OR Equations & Variable Interconnections (Math/Physics) */}
+        {/* Content & Explanations Pane (Editorial Reading Surface) */}
+        <main
+          className={`topic-workbench__content-pane topic-reading-surface ${
+            readingTheme === 'light' ? 'topic-reading-surface--light' : 'topic-reading-surface--dark'
+          }`}
+        >
+          {/* Lesson Article (Markdown Knowledge Base) placed first for natural reading flow */}
+          {currentContent.markdownBody && (
+            <section id="markdown-knowledge-section" className="topic-section topic-section--article">
+              <div className="topic-section__header">
+                <span className="topic-section__number">02</span>
+                <div>
+                  <h2 className="topic-section__title">
+                    {t('Lesson Explanation & Derivations', 'คำอธิบายบทเรียนและที่มาของเนื้อหา')}
+                  </h2>
+                  <p className="topic-section__desc">
+                    {t(
+                      'Structured reading notes with inline math, tables, and worked derivations.',
+                      'อ่านไล่ทีละหัวข้อพร้อมสมการ ตารางเปรียบเทียบ และขั้นตอนการพิสูจน์'
+                    )}
+                  </p>
+                </div>
+              </div>
+
+              <MarkdownReader
+                content={currentContent.markdownBody}
+                sourceFile={currentContent._dbMeta?.sourceFile}
+              />
+            </section>
+          )}
+
+          {/* Code Syntax Breakdown (Com-Prog) OR Equations & Variable Analysis */}
           {isComProg ? (
             <section id="equations-section" className="topic-section topic-section--syntax">
               <div className="topic-section__header">
-                <span className="topic-section__number">02</span>
+                <span className="topic-section__number">{currentContent.markdownBody ? '03' : '02'}</span>
                 <div>
                   <h2 className="topic-section__title">Code Syntax & Language Mechanics</h2>
                   <p className="topic-section__desc">
@@ -704,7 +773,7 @@ export default function TopicPage() {
           ) : (
             <section id="equations-section" className="topic-section">
               <div className="topic-section__header">
-                <span className="topic-section__number">02</span>
+                <span className="topic-section__number">{currentContent.markdownBody ? '03' : '02'}</span>
                 <div>
                   <h2 className="topic-section__title">
                     {t(
@@ -729,39 +798,11 @@ export default function TopicPage() {
             </section>
           )}
 
-          {/* Markdown + YAML Mini-Database Knowledge Article */}
-          {currentContent.markdownBody && (
-            <section id="markdown-knowledge-section" className="topic-section">
-              <div className="topic-section__header">
-                <span className="topic-section__number">DB</span>
-                <div>
-                  <h2 className="topic-section__title">
-                    {t(
-                      'Knowledge Base & Structured Derivations',
-                      'สรุปเนื้อหาและที่มาของสมการจากฐานข้อมูล (Markdown Knowledge Base)'
-                    )}
-                  </h2>
-                  <p className="topic-section__desc">
-                    {t(
-                      'Rendered directly from the Markdown & YAML frontmatter mini-database with KaTeX mathematical typesetting.',
-                      'แสดงผลจากฐานข้อมูลไฟล์ Markdown & YAML Frontmatter พร้อมสมการคณิตศาสตร์ KaTeX'
-                    )}
-                  </p>
-                </div>
-              </div>
-
-              <MarkdownReader
-                content={currentContent.markdownBody}
-                sourceFile={currentContent._dbMeta?.sourceFile}
-              />
-            </section>
-          )}
-
-          {/* Section 3: Core Concepts & Insights */}
+          {/* Section: Core Concepts & Worked Examples */}
           {currentContent.keyConcepts?.length > 0 && (
             <section id="concepts-section" className="topic-section">
               <div className="topic-section__header">
-                <span className="topic-section__number">03</span>
+                <span className="topic-section__number">{currentContent.markdownBody ? '04' : '03'}</span>
                 <div>
                   <h2 className="topic-section__title">
                     {t(

@@ -12,15 +12,15 @@ const mechanicsOfMaterials = {
   topics: [
     {
       id: 'mechanical-properties',
-      title: 'Class Introduction & Mechanical Properties',
+      title: 'Mechanical Properties',
       description: 'Course overview and fundamental mechanical properties of engineering materials.',
       level: 'Beginner',
       inDevelopment: true,
-      status: 'In Development',
+      status: 'Draft · In Development',
     },
     {
       id: 'metallurgy-crystal-structures',
-      title: 'Introduction to Metallurgy: Crystal Structures & Defects',
+      title: 'Crystal Structures & Defects',
       description: 'Crystal structures, lattice geometry, and crystal defects in metals.',
       level: 'Beginner',
       inDevelopment: true,
@@ -44,7 +44,7 @@ const mechanicsOfMaterials = {
     },
     {
       id: 'heat-treatment-nonferrous',
-      title: 'Heat Treatment of Steels & Nonferrous Metals (Al, Cu, Ti, Ni)',
+      title: 'Heat Treatment of Steels & Nonferrous Metals',
       description: 'Heat treatment of steels and properties/applications of Al, Cu, Ti, and Ni alloys.',
       level: 'Intermediate',
       inDevelopment: true,

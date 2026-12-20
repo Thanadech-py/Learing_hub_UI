@@ -4,6 +4,10 @@ import { THAI_EQUATIONS_PHYSICS_PART1 } from './thaiEquationsPhysicsPart1.js';
 import { THAI_EQUATIONS_PHYSICS_PART2 } from './thaiEquationsPhysicsPart2.js';
 import { THAI_EQUATIONS_MATH } from './thaiEquationsMath.js';
 import { THAI_EQUATIONS_LA, THAI_EQUATIONS_COMPROG } from './thaiEquationsLaComProg.js';
+import {
+  THAI_MECHANICS_OF_MATERIALS_TOPICS,
+  THAI_EQUATIONS_MECHANICS_OF_MATERIALS,
+} from './thaiMechanicsOfMaterials.js';
 
 export const THAI_SUBJECT_META = {
   physics: {
@@ -235,6 +239,7 @@ const ALL_THAI_TOPICS = {
   mathematics: THAI_MATH_TOPICS,
   'linear-algebra': THAI_LINEAR_ALGEBRA_TOPICS,
   'com-prog': THAI_COMPROG_TOPICS,
+  'mechanics-of-materials': THAI_MECHANICS_OF_MATERIALS_TOPICS,
 };
 
 const ALL_THAI_EQUATIONS = {
@@ -245,6 +250,7 @@ const ALL_THAI_EQUATIONS = {
   mathematics: THAI_EQUATIONS_MATH,
   'linear-algebra': THAI_EQUATIONS_LA,
   'com-prog': THAI_EQUATIONS_COMPROG,
+  'mechanics-of-materials': THAI_EQUATIONS_MECHANICS_OF_MATERIALS,
 };
 
 function mergeThaiEquations(baseEquations, thEquations) {

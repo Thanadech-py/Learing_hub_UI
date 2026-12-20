@@ -56,75 +56,8 @@ export default function Universal3DViz({ subjectId, topicId, subTopicId }) {
 
   // Configure labels and metrics per topic
   const getSceneMeta = () => {
-    if (subjectId === 'com-prog') {
-      switch (activeKey) {
-        case 'c-programming':
-          return {
-            title: '3D Isometric Memory Matrix & Stack Architecture',
-            tag: 'Hardware Addresses & Pointer Vectors',
-            sliderALabel: 'Stack Elevation Height',
-            sliderBLabel: 'Memory Grid Cell Stride',
-            metrics: [
-              { label: 'Stack Top (RSP)', value: '0x7ffe50', highlight: true },
-              { label: 'Heap Base', value: '0x10a200' },
-              { label: 'Address Stride', value: `${Math.round(paramB * 4)} B`, unit: 'stride' },
-            ],
-          };
-        case 'py-programming':
-          return {
-            title: '3D Object Graph & Reference Space',
-            tag: 'CPython Heap & Namespace Vectors',
-            sliderALabel: 'Heap Object Orbit Radius',
-            sliderBLabel: 'Reference Vector Density',
-            metrics: [
-              { label: 'Namespace Scope', value: 'Global / Local', highlight: true },
-              { label: 'Heap Nodes', value: `${Math.round(paramA * 4)}`, unit: 'objects' },
-              { label: 'Reference Integrity', value: 'Active', unit: 'O(1)' },
-            ],
-          };
-        case 'mcu':
-          return {
-            title: '3D Microcontroller Silicon Package & Pin Elevation',
-            tag: 'DIP/QFP Package & GPIO Logic',
-            sliderALabel: 'Logic Level Voltage Scale',
-            sliderBLabel: 'Clock Oscillator Speed',
-            metrics: [
-              { label: 'V_CC Logic High', value: `${(paramA * 1.5).toFixed(1)} V`, highlight: true },
-              { label: 'Oscillator Clock', value: `${Math.round(paramB * 8)} MHz` },
-              { label: 'Active Pins', value: 'PB0 - PB7' },
-            ],
-          };
-        case 'ros':
-        default:
-          return {
-            title: '3D Robotics Computational Graph & TF2 Coordinate Frames',
-            tag: 'SE(3) Transforms & Node Pipeline',
-            sliderALabel: 'TF2 Spatial Distance Scale',
-            sliderBLabel: 'Message Particle Flow Velocity',
-            metrics: [
-              { label: 'Coordinate Frames', value: 'map → odom → base_link', highlight: true },
-              { label: 'Topic Stream', value: '/cmd_vel', unit: 'geometry_msgs' },
-              { label: 'DDS Pipeline', value: 'Decentralized' },
-            ],
-          };
-      }
-    }
-
     if (subjectId === 'physics') {
       switch (activeKey) {
-        case 'units-and-measurement':
-          return {
-            title: '3D Dimensional Volume & Scaling Cuboid',
-            tag: 'V = L × W × H (m³)',
-            sliderALabel: 'Length L (m)',
-            sliderBLabel: 'Width / Height Scale (m)',
-            metrics: [
-              { label: 'Length (L)', value: paramA.toFixed(2), unit: 'm' },
-              { label: 'Width (W)', value: paramB.toFixed(2), unit: 'm' },
-              { label: '3D Volume (V)', value: (paramA * paramB * (paramB * 0.85)).toFixed(2), unit: 'm³', highlight: true },
-              { label: 'Surface Area', value: (2 * (paramA * paramB + paramA * paramB * 0.85 + paramB * paramB * 0.85)).toFixed(2), unit: 'm²' },
-            ],
-          };
         case 'kinematics':
           return {
             title: '3D Projectile Trajectory & Velocity Decomposition',
@@ -149,31 +82,6 @@ export default function Universal3DViz({ subjectId, topicId, subTopicId }) {
               { label: 'Down-Ramp mg sinθ', value: (paramB * 9.8 * Math.sin(paramA * 0.24)).toFixed(1), unit: 'N' },
             ],
           };
-        case 'work-and-energy':
-          return {
-            title: '3D Coaster Track & Mechanical Energy Columns',
-            tag: 'E_total = K(x,y,z) + mgh',
-            sliderALabel: 'Peak Track Height (h₀)',
-            sliderBLabel: 'Cart Mass Scale (m)',
-            metrics: [
-              { label: 'Initial Height', value: (paramA * 8).toFixed(1), unit: 'm' },
-              { label: 'Total Energy E', value: (paramA * paramB * 15).toFixed(1), unit: 'kJ', highlight: true },
-              { label: 'Peak Speed v_max', value: Math.sqrt(2 * 9.81 * paramA * 4).toFixed(1), unit: 'm/s' },
-            ],
-          };
-        case 'momentum':
-        case 'momentum-and-collisions':
-          return {
-            title: '3D Two-Body Oblique Collision & Momentum Plane',
-            tag: 'p₁ + p₂ = p₁′ + p₂′',
-            sliderALabel: 'Sphere 1 Momentum ||p₁||',
-            sliderBLabel: 'Impact Parameter / Scattering Angle',
-            metrics: [
-              { label: '||p₁|| Initial', value: (paramA * 4).toFixed(1), unit: 'kg·m/s', highlight: true },
-              { label: 'Scattering Angle', value: (paramB * 22).toFixed(1), unit: '°' },
-              { label: 'Total Momentum', value: 'Conserved', unit: '3D Vector' },
-            ],
-          };
         case 'circular-motion':
         case 'circular-motion-and-gravitation':
           return {
@@ -185,19 +93,6 @@ export default function Universal3DViz({ subjectId, topicId, subTopicId }) {
               { label: 'Orbit Radius r', value: paramA.toFixed(2), unit: 'm' },
               { label: 'Centripetal a_c', value: (paramA * paramB * paramB).toFixed(2), unit: 'm/s²', highlight: true },
               { label: 'Angular Momentum L_z', value: (paramA * paramA * paramB).toFixed(2), unit: 'kg·m²/s' },
-            ],
-          };
-        case 'oscillations':
-        case 'oscillations-and-shm':
-          return {
-            title: '3D Helical Spring Oscillator & Phase Helix (x, v, z)',
-            tag: 'z(t) = A cos(ωt + φ)',
-            sliderALabel: 'Oscillation Amplitude (A)',
-            sliderBLabel: 'Angular Frequency (ω)',
-            metrics: [
-              { label: 'Amplitude A', value: paramA.toFixed(2), unit: 'm' },
-              { label: 'Frequency ω', value: paramB.toFixed(2), unit: 'rad/s', highlight: true },
-              { label: 'Instantaneous z(t)', value: (paramA * Math.cos(phase * paramB)).toFixed(2), unit: 'm' },
             ],
           };
         case 'waves':
@@ -255,66 +150,6 @@ export default function Universal3DViz({ subjectId, topicId, subTopicId }) {
 
     // Mathematics Topics & Integration Sub-Topics
     switch (activeKey) {
-      case 'number-systems':
-        return {
-          title: '3D Complex Plane & Euler Helix e^(iθ) = cosθ + i sinθ',
-          tag: 'ℂ × ℝ Isometric Argand & Euler Spiral',
-          sliderALabel: 'Modulus Radius (r)',
-          sliderBLabel: ' Winding Frequency (ω)',
-          metrics: [
-            { label: 'Modulus |z| = r', value: paramA.toFixed(2), unit: '', highlight: true },
-            { label: 'Phase Angle θ', value: (((phase * paramB) % (Math.PI * 2)) * (180 / Math.PI)).toFixed(0), unit: '°' },
-            { label: 'Re(z) / Im(z)', value: `${(paramA * Math.cos(phase * paramB)).toFixed(1)} / ${(paramA * Math.sin(phase * paramB)).toFixed(1)}`, unit: '' },
-          ],
-        };
-      case 'algebraic-expressions':
-        return {
-          title: '3D Binomial Cube Geometric Expansion (a + b)³',
-          tag: '(a+b)³ = a³ + 3a²b + 3ab² + b³',
-          sliderALabel: 'Primary Dimension (a)',
-          sliderBLabel: 'Secondary Dimension (b)',
-          metrics: [
-            { label: 'Core Cube a³', value: Math.pow(paramA * 0.7, 3).toFixed(2), unit: 'u³' },
-            { label: 'Corner Cube b³', value: Math.pow(paramB * 0.55, 3).toFixed(2), unit: 'u³' },
-            { label: 'Total Volume (a+b)³', value: Math.pow(paramA * 0.7 + paramB * 0.55, 3).toFixed(2), unit: 'u³', highlight: true },
-          ],
-        };
-      case 'functions':
-        return {
-          title: '3D Multivariable Function Surface z = f(x, y)',
-          tag: 'f(x, y) = a·cos(r) − b·(x² − y²)',
-          sliderALabel: 'Radial Wave Amplitude (a)',
-          sliderBLabel: 'Saddle Curvature (b)',
-          metrics: [
-            { label: 'Surface Grid', value: `${slices} × ${slices}`, unit: 'cells', highlight: true },
-            { label: 'Amplitude a', value: paramA.toFixed(2), unit: '' },
-            { label: 'Curvature b', value: paramB.toFixed(2), unit: '' },
-          ],
-        };
-      case 'trigonometry':
-        return {
-          title: '3D Unit Cylinder & Orthogonal Sine/Cosine Projections',
-          tag: 'cos²θ + sin²θ = 1 along 3D Axis',
-          sliderALabel: 'Cylinder Radius (R)',
-          sliderBLabel: 'Harmonic Frequency (ω)',
-          metrics: [
-            { label: 'Radius R', value: paramA.toFixed(2), unit: '' },
-            { label: 'R cos(θ)', value: (paramA * Math.cos(phase * paramB)).toFixed(2), unit: '', highlight: true },
-            { label: 'R sin(θ)', value: (paramA * Math.sin(phase * paramB)).toFixed(2), unit: '' },
-          ],
-        };
-      case 'limits':
-        return {
-          title: '3D Multivariable Limit Funnel & Approach Paths (x,y) → (0,0)',
-          tag: 'lim_{(x,y)→(0,0)} f(x,y) = L',
-          sliderALabel: 'Limit Height (L)',
-          sliderBLabel: 'Neighborhood Radius (δ)',
-          metrics: [
-            { label: 'Target Limit L', value: (paramA * 0.9).toFixed(2), unit: '', highlight: true },
-            { label: 'δ-Neighborhood', value: (paramB * 0.8).toFixed(2), unit: 'rad' },
-            { label: 'Path Convergence', value: 'Puncture at (0,0,L)', unit: '' },
-          ],
-        };
       case 'derivatives':
         return {
           title: '3D Tangent Plane & Gradient Vector ∇f(x₀, y₀)',
@@ -351,101 +186,15 @@ export default function Universal3DViz({ subjectId, topicId, subTopicId }) {
             { label: 'Surface Area S', value: (2 * Math.PI * paramA * 4.4).toFixed(2), unit: 'u²' },
           ],
         };
-      case 'area-between-curves':
-        return {
-          title: '3D Extruded Cross-Sections Between Curves f(x) & g(x)',
-          tag: 'A = ∫ [f(x) − g(x)] dx (3D Slab Extrusion)',
-          sliderALabel: 'Upper Curve Height f(x)',
-          sliderBLabel: 'Lower Curve Depth g(x)',
-          metrics: [
-            { label: '3D Slabs (n)', value: slices, unit: 'slabs', highlight: true },
-            { label: 'Net Area ∫(f−g)', value: ((paramA + paramB * 0.6) * 2.9).toFixed(2), unit: 'u²' },
-            { label: 'Slab Thickness Δx', value: (4.8 / slices).toFixed(2), unit: 'u' },
-          ],
-        };
-      case 'u-substitution':
-        return {
-          title: '3D Coordinate Jacobian Warp: x-Domain → u = g(x) Domain',
-          tag: '∫ f(g(x)) g′(x) dx = ∫ f(u) du',
-          sliderALabel: 'Function Height Scale',
-          sliderBLabel: 'Jacobian Stretch Factor g′(x)',
-          metrics: [
-            { label: 'Partitions (n)', value: slices, unit: 'prisms', highlight: true },
-            { label: 'Stretch g′(x)', value: paramB.toFixed(2), unit: '×' },
-            { label: 'Invariant Integral', value: (paramA * 3.6).toFixed(2), unit: 'u³' },
-          ],
-        };
-      case 'integration-by-parts':
-        return {
-          title: '3D Volume Partition: u·v Box = ∫ u dv + ∫ v du',
-          tag: '∫ u dv = u·v − ∫ v du',
-          sliderALabel: 'u(x) Curve Scale',
-          sliderBLabel: 'v(x) Curve Scale',
-          metrics: [
-            { label: 'Total Box u·v', value: (paramA * paramB * 3.2).toFixed(2), unit: 'u³', highlight: true },
-            { label: 'Region ∫ u dv', value: (paramA * paramB * 1.85).toFixed(2), unit: 'u³' },
-            { label: 'Complement ∫ v du', value: (paramA * paramB * 1.35).toFixed(2), unit: 'u³' },
-          ],
-        };
-      case 'trigonometric-integrals':
-        return {
-          title: '3D Harmonic Power Surface sinᵐ(x) cosⁿ(x) & Volume Slabs',
-          tag: '∫ sinᵐ(x) cosⁿ(x) dx',
-          sliderALabel: 'Wave Amplitude Scale',
-          sliderBLabel: 'Power / Frequency Modulation',
-          metrics: [
-            { label: '3D Slices (n)', value: slices, unit: 'prisms', highlight: true },
-            { label: 'Amplitude', value: paramA.toFixed(2), unit: '' },
-            { label: 'Periodicity Mode', value: `k = ${Math.max(1, Math.round(paramB))}`, unit: '' },
-          ],
-        };
-      case 'trigonometric-substitution':
-        return {
-          title: '3D Right-Triangle Circle/Hyperbola Wedge √(a² − x²)',
-          tag: 'x = a sinθ ⇒ √(a² − x²) = a cosθ',
-          sliderALabel: 'Hypotenuse / Radius (a)',
-          sliderBLabel: 'Sweep Angle Range (θ)',
-          metrics: [
-            { label: 'Radius a', value: paramA.toFixed(2), unit: '', highlight: true },
-            { label: 'Radical √(a²−x²)', value: (paramA * Math.cos(0.6)).toFixed(2), unit: '' },
-            { label: 'Wedge Slices (n)', value: slices, unit: 'sectors' },
-          ],
-        };
-      case 'partial-fractions':
-        return {
-          title: '3D Rational Pole-Resonance Surface P(x) / [(x−r₁)(x−r₂)]',
-          tag: 'R(x) = A/(x − r₁) + B/(x − r₂)',
-          sliderALabel: 'Residue Weight A',
-          sliderBLabel: 'Pole Separation |r₁ − r₂|',
-          metrics: [
-            { label: 'Residue A', value: paramA.toFixed(2), unit: '', highlight: true },
-            { label: 'Pole Separation', value: (paramB * 1.4).toFixed(2), unit: 'u' },
-            { label: 'Logarithmic Area', value: (paramA * Math.log(1 + paramB * 2)).toFixed(2), unit: 'u²' },
-          ],
-        };
-      case 'improper-integrals':
-        return {
-          title: '3D Asymptotic Horn & Infinite Tail Decay ∫₁^∞ x⁻ᵖ dx',
-          tag: 'Gabriel’s Horn & p-Test Convergence (p > 1)',
-          sliderALabel: 'Initial Funnel Radius',
-          sliderBLabel: 'Decay Exponent (p)',
-          metrics: [
-            { label: 'Exponent p', value: (paramB * 1.1).toFixed(2), unit: '', highlight: true },
-            { label: 'Status', value: paramB * 1.1 > 1 ? 'Converges' : 'Diverges', unit: '' },
-            { label: 'Tail Slices', value: slices, unit: 'rings' },
-          ],
-        };
-      case 'integrals':
       default:
         return {
-          title: '3D Riemann Prism Accumulation & Fundamental Theorem Surface',
-          tag: '∫ₐᵇ f(x) dx = F(b) − F(a)',
-          sliderALabel: 'Curve Height Scale (a)',
-          sliderBLabel: 'Upper Bound / Modulation (b)',
+          title: '3D Calculus Surface View',
+          tag: '3D Parameter Lab',
+          sliderALabel: 'Scale Parameter (a)',
+          sliderBLabel: 'Shape Parameter (b)',
           metrics: [
-            { label: '3D Riemann Prisms (n)', value: slices, unit: 'prisms', highlight: true },
-            { label: 'Accumulated Volume', value: (paramA * paramB * 3.14).toFixed(2), unit: 'u³' },
-            { label: 'Partition Δx', value: (4.8 / slices).toFixed(2), unit: 'u' },
+            { label: 'Parameter a', value: paramA.toFixed(2), highlight: true },
+            { label: 'Parameter b', value: paramB.toFixed(2) },
           ],
         };
     }
@@ -479,203 +228,8 @@ export default function Universal3DViz({ subjectId, topicId, subTopicId }) {
 
     const proj = (pt) => project3D(pt, camera, width, height, baseScale, centerOffset);
 
-    if (subjectId === 'com-prog') {
-      if (activeKey === 'c-programming') {
-        // 3D Isometric Stack & Heap Memory Cuboids with 3D Pointer Vector
-        const nCells = 6;
-        for (let i = 0; i < nCells; i++) {
-          const zH = i * 0.55 * (paramA * 0.6);
-          draw3DParallelepiped(
-            ctx,
-            camera,
-            width,
-            height,
-            [1.6, 0, 0],
-            [0, 1.2, 0],
-            [0, 0, 0.45],
-            {
-              origin: [-2.2, -0.6, zH],
-              fillColor: i === 3 ? 'rgba(245, 158, 11, 0.35)' : 'rgba(56, 189, 248, 0.18)',
-              strokeColor: i === 3 ? '#f59e0b' : '#38bdf8',
-              baseScale,
-              centerOffset,
-            }
-          );
-        }
-        // Heap allocated block in XY space
-        draw3DParallelepiped(
-          ctx,
-          camera,
-          width,
-          height,
-          [1.8, 0, 0],
-          [0, 1.8, 0],
-          [0, 0, 0.8],
-          {
-            origin: [1.2, -0.9, 0],
-            fillColor: 'rgba(74, 222, 128, 0.25)',
-            strokeColor: '#4ade80',
-            baseScale,
-            centerOffset,
-          }
-        );
-        // 3D Pointer Vector from stack cell to heap
-        draw3DVector(
-          ctx,
-          camera,
-          width,
-          height,
-          [1.2, 0, 0.8],
-          {
-            from: [-0.6, 0, 3 * 0.55 * (paramA * 0.6) + 0.22],
-            color: '#facc15',
-            label: 'ptr → 0x10a200',
-            baseScale,
-            centerOffset,
-          }
-        );
-      } else if (activeKey === 'py-programming') {
-        // 3D Python Object Reference Graph
-        const R = Math.min(2.8, paramA * 0.95);
-        const nNodes = 5;
-        const center = [0, 0, 1.0];
-        const pCenter = proj(center);
-        ctx.fillStyle = '#38bdf8';
-        ctx.beginPath();
-        ctx.arc(pCenter.x, pCenter.y, 14, 0, Math.PI * 2);
-        ctx.fill();
-
-        for (let k = 0; k < nNodes; k++) {
-          const ang = (k / nNodes) * Math.PI * 2 + phase * 0.35;
-          const target = [R * Math.cos(ang), R * Math.sin(ang), 0.3 + 0.4 * Math.sin(ang * 2)];
-          draw3DVector(ctx, camera, width, height, target, {
-            from: center,
-            color: k % 2 === 0 ? '#4ade80' : '#a78bfa',
-            label: `ref_${k}`,
-            baseScale,
-            centerOffset,
-          });
-          draw3DParallelepiped(
-            ctx,
-            camera,
-            width,
-            height,
-            [0.6, 0, 0],
-            [0, 0.6, 0],
-            [0, 0, 0.6],
-            {
-              origin: [target[0] - 0.3, target[1] - 0.3, target[2] - 0.3],
-              fillColor: 'rgba(250, 204, 21, 0.28)',
-              strokeColor: '#facc15',
-              baseScale,
-              centerOffset,
-            }
-          );
-        }
-      } else if (activeKey === 'mcu') {
-        // 3D Microcontroller chip body + 3D GPIO logic pins
-        draw3DParallelepiped(
-          ctx,
-          camera,
-          width,
-          height,
-          [3.2, 0, 0],
-          [0, 1.8, 0],
-          [0, 0, 0.6],
-          {
-            origin: [-1.6, -0.9, 0.5],
-            fillColor: 'rgba(30, 41, 59, 0.85)',
-            strokeColor: '#38bdf8',
-            baseScale,
-            centerOffset,
-          }
-        );
-        for (let p = 0; p < 8; p++) {
-          const px = -1.4 + p * 0.4;
-          const isHigh = Boolean(p % 2 === 0);
-          const hCol = isHigh ? paramA * 0.45 : 0.12;
-          draw3DVector(ctx, camera, width, height, [px, -1.3, 0.5], {
-            from: [px, -0.9, 0.5],
-            color: '#94a3b8',
-            baseScale,
-            centerOffset,
-          });
-          draw3DVector(ctx, camera, width, height, [px, 1.3, 0.5 + hCol], {
-            from: [px, 0.9, 0.5],
-            color: isHigh ? '#4ade80' : '#f43f5e',
-            label: `P${p}`,
-            baseScale,
-            centerOffset,
-          });
-        }
-      } else {
-        // 3D ROS2 Robot Frame & TF2 Coordinate Frames
-        draw3DParallelepiped(
-          ctx,
-          camera,
-          width,
-          height,
-          [2.2, 0, 0],
-          [0, 1.6, 0],
-          [0, 0, 0.6],
-          {
-            origin: [-1.1, -0.8, 0.2],
-            fillColor: 'rgba(15, 23, 42, 0.75)',
-            strokeColor: '#38bdf8',
-            baseScale,
-            centerOffset,
-          }
-        );
-        draw3DVector(ctx, camera, width, height, [1.4, 0, 0.8], { from: [0, 0, 0.8], color: '#f43f5e', label: 'X (Forward)', baseScale, centerOffset });
-        draw3DVector(ctx, camera, width, height, [0, 1.4, 0.8], { from: [0, 0, 0.8], color: '#4ade80', label: 'Y (Left)', baseScale, centerOffset });
-        draw3DVector(ctx, camera, width, height, [0, 0, 2.2], { from: [0, 0, 0.8], color: '#38bdf8', label: 'Z (Up)', baseScale, centerOffset });
-
-        const nRays = 16;
-        for (let r = 0; r < nRays; r++) {
-          const ang = (r / nRays) * Math.PI * 2 + phase * 0.8;
-          const rayLen = 2.4 + 0.6 * Math.sin(r * 1.5);
-          const rayPt = [rayLen * Math.cos(ang), rayLen * Math.sin(ang), 0.8];
-          const pRay = proj(rayPt);
-          ctx.fillStyle = '#facc15';
-          ctx.beginPath();
-          ctx.arc(pRay.x, pRay.y, 3.5, 0, Math.PI * 2);
-          ctx.fill();
-        }
-      }
-    } else if (subjectId === 'physics') {
-      if (activeKey === 'units-and-measurement') {
-        const L = Math.min(3.2, paramA);
-        const W = Math.min(3.0, paramB);
-        const H = Math.min(2.8, paramB * 0.85);
-        draw3DParallelepiped(ctx, camera, width, height, [L, 0, 0], [0, W, 0], [0, 0, H], {
-          origin: [-L / 2, -W / 2, 0],
-          fillColor: 'rgba(56, 189, 248, 0.22)',
-          strokeColor: '#38bdf8',
-          baseScale,
-          centerOffset,
-        });
-        draw3DVector(ctx, camera, width, height, [L / 2, -W / 2, 0], {
-          from: [-L / 2, -W / 2, 0],
-          color: '#f87171',
-          label: `L = ${L.toFixed(1)}m`,
-          baseScale,
-          centerOffset,
-        });
-        draw3DVector(ctx, camera, width, height, [-L / 2, W / 2, 0], {
-          from: [-L / 2, -W / 2, 0],
-          color: '#4ade80',
-          label: `W = ${W.toFixed(1)}m`,
-          baseScale,
-          centerOffset,
-        });
-        draw3DVector(ctx, camera, width, height, [-L / 2, -W / 2, H], {
-          from: [-L / 2, -W / 2, 0],
-          color: '#60a5fa',
-          label: `H = ${H.toFixed(1)}m`,
-          baseScale,
-          centerOffset,
-        });
-      } else if (activeKey === 'kinematics') {
+    if (subjectId === 'physics') {
+      if (activeKey === 'kinematics') {
         // 3D Parabolic Trajectory + moving projectile + 3D velocity vector
         const tNorm = (phase * 0.25) % 1;
         ctx.strokeStyle = '#38bdf8';
@@ -790,148 +344,6 @@ export default function Universal3DViz({ subjectId, topicId, subTopicId }) {
             centerOffset,
           }
         );
-      } else if (activeKey === 'work-and-energy') {
-        // 3D Roller Coaster Ribbon Track in (X, Y, Z) with Moving Cart & 3D Energy Pillars
-        const steps = 90;
-        const track3D = (u) => {
-          const x = -3.2 + u * 6.4;
-          const y = 1.4 * Math.sin(u * Math.PI * 2);
-          const z =
-            0.3 +
-            paramA * 1.15 * Math.pow(Math.cos(u * Math.PI * 0.5), 2) +
-            0.85 * Math.pow(Math.sin(u * Math.PI * 2), 2);
-          return [x, y, z];
-        };
-
-        // Vertical support pillars to XY floor
-        ctx.strokeStyle = 'rgba(148, 163, 184, 0.25)';
-        ctx.lineWidth = 1.2;
-        for (let i = 0; i <= 18; i++) {
-          const u = i / 18;
-          const pt = track3D(u);
-          const pTop = proj(pt);
-          const pBot = proj([pt[0], pt[1], 0]);
-          ctx.beginPath();
-          ctx.moveTo(pBot.x, pBot.y);
-          ctx.lineTo(pTop.x, pTop.y);
-          ctx.stroke();
-        }
-
-        // 3D Track Ribbon
-        ctx.strokeStyle = '#38bdf8';
-        ctx.lineWidth = 3.5;
-        ctx.beginPath();
-        for (let i = 0; i <= steps; i++) {
-          const p = proj(track3D(i / steps));
-          if (i === 0) ctx.moveTo(p.x, p.y);
-          else ctx.lineTo(p.x, p.y);
-        }
-        ctx.stroke();
-
-        // Moving 3D Cart
-        const uCart = (Math.sin(phase * 0.45) + 1) * 0.48;
-        const cPt = track3D(uCart);
-        const cNext = track3D(Math.min(1, uCart + 0.02));
-        const pCart = proj(cPt);
-
-        ctx.fillStyle = '#f59e0b';
-        ctx.beginPath();
-        ctx.arc(pCart.x, pCart.y, 8.5, 0, Math.PI * 2);
-        ctx.fill();
-
-        draw3DVector(
-          ctx,
-          camera,
-          width,
-          height,
-          [
-            cPt[0] + (cNext[0] - cPt[0]) * 18,
-            cPt[1] + (cNext[1] - cPt[1]) * 18,
-            cPt[2] + (cNext[2] - cPt[2]) * 18,
-          ],
-          {
-            from: cPt,
-            color: '#4ade80',
-            label: 'v (Kinetic)',
-            baseScale,
-            centerOffset,
-          }
-        );
-      } else if (activeKey === 'momentum' || activeKey === 'momentum-and-collisions') {
-        // 3D Two-Body Oblique Collision & Momentum Conservation Plane
-        const cyc = ((phase * 0.32) % 2) - 1; // -1 to +1 around collision t = 0
-        const scatterAngle = paramB * 0.38;
-        const speed1 = paramA * 0.95;
-
-        let p1Pos, p2Pos, v1Vec, v2Vec;
-        if (cyc < 0) {
-          // Approaching collision at origin
-          p1Pos = [cyc * 2.8, cyc * 0.6, 0.5];
-          p2Pos = [-cyc * 2.0, -cyc * 0.4, 0.5];
-          v1Vec = [speed1, 0.25, 0];
-          v2Vec = [-speed1 * 0.65, -0.15, 0];
-        } else {
-          // Post-collision 3D scattering
-          p1Pos = [
-            cyc * 2.2 * Math.cos(scatterAngle),
-            cyc * 2.2 * Math.sin(scatterAngle),
-            0.5 + cyc * 0.7,
-          ];
-          p2Pos = [
-            -cyc * 2.0 * Math.cos(scatterAngle),
-            -cyc * 2.0 * Math.sin(scatterAngle),
-            0.5 - cyc * 0.5,
-          ];
-          v1Vec = [
-            speed1 * 0.8 * Math.cos(scatterAngle),
-            speed1 * 0.8 * Math.sin(scatterAngle),
-            0.4,
-          ];
-          v2Vec = [
-            -speed1 * 0.75 * Math.cos(scatterAngle),
-            -speed1 * 0.75 * Math.sin(scatterAngle),
-            -0.35,
-          ];
-        }
-
-        // Collision flash ring at origin
-        if (Math.abs(cyc) < 0.14) {
-          const pOrigin = proj([0, 0, 0.5]);
-          ctx.strokeStyle = '#facc15';
-          ctx.lineWidth = 2.5;
-          ctx.beginPath();
-          ctx.arc(pOrigin.x, pOrigin.y, 24 * (0.16 - Math.abs(cyc)) * 6, 0, Math.PI * 2);
-          ctx.stroke();
-        }
-
-        draw3DVector(
-          ctx,
-          camera,
-          width,
-          height,
-          [p1Pos[0] + v1Vec[0], p1Pos[1] + v1Vec[1], p1Pos[2] + v1Vec[2]],
-          { from: p1Pos, color: '#38bdf8', label: 'p₁', baseScale, centerOffset }
-        );
-        draw3DVector(
-          ctx,
-          camera,
-          width,
-          height,
-          [p2Pos[0] + v2Vec[0], p2Pos[1] + v2Vec[1], p2Pos[2] + v2Vec[2]],
-          { from: p2Pos, color: '#f43f5e', label: 'p₂', baseScale, centerOffset }
-        );
-
-        const s1 = proj(p1Pos);
-        const s2 = proj(p2Pos);
-        ctx.fillStyle = '#38bdf8';
-        ctx.beginPath();
-        ctx.arc(s1.x, s1.y, 11, 0, Math.PI * 2);
-        ctx.fill();
-
-        ctx.fillStyle = '#f43f5e';
-        ctx.beginPath();
-        ctx.arc(s2.x, s2.y, 9.5, 0, Math.PI * 2);
-        ctx.fill();
       } else if (
         activeKey === 'circular-motion' ||
         activeKey === 'circular-motion-and-gravitation'
@@ -996,61 +408,6 @@ export default function Universal3DViz({ subjectId, topicId, subTopicId }) {
         ctx.beginPath();
         ctx.arc(pBob.x, pBob.y, 9.5, 0, Math.PI * 2);
         ctx.fill();
-      } else if (activeKey === 'oscillations' || activeKey === 'oscillations-and-shm') {
-        // 3D Vertical Helical Spring + Mass Block + 3D Phase-Space Helix
-        const zDisp = Math.min(1.3, paramA * 0.55) * Math.cos(phase * paramB);
-        const zMass = 0.2 + zDisp;
-        const zTop = 2.9;
-
-        // 3D Coiled Spring from zTop down to zMass
-        const coils = 8;
-        ctx.strokeStyle = '#38bdf8';
-        ctx.lineWidth = 2.5;
-        ctx.beginPath();
-        for (let i = 0; i <= 120; i++) {
-          const u = i / 120;
-          const theta = u * coils * Math.PI * 2;
-          const sx = -1.5 + 0.45 * Math.cos(theta);
-          const sy = 0.45 * Math.sin(theta);
-          const sz = zTop - u * (zTop - (zMass + 0.35));
-          const p = proj([sx, sy, sz]);
-          if (i === 0) ctx.moveTo(p.x, p.y);
-          else ctx.lineTo(p.x, p.y);
-        }
-        ctx.stroke();
-
-        // Oscillating 3D Mass Cuboid
-        draw3DParallelepiped(ctx, camera, width, height, [0.9, 0, 0], [0, 0.9, 0], [0, 0, 0.7], {
-          origin: [-1.95, -0.45, zMass - 0.35],
-          fillColor: 'rgba(245, 158, 11, 0.3)',
-          strokeColor: '#f59e0b',
-          baseScale,
-          centerOffset,
-        });
-
-        // Restoring Force Vector F = -kz
-        draw3DVector(ctx, camera, width, height, [-1.5, 0, zMass - zDisp * 1.3], {
-          from: [-1.5, 0, zMass],
-          color: '#4ade80',
-          label: 'F = −kz',
-          baseScale,
-          centerOffset,
-        });
-
-        // 3D Phase-Space Wave Trail along +X axis
-        ctx.strokeStyle = '#a855f7';
-        ctx.lineWidth = 2.4;
-        ctx.beginPath();
-        for (let i = 0; i <= 80; i++) {
-          const u = i / 80;
-          const wx = -0.6 + u * 3.4;
-          const wy = 0.75 * Math.sin(phase * paramB - u * 6);
-          const wz = 0.2 + Math.min(1.3, paramA * 0.55) * Math.cos(phase * paramB - u * 6);
-          const p = proj([wx, wy, wz]);
-          if (i === 0) ctx.moveTo(p.x, p.y);
-          else ctx.lineTo(p.x, p.y);
-        }
-        ctx.stroke();
       } else if (activeKey === 'waves' || activeKey === 'wave-foundations') {
         // Orthogonal 3D Transverse + Electromagnetic Coupled Wave (Y & Z planes along X)
         const amp = Math.min(1.6, paramA * 0.65);
@@ -1222,142 +579,7 @@ export default function Universal3DViz({ subjectId, topicId, subTopicId }) {
       // =======================================================================
       // MATHEMATICS & INTEGRATION SUB-TOPICS (BESPOKE 3D VISUALIZATIONS)
       // =======================================================================
-      if (activeKey === 'number-systems') {
-        // 3D Complex Euler Helix: x = t, y = R cos(ωt), z = R sin(ωt)
-        const R = Math.min(2.4, paramA * 0.85);
-        const freq = Math.max(0.8, paramB * 1.4);
-        ctx.strokeStyle = '#38bdf8';
-        ctx.lineWidth = 3;
-        ctx.beginPath();
-        for (let i = 0; i <= 120; i++) {
-          const u = i / 120;
-          const x = -3.0 + u * 6.0;
-          const th = u * Math.PI * 2 * freq + phase;
-          const y = R * Math.cos(th);
-          const z = R * Math.sin(th);
-          const p = proj([x, y, z]);
-          if (i === 0) ctx.moveTo(p.x, p.y);
-          else ctx.lineTo(p.x, p.y);
-        }
-        ctx.stroke();
-
-        // Rotating complex phasor vector at x = 0
-        const curTh = Math.PI * freq + phase;
-        const py = R * Math.cos(curTh);
-        const pz = R * Math.sin(curTh);
-        draw3DVector(ctx, camera, width, height, [0, py, pz], {
-          from: [0, 0, 0],
-          color: '#facc15',
-          label: 'z = r·e^(iθ)',
-          baseScale,
-          centerOffset,
-        });
-      } else if (activeKey === 'algebraic-expressions') {
-        // 3D Binomial Cube (a + b)³ Exploded / Partitioned Cuboids
-        const a = Math.min(1.7, paramA * 0.65);
-        const b = Math.min(1.2, paramB * 0.55);
-        const gap = 0.12 + 0.08 * Math.sin(phase);
-        const orig = -(a + b) / 2;
-
-        const blocks = [
-          { o: [orig, orig, 0], d: [a, a, a], fill: 'rgba(56, 189, 248, 0.32)', stroke: '#38bdf8' },
-          { o: [orig + a + gap, orig, 0], d: [b, a, a], fill: 'rgba(167, 139, 250, 0.25)', stroke: '#a78bfa' },
-          { o: [orig, orig + a + gap, 0], d: [a, b, a], fill: 'rgba(167, 139, 250, 0.25)', stroke: '#a78bfa' },
-          { o: [orig, orig, a + gap], d: [a, a, b], fill: 'rgba(167, 139, 250, 0.25)', stroke: '#a78bfa' },
-          { o: [orig + a + gap, orig + a + gap, a + gap], d: [b, b, b], fill: 'rgba(250, 204, 21, 0.35)', stroke: '#facc15' },
-        ];
-        blocks.forEach((bk) => {
-          draw3DParallelepiped(
-            ctx,
-            camera,
-            width,
-            height,
-            [bk.d[0], 0, 0],
-            [0, bk.d[1], 0],
-            [0, 0, bk.d[2]],
-            {
-              origin: bk.o,
-              fillColor: bk.fill,
-              strokeColor: bk.stroke,
-              baseScale,
-              centerOffset,
-            }
-          );
-        });
-      } else if (activeKey === 'trigonometry') {
-        // 3D Unit Cylinder + Sine & Cosine Orthogonal Wave Projections
-        const R = Math.min(2.1, paramA * 0.78);
-        const ang = phase * paramB;
-        // Unit circle in Y-Z plane at x = -2.2
-        ctx.strokeStyle = '#facc15';
-        ctx.lineWidth = 2.5;
-        ctx.beginPath();
-        for (let j = 0; j <= 48; j++) {
-          const th = (j / 48) * Math.PI * 2;
-          const p = proj([-2.2, R * Math.cos(th), R * Math.sin(th)]);
-          if (j === 0) ctx.moveTo(p.x, p.y);
-          else ctx.lineTo(p.x, p.y);
-        }
-        ctx.stroke();
-
-        const tip = [-2.2, R * Math.cos(ang), R * Math.sin(ang)];
-        draw3DVector(ctx, camera, width, height, tip, {
-          from: [-2.2, 0, 0],
-          color: '#facc15',
-          label: 'R∠θ',
-          baseScale,
-          centerOffset,
-        });
-
-        // Propagated 3D Helix + Sine/Cosine shadows along +X
-        ctx.strokeStyle = '#38bdf8';
-        ctx.lineWidth = 2.8;
-        ctx.beginPath();
-        for (let i = 0; i <= 80; i++) {
-          const u = i / 80;
-          const x = -2.2 + u * 5.2;
-          const th = ang - u * Math.PI * 3;
-          const p = proj([x, R * Math.cos(th), R * Math.sin(th)]);
-          if (i === 0) ctx.moveTo(p.x, p.y);
-          else ctx.lineTo(p.x, p.y);
-        }
-        ctx.stroke();
-      } else if (activeKey === 'limits') {
-        // 3D Limit Funnel Surface converging toward punctured limit ring at (0, 0, L)
-        const L = Math.min(2.4, paramA * 0.9);
-        const nRings = 10;
-        for (let rIdx = 1; rIdx <= nRings; rIdx++) {
-          const r = (rIdx / nRings) * 2.8;
-          const z = L * Math.exp(-0.28 * r * r);
-          ctx.strokeStyle = rIdx === 2 ? '#facc15' : 'rgba(56, 189, 248, 0.5)';
-          ctx.lineWidth = rIdx === 2 ? 2.5 : 1.3;
-          ctx.beginPath();
-          for (let j = 0; j <= 36; j++) {
-            const th = (j / 36) * Math.PI * 2;
-            const p = proj([r * Math.cos(th), r * Math.sin(th), z]);
-            if (j === 0) ctx.moveTo(p.x, p.y);
-            else ctx.lineTo(p.x, p.y);
-          }
-          ctx.stroke();
-        }
-        // Approach rays along X and Y axes toward (0,0,L)
-        const rApproach = 0.25 + 2.2 * (0.5 + 0.5 * Math.sin(phase));
-        const zApp = L * Math.exp(-0.28 * rApproach * rApproach);
-        draw3DVector(ctx, camera, width, height, [0, 0, L], {
-          from: [rApproach, 0, zApp],
-          color: '#4ade80',
-          label: 'Path 1 → L',
-          baseScale,
-          centerOffset,
-        });
-        draw3DVector(ctx, camera, width, height, [0, 0, L], {
-          from: [0, rApproach, zApp],
-          color: '#f43f5e',
-          label: 'Path 2 → L',
-          baseScale,
-          centerOffset,
-        });
-      } else if (activeKey === 'derivatives') {
+      if (activeKey === 'derivatives') {
         // 3D Paraboloid z = f(x,y) + Moving Tangent Plane + Gradient / Normal Vector
         const steep = paramA * 0.22;
         const evalZ = (x, y) => 2.2 - steep * (x * x + y * y);
@@ -1421,18 +643,14 @@ export default function Universal3DViz({ subjectId, topicId, subTopicId }) {
         });
       } else if (
         activeKey === 'volume-solids-revolution' ||
-        activeKey === 'arc-length-surface-area' ||
-        activeKey === 'improper-integrals'
+        activeKey === 'arc-length-surface-area'
       ) {
         // 3D Solid / Surface of Revolution / Gabriel's Horn around X-axis
         const nRings = Math.max(6, Math.min(24, slices));
         for (let i = 0; i <= nRings; i++) {
           const u = i / nRings;
           const x = -2.6 + u * 5.2;
-          const radius =
-            activeKey === 'improper-integrals'
-              ? Math.min(2.3, (paramA * 0.95) / Math.pow(1 + u * 3.2, paramB * 0.85))
-              : 0.45 + 0.65 * paramA * Math.sin(u * Math.PI) + 0.25 * paramB;
+          const radius = 0.45 + 0.65 * paramA * Math.sin(u * Math.PI) + 0.25 * paramB;
           ctx.strokeStyle =
             i === Math.floor(nRings / 2) ? '#facc15' : 'rgba(56, 189, 248, 0.5)';
           ctx.lineWidth = i === Math.floor(nRings / 2) ? 2.6 : 1.3;
@@ -1447,91 +665,10 @@ export default function Universal3DViz({ subjectId, topicId, subTopicId }) {
           }
           ctx.stroke();
         }
-      } else {
-        // 3D Surface Mesh z = f(x, y) + 3D Riemann Volume Columns under Curve
-        // Tailored height function for each Integration Technique & Functions topic
-        const gridN = 12;
-        const evalSurface = (x, y) => {
-          if (activeKey === 'area-between-curves') {
-            return 0.45 * paramA * Math.cos(0.6 * x) - 0.2 * paramB * (y * y - 2);
-          }
-          if (activeKey === 'integration-by-parts') {
-            return 0.35 * paramA * (x + 3) * 0.35 * Math.cos(0.5 * y * paramB);
-          }
-          if (activeKey === 'partial-fractions') {
-            const d1 = (x + 1.1) * (x + 1.1) + y * y + 0.45;
-            const d2 = (x - 1.1) * (x - 1.1) + y * y + 0.45;
-            return 0.65 * paramA / d1 + 0.55 * paramB / d2;
-          }
-          if (activeKey === 'trigonometric-substitution') {
-            return Math.sqrt(Math.max(0.1, paramA * paramA * 1.4 - 0.35 * (x * x + y * y)));
-          }
-          return (
-            0.35 * paramA * Math.cos(0.75 * x + phase * 0.3) * Math.cos(0.75 * y) +
-            0.25 * paramB * (1 - 0.1 * (x * x + y * y))
-          );
-        };
-
-        for (let ix = -gridN / 2; ix < gridN / 2; ix++) {
-          for (let iy = -gridN / 2; iy < gridN / 2; iy++) {
-            const x0 = (ix / (gridN / 2)) * 2.8;
-            const y0 = (iy / (gridN / 2)) * 2.8;
-            const x1 = ((ix + 1) / (gridN / 2)) * 2.8;
-            const y1 = ((iy + 1) / (gridN / 2)) * 2.8;
-
-            const p00 = proj([x0, y0, evalSurface(x0, y0)]);
-            const p10 = proj([x1, y0, evalSurface(x1, y0)]);
-            const p11 = proj([x1, y1, evalSurface(x1, y1)]);
-            const p01 = proj([x0, y1, evalSurface(x0, y1)]);
-
-            ctx.fillStyle = 'rgba(56, 189, 248, 0.12)';
-            ctx.strokeStyle = 'rgba(56, 189, 248, 0.48)';
-            ctx.lineWidth = 1;
-            ctx.beginPath();
-            ctx.moveTo(p00.x, p00.y);
-            ctx.lineTo(p10.x, p10.y);
-            ctx.lineTo(p11.x, p11.y);
-            ctx.lineTo(p01.x, p01.y);
-            ctx.closePath();
-            ctx.fill();
-            ctx.stroke();
-          }
-        }
-
-        // Highlighted 3D Riemann Volume Prisms along Y = 0 plane
-        const nBars = Math.max(4, Math.min(20, slices));
-        for (let i = 0; i < nBars; i++) {
-          const u = i / nBars;
-          const x = -2.4 + u * 4.8;
-          const dx = 4.8 / nBars;
-          const zH = Math.max(0.22, evalSurface(x, 0) + 0.4);
-          draw3DParallelepiped(
-            ctx,
-            camera,
-            width,
-            height,
-            [dx * 0.85, 0, 0],
-            [0, 0.48, 0],
-            [0, 0, zH],
-            {
-              origin: [x, -0.24, 0],
-              fillColor:
-                activeKey === 'integration-by-parts' && i >= nBars / 2
-                  ? 'rgba(167, 139, 250, 0.28)'
-                  : 'rgba(250, 204, 21, 0.24)',
-              strokeColor:
-                activeKey === 'integration-by-parts' && i >= nBars / 2
-                  ? '#a78bfa'
-                  : '#facc15',
-              baseScale,
-              centerOffset,
-            }
-          );
-        }
       }
     }
 
-    drawOrientationGizmo(ctx, camera, width);
+        drawOrientationGizmo(ctx, camera, width);
   }, [subjectId, activeKey, camera, paramA, paramB, slices, phase, baseScale, centerOffset]);
 
   return (

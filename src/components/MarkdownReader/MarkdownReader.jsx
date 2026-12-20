@@ -37,15 +37,6 @@ export default function MarkdownReader({ content, sourceFile, onTryCodeInIDE }) 
 
   return (
     <article className="md-reader">
-      {sourceFile && (
-        <div className="md-reader__db-badge">
-          <span className="md-reader__db-dot" aria-hidden="true" />
-          <span className="md-reader__db-label">Source record</span>
-          <code className="md-reader__db-path">{sourceFile}</code>
-          <span className="md-reader__db-tag">YAML + Markdown</span>
-        </div>
-      )}
-
       <div className="md-reader__body">
         <ReactMarkdown
           remarkPlugins={[remarkMath, remarkGfm]}
@@ -161,6 +152,14 @@ export default function MarkdownReader({ content, sourceFile, onTryCodeInIDE }) 
           {content}
         </ReactMarkdown>
       </div>
+
+      {sourceFile && (
+        <footer className="md-reader__footer">
+          <span className="md-reader__db-dot" aria-hidden="true" />
+          <span className="md-reader__db-label">Source:</span>
+          <code className="md-reader__db-path">{sourceFile}</code>
+        </footer>
+      )}
     </article>
   );
 }

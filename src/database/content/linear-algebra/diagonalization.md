@@ -5,8 +5,8 @@ subtitle: Decomposing A = XΛX⁻¹, fast matrix powers Aᵏ, discrete Fibonacci
 level: Advanced
 estimatedTime: 26 min read + interactive lab
 interactiveLab:
-  defaultMode: 3d
-  has3D: true
+  defaultMode: 2d
+  has3D: false
 ---
 
 ## 1. The Diagonalization Theorem

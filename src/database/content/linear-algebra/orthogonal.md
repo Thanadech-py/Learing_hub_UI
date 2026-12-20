@@ -5,8 +5,8 @@ subtitle: The geometry of perpendicularity, the Four Fundamental Subspaces, Norm
 level: Advanced
 estimatedTime: 28 min read + interactive lab
 interactiveLab:
-  defaultMode: 3d
-  has3D: true
+  defaultMode: 2d
+  has3D: false
 ---
 
 ## 1. The Four Fundamental Subspaces & Orthogonal Complements
