@@ -3,6 +3,7 @@ import { getPhysicsTopicById, getAllPhysicsTopics } from './physicsTopics/index.
 import { getMathTopicById, getAllMathTopics } from './mathTopics/index.js';
 import { getLinearAlgebraTopicById, getAllLinearAlgebraTopics } from './linearAlgebraTopics/index.js';
 import { getComProgTopicById, getAllComProgTopics } from './comProgTopics/index.js';
+import engineeringMechanics from './subjects/engineering-mechanics.js';
 
 /**
  * Universal topic resolver supporting Physics, Mathematics, Linear Algebra, and Com-Prog.
@@ -41,6 +42,9 @@ export function getAllTopicsForSubject(subjectId) {
   }
   if (subjectId === 'com-prog') {
     return getAllComProgTopics();
+  }
+  if (subjectId === 'engineering-mechanics') {
+    return engineeringMechanics.topics.map((tp) => db.resolveTopicWithDb(null, subjectId, tp.id) || tp);
   }
   return [];
 }

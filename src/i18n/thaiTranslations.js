@@ -193,8 +193,37 @@ export const THAI_SUBJECT_META = {
   'engineering-mechanics': {
     title: 'กลศาสตร์วิศวกรรม (Engineering Mechanics)',
     description:
-      'สถิตยศาสตร์ พลศาสตร์ แผนภาพวัตถุอิสระ และสมดุลของวัตถุแข็งเกร็ง (เตรียมพื้นที่สำหรับเพิ่มบทเรียน)',
-    topics: {},
+      'สถิตยศาสตร์ แผนภาพวัตถุอิสระ เวกเตอร์ 2D/3D โมเมนต์ โครงสร้าง และการเชื่อมโยงกับพีชคณิตเชิงเส้น',
+    topics: {
+      'foundations-and-fbd': {
+        title: 'พื้นฐานแรงและแผนภาพวัตถุอิสระ (FBD)',
+        description: 'แบบจำลองแรง หน่วย SI จุดรองรับ แผนภาพวัตถุอิสระ และลำดับแก้โจทย์สมดุล 8 ขั้น',
+      },
+      '2d-forces': {
+        title: 'แรงและสมดุลใน 2 มิติ',
+        description: 'แตกแรงด้วยมุมหรือสามเหลี่ยม 3-4-5 หาแรงลัพธ์ และสมดุลอนุภาคในระนาบ',
+      },
+      '2d-moments': {
+        title: 'โมเมนต์และคู่แรงใน 2 มิติ',
+        description: 'โมเมนต์รอบจุด ระยะแขนตั้งฉาก ทฤษฎี Varignon คู่แรง และเครื่องหมาย CW/CCW',
+      },
+      '3d-vector-tools': {
+        title: 'เครื่องมือเวกเตอร์ใน 3 มิติ',
+        description: 'เวกเตอร์ตำแหน่ง unit vector, dot/cross product และโมเมนต์รอบแกน',
+      },
+      'structures-and-loading': {
+        title: 'โครงสร้างและโหลดกระจาย',
+        description: 'โครงถัก (Method of Joints/Sections) คาน แรงปฏิกิริยา และโหลดกระจาย/centroid',
+      },
+      'linear-algebra-bridge': {
+        title: 'เชื่อมโยงกับ Linear Algebra',
+        description: 'เขียนสมดุลเป็นระบบสมการ Ax = b เมทริกซ์ skew-symmetric และตรวจ residual',
+      },
+      'formula-sheet-and-practice': {
+        title: 'สรุปสูตรและแบบฝึกหัด',
+        description: 'ชีตสรุปสูตร 2D/3D คำศัพท์ ตัวอย่างคำนวณ และ 10 จุดพลาดที่พบบ่อย',
+      },
+    },
   },
 
   'mechanics-of-materials': {

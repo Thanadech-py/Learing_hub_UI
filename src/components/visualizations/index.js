@@ -2,10 +2,12 @@ import { getPhysicsVisualization } from './physics/index.js';
 import { getMathVisualization } from './math/index.js';
 import { getLinearAlgebraVisualization } from './linearAlgebra/index.js';
 import { getComProgVisualization } from './comProg/index.js';
+import { getEngineeringMechanicsVisualization } from './engineeringMechanics/index.js';
 import { getMechanicsOfMaterialsVisualization } from './mechanicsOfMaterials/index.js';
 
 /**
- * Universal visualization resolver supporting Physics, Mathematics, Linear Algebra, Com-Prog, and Mechanics of Materials.
+ * Universal visualization resolver supporting Physics, Mathematics, Linear Algebra, Com-Prog,
+ * Engineering Mechanics, and Mechanics of Materials.
  */
 export function getSubjectVisualization(subjectId, topicId, subTopicId) {
   if (subjectId === 'physics') {
@@ -19,6 +21,9 @@ export function getSubjectVisualization(subjectId, topicId, subTopicId) {
   }
   if (subjectId === 'com-prog') {
     return getComProgVisualization(topicId, subTopicId);
+  }
+  if (subjectId === 'engineering-mechanics') {
+    return getEngineeringMechanicsVisualization(topicId);
   }
   if (subjectId === 'mechanics-of-materials') {
     return getMechanicsOfMaterialsVisualization(topicId);
