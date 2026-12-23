@@ -11,6 +11,23 @@ import ThermodynamicsViz from './ThermodynamicsViz.jsx';
 import FluidMechanicsViz from './FluidMechanicsViz.jsx';
 import SoundWavesViz from './SoundWavesViz.jsx';
 
+import { ChargeForce, Field, Potential, Capacitors } from './midterm/Electrostatics.jsx';
+import { Wire, Lorentz, Induction } from './midterm/Magnetism.jsx';
+import { RL, AC, Circuits } from './midterm/Circuits.jsx';
+
+const midtermLabs = {
+  'charge-force': ChargeForce,
+  'electric-field': Field,
+  potential: Potential,
+  capacitors: Capacitors,
+  'magnetic-field': Wire,
+  'lorentz-force': Lorentz,
+  induction: Induction,
+  inductance: RL,
+  'alternating-current': AC,
+  'basic-circuits': Circuits,
+};
+
 const physicsVizMap = {
   'units-and-measurement': UnitsMeasurementViz,
   kinematics: KinematicsViz,
@@ -28,6 +45,7 @@ const physicsVizMap = {
 };
 
 export function getPhysicsVisualization(topicId, subTopicId) {
+  if (topicId === 'midterm') return midtermLabs[subTopicId] || ChargeForce;
   if (topicId === 'waves' && subTopicId === 'sound-waves') {
     return SoundWavesViz;
   }

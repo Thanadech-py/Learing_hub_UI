@@ -119,6 +119,7 @@ export default function TopicPage() {
   const currentContent = activeSubPage || rawTopicData;
 
   const isComProg = subjectId === 'com-prog';
+  const isMidterm = subjectId === 'physics' && topicId === 'midterm';
   const isRosTopic = isComProg && topicId === 'ros';
   const showVizPane = !isRosTopic || isTopicHomePage;
   const has3DSupport = supports3D(subjectId, topicId, activeSubPage?.id, currentContent);
@@ -136,6 +137,13 @@ export default function TopicPage() {
   const subCurrentIndex = hasSubPages
     ? rawTopicData.subPages.findIndex((sp) => sp.id === (activeSubPage?.id || activeSubId))
     : -1;
+  useEffect(() => {
+    if (!isMidterm) return;
+    const tab = document.querySelector('[data-review] .topic-subpage-tab--active');
+    const strip = tab?.parentElement;
+    if (strip) strip.scrollLeft = tab.offsetLeft - strip.offsetLeft - (strip.clientWidth - tab.offsetWidth) / 2;
+  }, [isMidterm, activeSubId, lang]);
+
   const prevSubPage = subCurrentIndex > 0 ? rawTopicData.subPages[subCurrentIndex - 1] : null;
   const nextSubPage =
     subCurrentIndex >= 0 && subCurrentIndex < rawTopicData.subPages.length - 1
@@ -342,7 +350,7 @@ export default function TopicPage() {
   }
 
   return (
-    <div className="topic-page" style={{ '--accent': subject.accent }}>
+    <div className="topic-page" data-review={isMidterm || undefined} style={{ '--accent': subject.accent }}>
       {/* Breadcrumb Navigation */}
       <nav className="topic-breadcrumb" aria-label="Breadcrumb">
         <Link to="/">{t('Home', 'หน้าหลัก')}</Link>
@@ -454,7 +462,14 @@ export default function TopicPage() {
 
       {/* Quick Nav Anchors + 2D/3D Switcher + Layout & Reading Theme Controls */}
       <div className="topic-anchors-bar">
-        <nav className="topic-anchors" aria-label={t('Jump to section', 'ข้ามไปยังส่วน')}>
+        <nav className="topic-anchors" aria-label={t('Jump to section', 'ข้ามไปยังส่วน')}
+          onClick={!isMidterm ? undefined : (event) => {
+            // In HashRouter a plain fragment would replace the lesson URL.
+            const link = event.target.closest('a[href^="#"]');
+            if (!link) return;
+            event.preventDefault();
+            document.getElementById(link.hash.slice(1))?.scrollIntoView({ block: 'start' });
+          }}>
           {showVizPane && (
             <a href="#interactive-lab" className="topic-anchor-btn topic-anchor-btn--highlight">
               {t('Lab', 'ทดลองโต้ตอบ')}
@@ -815,7 +830,7 @@ export default function TopicPage() {
 
               <div className="topic-equations-list">
                 {currentContent.equations?.map((eq, idx) => (
-                  <EquationInspector key={idx} equation={eq} index={idx} />
+                  <EquationInspector key={isMidterm ? currentContent.id + idx : idx} equation={eq} index={idx} />
                 ))}
               </div>
             </section>
@@ -860,6 +875,12 @@ export default function TopicPage() {
                         <h3 className="concept-card__title">{cleanTitle}</h3>
                       </div>
                       <p className="concept-card__content">{concept.content}</p>
+                      {concept.solution && (
+                        <details key={currentContent.id} className="concept-solution">
+                          <summary>{t('Worked solution', 'เปิดดูวิธีทำและคำตอบ')}</summary>
+                          <p className="concept-card__content">{concept.solution}</p>
+                        </details>
+                      )}
                       {concept.latex && (
                         <div className="concept-card__calc-box">
                           <span className="concept-card__calc-label">
@@ -891,7 +912,7 @@ export default function TopicPage() {
           )}
 
           {/* Internal Sub-Topic Pagination (Prev / Next Technique inside chapter) */}
-          {hasSubPages && !isTopicHomePage && (prevSubPage || nextSubPage) && (
+          {hasSubPages && (!isTopicHomePage || isMidterm) && (prevSubPage || nextSubPage) && (
             <nav className="subtopic-pagination" aria-label="Technique navigation">
               {prevSubPage ? (
                 <Link
@@ -927,7 +948,7 @@ export default function TopicPage() {
       {hasSubPages && (
         <section id="subtopics-cards-section" className="topic-subtopics-directory">
           <div className="topic-section__header">
-            <span className="topic-section__number">{isRosTopic ? '→' : '04'}</span>
+            <span className="topic-section__number">{isRosTopic ? '→' : isMidterm ? '05' : '04'}</span>
             <div>
               <h2 className="topic-section__title">
                 {isTopicHomePage
@@ -941,7 +962,7 @@ export default function TopicPage() {
                     )}
               </h2>
               <p className="topic-section__desc">
-                {isRosTopic
+                {isMidterm ? t('Pick any chapter. Each has a 2D lab and a practice problem with an optional solution.', 'เลือกอ่านได้ทุกบท แต่ละบทมีภาพ 2D ปรับค่าได้และโจทย์พร้อมเฉลยที่เลือกเปิดเอง') : isRosTopic
                   ? t(
                       'Select any chapter below to read the complete self-contained lesson right inside Learning-Hub.',
                       'คลิกเลือกบทเรียนด้านล่างเพื่ออ่านเนื้อหาฉบับสมบูรณ์จบในเว็บได้เลย ไม่ต้องลิงก์ออกเว็บภายนอก'
@@ -964,7 +985,7 @@ export default function TopicPage() {
                   <span className="subtopic-nav-card__badge">
                     {t('Chapter 1 · Home', 'บทที่ 1 · หน้าหลัก')}
                   </span>
-                  <span className="subtopic-nav-card__tag">Foundations</span>
+                  <span className="subtopic-nav-card__tag">{isMidterm ? rawTopicData.subPages[0].tag : 'Foundations'}</span>
                 </div>
                 <h3 className="subtopic-nav-card__title">
                   {rawTopicData.subPages[0].title}
@@ -972,7 +993,7 @@ export default function TopicPage() {
                 <p className="subtopic-nav-card__desc">{rawTopicData.subPages[0].subtitle}</p>
                 <div className="subtopic-nav-card__footer">
                   <span>
-                    {isRosTopic
+                    {isMidterm ? t('2D lab · Practice', 'ทดลอง 2D · ฝึกทำ') : isRosTopic
                       ? t('SVG Diagrams', 'แผนภาพ SVG โต้ตอบ')
                       : `${rawTopicData.subPages[0].equations?.length || 0} ${t('Core Formulas', 'สมการหลัก')}`}
                   </span>
@@ -1010,7 +1031,7 @@ export default function TopicPage() {
                   )}
                   <div className="subtopic-nav-card__footer">
                     <span>
-                      {isRosTopic
+                      {isMidterm ? t('2D lab · Practice', 'ทดลอง 2D · ฝึกทำ') : isRosTopic
                         ? t('Self-contained chapter', 'บทเรียนจบในเว็บ')
                         : `${sp.equations?.length || 0} ${t('Equations · 2D & 3D Lab', 'สมการ · ห้องทดลอง 2D & 3D')}`}
                     </span>

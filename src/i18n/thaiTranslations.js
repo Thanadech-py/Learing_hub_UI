@@ -9,12 +9,18 @@ import {
   THAI_EQUATIONS_MECHANICS_OF_MATERIALS,
 } from './thaiMechanicsOfMaterials.js';
 
+import { thaiPhysicsMidterm } from './thaiPhysicsMidterm.js';
+
 export const THAI_SUBJECT_META = {
   physics: {
     title: 'ฟิสิกส์ (Physics)',
     description:
       'สำรวจกลศาสตร์ การเคลื่อนที่ แรง พลังงาน คลื่น ของไหล และอุณหพลศาสตร์ พร้อมการจำลองโต้ตอบ 2D และ 3D',
     topics: {
+      midterm: {
+        title: thaiPhysicsMidterm.title,
+        description: 'ทบทวนสัปดาห์ 1–8 ใน 10 บทย่อย พร้อมภาพปรับค่าได้และโจทย์ที่เลือกเปิดเฉลยเอง',
+      },
       'units-and-measurement': {
         title: 'พื้นฐานฟิสิกส์และหน่วยวัด (Units & Measurement)',
         description: 'หน่วยมาตรฐาน SI การวิเคราะห์มิติ เลขนัยสำคัญ และความคลาดเคลื่อนจากการวัด',
@@ -264,7 +270,7 @@ export const THAI_SUBJECT_META = {
 };
 
 const ALL_THAI_TOPICS = {
-  physics: THAI_PHYSICS_TOPICS,
+  physics: { ...THAI_PHYSICS_TOPICS, midterm: thaiPhysicsMidterm },
   mathematics: THAI_MATH_TOPICS,
   'linear-algebra': THAI_LINEAR_ALGEBRA_TOPICS,
   'com-prog': THAI_COMPROG_TOPICS,
@@ -407,6 +413,7 @@ export function localizeTopicData(rawTopicData, subjectId, topicId, lang) {
                 ...kc,
                 title: thKc.title || kc.title,
                 content: thKc.content || kc.content,
+                solution: thKc.solution || kc.solution,
               };
             })
           : thSp?.keyConcepts || sp.keyConcepts;

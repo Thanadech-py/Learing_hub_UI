@@ -10,6 +10,8 @@ import wavesData, { waveFoundationsSubPage, soundWavesSubPage } from './waves.js
 import fluidMechanicsData from './fluid-mechanics.js';
 import thermodynamicsData from './thermodynamics.js';
 
+import midterm from './midterm.js';
+
 const physicsTopics = [
   unitsAndMeasurementData,
   kinematicsData,
@@ -22,6 +24,7 @@ const physicsTopics = [
   wavesData,
   fluidMechanicsData,
   thermodynamicsData,
+  midterm,
 ];
 
 const physicsTopicMap = new Map([

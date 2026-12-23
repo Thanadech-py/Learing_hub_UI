@@ -84,6 +84,12 @@ const physics = {
       description: 'Thermal physics, conduction, convection, radiation, ideal gas laws, and the four laws of thermodynamics.',
       level: 'Beginner to Intermediate',
     },
+    {
+      id: 'midterm',
+      title: 'Midterm Review · Electricity & Magnetism',
+      description: 'Weeks 1–8 in ten chapters with interactive diagrams and optional worked solutions.',
+      level: 'Intermediate',
+    },
   ],
 };
 

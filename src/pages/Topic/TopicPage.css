@@ -1,3 +1,20 @@
+.concept-solution {
+  margin-top: 1rem;
+  border-top: 1px solid var(--border);
+  padding-top: .75rem;
+}
+.concept-solution summary {
+  cursor: pointer;
+  color: var(--read-accent);
+  font-weight: 600;
+  padding: .4rem 0;
+}
+.topic-page[data-review] .md-reader__footer { max-width: 100%; }
+.topic-page[data-review] .md-reader__db-path { white-space: normal; overflow-wrap: anywhere; }
+.topic-page[data-review] .topic-workbench__viz-pane { min-width: 0; }
+.topic-page[data-review] .topic-subpages-tabs { scroll-padding-inline: 8px; }
+.topic-page[data-review] .subtopic-nav-card__formula-preview { overflow-x: auto; }
+
 .topic-page {
   padding-bottom: 5rem;
 }
