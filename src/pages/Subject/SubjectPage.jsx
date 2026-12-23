@@ -4,6 +4,7 @@ import SubjectIcon from '../../components/SubjectCard/SubjectIcon.jsx';
 import TopicCard from '../../components/TopicCard/TopicCard.jsx';
 import { getSubjectById } from '../../data/subjects/index.js';
 import { useLanguage } from '../../i18n/LanguageContext.jsx';
+import { useTheme } from '../../theme/ThemeContext.jsx';
 import { localizeSubject } from '../../i18n/thaiTranslations.js';
 import NotFound from '../NotFound/NotFound.jsx';
 import './SubjectPage.css';
@@ -11,6 +12,7 @@ import './SubjectPage.css';
 export default function SubjectPage() {
   const { subjectId } = useParams();
   const { lang, t } = useLanguage();
+  const { getSubjectAccent } = useTheme();
   const rawSubject = getSubjectById(subjectId);
   const subject = localizeSubject(rawSubject, lang);
 
@@ -30,7 +32,7 @@ export default function SubjectPage() {
   const { title, description, icon, accent, topics } = subject;
 
   return (
-    <div className="subject-page" style={{ '--accent': accent }}>
+    <div className="subject-page" style={{ '--accent': getSubjectAccent(subject.id, accent) }}>
       <nav className="subject-page__breadcrumb" aria-label="Breadcrumb">
         <Link to="/">{t('Home', 'หน้าหลัก')}</Link>
         <span aria-hidden="true">/</span>

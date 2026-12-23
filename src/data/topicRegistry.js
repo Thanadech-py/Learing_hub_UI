@@ -1,5 +1,6 @@
 import { db } from '../database/client.js';
-import { getPhysicsTopicById, getAllPhysicsTopics } from './physicsTopics/index.js';
+import { getPhysicsTopicById } from './physicsTopics/index.js';
+import physics from './subjects/physics.js';
 import { getMathTopicById, getAllMathTopics } from './mathTopics/index.js';
 import { getLinearAlgebraTopicById, getAllLinearAlgebraTopics } from './linearAlgebraTopics/index.js';
 import { getComProgTopicById, getAllComProgTopics } from './comProgTopics/index.js';
@@ -32,7 +33,9 @@ export function getTopicData(subjectId, topicId) {
 
 export function getAllTopicsForSubject(subjectId) {
   if (subjectId === 'physics') {
-    return getAllPhysicsTopics();
+    return physics.topics.map(
+      (tp) => db.resolveTopicWithDb(getPhysicsTopicById(tp.id), subjectId, tp.id) || tp
+    );
   }
   if (subjectId === 'mathematics') {
     return getAllMathTopics();

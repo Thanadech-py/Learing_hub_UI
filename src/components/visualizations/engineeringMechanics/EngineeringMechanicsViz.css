@@ -31,9 +31,9 @@
 }
 
 .em-viz__tab--active {
-  color: #facc15;
-  border-color: rgba(250, 204, 21, 0.55);
-  background: rgba(250, 204, 21, 0.12);
+  color: var(--accent, #facc15);
+  border-color: color-mix(in srgb, var(--accent, #facc15) 55%, var(--border));
+  background: color-mix(in srgb, var(--accent, #facc15) 12%, var(--surface));
 }
 
 .em-viz__panel {
@@ -48,9 +48,9 @@
   gap: 8px;
   padding: 8px 12px;
   border-radius: var(--radius-md);
-  border: 1px solid rgba(250, 204, 21, 0.35);
-  background: rgba(250, 204, 21, 0.08);
-  color: #fde68a;
+  border: 1px solid color-mix(in srgb, var(--accent, #facc15) 35%, var(--border));
+  background: color-mix(in srgb, var(--accent, #facc15) 10%, var(--surface));
+  color: var(--accent, #facc15);
   font-size: 0.82rem;
   line-height: 1.45;
 }
@@ -59,12 +59,12 @@
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #facc15;
+  background: var(--accent, #facc15);
   flex-shrink: 0;
 }
 
 .em-viz__chart-wrap {
-  background: #0b0e16;
+  background: var(--bg);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 10px;
@@ -78,23 +78,23 @@
 }
 
 .em-viz__grid {
-  stroke: rgba(255, 255, 255, 0.07);
+  stroke: var(--border);
   stroke-width: 1;
 }
 
 .em-viz__axis {
-  stroke: rgba(255, 255, 255, 0.35);
+  stroke: var(--border-strong);
   stroke-width: 1.4;
 }
 
 .em-viz__tick {
-  fill: #94a3b8;
+  fill: var(--text-muted);
   font-size: 10.5px;
   font-family: var(--font-mono);
 }
 
 .em-viz__label {
-  fill: #e2e8f0;
+  fill: var(--text);
   font-size: 11.5px;
   font-weight: 600;
   font-family: var(--font-mono);
@@ -124,9 +124,9 @@
 }
 
 .em-viz__preset-btn--active {
-  color: #facc15;
-  border-color: rgba(250, 204, 21, 0.55);
-  background: rgba(250, 204, 21, 0.12);
+  color: var(--accent, #facc15);
+  border-color: color-mix(in srgb, var(--accent, #facc15) 55%, var(--border));
+  background: color-mix(in srgb, var(--accent, #facc15) 14%, var(--surface));
 }
 
 .em-viz__controls-grid {
@@ -150,7 +150,7 @@
 
 .em-viz__slider-row input[type='range'] {
   width: 100%;
-  accent-color: #facc15;
+  accent-color: var(--accent, #facc15);
   cursor: pointer;
 }
 
@@ -183,31 +183,31 @@
 }
 
 .em-viz__stat-val--accent {
-  color: #facc15;
+  color: var(--accent, #facc15);
 }
 
 .em-viz__stat-val--pos {
-  color: #4ade80;
+  color: var(--positive);
 }
 
 .em-viz__stat-val--neg {
-  color: #f87171;
+  color: var(--negative);
 }
 
 .em-viz__stat-val--blue {
-  color: #38bdf8;
+  color: var(--read-note-color, #38bdf8);
 }
 
 .em-viz__formula-box {
   background: var(--bg);
   border: 1px solid var(--border);
-  border-left: 3px solid #facc15;
+  border-left: 3px solid var(--accent, #facc15);
   border-radius: var(--radius-md);
   padding: 12px 14px;
   font-family: var(--font-mono);
   font-size: 0.84rem;
   line-height: 1.65;
-  color: #e2e8f0;
+  color: var(--text);
   overflow-x: auto;
 }
 
@@ -218,7 +218,7 @@
   justify-content: center;
   gap: 14px;
   padding: 16px;
-  background: #0b0e16;
+  background: var(--bg);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   font-family: var(--font-mono);
@@ -229,10 +229,10 @@
   display: inline-grid;
   gap: 6px 12px;
   padding: 10px 14px;
-  border-left: 2px solid #94a3b8;
-  border-right: 2px solid #94a3b8;
+  border-left: 2px solid var(--text-muted);
+  border-right: 2px solid var(--text-muted);
   border-radius: 6px;
-  color: #e2e8f0;
+  color: var(--text);
   text-align: right;
 }
 
@@ -246,12 +246,12 @@
 }
 
 .em-viz__matrix--accent {
-  border-color: #facc15;
-  color: #fde68a;
+  border-color: var(--accent, #facc15);
+  color: var(--accent, #facc15);
 }
 
 .em-viz__matrix-op {
-  color: #94a3b8;
+  color: var(--text-muted);
   font-size: 1.1rem;
   font-weight: 700;
 }

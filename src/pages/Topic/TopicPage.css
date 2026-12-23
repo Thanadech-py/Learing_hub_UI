@@ -1,19 +1,26 @@
 .concept-solution {
-  margin-top: 1rem;
-  border-top: 1px solid var(--border);
-  padding-top: .75rem;
+  margin-top: 0.75rem;
+  border-top: 1px solid var(--read-border, var(--border));
+  padding-top: 0.5rem;
 }
 .concept-solution summary {
   cursor: pointer;
-  color: var(--read-accent);
+  color: var(--read-accent, var(--accent));
   font-weight: 600;
-  padding: .4rem 0;
+  padding: 0.55rem 0;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
 }
-.topic-page[data-review] .md-reader__footer { max-width: 100%; }
-.topic-page[data-review] .md-reader__db-path { white-space: normal; overflow-wrap: anywhere; }
-.topic-page[data-review] .topic-workbench__viz-pane { min-width: 0; }
-.topic-page[data-review] .topic-subpages-tabs { scroll-padding-inline: 8px; }
-.topic-page[data-review] .subtopic-nav-card__formula-preview { overflow-x: auto; }
+.concept-solution .concept-card__content {
+  margin-top: 0.25rem;
+}
+.topic-page .md-reader__footer { max-width: 100%; }
+.topic-page .md-reader__db-path { white-space: normal; overflow-wrap: anywhere; }
+.topic-page .topic-workbench__viz-pane { min-width: 0; }
+.topic-page .topic-subpages-tabs { scroll-padding-inline: 8px; }
+.topic-page .subtopic-nav-card__formula-preview { overflow-x: auto; }
 
 .topic-page {
   padding-bottom: 5rem;
@@ -128,8 +135,8 @@
   margin: 0 0 18px;
   font-size: 1.125rem;
   line-height: 1.7;
-  color: #cbd2df;
-  max-width: 70ch;
+  color: var(--read-body);
+  max-width: 100%;
 }
 
 .topic-hero__overview {
@@ -144,8 +151,8 @@
   margin: 0;
   font-size: 1.02rem;
   line-height: 1.8;
-  color: #c5ccd9;
-  max-width: 72ch;
+  color: var(--read-body);
+  max-width: 100%;
 }
 
 /* Anchor navigation & Layout Toggle Bar */
@@ -318,70 +325,34 @@
 
 .topic-workbench__content-pane {
   min-width: 0;
+  width: 100%;
   display: flex;
   flex-direction: column;
   gap: 40px;
+  overflow-wrap: break-word;
 }
 
-/* Reading Surface Tokens (Dark High-Contrast default & Paper Light mode) */
+/* Reading Surface inherits global Dark/Light theme tokens seamlessly */
 .topic-reading-surface {
-  --read-text: #f3f5f9;
-  --read-body: #d5dae5;
-  --read-muted: #9aa3b2;
-  --read-accent: #5cc8ff;
-  --read-accent-soft: rgba(56, 189, 248, 0.14);
-  --read-border: rgba(238, 240, 245, 0.12);
-  --read-border-strong: rgba(238, 240, 245, 0.2);
-  --read-surface: transparent;
-  --read-callout-bg: rgba(255, 255, 255, 0.035);
-  --read-math-bg: rgba(255, 255, 255, 0.035);
-  --read-code-bg: rgba(255, 255, 255, 0.08);
-  --read-table-head: rgba(255, 255, 255, 0.06);
-  --read-table-zebra: rgba(255, 255, 255, 0.025);
-  --read-note-color: #38bdf8;
-  --read-tip-color: #4ade80;
-  --read-important-color: #a78bfa;
-  --read-warning-color: #fbbf24;
-  --read-caution-color: #f87171;
   color: var(--read-body);
-}
-
-.topic-reading-surface--dark {
   background: transparent;
   padding: 8px 0;
 }
 
+.topic-reading-surface--dark,
 .topic-reading-surface--light {
-  --read-text: #18181b;
-  --read-body: #2d333d;
-  --read-muted: #5c6573;
-  --read-accent: #0369a1;
-  --read-accent-soft: rgba(3, 105, 161, 0.1);
-  --read-border: rgba(15, 23, 42, 0.12);
-  --read-border-strong: rgba(15, 23, 42, 0.22);
-  --read-surface: #ffffff;
-  --read-callout-bg: #f1efe9;
-  --read-math-bg: #f4f3ef;
-  --read-code-bg: rgba(15, 23, 42, 0.07);
-  --read-table-head: #eceae3;
-  --read-table-zebra: rgba(15, 23, 42, 0.025);
-  --read-note-color: #0369a1;
-  --read-tip-color: #15803d;
-  --read-important-color: #6d28d9;
-  --read-warning-color: #b45309;
-  --read-caution-color: #b91c1c;
-  background: #faf9f6;
-  border: 1px solid rgba(15, 23, 42, 0.1);
-  border-radius: 12px;
-  padding: 40px 44px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 8px 0;
+  box-shadow: none;
 }
 
-/* Center reading column comfortably in Reading-First (stacked) mode */
+/* Fill container cleanly in Reading-First (stacked) mode so text aligns with Lab & Hero */
 .topic-workbench--stacked .topic-reading-surface {
   width: 100%;
-  max-width: 860px;
-  margin: 0 auto;
+  max-width: 100%;
+  margin: 0;
 }
 
 /* Ensure section titles inside reading surface follow the reading theme */
@@ -415,7 +386,7 @@
   color: var(--read-muted);
   font-size: 0.95rem;
   line-height: 1.65;
-  max-width: 68ch;
+  max-width: 100%;
 }
 
 /* Light-mode support for CodeSyntaxInspector / MathView / Concept cards */
@@ -1020,12 +991,12 @@
   color: var(--read-body);
   font-size: 1rem;
   line-height: 1.8;
-  max-width: 70ch;
+  max-width: 100%;
 }
 
 @media (max-width: 960px) {
   .topic-reading-surface--light {
-    padding: 28px 24px;
+    padding: 8px 0;
   }
 }
 
@@ -1040,8 +1011,8 @@
   }
 
   .topic-reading-surface--light {
-    padding: 20px 16px;
-    border-radius: 10px;
+    padding: 4px 0;
+    border-radius: 0;
   }
 
   .topic-reading-surface .topic-section__title {

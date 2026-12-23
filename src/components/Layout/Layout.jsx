@@ -3,6 +3,7 @@ import { Link, Outlet, useLocation } from 'react-router-dom';
 import subjects from '../../data/subjects/index.js';
 import { getTopicData } from '../../data/topicRegistry.js';
 import { useLanguage } from '../../i18n/LanguageContext.jsx';
+import { useTheme } from '../../theme/ThemeContext.jsx';
 import { localizeSubject, localizeTopicData } from '../../i18n/thaiTranslations.js';
 import LanguageSlider from '../LanguageSlider/LanguageSlider.jsx';
 import SubjectIcon from '../SubjectCard/SubjectIcon.jsx';
@@ -27,6 +28,7 @@ import './Layout.css';
 export default function Layout() {
   const location = useLocation();
   const { lang, t } = useLanguage();
+  const { isLight, toggleTheme, getSubjectAccent } = useTheme();
   const [isSidebarOpen, setIsSidebarOpen] = useState(() => {
     if (typeof window !== 'undefined' && window.innerWidth < 960) {
       return false;
@@ -170,7 +172,7 @@ export default function Layout() {
                 <div
                   key={subj.id}
                   className={`sidebar-subject-group ${isSubjActive ? 'sidebar-subject-group--active' : ''}`}
-                  style={{ '--subj-accent': subj.accent }}
+                  style={{ '--subj-accent': getSubjectAccent(subj.id, subj.accent) }}
                 >
                   <div className="sidebar-subject-header">
                     <Link
@@ -318,7 +320,7 @@ export default function Layout() {
                   key={s.id}
                   to={`/subjects/${s.id}`}
                   className={`layout__top-link ${active ? 'layout__top-link--active' : ''}`}
-                  style={{ '--pill-accent': s.accent }}
+                  style={{ '--pill-accent': getSubjectAccent(s.id, s.accent) }}
                 >
                   <span className="layout__top-dot" aria-hidden="true" />
                   <span>{s.title}</span>
@@ -334,6 +336,28 @@ export default function Layout() {
               <BookOpenIcon size={16} />
               <span>{t('Handbooks', 'เอกสารสรุป')}</span>
             </Link>
+
+            {/* Global Dark / Light Theme Toggle */}
+            <button
+              type="button"
+              className="theme-toggle-btn"
+              onClick={toggleTheme}
+              title={isLight ? t('Switch to Dark Mode', 'สลับเป็นโหมดมืด (Dark)') : t('Switch to Light Mode', 'สลับเป็นโหมดสว่าง (Light)')}
+              aria-label={isLight ? t('Switch to Dark Mode', 'สลับเป็นโหมดมืด') : t('Switch to Light Mode', 'สลับเป็นโหมดสว่าง')}
+              aria-pressed={isLight}
+            >
+              {isLight ? (
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="4" />
+                  <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+                </svg>
+              ) : (
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                </svg>
+              )}
+              <span>{isLight ? t('Light', 'สว่าง') : t('Dark', 'มืด')}</span>
+            </button>
 
             {/* Top-of-page ENG / ไทย Slide Language Switcher */}
             <LanguageSlider />

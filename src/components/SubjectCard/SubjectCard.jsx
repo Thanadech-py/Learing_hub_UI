@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../../i18n/LanguageContext.jsx';
+import { useTheme } from '../../theme/ThemeContext.jsx';
 import SubjectIcon from './SubjectIcon.jsx';
 import { ArrowRightIcon } from '../Icons/UiIcons.jsx';
 import './SubjectCard.css';
@@ -9,6 +10,7 @@ const PREVIEW_COUNT = 4;
 
 export default function SubjectCard({ subject }) {
   const { t } = useLanguage();
+  const { getSubjectAccent } = useTheme();
   const { id, title, description, icon, accent, topics } = subject;
   const preview = topics.slice(0, PREVIEW_COUNT);
   const remaining = topics.length - preview.length;
@@ -17,7 +19,7 @@ export default function SubjectCard({ subject }) {
     <Link
       className="subject-card"
       to={`/subjects/${id}`}
-      style={{ '--accent': accent }}
+      style={{ '--accent': getSubjectAccent(id, accent) }}
       aria-label={`Open ${title}`}
     >
       <div className="subject-card__top">

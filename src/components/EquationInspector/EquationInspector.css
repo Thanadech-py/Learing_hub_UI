@@ -97,7 +97,7 @@
   font-size: 1rem;
   line-height: 1.8;
   color: var(--read-body, #d5dae5);
-  max-width: 70ch;
+  max-width: 100%;
 }
 
 .eq-card__example-box {

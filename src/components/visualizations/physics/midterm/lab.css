@@ -1,3 +1,6 @@
+:root[data-theme='light'] .em-lab {
+  --em-gold: #b45309;
+}
 .em-lab {
   --em-gold: #f7bd68;
   display: grid;

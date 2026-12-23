@@ -11,7 +11,8 @@
 }
 
 .md-reader__body {
-  max-width: 72ch;
+  width: 100%;
+  max-width: 100%;
 }
 
 .md-reader__body > *:first-child {
@@ -347,6 +348,16 @@
   .md-reader__body p {
     font-size: 0.98rem;
     line-height: 1.8;
+    overflow-wrap: anywhere;
+  }
+
+  .md-reader__body .katex {
+    font-size: 0.94em;
+    max-width: 100%;
+  }
+
+  .md-reader__body p {
+    overflow-x: auto;
   }
 
   .md-reader__body h2 {

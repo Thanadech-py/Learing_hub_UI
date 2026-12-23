@@ -17,9 +17,45 @@ export const THAI_SUBJECT_META = {
     description:
       'สำรวจกลศาสตร์ การเคลื่อนที่ แรง พลังงาน คลื่น ของไหล และอุณหพลศาสตร์ พร้อมการจำลองโต้ตอบ 2D และ 3D',
     topics: {
-      midterm: {
-        title: thaiPhysicsMidterm.title,
-        description: 'ทบทวนสัปดาห์ 1–8 ใน 10 บทย่อย พร้อมภาพปรับค่าได้และโจทย์ที่เลือกเปิดเฉลยเอง',
+      'charge-force': {
+        title: 'ประจุและแรงไฟฟ้า',
+        description: 'การอนุรักษ์ประจุ กฎของคูลอมบ์ การแปรผันกำลังสองผกผัน และการรวมเวกเตอร์แรง',
+      },
+      'electric-field': {
+        title: 'สนามไฟฟ้าและฟลักซ์',
+        description: 'การซ้อนทับสนามไฟฟ้า ทิศทางตามประจุทดสอบบวก และกฎของเกาส์สำหรับแหล่งสมมาตร',
+      },
+      potential: {
+        title: 'ศักย์และพลังงานไฟฟ้า',
+        description: 'ศักย์ไฟฟ้าแบบสเกลาร์ กึ่งกลางคู่ประจุ งานจากสนาม และพลังงานศักย์ไฟฟ้า',
+      },
+      capacitors: {
+        title: 'ตัวเก็บประจุและไดอิเล็กทริก',
+        description: 'ความจุ การใส่ไดอิเล็กทริกเมื่อต่อ/ถอดแบตเตอรี่ การต่ออนุกรม–ขนาน และพลังงานสะสม',
+      },
+      'magnetic-field': {
+        title: 'สนามแม่เหล็ก',
+        description: 'สนามแม่เหล็กรอบลวดตรงยาว วงลวดกลม และโซเลนอยด์ พร้อมกฎมือขวา',
+      },
+      'lorentz-force': {
+        title: 'แรงลอเรนซ์',
+        description: 'แรงต่อประจุเคลื่อนที่ q(E + v × B) รัศมีวงกลมในสนามสม่ำเสมอ และแรงบนลวดตัวนำ',
+      },
+      induction: {
+        title: 'ฟาราเดย์และเลนซ์',
+        description: 'ฟลักซ์แม่เหล็ก กฎฟาราเดย์ ε = −N dΦ/dt กฎของเลนซ์ และกราฟเทียบฟลักซ์กับแรงเคลื่อนไฟฟ้า',
+      },
+      inductance: {
+        title: 'ความเหนี่ยวนำและวงจร RL',
+        description: 'ความเหนี่ยวนำตัวเอง พลังงานในขดลวด และผลตอบสนองวงจร RL ด้วยค่าคงตัวเวลา τ = L/R',
+      },
+      'alternating-current': {
+        title: 'ไฟฟ้ากระแสสลับและเรโซแนนซ์',
+        description: 'ค่ายอดและ RMS รีแอกแตนซ์ XL/XC อิมพีแดนซ์ RLC อนุกรม กำลังเฉลี่ย และเรโซแนนซ์',
+      },
+      'basic-circuits': {
+        title: 'วงจรพื้นฐานและ RC',
+        description: 'กฎของโอห์ม กำลังไฟฟ้า KCL/KVL ตัวแบ่งแรงดัน การชาร์จ RC (τ = RC) และไดโอดอุดมคติ',
       },
       'units-and-measurement': {
         title: 'พื้นฐานฟิสิกส์และหน่วยวัด (Units & Measurement)',
@@ -270,7 +306,7 @@ export const THAI_SUBJECT_META = {
 };
 
 const ALL_THAI_TOPICS = {
-  physics: { ...THAI_PHYSICS_TOPICS, midterm: thaiPhysicsMidterm },
+  physics: { ...THAI_PHYSICS_TOPICS, ...thaiPhysicsMidterm.subPages },
   mathematics: THAI_MATH_TOPICS,
   'linear-algebra': THAI_LINEAR_ALGEBRA_TOPICS,
   'com-prog': THAI_COMPROG_TOPICS,
@@ -386,6 +422,7 @@ export function localizeTopicData(rawTopicData, subjectId, topicId, lang) {
         ...kc,
         title: thKc.title || kc.title,
         content: thKc.content || kc.content,
+        solution: thKc.solution || kc.solution,
       };
     });
   } else if (thEntry?.keyConcepts?.length) {

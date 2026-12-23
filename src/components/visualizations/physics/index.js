@@ -42,10 +42,10 @@ const physicsVizMap = {
   'wave-foundations': WavesViz,
   'fluid-mechanics': FluidMechanicsViz,
   thermodynamics: ThermodynamicsViz,
+  ...midtermLabs,
 };
 
 export function getPhysicsVisualization(topicId, subTopicId) {
-  if (topicId === 'midterm') return midtermLabs[subTopicId] || ChargeForce;
   if (topicId === 'waves' && subTopicId === 'sound-waves') {
     return SoundWavesViz;
   }

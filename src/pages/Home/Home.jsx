@@ -3,12 +3,14 @@ import SubjectCard from '../../components/SubjectCard/SubjectCard.jsx';
 import subjects from '../../data/subjects/index.js';
 import { getHandbooksSummary } from '../../data/handbooksRegistry.js';
 import { useLanguage } from '../../i18n/LanguageContext.jsx';
+import { useTheme } from '../../theme/ThemeContext.jsx';
 import { localizeSubject } from '../../i18n/thaiTranslations.js';
 import { ArrowRightIcon, BookOpenIcon } from '../../components/Icons/UiIcons.jsx';
 import './Home.css';
 
 export default function Home() {
   const { lang, t } = useLanguage();
+  const { getSubjectAccent } = useTheme();
   const localizedSubjects = subjects.map((s) => localizeSubject(s, lang));
   const totalTopics = localizedSubjects.reduce((acc, s) => acc + s.topics.length, 0);
   const handbooksSummary = getHandbooksSummary();
@@ -47,7 +49,7 @@ export default function Home() {
                 <Link
                   to={`/subjects/${subj.id}`}
                   className="home__index-row"
-                  style={{ '--subj-accent': subj.accent }}
+                  style={{ '--subj-accent': getSubjectAccent(subj.id, subj.accent) }}
                 >
                   <span className="home__index-num">{String(idx + 1).padStart(2, '0')}</span>
                   <span className="home__index-dot" aria-hidden="true" />

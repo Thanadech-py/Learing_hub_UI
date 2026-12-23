@@ -1,4 +1,6 @@
 :root {
+  color-scheme: dark;
+
   /* Ink neutral ramp (calibrated dark surfaces & 4.5:1+ contrast text roles) */
   --bg-sidebar: #07080d;
   --bg: #0b0d14;
@@ -6,6 +8,8 @@
   --surface-raised: #1a1e28;
   --border: rgba(238, 240, 245, 0.08);
   --border-strong: rgba(238, 240, 245, 0.14);
+  --overlay-bg: rgba(7, 8, 13, 0.78);
+  --scrollbar-thumb: rgba(238, 240, 245, 0.14);
 
   /* Three text roles */
   --text: #eef0f5;
@@ -18,6 +22,26 @@
   --positive: #4cc38a;
   --negative: #e85d62;
   --warning: #eab308;
+
+  /* Shared reading surface tokens (Dark default) */
+  --read-text: #f3f5f9;
+  --read-body: #d5dae5;
+  --read-muted: #9aa3b2;
+  --read-accent: #5cc8ff;
+  --read-accent-soft: rgba(56, 189, 248, 0.14);
+  --read-border: rgba(238, 240, 245, 0.12);
+  --read-border-strong: rgba(238, 240, 245, 0.2);
+  --read-surface: transparent;
+  --read-callout-bg: rgba(255, 255, 255, 0.035);
+  --read-math-bg: rgba(255, 255, 255, 0.035);
+  --read-code-bg: rgba(255, 255, 255, 0.08);
+  --read-table-head: rgba(255, 255, 255, 0.06);
+  --read-table-zebra: rgba(255, 255, 255, 0.025);
+  --read-note-color: #38bdf8;
+  --read-tip-color: #4ade80;
+  --read-important-color: #a78bfa;
+  --read-warning-color: #fbbf24;
+  --read-caution-color: #f87171;
 
   /* Typography & motion */
   --font-sans: 'Inter', 'Noto Sans Thai', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -35,6 +59,52 @@
   background: var(--bg);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  /* Paper neutral ramp (W3Schools / Medium inspired light theme) */
+  --bg-sidebar: #f1f3f5;
+  --bg: #faf9f6;
+  --surface: #ffffff;
+  --surface-raised: #eef1f5;
+  --border: rgba(15, 23, 42, 0.1);
+  --border-strong: rgba(15, 23, 42, 0.18);
+  --overlay-bg: rgba(15, 23, 42, 0.45);
+  --scrollbar-thumb: rgba(15, 23, 42, 0.22);
+
+  /* High-contrast text roles */
+  --text: #18181b;
+  --text-secondary: #3f4654;
+  --text-muted: #5c6573;
+
+  /* Accessible accent & semantic colors for light canvas */
+  --accent: #0369a1;
+  --accent-text: #ffffff;
+  --positive: #15803d;
+  --negative: #b91c1c;
+  --warning: #b45309;
+
+  /* Shared reading surface tokens (Light paper) */
+  --read-text: #18181b;
+  --read-body: #2d333d;
+  --read-muted: #5c6573;
+  --read-accent: #0369a1;
+  --read-accent-soft: rgba(3, 105, 161, 0.1);
+  --read-border: rgba(15, 23, 42, 0.1);
+  --read-border-strong: rgba(15, 23, 42, 0.2);
+  --read-surface: #ffffff;
+  --read-callout-bg: #f1efe9;
+  --read-math-bg: #f3f2ed;
+  --read-code-bg: rgba(15, 23, 42, 0.07);
+  --read-table-head: #ebe9e2;
+  --read-table-zebra: rgba(15, 23, 42, 0.025);
+  --read-note-color: #0369a1;
+  --read-tip-color: #15803d;
+  --read-important-color: #6d28d9;
+  --read-warning-color: #b45309;
+  --read-caution-color: #b91c1c;
 }
 
 html[lang='th'],
