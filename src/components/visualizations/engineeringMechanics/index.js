@@ -1,21 +1,33 @@
-import { createElement } from 'react';
-import ForceDecomposition2DViz from './ForceDecomposition2DViz.jsx';
 import MomentAboutPoint2DViz from './MomentAboutPoint2DViz.jsx';
-import VectorCrossProduct3DViz from './VectorCrossProduct3DViz.jsx';
-import EquilibriumLinearAlgebraViz from './EquilibriumLinearAlgebraViz.jsx';
-
-function DistributedLoadViz() {
-  return createElement(EquilibriumLinearAlgebraViz, { defaultTab: 'distributed' });
-}
+import {
+  ParticleEquilibrium2DViz,
+  Vector3DProjectionViz,
+  EquivalentSystemViz,
+  BeamSupportMatrixViz,
+  Plate3SupportViz,
+  TrussJointViz,
+} from './StaticsLabs.jsx';
+import {
+  ParticlePathViz,
+  RigidBodyPlaneViz,
+  PolarKineticsViz,
+  RollingDiskViz,
+} from './DynamicsLabs.jsx';
 
 const engineeringMechanicsVizMap = {
-  'foundations-and-fbd': ForceDecomposition2DViz,
-  '2d-forces': ForceDecomposition2DViz,
-  '2d-moments': MomentAboutPoint2DViz,
-  '3d-vector-tools': VectorCrossProduct3DViz,
-  'structures-and-loading': DistributedLoadViz,
-  'linear-algebra-bridge': EquilibriumLinearAlgebraViz,
-  'formula-sheet-and-practice': MomentAboutPoint2DViz,
+  // Statics (01–07)
+  '2d-particles': ParticleEquilibrium2DViz,
+  '3d-vectors-equilibrium': Vector3DProjectionViz,
+  'moments-point-axis': MomentAboutPoint2DViz,
+  'couples-equivalent-systems': EquivalentSystemViz,
+  '2d-rigid-equilibrium': BeamSupportMatrixViz,
+  '3d-rigid-equilibrium': Plate3SupportViz,
+  'trusses-frames-machines': TrussJointViz,
+  // Dynamics (08–11)
+  'particle-kinematics': ParticlePathViz,
+  'rigid-body-kinematics': RigidBodyPlaneViz,
+  'particle-kinetics': PolarKineticsViz,
+  'planar-rigid-kinetics': RollingDiskViz,
 };
 
 export function getEngineeringMechanicsVisualization(topicId) {

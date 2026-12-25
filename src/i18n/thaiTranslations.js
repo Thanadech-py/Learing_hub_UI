@@ -10,6 +10,7 @@ import {
 } from './thaiMechanicsOfMaterials.js';
 
 import { thaiPhysicsMidterm } from './thaiPhysicsMidterm.js';
+import { THAI_ENGINEERING_MECHANICS_TOPICS } from './thaiEngineeringMechanics.js';
 
 export const THAI_SUBJECT_META = {
   physics: {
@@ -235,35 +236,51 @@ export const THAI_SUBJECT_META = {
   'engineering-mechanics': {
     title: 'กลศาสตร์วิศวกรรม (Engineering Mechanics)',
     description:
-      'สถิตยศาสตร์ แผนภาพวัตถุอิสระ เวกเตอร์ 2D/3D โมเมนต์ โครงสร้าง และการเชื่อมโยงกับพีชคณิตเชิงเส้น',
+      'รายวิชา 010243111 ครบ 11 บท: สถิตยศาสตร์ (01–07) และพลศาสตร์ (08–11) พร้อมภาพ FBD, สมการ Linear Algebra, พื้นที่ทด และเฉลยพับได้',
     topics: {
-      'foundations-and-fbd': {
-        title: 'พื้นฐานแรงและแผนภาพวัตถุอิสระ (FBD)',
-        description: 'แบบจำลองแรง หน่วย SI จุดรองรับ แผนภาพวัตถุอิสระ และลำดับแก้โจทย์สมดุล 8 ขั้น',
+      '2d-particles': {
+        title: 'แรงและสมดุลอนุภาค 2 มิติ',
+        description: 'หน่วย SI แตกแรงตามสามเหลี่ยม 3-4-5 ขนาด norm, atan2 และสมดุล ΣF = 0',
       },
-      '2d-forces': {
-        title: 'แรงและสมดุลใน 2 มิติ',
-        description: 'แตกแรงด้วยมุมหรือสามเหลี่ยม 3-4-5 หาแรงลัพธ์ และสมดุลอนุภาคในระนาบ',
+      '3d-vectors-equilibrium': {
+        title: 'เวกเตอร์และสมดุลอนุภาค 3 มิติ',
+        description: 'ปลายลบต้น normalize เวกเตอร์หน่วย dot projection และเมทริกซ์คอลัมน์ทิศ U t = −W',
       },
-      '2d-moments': {
-        title: 'โมเมนต์และคู่แรงใน 2 มิติ',
-        description: 'โมเมนต์รอบจุด ระยะแขนตั้งฉาก ทฤษฎี Varignon คู่แรง และเครื่องหมาย CW/CCW',
+      'moments-point-axis': {
+        title: 'โมเมนต์รอบจุดและรอบแกน',
+        description: 'ผลคูณไขว้ r × F ระยะแขนตั้งฉาก และการฉายโมเมนต์บนแกน u · M',
       },
-      '3d-vector-tools': {
-        title: 'เครื่องมือเวกเตอร์ใน 3 มิติ',
-        description: 'เวกเตอร์ตำแหน่ง unit vector, dot/cross product และโมเมนต์รอบแกน',
+      'couples-equivalent-systems': {
+        title: 'คู่ควบและระบบแรงสมมูล',
+        description: 'แรงลัพธ์ R = ΣF และโมเมนต์สมมูล M_A = Σ(r × F) + ΣC เมื่อย้ายแรง',
       },
-      'structures-and-loading': {
-        title: 'โครงสร้างและโหลดกระจาย',
-        description: 'โครงถัก (Method of Joints/Sections) คาน แรงปฏิกิริยา และโหลดกระจาย/centroid',
+      '2d-rigid-equilibrium': {
+        title: 'สมดุลวัตถุเกร็ง 2 มิติ',
+        description: 'จุดรองรับ pin + roller ตั้งระบบสมการ 3 แถว A x = b และตรวจ residual',
       },
-      'linear-algebra-bridge': {
-        title: 'เชื่อมโยงกับ Linear Algebra',
-        description: 'เขียนสมดุลเป็นระบบสมการ Ax = b เมทริกซ์ skew-symmetric และตรวจ residual',
+      '3d-rigid-equilibrium': {
+        title: 'สมดุลวัตถุเกร็ง 3 มิติ',
+        description: 'คอลัมน์แรง-โมเมนต์ [u; r × u] ตรวจ rank และแผ่นรองรับ 3 จุด',
       },
-      'formula-sheet-and-practice': {
-        title: 'สรุปสูตรและแบบฝึกหัด',
-        description: 'ชีตสรุปสูตร 2D/3D คำศัพท์ ตัวอย่างคำนวณ และ 10 จุดพลาดที่พบบ่อย',
+      'trusses-frames-machines': {
+        title: 'โครงข้อหมุน โครงข้อแข็ง และเครื่องกล',
+        description: 'แยกชิ้นส่วน แรงสลักคู่ตรงข้าม ชิ้นสองแรง และวิธีจุดต่อ (Method of Joints)',
+      },
+      'particle-kinematics': {
+        title: 'จลนศาสตร์ของอนุภาค',
+        description: 'อนุพันธ์วิถี dr/dt, dv/dt และการฉายลงแกนสัมผัส-ตั้งฉาก (t, n)',
+      },
+      'rigid-body-kinematics': {
+        title: 'จลนศาสตร์วัตถุเกร็งระนาบ',
+        description: 'v_B = v_A + ω J r และความเร่งสัมพัทธ์ด้วยเมทริกซ์หมุน +90° (J)',
+      },
+      'particle-kinetics': {
+        title: 'พลศาสตร์ของอนุภาค',
+        description: 'ΣF = m a ในฐาน (t, n) และเชิงขั้ว (r, θ) พร้อมระวังพจน์ Coriolis 2 ṙ θ̇',
+      },
+      'planar-rigid-kinetics': {
+        title: 'พลศาสตร์วัตถุเกร็งระนาบ',
+        description: 'สมการ Newton–Euler รูปเมทริกซ์ diag(m, m, I_G) และการกลิ้งไม่ไถล',
       },
     },
   },
@@ -311,6 +328,7 @@ const ALL_THAI_TOPICS = {
   'linear-algebra': THAI_LINEAR_ALGEBRA_TOPICS,
   'com-prog': THAI_COMPROG_TOPICS,
   'mechanics-of-materials': THAI_MECHANICS_OF_MATERIALS_TOPICS,
+  'engineering-mechanics': THAI_ENGINEERING_MECHANICS_TOPICS,
 };
 
 const ALL_THAI_EQUATIONS = {
@@ -405,6 +423,7 @@ export function localizeTopicData(rawTopicData, subjectId, topicId, lang) {
     ...rawTopicData,
     title: thEntry?.title || rawTopicData.title,
     subtitle: thEntry?.subtitle || rawTopicData.subtitle,
+    tag: thEntry?.tag || rawTopicData.tag,
     estimatedTime: thEntry?.estimatedTime || rawTopicData.estimatedTime,
     overview: thEntry?.overview?.length ? thEntry.overview : rawTopicData.overview,
     markdownBody: thEntry?.markdownBody || rawTopicData.markdownBody,
@@ -422,7 +441,10 @@ export function localizeTopicData(rawTopicData, subjectId, topicId, lang) {
         ...kc,
         title: thKc.title || kc.title,
         content: thKc.content || kc.content,
+        exampleLabel: thKc.exampleLabel || kc.exampleLabel,
+        exampleNote: thKc.exampleNote || kc.exampleNote,
         solution: thKc.solution || kc.solution,
+        scratchpad: thKc.scratchpad ?? kc.scratchpad,
       };
     });
   } else if (thEntry?.keyConcepts?.length) {

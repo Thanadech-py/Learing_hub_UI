@@ -33,6 +33,13 @@ export default function App() {
             <Route path="subjects/:subjectId" element={<SubjectPage />} />
             <Route path="subjects/physics/midterm" element={<Navigate to="/subjects/physics/charge-force" replace />} />
             <Route path="subjects/physics/midterm/:subTopicId" element={<MidtermLegacyRedirect />} />
+            <Route path="subjects/engineering-mechanics/foundations-and-fbd" element={<Navigate to="/subjects/engineering-mechanics/2d-particles" replace />} />
+            <Route path="subjects/engineering-mechanics/2d-forces" element={<Navigate to="/subjects/engineering-mechanics/2d-particles" replace />} />
+            <Route path="subjects/engineering-mechanics/2d-moments" element={<Navigate to="/subjects/engineering-mechanics/moments-point-axis" replace />} />
+            <Route path="subjects/engineering-mechanics/3d-vector-tools" element={<Navigate to="/subjects/engineering-mechanics/3d-vectors-equilibrium" replace />} />
+            <Route path="subjects/engineering-mechanics/structures-and-loading" element={<Navigate to="/subjects/engineering-mechanics/trusses-frames-machines" replace />} />
+            <Route path="subjects/engineering-mechanics/linear-algebra-bridge" element={<Navigate to="/subjects/engineering-mechanics/2d-rigid-equilibrium" replace />} />
+            <Route path="subjects/engineering-mechanics/formula-sheet-and-practice" element={<Navigate to="/subjects/engineering-mechanics" replace />} />
             <Route path="subjects/:subjectId/:topicId" element={<TopicPage />} />
             <Route path="subjects/:subjectId/:topicId/:subTopicId" element={<TopicPage />} />
             <Route path="*" element={<NotFound />} />
