@@ -67,13 +67,24 @@ export default function MarkdownReader({ content, sourceFile, onTryCodeInIDE }) 
               if (matchedKey) {
                 const alertMeta = ALERT_TYPES[matchedKey];
                 const AlertIcon = alertMeta.Icon;
+                const cleanedChildren = childArray.map((c) => {
+                  if (c?.props?.children) {
+                    const pc = Array.isArray(c.props.children) ? [...c.props.children] : [c.props.children];
+                    if (typeof pc[0] === 'string' && pc[0].trimStart().startsWith(matchedKey)) {
+                      const idx = pc[0].indexOf(matchedKey);
+                      pc[0] = (pc[0].slice(0, idx) + pc[0].slice(idx + matchedKey.length)).trimStart();
+                      return { ...c, props: { ...c.props, children: pc } };
+                    }
+                  }
+                  return c;
+                });
                 return (
                   <div className={`md-alert ${alertMeta.className}`}>
                     <div className="md-alert__header">
                       <AlertIcon size={15} />
                       <strong>{alertMeta.label}</strong>
                     </div>
-                    <div className="md-alert__content">{children}</div>
+                    <div className="md-alert__content">{cleanedChildren}</div>
                   </div>
                 );
               }

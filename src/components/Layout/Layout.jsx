@@ -45,6 +45,7 @@ export default function Layout() {
     'com-prog': false,
     'engineering-mechanics': false,
     'mechanics-of-materials': false,
+    'engineering-math-2': false,
   }));
 
   useEffect(() => {
@@ -321,9 +322,10 @@ export default function Layout() {
                   to={`/subjects/${s.id}`}
                   className={`layout__top-link ${active ? 'layout__top-link--active' : ''}`}
                   style={{ '--pill-accent': getSubjectAccent(s.id, s.accent) }}
+                  title={s.title}
                 >
                   <span className="layout__top-dot" aria-hidden="true" />
-                  <span>{s.title}</span>
+                  <span>{s.navLabel || s.title}</span>
                 </Link>
               );
             })}

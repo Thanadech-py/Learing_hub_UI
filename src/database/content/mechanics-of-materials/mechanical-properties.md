@@ -1,17 +1,17 @@
 ---
 id: mechanical-properties
-title: "Mechanical Properties of Metals (Draft)"
-subtitle: "How metals respond to external loads: stress, strain, elastic/plastic behavior, tensile properties, true measures, hardness, and design factors."
+title: "Mechanical Properties (Draft)"
+subtitle: "Why does a thin tie stretch more than a thick one under the same pull?"
 tag: "Week 1 · Draft"
 level: Beginner
-estimatedTime: "25 min read + interactive 2D lab"
+estimatedTime: "25 min read + interactive 2D lab & SVG"
 interactiveLab:
   defaultMode: 2d
   has3D: false
 overview:
-  - "This Week 1 draft introduces how engineering metals respond to applied forces and how stress-strain test results guide safe material selection."
-  - "Follow the study flow step by step: stress and strain calculations, elastic vs plastic regimes, tensile properties (yield, UTS, ductility, toughness), engineering vs true measures, loading modes, hardness, and safety factors."
-  - "Draft notice: This content is compiled from prior discussion summaries and has not been re-verified verbatim against Callister Chapter 6 or the 010243110 syllabus source."
+  - "Hook question: Why does a thin tie stretch more than a thick one under the same pull?"
+  - "Study flow: Opening question → step-by-step concepts → interactive stress-strain lab & Diagram 01 → deeper Week 1 reference notes → equations → 4 collapsible practice problems."
+  - "Draft notice: All numerical examples and lab curves are hypothetical learning models aligned with syllabus 010243110 Week 1."
 equations:
   - name: "Engineering Stress"
     latex: '\sigma = \frac{F}{A_0}'
@@ -133,21 +133,69 @@ keyConcepts:
     exampleLabel: "Step-by-step substitution"
     latex: '\sigma = \frac{20{,}000\,\text{N}}{100\,\text{mm}^2} = 200\,\text{MPa}, \quad \varepsilon = \frac{0.20}{200} = 0.001, \quad E = \frac{200\,\text{MPa}}{0.001} = 200\,\text{GPa}'
     exampleNote: "Check units carefully: 1 N/mm² = 1 MPa."
+  - title: "Practice 1 (Hypothetical)"
+    content: "A 50 mm mark spacing grows to 50.1 mm. Find strain in percent."
+    solution: "(50.1 − 50)/50 = 0.002. Multiply by 100 to get 0.2%."
+  - title: "Practice 2 (Hypothetical)"
+    content: "Double the area in the example. What happens to extension?"
+    solution: "Stress halves to 50 MPa. With E and length unchanged, extension halves to 0.025 mm."
+  - title: "Practice 3 (Hypothetical)"
+    content: "With yield strength 250 MPa, find the yield factor for the original example. Is it constant across batches?"
+    solution: "250/100 = 2.5 for this static model. Yield strength varies with processing and specimens. Use a specified lower bound for comparison."
+  - title: "Practice 4 (Hypothetical)"
+    content: "At total strain 1% and stress 300 MPa, unload with E = 200 GPa. What remains?"
+    solution: "Elastic recovery = 300/200,000 = 0.15%. Permanent strain = 1% − 0.15% = 0.85%."
 ---
 
 > [!NOTE]
-> **Draft Content:** This lesson is structured from a prior study summary (references: Callister Chapter 6, course 010243110 Week 1: Mechanical Properties). Original textbook pages and the official syllabus document were **not** re-opened or verified verbatim in this build.
+> **Draft Content · Hypothetical Examples:** Aligned with syllabus **010243110 Materials and Manufacturing Technology** (Week 1 · Draft). All numerical examples and practice problems below are **hypothetical** learning exercises, not measured test data or official exam questions.
 
-## Recommended Study Flow
+## 1. Opening Question
 
-1. Calculate **engineering stress and strain**
-2. Separate **elastic** and **plastic** deformation on a stress-strain curve
-3. Read **yield strength, UTS, ductility, and toughness**
-4. Compare **engineering** vs **true** stress and strain
-5. Contrast **loading modes** (tension, compression, shear, torsion)
-6. Understand **hardness**, property scatter, and **safety factors**
+> Why does a thin tie stretch more than a thick one under the same pull?
+
+## 2. Step-by-Step Foundations
+
+1. Force is a push or pull in newtons (N). Imagine cutting the tie across. The original area of that cut is A₀. The same pull F spread over less area gives higher engineering stress σ. One N/mm² equals one MPa.
+2. Mark a gauge length L₀. Its increase ΔL divided by L₀ is strain ε. Length units cancel. A strain of 0.001 means 0.1%. In the linear elastic range the slope E measures stiffness. Unloading restores the length.
+3. Yield marks the onset of appreciable permanent strain. UTS is the highest engineering stress. Local thinning (necking) then concentrates extension until fracture. The area under the full curve is toughness, energy absorbed per original volume.
+
+## 3. Figure Guide
+
+Refer to **Diagram 01** in the visual panel above:
+
+- Read from left to right. Y is yield, U is UTS and F is fracture. The initial strain scale is expanded for clarity.
+
+## 4. Deeper Notes & Practical Cautions
+
+- Stiffness, strength and ductility answer different questions. Compare the initial slope, stress at yield and permanent elongation at fracture respectively. Hardness measures resistance to a local indentation. A hardness test alone cannot establish toughness.
+- After yielding, unloading recovers roughly σ/E of strain. The rest remains. Delayed but reversible strain is anelasticity. For uniform stretching true strain is ln(L/L₀) and true stress uses current area F/A. After necking the local area matters.
+
+## 5. Key Formula
+
+```text
+σ = F/A₀     •     ε = ΔL/L₀     •     σ = Eε
+```
+
+## 6. Worked Example (Hypothetical)
+
+**Problem (hypothetical):** A tie has A₀ = 20 mm², L₀ = 100 mm and E = 200 GPa. A 2 kN pull stays elastic. Find its extension.
+
+1. Convert 2 kN to 2,000 N and 200 GPa to 200,000 MPa so both stresses use the same unit.
+2. Divide the pull by the area. σ = 2,000/20 = 100 MPa. Then ε = 100/200,000 = 0.0005.
+3. Multiply by the original length. ΔL = 0.0005 × 100 = 0.05 mm. Check by adding it back to obtain 100.05 mm.
+
+## 7. Practice Problems
+
+Try all **4 practice problems** in the **Core Concepts & Worked Examples** section below. Each card has a collapsible **Worked solution** so you can check your answer at your own pace.
+
+## Reference Textbooks (Text Only)
+
+- Callister & Rethwisch · 10e · 6
 
 ---
+
+## Extended Week 1 Reference Notes (Preserved)
 
 ## 1. Stress and Strain
 

@@ -5,6 +5,7 @@ const STORAGE_KEY = 'preferred_reading_theme';
 const LIGHT_SUBJECT_ACCENTS = {
   physics: '#0284c7',
   mathematics: '#6d28d9',
+  'engineering-math-2': '#4f46e5',
   'linear-algebra': '#047857',
   'com-prog': '#c2410c',
   'engineering-mechanics': '#a16207',

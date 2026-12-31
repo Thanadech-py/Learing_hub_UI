@@ -13,6 +13,7 @@
  */
 import physics from './physics.js';
 import mathematics from './mathematics.js';
+import engineeringMath2 from './engineering-math-2.js';
 import linearAlgebra from './linear-algebra.js';
 import comProg from './com-prog.js';
 import engineeringMechanics from './engineering-mechanics.js';
@@ -21,6 +22,7 @@ import mechanicsOfMaterials from './mechanics-of-materials.js';
 const subjects = [
   physics,
   mathematics,
+  engineeringMath2,
   linearAlgebra,
   comProg,
   engineeringMechanics,

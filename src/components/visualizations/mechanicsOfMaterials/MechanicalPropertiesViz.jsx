@@ -1,5 +1,7 @@
 import { useMemo, useState } from 'react';
 import { useLanguage } from '../../../i18n/LanguageContext.jsx';
+import MaterialsDiagramViz from './MaterialsDiagramViz.jsx';
+import diagram01 from './diagrams/01.svg';
 import './MechanicalPropertiesViz.css';
 
 // Illustrative curve points ONLY (NOT measured experimental data)
@@ -454,6 +456,18 @@ export default function MechanicalPropertiesViz() {
           </div>
         </div>
       )}
+      <MaterialsDiagramViz
+        compact
+        svgUrl={diagram01}
+        alt="Mechanical Properties"
+        badgeEn="Week 1 · Diagram 01"
+        badgeTh="สัปดาห์ 1 · ภาพ 01"
+        titleEn="Mechanical Properties"
+        titleTh="สมบัติเชิงกล"
+        captionEn="Read from left to right. Y is yield, U is UTS and F is fracture. The initial strain scale is expanded for clarity."
+        captionTh="อ่านจากซ้ายไปขวา Y คือคราก U คือจุดสูงสุด F คือขาด รูปนี้ขยายช่วงต้นแกนนอนเพื่อให้เห็นจุดคราก"
+        formula="σ = F/A₀     •     ε = ΔL/L₀     •     σ = Eε"
+      />
     </div>
   );
 }

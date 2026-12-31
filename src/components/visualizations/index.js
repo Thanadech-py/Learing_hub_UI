@@ -4,6 +4,7 @@ import { getLinearAlgebraVisualization } from './linearAlgebra/index.js';
 import { getComProgVisualization } from './comProg/index.js';
 import { getEngineeringMechanicsVisualization } from './engineeringMechanics/index.js';
 import { getMechanicsOfMaterialsVisualization } from './mechanicsOfMaterials/index.js';
+import { getEngineeringMath2Visualization } from './engineeringMath2/index.js';
 
 /**
  * Universal visualization resolver supporting Physics, Mathematics, Linear Algebra, Com-Prog,
@@ -27,6 +28,9 @@ export function getSubjectVisualization(subjectId, topicId, subTopicId) {
   }
   if (subjectId === 'mechanics-of-materials') {
     return getMechanicsOfMaterialsVisualization(topicId);
+  }
+  if (subjectId === 'engineering-math-2') {
+    return getEngineeringMath2Visualization(topicId);
   }
   return null;
 }
