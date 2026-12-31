@@ -4,7 +4,7 @@
 
 export const THAI_ENGINEERING_MATH2_TOPICS = {
   'functions-surfaces-contours': {
-    title: "ฟังก์ชันหลายตัวแปร ผิวและเส้นระดับ (ฉบับร่าง / Draft)",
+    title: "ฟังก์ชันหลายตัวแปร ผิวและเส้นระดับ",
     subtitle: "มองแผนที่แผ่นเดียว รู้ได้อย่างไรว่าตรงไหนชัน",
     estimatedTime: 'อ่าน 18 นาที + กราฟและแบบฝึก 4 ข้อ',
     overview: [
@@ -88,7 +88,7 @@ z = x²+y² = k     ⇒     r = √k    (k ≥ 0)
 - [Course Syllabus · 040283112](https://drive.google.com/file/d/1bTzEoDgSD4XxnyyGMinoJlm_y5f2cPsy/view)`,
   },
   'limits-and-continuity': {
-    title: "ลิมิตและความต่อเนื่อง (ฉบับร่าง / Draft)",
+    title: "ลิมิตและความต่อเนื่อง",
     subtitle: "ถ้าเดินเข้าหาจุดเดียวกันสองทางแล้วได้ค่าเท่ากัน ทางที่สามจะให้ค่าต่างออกไปได้ไหม",
     estimatedTime: 'อ่าน 18 นาที + กราฟและแบบฝึก 4 ข้อ',
     overview: [
@@ -172,7 +172,7 @@ z = x²+y² = k     ⇒     r = √k    (k ≥ 0)
 - [Course Syllabus · 040283112](https://drive.google.com/file/d/1bTzEoDgSD4XxnyyGMinoJlm_y5f2cPsy/view)`,
   },
   'partial-derivatives': {
-    title: "อนุพันธ์ย่อย (ฉบับร่าง / Draft)",
+    title: "อนุพันธ์ย่อย",
     subtitle: "ทำไมจุดเดียวบนเนินจึงมีความชันได้สองค่า",
     estimatedTime: 'อ่าน 18 นาที + กราฟและแบบฝึก 4 ข้อ',
     overview: [

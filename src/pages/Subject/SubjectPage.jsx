@@ -51,6 +51,11 @@ export default function SubjectPage() {
     const range = `${String(startIndex + 1).padStart(2, "0")}–${String(startIndex + count).padStart(2, "0")}`;
     if (group === "statics") return t(`Part 1 · Statics (${range})`, `ส่วนที่ 1 · สถิตยศาสตร์ (Statics ${range})`);
     if (group === "dynamics") return t(`Part 2 · Dynamics (${range})`, `ส่วนที่ 2 · พลศาสตร์ (Dynamics ${range})`);
+    if (group === "math-1") return t(`Mathematics I · Foundation & Calculus (${range})`, `คณิตศาสตร์ I · พื้นฐานและแคลคูลัส (${range})`);
+    if (group === "math-2-midterm") return t(`040283112 Engineering Math II · Pre-Midterm (${range})`, `040283112 คณิตศาสตร์วิศวกรรม II · ก่อนกลางภาค (${range})`);
+    if (group === "math-2-post") return t(`040283112 Engineering Math II · Post-Midterm (${range})`, `040283112 คณิตศาสตร์วิศวกรรม II · หลังกลางภาค (${range})`);
+    if (group === "physics-1") return t(`Physics I · Mechanics, Waves, Fluids & Thermo (${range})`, `ฟิสิกส์ I · กลศาสตร์ คลื่น ของไหล และอุณหพลศาสตร์ (${range})`);
+    if (group === "physics-2") return t(`Physics II · Electricity, Magnetism & Circuits (${range})`, `ฟิสิกส์ II · ไฟฟ้า แม่เหล็ก และวงจร (${range})`);
     return t(`Chapters (${range})`, `บทเรียน (${range})`);
   };
 

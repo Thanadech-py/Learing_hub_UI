@@ -5,7 +5,7 @@
 
 export const THAI_MECHANICS_OF_MATERIALS_TOPICS = {
   'mechanical-properties': {
-    title: "สมบัติเชิงกลของวัสดุ (ฉบับร่าง / Draft)",
+    title: "สมบัติเชิงกลของวัสดุ",
     subtitle: "ทำไมดึงเส้นโลหะสองเส้นด้วยแรงเท่ากัน แต่เส้นเล็กยืดมากกว่า?",
     estimatedTime: "อ่าน 25 นาที + ห้องทดลองโต้ตอบ 2D และแผนภาพ SVG",
     overview: [

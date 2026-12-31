@@ -1,0 +1,1392 @@
+[
+  {
+    "id": "limits",
+    "subjectId": "mathematics",
+    "group": "math-1",
+    "number": 5,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "2.4 Continuity - Calculus Volume 1 | OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-1/pages/2-4-continuity",
+        "scope": "Continuity"
+      },
+      {
+        "title": "2.5 The Precise Definition of a Limit - Calculus Volume 1 | OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-1/pages/2-5-the-precise-definition-of-a-limit",
+        "scope": "Epsilon and delta"
+      },
+      {
+        "title": "4.6 Limits at Infinity and Asymptotes - Calculus Volume 1 | OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-1/pages/4-6-limits-at-infinity-and-asymptotes",
+        "scope": "Limits at infinity"
+      },
+      {
+        "title": "4.8 L’Hôpital’s Rule - Calculus Volume 1 | OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-1/pages/4-8-lhopitals-rule",
+        "scope": "L’Hôpital rule"
+      }
+    ],
+    "visualSpec": {
+      "type": "removable-hole",
+      "formula": "f(x) = x + 2 for x ≠ 2",
+      "x": [
+        0,
+        4
+      ],
+      "y": [
+        2,
+        6
+      ],
+      "controls": [
+        {
+          "symbol": "x",
+          "min": 0,
+          "max": 4,
+          "step": 0.01,
+          "initial": 1.9
+        },
+        {
+          "symbol": "f(2)",
+          "min": 2,
+          "max": 6,
+          "step": 0.1,
+          "initial": 3
+        }
+      ],
+      "points": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "holes": [
+        [
+          2,
+          4
+        ]
+      ],
+      "trialPoint": [
+        2,
+        3
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><line x1=\"59\" y1=\"310\" x2=\"59\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"59\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"168.25\" y1=\"310\" x2=\"168.25\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"168.25\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"277.5\" y1=\"310\" x2=\"277.5\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"277.5\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"386.75\" y1=\"310\" x2=\"386.75\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"386.75\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"496\" y1=\"310\" x2=\"496\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"496\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"59\" y1=\"310\" x2=\"496\" y2=\"310\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"46\" y=\"315\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"59\" y1=\"246.25\" x2=\"496\" y2=\"246.25\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"46\" y=\"251.25\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"59\" y1=\"182.5\" x2=\"496\" y2=\"182.5\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"46\" y=\"187.5\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">4</text><line x1=\"59\" y1=\"118.75\" x2=\"496\" y2=\"118.75\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"46\" y=\"123.75\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">5</text><line x1=\"59\" y1=\"55\" x2=\"496\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"46\" y=\"60\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">6</text><line x1=\"59\" y1=\"310\" x2=\"496\" y2=\"310\" stroke=\"#17334b\" stroke-width=\"1.7\" /><line x1=\"59\" y1=\"310\" x2=\"59\" y2=\"55\" stroke=\"#17334b\" stroke-width=\"1.7\" /><text x=\"27\" y=\"30\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"start\">f(x)</text><text x=\"505\" y=\"356\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">x (s)</text><line x1=\"277.5\" y1=\"310\" x2=\"277.5\" y2=\"182.5\" stroke=\"#007768\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"59\" y1=\"182.5\" x2=\"277.5\" y2=\"182.5\" stroke=\"#007768\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"59\" y1=\"310\" x2=\"496\" y2=\"55\" stroke=\"#1663ac\" stroke-width=\"3.5\" /><circle cx=\"277.5\" cy=\"182.5\" r=\"7.5\" fill=\"white\" stroke=\"#007768\" stroke-width=\"3\"/><circle cx=\"277.5\" cy=\"246.25\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"266.575\" y=\"162.1\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"end\">(2, 4)</text><text x=\"293.8875\" y=\"250.075\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"start\">(2, 3)</text><text x=\"288\" y=\"29\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"18\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">x → 2   ⇒   f(x) → 4</text></svg>"
+    },
+    "th": {
+      "visual": {
+        "axes": "แกนนอน x (s) แกนตั้ง f(x) ไร้หน่วย",
+        "controls": "แสดงวงโปร่ง (2, 4) และจุดทึบตาม f(2) ที่ทดลองเติม เลื่อน x ทั้งสองด้าน",
+        "predict": "ถ้ากำหนด f(2) = 3 ลิมิตเปลี่ยนไหม",
+        "observe": "ลิมิตยังเป็น 4 เมื่อเลื่อนจุดทึบไปที่ 4 กราฟจึงต่อเนื่อง",
+        "alt": "เส้นตรงเจาะรูที่ (2, 4) มีจุดทดลองแยกที่ (2, 3) เส้นประตามไปยังแกน"
+      },
+      "title": "ลิมิตและความต่อเนื่อง",
+      "subtitle": "ตรวจพฤติกรรมใกล้จุด จากซ้าย จากขวา และไกลออกไป",
+      "hook": "ถ้าค่าเซนเซอร์หายไปที่เวลา 2 s เพียงจุดเดียว แต่รอบข้างเป็นไปตาม (t² − 4)/(t − 2) เราเติมค่าใดให้กราฟต่อกันได้",
+      "outcomes": [
+        "แยกค่าที่จุดออกจากลิมิตและตรวจสองด้าน",
+        "แก้รูป 0/0 และหาค่าที่ทำให้ต่อเนื่อง",
+        "วิเคราะห์แนวโน้มที่อนันต์และควบคุมความคลาดเคลื่อน"
+      ],
+      "prerequisites": [
+        {
+          "question": "แยกตัวประกอบ x² − 4 อย่างไร",
+          "explanation": "คูณ (x − 2)(x + 2) แล้วพจน์กลางหักล้างกัน"
+        },
+        {
+          "question": "1.99 กับ 2.01 ห่างจาก 2 เท่าไร",
+          "explanation": "ทั้งคู่ห่าง 0.01 แต่อยู่คนละด้าน ระยะทางไม่ติดลบ"
+        }
+      ],
+      "intuition": [
+        "ลองใช้ค่า 1.9, 1.99, 2.01 และ 2.1 กฎในคำถามให้ 3.9, 3.99, 4.01 และ 4.1 ตามลำดับ ตัวเลขชวนให้คาดว่าเข้าใกล้ 4 แต่ตารางที่มีไม่กี่แถวยังพิสูจน์ไม่ได้",
+        "ลิมิตถามว่าทำให้ผลลัพธ์ใกล้เป้าหมายได้ตามต้องการหรือไม่ โดยบังคับให้ข้อมูลเข้าอยู่ใกล้จุดพอและไม่ตรงจุดนั้น"
+      ],
+      "glossary": [
+        {
+          "term": "lim, x → c, L",
+          "meaning": "lim ย่อจากลิมิต x คือตัวแปร c คือจุดที่เข้าใกล้ L คือค่าที่ f(x) เข้าใกล้ ในตัวอย่าง x หรือ t คือจำนวนวินาที s และผลเป็นค่าดัชนีไร้หน่วย"
+        },
+        {
+          "term": "c⁻, c⁺",
+          "meaning": "เข้าใกล้ c ด้วยค่าที่เล็กกว่าและใหญ่กว่าตามลำดับ"
+        },
+        {
+          "term": "ε, δ, ∣u∣",
+          "meaning": "ε คือระยะคลาดเคลื่อนที่ยอมให้ทางผลลัพธ์ δ คือรัศมีทางข้อมูลเข้า ทั้งคู่เป็นบวก ∣u∣ คือระยะจากจำนวน u ถึงศูนย์"
+        },
+        {
+          "term": "∞, −∞",
+          "meaning": "เพิ่มหรือลดโดยไม่มีขอบเขต ใช้บอกแนวโน้ม ไม่ใช่จำนวนจริงสำหรับแทนค่า"
+        }
+      ],
+      "model": [
+        {
+          "heading": "เข้าใกล้จากสองด้าน",
+          "body": [
+            "ที่จุดภายในซึ่งมีข้อมูลทั้งสองด้าน lim เมื่อ x → c ของ f(x) เท่ากับ L เมื่อทั้งด้านซ้ายและขวาเข้าใกล้ L เดียวกัน ไม่จำเป็นต้องรู้ f(c)",
+            "ถ้า f(x) = 1 เมื่อ x < 0 และ f(x) = 3 เมื่อ x ≥ 0 ด้านซ้ายให้ 1 ด้านขวาให้ 3 จึงไม่มีลิมิตสองด้านที่ 0 แม้ f(0) = 3"
+          ]
+        },
+        {
+          "heading": "จากการแทนค่าสู่การจัดรูป",
+          "body": [
+            "พหุนามต่อเนื่องจึงแทนค่าได้ ผลหารของฟังก์ชันต่อเนื่องแทนค่าได้ถ้าตัวส่วนไม่เป็นศูนย์ ถ้าได้ 0/0 แสดงว่าการแทนค่ายังตัดสินไม่ได้ ให้แยกตัวประกอบหรือคูณด้วยพจน์สังยุคเพื่อเปิดเผยตัวประกอบร่วม",
+            "ความต่อเนื่องที่ c ต้องมี f(c) มีลิมิตที่เป็นจำนวนจริง และทั้งสองค่าเท่ากัน ถ้าลิมิตมีแต่ค่าที่จุดหายหรือผิด เติมเพียงจุดนั้นได้ แต่ถ้าสองข้างกระโดดต่างกันการแก้จุดเดียวไม่พอ"
+          ]
+        },
+        {
+          "heading": "แยกปลายกราฟออกจากเส้นกำกับแนวตั้ง",
+          "body": [
+            "เมื่อ x → ∞ ให้ดูว่ากราฟทำอะไรเมื่อ x ใหญ่ขึ้นไม่สิ้นสุด เช่น 3 + 1/x เข้าใกล้ 3 จึงมีเส้นกำกับแนวนอน y = 3 ผลหารพหุนามให้หารทุกพจน์ด้วยกำลังสูงสุดของตัวส่วนเพื่อดูพจน์ที่หายไป",
+            "ใกล้ 0 ฟังก์ชัน 1/x กลับมุ่งไป −∞ จากซ้าย และ +∞ จากขวา จึงมีเส้นกำกับแนวตั้ง x = 0 และไม่มีลิมิตสองด้านร่วมกัน"
+          ]
+        },
+        {
+          "heading": "เปลี่ยนคำว่าใกล้ให้เป็นเงื่อนไข",
+          "body": [
+            "สำหรับทุก ε > 0 ต้องเลือก δ > 0 ให้ทุก x ในโดเมนที่ 0 < ∣x − c∣ < δ ทำให้ ∣f(x) − L∣ < ε ลำดับสำคัญมาก ผู้ทดสอบเลือกระยะทางผลลัพธ์ก่อน แล้วเราหาช่วงข้อมูลเข้าที่รับประกันได้ทุกจุด",
+            "ถ้า f(x) = 3x และ c = 2 จะได้ ∣3x − 6∣ = 3∣x − 2∣ เลือก δ = ε/3 จึงรับประกันผลต่างน้อยกว่า ε ได้จริง"
+          ]
+        },
+        {
+          "heading": "หลังเรียนอนุพันธ์แล้ว",
+          "body": [
+            "กฎโลปิตาลใช้กับผลหาร f/g ที่เข้าแบบ 0/0 หรือ ∞/∞ ในรูปขนาดไม่จำกัด เมื่อทั้งคู่หาอนุพันธ์ได้ใกล้จุดยกเว้นที่จุดนั้น g′ ไม่เป็นศูนย์ และ f′/g′ มีลิมิตที่เหมาะสม จะใช้ลิมิตของอัตราส่วนอนุพันธ์ได้ ตรวจเงื่อนไขแต่ละครั้ง",
+            "เครื่องหมาย ′ แทนอัตราการเปลี่ยนแปลงที่เรียนบทถัดไป ตัวอย่างเมื่อ x → 2 อัตราส่วนอนุพันธ์ของโจทย์ต้นบทคือ 2x/1 จึงมุ่งสู่ 4 เราตรวจได้ด้วยพีชคณิตโดยไม่ต้องใช้กฎนี้"
+          ]
+        }
+      ],
+      "workedExamples": [
+        {
+          "question": "หาลิมิต (x² − 4)/(x − 2) เมื่อ x → 2 และเติมค่าที่หาย",
+          "steps": [
+            "แทนตรงได้ 0/0 แยกเศษเป็น (x − 2)(x + 2)",
+            "เมื่อ x ≠ 2 ตัดตัวประกอบได้ x + 2 สองด้านจึงมุ่งสู่ 2 + 2"
+          ],
+          "answer": "ลิมิต 4 เติม f(2) = 4",
+          "check": "ผลต่างจาก 4 มีขนาด ∣x − 2∣ จึงเล็กได้ตามต้องการ"
+        },
+        {
+          "question": "หา lim เมื่อ x → ∞ ของ (5x² − 2)/(2x² + 3)",
+          "steps": [
+            "หารทั้งเศษและส่วนด้วย x² ได้ (5 − 2/x²)/(2 + 3/x²)",
+            "ทั้ง 2/x² และ 3/x² มุ่งสู่ 0 และตัวส่วนเข้าใกล้ 2"
+          ],
+          "answer": "5/2",
+          "check": "ลบ 5/2 แล้วเหลือ −19/(4x² + 6) ซึ่งเข้าใกล้ 0"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ตอบ 0 เมื่อได้ 0/0",
+          "correction": "x/x เข้าใกล้ 1 แต่ x²/x เข้าใกล้ 0 เมื่อ x → 0"
+        },
+        {
+          "mistake": "ใช้ค่าเฉลี่ยของลิมิตซ้ายขวา",
+          "correction": "ต้องเท่ากันจึงมีลิมิตสองด้าน"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "ถ้าลิมิตซ้ายขวาเป็น 7 แต่ f(1) = 9 ต่อเนื่องที่ 1 ไหม",
+          "hint": "เปรียบเทียบกับค่าจุด",
+          "solution": [
+            "ลิมิตร่วมคือ 7",
+            "9 ≠ 7"
+          ],
+          "answer": "ไม่ต่อเนื่อง"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "หา lim เมื่อ x → 0 ของ (√(1 + x) − 1)/x",
+          "hint": "คูณด้วยสังยุคทั้งบนและล่าง",
+          "solution": [
+            "เศษใหม่ (1 + x) − 1 = x",
+            "เมื่อ x ≠ 0 เหลือ 1/(√(1 + x) + 1) แล้วแทน 0"
+          ],
+          "answer": "1/2"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "สำหรับ f(x) = 3x ต้องให้ x ใกล้ 2 แค่ไหนเพื่อให้ผลต่างจาก 6 น้อยกว่า 0.03",
+          "hint": "ใช้ค่าขยาย 3",
+          "solution": [
+            "∣3x − 6∣ = 3∣x − 2∣",
+            "δ = 0.03/3 = 0.01"
+          ],
+          "answer": "∣x − 2∣ < 0.01"
+        }
+      ],
+      "recap": [
+        "ลิมิตดูค่ารอบจุด ความต่อเนื่องตรวจค่าที่จุดเพิ่มด้วย",
+        "ค่า 4 ต่อกราฟตามแบบจำลองได้ แต่ยังไม่ใช่หลักฐานว่ามีการวัดจริงที่จุดนั้น"
+      ],
+      "exitCheck": [
+        {
+          "question": "ซ้ายได้ 2 ขวาได้ −2 ลิมิตร่วมคืออะไร",
+          "hint": "เทียบสองด้าน",
+          "solution": "ไม่มี เพราะ 2 ≠ −2",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "เติม (x² − 9)/(x − 3) ที่ 3 ให้ต่อเนื่อง",
+          "hint": "แยกผลต่างกำลังสอง",
+          "solution": "เมื่อ x ≠ 3 เหลือ x + 3 จึงเติม 6",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "เมื่อ x → ∞ ให้ 2/x เล็กกว่า 0.01 ได้อย่างไร",
+          "hint": "พิจารณา x > 0",
+          "solution": "ใช้ x > 200 เพราะ 2/200 = 0.01 และยิ่งหารด้วยค่ามากผลยิ่งเล็ก",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่าง",
+          "method": "ตรวจจุดเจาะด้วย x = 2 ± 0.01 ได้ 4 ± 0.01 ตรวจปลายกราฟด้วยผลต่างแบบเศษส่วน"
+        },
+        {
+          "item": "ตรวจแบบฝึกและท้ายบท",
+          "method": "ที่ x = 0.0001 ผลหารรากมีค่าประมาณ 0.499988 จุดปลายระยะ 0.01 ให้ผลต่างเท่ากับ 0.03 จึงต้องใช้เครื่องหมายน้อยกว่า"
+        }
+      ]
+    },
+    "en": {
+      "visual": {
+        "axes": "Horizontal x (s), vertical unitless f(x).",
+        "controls": "Show a hole at (2, 4) and a filled trial value f(2). Move x on both sides.",
+        "predict": "Does setting f(2) = 3 change the limit?",
+        "observe": "The limit stays 4. Moving the filled point to 4 restores continuity.",
+        "alt": "A line has a hole at (2, 4) and a separate trial point at (2, 3). Dashed guides lead to the axes."
+      },
+      "title": "Limits and continuity",
+      "subtitle": "Study behaviour from the left, from the right and far away.",
+      "hook": "A sensor loses just the sample at 2 s. Nearby readings follow (t² − 4)/(t − 2). Which value would make the graph continuous?",
+      "outcomes": [
+        "Distinguish a point value from a limit and compare both sides.",
+        "Resolve 0/0 and find a continuous extension.",
+        "Analyse end behaviour and control approximation error."
+      ],
+      "prerequisites": [
+        {
+          "question": "How does x² − 4 factor?",
+          "explanation": "Expand (x − 2)(x + 2). The middle terms cancel."
+        },
+        {
+          "question": "How far are 1.99 and 2.01 from 2?",
+          "explanation": "Each is 0.01 away, on opposite sides. Distance is nonnegative."
+        }
+      ],
+      "intuition": [
+        "Try 1.9, 1.99, 2.01 and 2.1. The rule gives 3.9, 3.99, 4.01 and 4.1 respectively. This suggests 4, but a finite table cannot prove convergence.",
+        "A limit asks whether outputs can be kept as close to a target as desired by keeping inputs sufficiently near, but distinct from, the point."
+      ],
+      "glossary": [
+        {
+          "term": "lim, x → c, L",
+          "meaning": "lim means limit. Input x approaches c and output f(x) approaches L. In the example x or t is the numerical time in seconds s and the output is a unitless index."
+        },
+        {
+          "term": "c⁻, c⁺",
+          "meaning": "Approach c from smaller and larger inputs respectively."
+        },
+        {
+          "term": "ε, δ, ∣u∣",
+          "meaning": "Positive ε is output tolerance and positive δ is input radius. ∣u∣ denotes the distance of u from zero."
+        },
+        {
+          "term": "∞, −∞",
+          "meaning": "Unbounded increase or decrease. These symbols describe behaviour and cannot be substituted as real numbers."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Approach from both sides",
+          "body": [
+            "At an interior point with inputs on both sides, the limit as x → c is L when left and right limits both equal L. Knowing f(c) is unnecessary.",
+            "If f(x) = 1 for x < 0 and f(x) = 3 for x ≥ 0, the left limit is 1 and the right limit is 3. No two-sided limit exists at 0 even though f(0) = 3."
+          ]
+        },
+        {
+          "heading": "From substitution to simplification",
+          "body": [
+            "Polynomials are continuous, so substitute directly. For a quotient of continuous functions this works if its denominator is nonzero. The form 0/0 is inconclusive. Factor or multiply by a conjugate to expose a shared factor.",
+            "Continuity at c requires a defined f(c), a finite limit and equality between them. A missing or incorrect point with a finite limit is repairable. Changing one point cannot repair a jump."
+          ]
+        },
+        {
+          "heading": "Distinguish tails from vertical asymptotes",
+          "body": [
+            "As x → ∞, study increasingly large inputs. For instance, 3 + 1/x approaches 3, giving horizontal asymptote y = 3. Divide all terms in a rational function by the denominator’s highest power to see which terms vanish.",
+            "Near 0, however, 1/x tends to −∞ from the left and +∞ from the right. This gives vertical asymptote x = 0 and no shared two-sided limit."
+          ]
+        },
+        {
+          "heading": "Make closeness precise",
+          "body": [
+            "For every ε > 0 choose δ > 0 so every domain input satisfying 0 < ∣x − c∣ < δ also satisfies ∣f(x) − L∣ < ε. Order matters. The output tolerance is set first. Then find an input range that works throughout.",
+            "For f(x) = 3x and c = 2, ∣3x − 6∣ = 3∣x − 2∣. Choosing δ = ε/3 guarantees a difference strictly below ε."
+          ]
+        },
+        {
+          "heading": "After learning derivatives",
+          "body": [
+            "For a quotient f/g of form 0/0 or unbounded over unbounded, L’Hôpital’s rule applies when both functions are differentiable in the punctured neighbourhood, g′ is nonzero there and f′/g′ has a suitable limit. Use that derivative ratio limit. Recheck conditions at every step.",
+            "A prime ′ denotes the rate studied next. At x → 2 the opening example has derivative ratio 2x/1 approaching 4. Algebra verifies the result independently."
+          ]
+        }
+      ],
+      "workedExamples": [
+        {
+          "question": "Find the limit of (x² − 4)/(x − 2) as x → 2 and fill the gap.",
+          "steps": [
+            "Substitution yields 0/0. Factor the numerator as (x − 2)(x + 2).",
+            "For x ≠ 2 cancel to get x + 2. Both sides approach 2 + 2."
+          ],
+          "answer": "Limit 4. Set f(2) = 4.",
+          "check": "Distance from 4 is ∣x − 2∣ and can be arbitrarily small."
+        },
+        {
+          "question": "Find the limit of (5x² − 2)/(2x² + 3) as x → ∞.",
+          "steps": [
+            "Divide both parts by x² to get (5 − 2/x²)/(2 + 3/x²).",
+            "Both 2/x² and 3/x² tend to 0 and the denominator approaches 2."
+          ],
+          "answer": "5/2",
+          "check": "Subtract 5/2 to obtain −19/(4x² + 6), tending to 0."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Reporting 0 for 0/0",
+          "correction": "x/x tends to 1 while x²/x tends to 0 as x → 0."
+        },
+        {
+          "mistake": "Averaging one-sided limits",
+          "correction": "A two-sided limit requires agreement."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "If both limits at 1 are 7 but f(1) = 9, is f continuous there?",
+          "hint": "Compare with the point value.",
+          "solution": [
+            "The common limit is 7.",
+            "9 ≠ 7"
+          ],
+          "answer": "Discontinuous."
+        },
+        {
+          "level": "Calculate",
+          "question": "Find the limit of (√(1 + x) − 1)/x as x → 0.",
+          "hint": "Use the conjugate on top and bottom.",
+          "solution": [
+            "The new numerator is (1 + x) − 1 = x.",
+            "For x ≠ 0 this leaves 1/(√(1 + x) + 1). Substitute 0."
+          ],
+          "answer": "1/2"
+        },
+        {
+          "level": "Apply",
+          "question": "For f(x) = 3x how close to 2 ensures output within 0.03 of 6?",
+          "hint": "Use the gain 3.",
+          "solution": [
+            "∣3x − 6∣ = 3∣x − 2∣",
+            "δ = 0.03/3 = 0.01"
+          ],
+          "answer": "∣x − 2∣ < 0.01"
+        }
+      ],
+      "recap": [
+        "Limits inspect nearby values. Continuity checks the point too.",
+        "The value 4 completes the model but does not establish an actual measurement."
+      ],
+      "exitCheck": [
+        {
+          "question": "Left limit 2, right limit −2. What is the common limit?",
+          "hint": "Compare sides.",
+          "solution": "None because 2 ≠ −2.",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Extend (x² − 9)/(x − 3) continuously at 3.",
+          "hint": "Factor the difference of squares.",
+          "solution": "For x ≠ 3 it reduces to x + 3, so fill in 6.",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "How can 2/x be kept below 0.01 as x → ∞?",
+          "hint": "Consider x > 0.",
+          "solution": "Take x > 200 since 2/200 = 0.01 and larger denominators lower the quotient.",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Example checks",
+          "method": "At x = 2 ± 0.01 the outputs are 4 ± 0.01. Check the tail by subtracting the proposed limit."
+        },
+        {
+          "item": "Practice and exit checks",
+          "method": "At x = 0.0001 the radical quotient is about 0.499988. Input distance 0.01 gives exactly 0.03 output error, requiring strict inequality."
+        }
+      ]
+    }
+  },
+  {
+    "id": "derivatives",
+    "subjectId": "mathematics",
+    "group": "math-1",
+    "number": 6,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Ch. 3 Key Concepts - Calculus Volume 1 | OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-1/pages/3-key-concepts",
+        "scope": "Derivative and tangent"
+      },
+      {
+        "title": "3.6 The Chain Rule - Calculus Volume 1 | OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-1/pages/3-6-the-chain-rule",
+        "scope": "Chain rule"
+      },
+      {
+        "title": "Ch. 4 Key Concepts - Calculus Volume 1 | OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-1/pages/4-key-concepts",
+        "scope": "Extrema and optimization"
+      }
+    ],
+    "visualSpec": {
+      "type": "secant-tangent",
+      "formula": "s = t², secant slope = 4 + h",
+      "x": [
+        0,
+        4
+      ],
+      "y": [
+        0,
+        16
+      ],
+      "controls": [
+        {
+          "symbol": "h",
+          "min": -1.5,
+          "max": 1.5,
+          "step": 0.1,
+          "initial": 1
+        }
+      ],
+      "points": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><line x1=\"59\" y1=\"310\" x2=\"59\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"59\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"168.25\" y1=\"310\" x2=\"168.25\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"168.25\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"277.5\" y1=\"310\" x2=\"277.5\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"277.5\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"386.75\" y1=\"310\" x2=\"386.75\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"386.75\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"496\" y1=\"310\" x2=\"496\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"496\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"59\" y1=\"310\" x2=\"496\" y2=\"310\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"46\" y=\"315\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0</text><line x1=\"59\" y1=\"246.25\" x2=\"496\" y2=\"246.25\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"46\" y=\"251.25\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">4</text><line x1=\"59\" y1=\"182.5\" x2=\"496\" y2=\"182.5\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"46\" y=\"187.5\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">8</text><line x1=\"59\" y1=\"118.75\" x2=\"496\" y2=\"118.75\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"46\" y=\"123.75\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">12</text><line x1=\"59\" y1=\"55\" x2=\"496\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"46\" y=\"60\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">16</text><line x1=\"59\" y1=\"310\" x2=\"496\" y2=\"310\" stroke=\"#17334b\" stroke-width=\"1.7\" /><line x1=\"59\" y1=\"310\" x2=\"59\" y2=\"55\" stroke=\"#17334b\" stroke-width=\"1.7\" /><text x=\"27\" y=\"30\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"start\">s (m)</text><text x=\"505\" y=\"356\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">t (s)</text><polyline points=\"59,310 65.83,309.94 72.66,309.75 79.48,309.44 86.31,309 93.14,308.44 99.97,307.76 106.8,306.95 113.63,306.02 120.45,304.96 127.28,303.77 134.11,302.47 140.94,301.04 147.77,299.48 154.59,297.8 161.42,295.99 168.25,294.06 175.08,292.01 181.91,289.83 188.73,287.53 195.56,285.1 202.39,282.55 209.22,279.87 216.05,277.07 222.88,274.14 229.7,271.09 236.53,267.92 243.36,264.62 250.19,261.19 257.02,257.64 263.84,253.97 270.67,250.17 277.5,246.25 284.33,242.2 291.16,238.03 297.98,233.74 304.81,229.32 311.64,224.77 318.47,220.1 325.3,215.31 332.13,210.39 338.95,205.35 345.78,200.18 352.61,194.89 359.44,189.47 366.27,183.93 373.09,178.27 379.92,172.48 386.75,166.56 393.58,160.52 400.41,154.36 407.23,148.07 414.06,141.66 420.89,135.12 427.72,128.46 434.55,121.68 441.38,114.77 448.2,107.73 455.03,100.57 461.86,93.29 468.69,85.88 475.52,78.35 482.34,70.69 489.17,62.91 496,55\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"190.1\" y1=\"310\" x2=\"496\" y2=\"86.875\" stroke=\"#b44518\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/><line x1=\"168.25\" y1=\"310\" x2=\"496\" y2=\"118.75\" stroke=\"#007768\" stroke-width=\"2.7\" /><line x1=\"277.5\" y1=\"246.25\" x2=\"277.5\" y2=\"310\" stroke=\"#17334b\" stroke-width=\"1.25\" stroke-dasharray=\"4 4\"/><line x1=\"386.75\" y1=\"166.5625\" x2=\"386.75\" y2=\"310\" stroke=\"#17334b\" stroke-width=\"1.25\" stroke-dasharray=\"4 4\"/><circle cx=\"277.5\" cy=\"246.25\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><circle cx=\"386.75\" cy=\"166.5625\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"268.76\" y=\"227.921875\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"end\">(2, 4)</text><text x=\"371.455\" y=\"158.59375\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"end\">(3, 9)</text><text x=\"275\" y=\"29\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"19\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">s(t) = t²</text><line x1=\"82\" y1=\"81\" x2=\"122\" y2=\"81\" stroke=\"#b44518\" stroke-width=\"2.5\" stroke-dasharray=\"7 4\"/><text x=\"132\" y=\"86\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"start\">5t − 6</text><line x1=\"82\" y1=\"108\" x2=\"122\" y2=\"108\" stroke=\"#007768\" stroke-width=\"2.5\" /><text x=\"132\" y=\"113\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"start\">4t − 4</text></svg>"
+    },
+    "th": {
+      "visual": {
+        "axes": "แนวนอน t (s) แนวตั้ง s(t) (m)",
+        "controls": "เลื่อน h ให้เข้าใกล้ 0 จากสองข้าง ที่ 0 แสดงเฉพาะเส้นสัมผัส",
+        "predict": "ความชันเมื่อ h = −1 กับ 1 อยู่ด้านใดของ 4",
+        "observe": "ได้ 3 และ 5 m/s โดยมีค่า ณ จุดเป็น 4 m/s",
+        "alt": "กราฟตำแหน่งโค้งขึ้น เส้นตัดผ่าน (2, 4) และ (3, 9) ชันกว่าเส้นสัมผัสที่ (2, 4) เส้นประ 5t − 6 คือเส้นตัด เส้นทึบตรง 4t − 4 คือเส้นสัมผัส"
+      },
+      "title": "อนุพันธ์และอัตราการเปลี่ยนแปลง",
+      "subtitle": "หาอัตรา ณ ขณะหนึ่งจากค่าเฉลี่ยบนช่วงที่สั้นลง",
+      "hook": "หุ่นยนต์มีตำแหน่ง s(t) = t² เมตร เมื่อ t เป็นจำนวนวินาที ที่เวลา 2 s มันกำลังเคลื่อนที่เร็วเท่าไร ถ้าไม่มีช่วงเวลาให้หาร",
+      "outcomes": [
+        "หาอนุพันธ์จากนิยามและเขียนสมการเส้นสัมผัส",
+        "เลือกระหว่างกฎผลคูณ ผลหาร และลูกโซ่",
+        "ใช้จุดวิกฤตและปลายช่วงหาค่าสุดขีด"
+      ],
+      "prerequisites": [
+        {
+          "question": "จากเวลา 2 ถึง 3 ตำแหน่งเพิ่มจาก 4 เป็น 9 ความเร็วเฉลี่ยเป็นเท่าไร",
+          "explanation": "(9 − 4)/(3 − 2) = 5 m/s นำการเปลี่ยนตำแหน่งหารด้วยเวลาที่ผ่านไป"
+        },
+        {
+          "question": "เมื่อ h เข้าใกล้ 0 นิพจน์ (4h + h²)/h เข้าใกล้อะไร",
+          "explanation": "เมื่อ h ≠ 0 ตัด h แล้วเหลือ 4 + h จึงเข้าใกล้ 4"
+        }
+      ],
+      "intuition": [
+        "เส้นตัดผ่าน 2 จุดบนกราฟ ความชันของมันคือค่าการเปลี่ยนแนวตั้งต่อแนวนอน เลื่อนจุดที่สองเข้าหาจุดแรก ถ้าความชันจากทั้งสองด้านมุ่งสู่จำนวนเดียว เราเรียกค่านั้นว่าอนุพันธ์",
+        "เส้นสัมผัสใช้ความชันนี้เพื่อประมาณกราฟใกล้จุดที่สนใจ บางกราฟตัดผ่านเส้นสัมผัสได้ เช่น y = x³ ผ่านเส้น y = 0 ที่จุดกำเนิด"
+      ],
+      "glossary": [
+        {
+          "term": "x, a, h, Δ",
+          "meaning": "x คือตัวแปร a คือจุดป้อนที่สนใจ h คือระยะเปลี่ยนพร้อมเครื่องหมาย Δ หมายถึงผลต่าง"
+        },
+        {
+          "term": "f′(x), dy/dx",
+          "meaning": "สัญลักษณ์แทนอนุพันธ์ของ y = f(x) หน่วยคือหน่วยผลลัพธ์ต่อหน่วยข้อมูลเข้า"
+        },
+        {
+          "term": "s(t), v, m/s",
+          "meaning": "s(t) คือตำแหน่งเป็นเมตร m, t คือเวลาเป็นวินาที s, v คือความเร็วตามแนวเส้นตรงเป็นเมตรต่อวินาที m/s"
+        },
+        {
+          "term": "u, v, n, C",
+          "meaning": "ในตารางกฎ u และ v แทนฟังก์ชันของ x ส่วน n คือเลขชี้กำลังและ C คือค่าคงตัว"
+        }
+      ],
+      "model": [
+        {
+          "heading": "เริ่มด้วยผลต่างก่อนหาร",
+          "body": [
+            "สองจุดคือ (a, f(a)) และ (a + h, f(a + h)) จึงมีความชัน [f(a + h) − f(a)]/h เมื่อ h ≠ 0 จากนั้นจึงหาลิมิตเมื่อ h → 0 เพื่อได้ f′(a)",
+            "เส้นที่ผ่านจุดเดิมและมีความชันนี้คือ y = f(a) + f′(a)(x − a) เมื่อ x ใกล้ a ใช้ด้านขวาประมาณค่า f(x) ได้",
+            "กราฟ y = ∣x∣ คือระยะจากศูนย์ ต่อเนื่องที่ 0 แต่มีความชันซ้าย −1 ขวา 1 จึงไม่มีอนุพันธ์ที่มุมนี้"
+          ]
+        },
+        {
+          "heading": "สร้างกฎพื้นฐาน",
+          "body": [
+            "ค่าคงตัวไม่มีผลต่าง จึงได้ C′ = 0 สำหรับ n เป็นจำนวนเต็มบวก เมื่อขยาย (x + h)ⁿ แล้วลบ xⁿ พจน์แรกที่เหลือคือ nxⁿ⁻¹h พจน์ถัดไปมี h อย่างน้อยกำลัง 2 เมื่อหารด้วย h แล้วหาลิมิตจึงเหลือ (xⁿ)′ = nxⁿ⁻¹",
+            "แยกผลบวกและดึงค่าคงตัวออกได้ (Cu + v)′ = Cu′ + v′ เช่น (3x² − 2x + 7)′ = 6x − 2 กฎกำลังใช้กับเลขชี้กำลังจริงบน x > 0 ได้ด้วย",
+            "สูตรใช้บ่อยเมื่อมุมเป็นเรเดียน (sin x)′ = cos x, (cos x)′ = −sin x ส่วน (eˣ)′ = eˣ และ (ln x)′ = 1/x เมื่อ x > 0 โดย ln คือลอการิทึมฐาน e"
+          ]
+        },
+        {
+          "heading": "ดูการดำเนินการชั้นนอกสุด",
+          "body": [
+            "ผลคูณ (uv)′ = u′v + uv′ เพราะทั้งสองตัวเปลี่ยนได้ เช่น (x sin x)′ = sin x + x cos x สังเกตว่าผลต่างของผลคูณมีพจน์ ΔuΔv ด้วย แต่เมื่อหารด้วย h แล้วพจน์นี้เข้าใกล้ศูนย์สำหรับฟังก์ชันที่หาอนุพันธ์ได้",
+            "ผลหาร (u/v)′ = (u′v − uv′)/v² เมื่อ v ≠ 0 ตรวจที่มาโดยเขียน yv = u ใช้กฎผลคูณแล้วแก้หา y′",
+            "ฟังก์ชันซ้อน y = f(u(x)) ให้ y′ = f′(u(x))u′(x) เพราะการเปลี่ยน x ส่งผ่าน u ไปยัง y เช่น (sin(3x))′ = 3 cos(3x)"
+          ]
+        },
+        {
+          "heading": "หาค่ามากสุดและน้อยสุด",
+          "body": [
+            "ที่จุดสูงสุดหรือต่ำสุดเฉพาะที่ภายในช่วง ถ้าอนุพันธ์มีอยู่ จะต้องเป็นศูนย์ เพราะความชันที่เข้าใกล้จากคนละด้านถูกบังคับให้มีเครื่องหมายตรงข้ามหรือเป็นศูนย์ แต่อนุพันธ์ศูนย์อย่างเดียวยังไม่พอ เช่น x³ ยังเพิ่มผ่าน 0",
+            "สำหรับฟังก์ชันต่อเนื่องบนช่วงปิด [a, b] หา x ภายในที่ f′(x) = 0 หรือหาอนุพันธ์ไม่ได้แต่ f มีค่า จากนั้นแทนทุกจุดรวมทั้ง a และ b ในฟังก์ชันเดิมเพื่อเทียบค่า"
+          ]
+        }
+      ],
+      "workedExamples": [
+        {
+          "question": "จากกราฟ s(t) = t² หา v ที่ t = 2 และเส้นสัมผัส",
+          "steps": [
+            "[(2 + h)² − 4]/h = (4h + h²)/h = 4 + h เมื่อ h ≠ 0",
+            "ให้ h → 0 ได้ความชัน 4 แล้วใช้จุด (2, 4)"
+          ],
+          "answer": "v = 4 m/s, s = 4 + 4(t − 2)",
+          "check": "ช่วงสมมาตรจาก 1.9 ถึง 2.1 ให้ (4.41 − 3.61)/0.2 = 4 m/s"
+        },
+        {
+          "question": "หาค่าสูงสุดและต่ำสุดของ f(x) = (x² − 1)² บน [0, 2]",
+          "steps": [
+            "ชั้นนอกกำลังสอง ชั้นใน x² − 1 จึงได้ f′(x) = 2(x² − 1)(2x)",
+            "รากของอนุพันธ์คือ −1, 0, 1 มีเพียง 1 อยู่ภายในช่วง",
+            "f(0) = 1, f(1) = 0, f(2) = 9"
+          ],
+          "answer": "ต่ำสุด 0 ที่ 1 สูงสุด 9 ที่ 2",
+          "check": "เมื่อ −1 ≤ x² − 1 ≤ 3 กำลังสองไม่เกิน 9 และไม่ต่ำกว่า 0"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "แทน h = 0 ก่อนจัดรูป",
+          "correction": "ผลหารต้องมี h ≠ 0 ก่อนหาลิมิต"
+        },
+        {
+          "mistake": "คูณอนุพันธ์ทั้งคู่เมื่อเห็นผลคูณ",
+          "correction": "x × x = x² ให้ 2x ส่วน 1 × 1 ให้ผิดเป็น 1"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "เส้นสัมผัสแนวนอนรับรองจุดสูงสุดไหม",
+          "hint": "ลอง x³",
+          "solution": [
+            "อนุพันธ์ 3x² เป็น 0 เมื่อ x = 0",
+            "แต่ค่าทางซ้ายติดลบ ทางขวาเป็นบวก"
+          ],
+          "answer": "ไม่รับรอง"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "หาอนุพันธ์ของ (x² + 1)/(x + 1)",
+          "hint": "ใช้กฎผลหาร",
+          "solution": [
+            "[2x(x + 1) − (x² + 1)]/(x + 1)²",
+            "2x² + 2x − x² − 1 = x² + 2x − 1"
+          ],
+          "answer": "(x² + 2x − 1)/(x + 1)², x ≠ −1"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ใช้เส้นสัมผัสประมาณตำแหน่ง ณ 2.05 s คลาดเท่าไร",
+          "hint": "ใช้ระยะเวลาเพิ่ม 0.05 s",
+          "solution": [
+            "4 + 4(0.05) = 4.20",
+            "2.05² − 4.20 = 0.0025"
+          ],
+          "answer": "ประมาณ 4.20 m ต่ำไป 0.0025 m"
+        }
+      ],
+      "recap": [
+        "เริ่มจากความชันเฉลี่ยแล้วให้ช่วงหดลง หุ่นยนต์จึงมีความเร็ว 4 m/s ณ 2 s",
+        "หาอนุพันธ์จากโครงสร้าง แล้วกลับไปประเมินค่าจริงด้วยฟังก์ชันเดิม"
+      ],
+      "exitCheck": [
+        {
+          "question": "เส้นสัมผัส y = x² ที่ x = 1 คืออะไร",
+          "hint": "ใช้จุดและความชัน",
+          "solution": "ความชัน 2 ที่ (1, 1) จึงได้ y = 2x − 1",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "หาอนุพันธ์ของ x(2x + 1)²",
+          "hint": "ผลคูณก่อน ลูกโซ่ตาม",
+          "solution": "(2x + 1)² + 4x(2x + 1) = (2x + 1)(6x + 1)",
+          "review": 3,
+          "outcome": 2
+        },
+        {
+          "question": "ค่าสูงสุดของ −x² บน [−2, 1] คืออะไร",
+          "hint": "ตรวจ 0 และปลาย",
+          "solution": "ที่ −2, 0, 1 ได้ −4, 0, −1 จึงสูงสุด 0 ที่ x = 0",
+          "review": 4,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่าง",
+          "method": "ตรวจอัตราด้วยผลต่างสมมาตร และยืนยันขอบเขตด้วยการยกกำลังสอง"
+        },
+        {
+          "item": "ตรวจแบบฝึกและท้ายบท",
+          "method": "หารพหุนามได้ x − 1 + 2/(x + 1) อนุพันธ์คือ 1 − 2/(x + 1)² ส่วนโจทย์ผลคูณขยายก่อนจะได้อนุพันธ์ 12x² + 8x + 1"
+        }
+      ]
+    },
+    "en": {
+      "visual": {
+        "axes": "Horizontal t (s) and vertical s(t) (m).",
+        "controls": "Move h toward 0 from either side. At 0 show only the tangent.",
+        "predict": "How do slopes for h = −1 and 1 compare with 4?",
+        "observe": "They give 3 and 5 m/s around the instantaneous 4 m/s.",
+        "alt": "The upward position curve has a secant through (2, 4) and (3, 9) steeper than the tangent at (2, 4). The dashed line 5t − 6 is the secant. The solid straight line 4t − 4 is the tangent."
+      },
+      "title": "Derivatives and rates of change",
+      "subtitle": "Recover an instantaneous rate from averages over shrinking intervals.",
+      "hook": "A robot’s position is s(t) = t² metres for numerical time t in seconds. How fast is it moving at 2 s if an instant has no duration to divide by?",
+      "outcomes": [
+        "Derive a derivative from its definition and write the tangent line.",
+        "Choose among product, quotient and chain rules.",
+        "Find extrema using critical points and endpoints."
+      ],
+      "prerequisites": [
+        {
+          "question": "From time 2 to 3 position changes from 4 to 9. What is average velocity?",
+          "explanation": "Divide the displacement by elapsed time. (9 − 4)/(3 − 2) = 5 m/s."
+        },
+        {
+          "question": "As h approaches 0 what does (4h + h²)/h approach?",
+          "explanation": "For h ≠ 0 cancel h to leave 4 + h, which tends to 4."
+        }
+      ],
+      "intuition": [
+        "A secant joins 2 graph points. Its slope is vertical change per horizontal change. Move the second point toward the first. If the slopes from both directions approach a common finite value, that is the derivative.",
+        "A tangent uses this slope to approximate the graph locally. It may cross the curve, as y = x³ crosses its tangent y = 0 at the origin."
+      ],
+      "glossary": [
+        {
+          "term": "x, a, h, Δ",
+          "meaning": "x is the variable, a the input of interest, h a signed increment, and Δ denotes change."
+        },
+        {
+          "term": "f′(x), dy/dx",
+          "meaning": "Notation for the derivative of y = f(x). Units are output units per input unit."
+        },
+        {
+          "term": "s(t), v, m/s",
+          "meaning": "s(t) is position in metres m, t time in seconds s and v signed velocity in metres per second m/s."
+        },
+        {
+          "term": "u, v, n, C",
+          "meaning": "In the rules u and v are functions of x, n is an exponent and C is constant."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Subtract before dividing",
+          "body": [
+            "The points (a, f(a)) and (a + h, f(a + h)) give slope [f(a + h) − f(a)]/h for h ≠ 0. Only then take the limit as h → 0 to obtain f′(a).",
+            "The line through the original point with this slope is y = f(a) + f′(a)(x − a). Near a the right side approximates f(x).",
+            "The graph y = ∣x∣ measures distance from zero. It is continuous at 0 but its left slope is −1 and right slope 1. The corner has no derivative."
+          ]
+        },
+        {
+          "heading": "Build the basic rules",
+          "body": [
+            "Constants have zero change, so C′ = 0. For positive integer n, expand (x + h)ⁿ and subtract xⁿ. The leading term left is nxⁿ⁻¹h. Higher terms contain at least 2 powers of h. Divide by h and take the limit to obtain (xⁿ)′ = nxⁿ⁻¹.",
+            "Separate sums and keep constant factors. (Cu + v)′ = Cu′ + v′. For example (3x² − 2x + 7)′ = 6x − 2. The power rule extends to real exponents on x > 0.",
+            "With angles in radians, (sin x)′ = cos x and (cos x)′ = −sin x. Also (eˣ)′ = eˣ and (ln x)′ = 1/x for x > 0, where ln is the logarithm with base e."
+          ]
+        },
+        {
+          "heading": "Identify the outermost operation",
+          "body": [
+            "For a product, (uv)′ = u′v + uv′ since either factor can change. For instance (x sin x)′ = sin x + x cos x. The product change also contains ΔuΔv, but after division by h this term tends to zero for differentiable functions.",
+            "For v ≠ 0, (u/v)′ = (u′v − uv′)/v². To derive it, write yv = u, apply the product rule and solve for y′.",
+            "For a composition y = f(u(x)), y′ = f′(u(x))u′(x). A change in x reaches y through u. For example (sin(3x))′ = 3 cos(3x)."
+          ]
+        },
+        {
+          "heading": "Find maxima and minima",
+          "body": [
+            "At a differentiable interior local extremum the derivative must vanish. The two sides constrain the approaching slopes to opposite signs or zero. Zero slope alone is insufficient. For instance x³ still increases through 0.",
+            "For a continuous function on a closed interval [a, b], find interior inputs where f′(x) = 0 or the derivative fails while f exists. Evaluate the original function at each candidate and both endpoints a and b."
+          ]
+        }
+      ],
+      "workedExamples": [
+        {
+          "question": "For the plot s(t) = t², find v at t = 2 and the tangent.",
+          "steps": [
+            "[(2 + h)² − 4]/h = (4h + h²)/h = 4 + h for h ≠ 0.",
+            "Let h → 0 to get slope 4 and use the point (2, 4)."
+          ],
+          "answer": "v = 4 m/s, s = 4 + 4(t − 2)",
+          "check": "The symmetric interval from 1.9 to 2.1 gives (4.41 − 3.61)/0.2 = 4 m/s."
+        },
+        {
+          "question": "Find the maximum and minimum of f(x) = (x² − 1)² on [0, 2].",
+          "steps": [
+            "The outer square and inner x² − 1 give f′(x) = 2(x² − 1)(2x).",
+            "The derivative vanishes at −1, 0, 1. Only 1 is interior.",
+            "f(0) = 1, f(1) = 0, f(2) = 9"
+          ],
+          "answer": "Minimum 0 at 1 and maximum 9 at 2.",
+          "check": "Since −1 ≤ x² − 1 ≤ 3, its square is at most 9 and at least 0."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Substituting h = 0 too soon",
+          "correction": "The quotient requires h ≠ 0 before the limit."
+        },
+        {
+          "mistake": "Multiplying both derivatives in a product",
+          "correction": "The product x × x = x² gives 2x. The incorrect product 1 × 1 gives 1."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Does a horizontal tangent guarantee a maximum?",
+          "hint": "Try x³.",
+          "solution": [
+            "The derivative 3x² is 0 at x = 0.",
+            "Values are negative on the left and positive on the right."
+          ],
+          "answer": "No."
+        },
+        {
+          "level": "Calculate",
+          "question": "Differentiate (x² + 1)/(x + 1).",
+          "hint": "Use the quotient rule.",
+          "solution": [
+            "[2x(x + 1) − (x² + 1)]/(x + 1)²",
+            "2x² + 2x − x² − 1 = x² + 2x − 1"
+          ],
+          "answer": "(x² + 2x − 1)/(x + 1)², x ≠ −1"
+        },
+        {
+          "level": "Apply",
+          "question": "Use the tangent to estimate position at 2.05 s. What is the error?",
+          "hint": "Use a time increment of 0.05 s.",
+          "solution": [
+            "4 + 4(0.05) = 4.20",
+            "2.05² − 4.20 = 0.0025"
+          ],
+          "answer": "Estimate 4.20 m, low by 0.0025 m."
+        }
+      ],
+      "recap": [
+        "Shrink the averaging interval. The robot moves at 4 m/s at 2 s.",
+        "Differentiate by structure, then evaluate actual values in the original function."
+      ],
+      "exitCheck": [
+        {
+          "question": "Find the tangent to y = x² at x = 1.",
+          "hint": "Use point and slope.",
+          "solution": "Slope 2 at (1, 1) gives y = 2x − 1.",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Differentiate x(2x + 1)².",
+          "hint": "Use product then chain.",
+          "solution": "(2x + 1)² + 4x(2x + 1) = (2x + 1)(6x + 1)",
+          "review": 3,
+          "outcome": 2
+        },
+        {
+          "question": "Maximize −x² on [−2, 1].",
+          "hint": "Check 0 and the ends.",
+          "solution": "At −2, 0, 1 the values are −4, 0, −1. Maximum 0 at x = 0.",
+          "review": 4,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Example checks",
+          "method": "Cross-check the rate by symmetric differences and bound the square directly."
+        },
+        {
+          "item": "Practice and exit checks",
+          "method": "Division gives x − 1 + 2/(x + 1) with derivative 1 − 2/(x + 1)². Expanding the product first gives derivative 12x² + 8x + 1."
+        }
+      ]
+    }
+  },
+  {
+    "id": "integrals",
+    "subjectId": "mathematics",
+    "group": "math-1",
+    "number": 7,
+    "level": "Advanced",
+    "sources": [
+      {
+        "title": "1.3 The Fundamental Theorem of Calculus - Calculus Volume 2 | OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-2/pages/1-3-the-fundamental-theorem-of-calculus",
+        "scope": "Fundamental theorem"
+      },
+      {
+        "title": "1.5 Substitution - Calculus Volume 2 | OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-2/pages/1-5-substitution",
+        "scope": "Substitution"
+      },
+      {
+        "title": "Ch. 3 Key Concepts - Calculus Volume 2 | OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-2/pages/3-key-concepts",
+        "scope": "Integration techniques and improper integrals"
+      },
+      {
+        "title": "Ch. 2 Key Concepts - Calculus Volume 2 | OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-2/pages/2-key-concepts",
+        "scope": "Geometric applications"
+      }
+    ],
+    "visualSpec": {
+      "type": "signed-area",
+      "formula": "v = t − 2",
+      "x": [
+        0,
+        5
+      ],
+      "y": [
+        -2,
+        3
+      ],
+      "controls": [
+        {
+          "symbol": "upper",
+          "min": 0,
+          "max": 5,
+          "step": 0.1,
+          "initial": 5
+        },
+        {
+          "symbol": "n",
+          "min": 1,
+          "max": 50,
+          "step": 1,
+          "initial": 5
+        }
+      ],
+      "points": [
+        [
+          0,
+          -2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><line x1=\"59\" y1=\"310\" x2=\"59\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"59\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"146.4\" y1=\"310\" x2=\"146.4\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"146.4\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"233.8\" y1=\"310\" x2=\"233.8\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"233.8\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"321.2\" y1=\"310\" x2=\"321.2\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"321.2\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"408.6\" y1=\"310\" x2=\"408.6\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"408.6\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"496\" y1=\"310\" x2=\"496\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"496\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">5</text><line x1=\"59\" y1=\"310\" x2=\"496\" y2=\"310\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"46\" y=\"315\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-2</text><line x1=\"59\" y1=\"259\" x2=\"496\" y2=\"259\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"46\" y=\"264\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-1</text><line x1=\"59\" y1=\"208\" x2=\"496\" y2=\"208\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"46\" y=\"213\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0</text><line x1=\"59\" y1=\"157\" x2=\"496\" y2=\"157\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"46\" y=\"162\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"59\" y1=\"106\" x2=\"496\" y2=\"106\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"46\" y=\"111\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"59\" y1=\"55\" x2=\"496\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"46\" y=\"60\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"59\" y1=\"208\" x2=\"496\" y2=\"208\" stroke=\"#17334b\" stroke-width=\"1.7\" /><line x1=\"59\" y1=\"310\" x2=\"59\" y2=\"55\" stroke=\"#17334b\" stroke-width=\"1.7\" /><text x=\"27\" y=\"30\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"start\">v (m/s)</text><text x=\"505\" y=\"356\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">t (s)</text><polygon points=\"59,310 59,208 233.8,208\" fill=\"#ffe0c8\"/><polygon points=\"233.8,208 496,208 496,55\" fill=\"#ccefe7\"/><line x1=\"59\" y1=\"310\" x2=\"496\" y2=\"55\" stroke=\"#1663ac\" stroke-width=\"3.5\" /><line x1=\"496\" y1=\"208\" x2=\"496\" y2=\"55\" stroke=\"#007768\" stroke-width=\"2\" /><circle cx=\"233.8\" cy=\"208\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"496\" cy=\"55\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><circle cx=\"59\" cy=\"310\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"113.188\" y=\"235.54\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">−2 m</text><text x=\"427.828\" y=\"172.3\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">+4.5 m</text><text x=\"272.256\" y=\"235.03\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">(2, 0)</text><text x=\"268\" y=\"29\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"18\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">v(t) = t − 2</text></svg>"
+    },
+    "th": {
+      "visual": {
+        "axes": "แกนนอน t (s) แกนตั้ง v (m/s) พื้นที่หน่วย m",
+        "controls": "ปรับขอบบนและจำนวนช่วง n ซ้อนสี่เหลี่ยมปลายซ้าย แยกสีพื้นที่บวกและลบ",
+        "predict": "ถ้าหยุดที่ 4 s การกระจัดกับระยะทางเท่ากันไหม",
+        "observe": "สองสามเหลี่ยมขนาด 2 m หักล้างกันพอดี การกระจัด 0 m ระยะทาง 4 m",
+        "alt": "เส้นจาก (0, −2) ผ่าน (2, 0) ถึง (5, 3) พื้นที่มีเครื่องหมาย −2 และ +4.5 m"
+      },
+      "title": "ปริพันธ์และเทคนิคการอินทิเกรต",
+      "subtitle": "สะสมการเปลี่ยนแปลง เลือกวิธีหาปฏิยานุพันธ์ และตรวจด้วยอนุพันธ์",
+      "hook": "หุ่นยนต์เคลื่อนที่ด้วยความเร็ว v(t) = t − 2 m/s จากเวลา 0 ถึง 5 s ทำไมระยะทางที่วิ่งได้จึงมากกว่าขนาดการกระจัด",
+      "outcomes": [
+        "สร้างผลรวมรีมันน์และแยกการสะสมสุทธิจากปริมาณรวม",
+        "ใช้ทฤษฎีบทมูลฐานและเลือกเทคนิคตามรูปอินทิกรัล",
+        "ตั้งขอบเขตสำหรับพื้นที่ ปริมาตร และตรวจการลู่เข้าของปริพันธ์ไม่ตรงแบบ"
+      ],
+      "prerequisites": [
+        {
+          "question": "ความเร็วคงที่ −2 m/s เป็นเวลา 3 s ให้ผลอะไร",
+          "explanation": "การกระจัด −6 m ระยะทาง 6 m เครื่องหมายบอกทิศ ส่วนระยะทางนับขนาด"
+        },
+        {
+          "question": "ทำไม x² กับ x² + 7 จึงมีอนุพันธ์เท่ากัน",
+          "explanation": "อนุพันธ์ค่าคงตัวเป็นศูนย์ จึงได้ 2x ทั้งคู่ การย้อนอนุพันธ์จึงต้องเผื่อค่าคงตัว"
+        }
+      ],
+      "intuition": [
+        "ถ้าอัตราคงที่ ผลสะสมเท่ากับอัตราคูณช่วงเวลา ถ้าอัตราเปลี่ยน ให้แบ่งเป็นช่วงสั้นที่อัตราเกือบคงที่ คูณแล้วบวกทุกช่วง เมื่อแบ่งละเอียดขึ้นผลรวมอาจเข้าใกล้ค่าแน่นอน",
+        "ในภาพ ส่วนใต้แกนเวลาคือการถอยหลัง จึงลบออกเมื่อคิดตำแหน่งสุดท้าย แต่ต้องนับบวกเมื่อคิดระยะที่ล้อเคลื่อนผ่าน"
+      ],
+      "glossary": [
+        {
+          "term": "∫ₐᵇ f(x) dx",
+          "meaning": "ปริพันธ์จำกัดเขตจาก a ถึง b โดย x คือตัวแปรสะสม f คือตัวถูกอินทิเกรต dx บอกตัวแปรและสื่อความกว้างย่อย หน่วยผลลัพธ์คือหน่วย f คูณหน่วย x"
+        },
+        {
+          "term": "n, Δx, xⱼ, Σ",
+          "meaning": "n คือจำนวนช่วง Δx คือความกว้าง xⱼ คือจุดตัวอย่างในช่วงที่ j สัญลักษณ์ Σ ให้บวกทุกพจน์ตามดัชนี j"
+        },
+        {
+          "term": "F, C, [F(x)]ₐᵇ",
+          "meaning": "F คือปฏิยานุพันธ์ที่มี F′ = f ส่วน C คือค่าคงตัวใด ๆ วงเล็บประเมินปลายให้ F(b) − F(a)"
+        },
+        {
+          "term": "u, du, w, dw",
+          "meaning": "ตัวแปรช่วยเปลี่ยนรูป เช่น u = g(x) ให้ du = g′(x) dx ส่วน w และ dw ใช้คู่กันในวิธีแยกส่วน"
+        },
+        {
+          "term": "t, v(t), ∣v∣",
+          "meaning": "t คือจำนวนวินาที s, v คือความเร็วตามแนวเส้นตรงเป็นเมตรต่อวินาที m/s และ ∣v∣ คืออัตราเร็วไม่ติดลบ"
+        },
+        {
+          "term": "ln, e, θ, π",
+          "meaning": "ln คือลอการิทึมธรรมชาติ ฐาน e มุม θ ในแคลคูลัสใช้เรเดียน π คือมุมครึ่งรอบ"
+        },
+        {
+          "term": "A, B, b, ds",
+          "meaning": "A และ B คือสัมประสิทธิ์ที่ต้องหาเมื่อแยกเศษส่วน b ใช้เป็นขอบบนชั่วคราวก่อนหาลิมิต ส่วน ds คือความยาวตามแนวโค้งช่วงเล็กมาก"
+        }
+      ],
+      "model": [
+        {
+          "heading": "แบ่ง คูณ บวก แล้วหาลิมิต",
+          "body": [
+            "เมื่อ a < b แบ่ง [a, b] เป็น n ช่วงเท่ากัน Δx = (b − a)/n เลือก xⱼ ในแต่ละช่วง ผลรวม Σ f(xⱼ)Δx จาก j = 1 ถึง n คือผลรวมรีมันน์ สำหรับ f ต่อเนื่อง เมื่อ n → ∞ จะได้ ∫ₐᵇ f(x) dx ไม่ว่าจะเลือกจุดใดในแต่ละช่วง",
+            "ลอง f(x) = x บน [0, 2] แบ่ง 2 ช่วงกว้าง 1 เลือกปลายซ้ายได้ 0 + 1 = 1 ปลายขวาได้ 1 + 2 = 3 ค่าจริงจากพื้นที่สามเหลี่ยมคือ 2 เมื่อแบ่ง 4 ช่วง ผลรวมซ้ายขวากลายเป็น 1.5 และ 2.5"
+          ]
+        },
+        {
+          "heading": "เชื่อมพื้นที่กับอนุพันธ์",
+          "body": [
+            "สำหรับ f ต่อเนื่อง ให้ S(x) = ∫ₐˣ f(t) dt เมื่อเพิ่มขอบบนเล็กน้อย ส่วนสะสมที่เพิ่มใกล้เคียงความสูง f(x) คูณความกว้างที่เพิ่ม หารด้วยความกว้างแล้วหาลิมิตจึงได้ S′(x) = f(x) นี่คือทฤษฎีบทมูลฐานส่วนแรก",
+            "ถ้า F′ = f แล้ว S กับ F ต่างกันเพียงค่าคงตัว ใช้ S(a) = 0 ได้ ∫ₐᵇ f(x) dx = F(b) − F(a) สลับขอบเขตแล้วกลับเครื่องหมาย และแบ่งช่วงที่จุดกลางแล้วบวกกลับได้",
+            "ปริพันธ์ไม่จำกัดเขตให้ครอบครัว F(x) + C บนช่วงหนึ่ง เช่น ∫xⁿ dx = x^(n+1)/(n+1) + C สำหรับ n ≠ −1 ในช่วงที่สูตรใช้ได้ กรณี n = −1 ใช้ ∫(1/x) dx = ln∣x∣ + C บนช่วงที่ไม่ผ่านศูนย์"
+          ]
+        },
+        {
+          "heading": "เห็นฟังก์ชันซ้อนให้ลองแทนตัวแปร",
+          "body": [
+            "มองหารูป f(g(x))g′(x) จากกฎลูกโซ่ย้อนกลับ ให้ u = g(x) แล้วจับ g′(x) dx เป็น du ต้องเปลี่ยนให้หมดทั้งตัวแปรและขอบเขต หรือแทนกลับก่อนประเมินที่ขอบเดิม",
+            "เช่น ∫2x cos(x²) dx ให้ u = x² จึงได้ ∫cos u du = sin u + C = sin(x²) + C ตรวจด้วยอนุพันธ์"
+          ]
+        },
+        {
+          "heading": "ผลคูณที่จัดรูปง่ายขึ้นเมื่อหาอนุพันธ์",
+          "body": [
+            "จากกฎผลคูณ d(uw) = u dw + w du ย้ายข้างแล้วอินทิเกรตได้ ∫u dw = uw − ∫w du เลือก u ที่หาอนุพันธ์แล้วง่ายขึ้น และ dw ที่หาปฏิยานุพันธ์ได้",
+            "ใน ∫x eˣ dx ใช้ u = x, dw = eˣ dx จึงมี du = dx และ w = eˣ ได้ x eˣ − ∫eˣ dx = (x − 1)eˣ + C"
+          ]
+        },
+        {
+          "heading": "แยกสองกรณีตรีโกณมิติ",
+          "body": [
+            "เมื่อมีฟังก์ชันตรีโกณอยู่แล้วให้ใช้เอกลักษณ์ เช่น sin²x = (1 − cos(2x))/2 จึงได้ ∫sin²x dx = x/2 − sin(2x)/4 + C ตัวหาร 4 มาจากการชดเชยอนุพันธ์ของ 2x ด้วย",
+            "ถ้าเจอราก √(9 − x²) ให้สร้างมุมด้วย x = 3 sin θ เมื่อ −π/2 ≤ θ ≤ π/2 ทำให้ cos θ ≥ 0 จึงได้รากเป็น 3 cos θ และ dx = 3 cos θ dθ ตัวอย่าง ∫ dx/√(9 − x²) = ∫dθ = arcsin(x/3) + C สำหรับ −3 < x < 3 โดย arcsin คือมุมผกผันของไซน์ในช่วงที่เลือก"
+          ]
+        },
+        {
+          "heading": "แยกเศษส่วนย่อย",
+          "body": [
+            "เมื่อเศษมีดีกรีตั้งแต่ตัวส่วนขึ้นไปให้หารพหุนามก่อน จากนั้นแยกตัวส่วน เช่น 1/[x(x + 1)] = A/x + B/(x + 1) คูณกลับได้ 1 = A(x + 1) + Bx เลือก x = 0 และ −1 ในเอกลักษณ์พหุนาม ได้ A = 1, B = −1",
+            "จึงได้ปฏิยานุพันธ์ ln∣x∣ − ln∣x + 1∣ + C บนช่วงที่หลบ 0 และ −1 ตัวประกอบเชิงเส้นซ้ำต้องใส่เศษส่วนครบทุกกำลัง ตัวประกอบกำลังสองที่แยกต่อในจำนวนจริงไม่ได้ใช้เศษเชิงเส้น"
+          ]
+        },
+        {
+          "heading": "เปลี่ยนอนันต์หรือจุดที่ไม่กำหนดเป็นลิมิต",
+          "body": [
+            "สำหรับ ∫₁^∞ 1/x² dx เปลี่ยน ∞ เป็น b ก่อน ได้ [−1/x]₁ᵇ = 1 − 1/b แล้วให้ b → ∞ จึงลู่เข้าสู่ 1 ส่วน ∫₁^∞ 1/x dx ให้ ln b เพิ่มไม่สิ้นสุด จึงลู่ออก แม้ตัวถูกอินทิเกรตเข้าใกล้ 0 ทั้งคู่",
+            "ถ้าจุดไม่กำหนดอยู่ภายในต้องแบ่งช่วงและหาลิมิตแต่ละด้านแยกกัน เช่น ∫ จาก −1 ถึง 1 ของ 1/x ลู่ออกเพราะแต่ละด้านไม่มีค่าจำกัด จึงนำสองข้างมาหักล้างไม่ได้"
+          ]
+        },
+        {
+          "heading": "เลือกชิ้นย่อยตามรูปทรง",
+          "body": [
+            "พื้นที่ระหว่างกราฟได้จากความสูงบนลบล่างคูณ dx เช่น x อยู่เหนือ x² บน [0, 1] จึงได้ ∫₀¹(x − x²) dx = 1/2 − 1/3 = 1/6 ตารางหน่วย ถ้าสลับบนล่างให้แบ่งที่จุดตัด",
+            "หมุนพื้นที่ใต้ y = x จาก 0 ถึง 1 รอบแกน x หน้าตัดเป็นจานรัศมี x ปริมาตร ∫₀¹ πx² dx = π/3 ลูกบาศก์หน่วย ถ้ามีรูให้หักพื้นที่วงในออกจากวงนอก",
+            "ถ้า y เป็นฟังก์ชันเรียบของ x ความยาวชิ้นโค้งเล็ก ๆ คือ ds = √(1 + (dy/dx)²) dx จากพีทาโกรัส เมื่อ y ≥ 0 หมุนรอบแกน x ให้บวกพื้นที่แถบ 2πy ds ตามช่วงที่ต้องการ เช่น y = x บน [0, 1] มีความยาว √2 และพื้นที่ผิวข้าง π√2"
+          ]
+        }
+      ],
+      "workedExamples": [
+        {
+          "question": "จากภาพ หาการกระจัดและระยะทางใน 5 s แรก",
+          "steps": [
+            "แก้ t − 2 = 0 ได้ t = 2 จึงแบ่งช่วงตรงที่ความเร็วเปลี่ยนเครื่องหมาย",
+            "ปฏิยานุพันธ์ F(t) = t²/2 − 2t มีค่า F(0) = 0, F(2) = −2, F(5) = 2.5",
+            "ผลต่างรายช่วงคือ −2 และ 4.5 บวกแบบมีเครื่องหมายเพื่อหาการกระจัด บวกขนาดเพื่อหาระยะทาง"
+          ],
+          "answer": "การกระจัด +2.5 m ระยะทาง 6.5 m",
+          "check": "พื้นที่สามเหลี่ยมแต่ละส่วนคือ 2 × 2/2 = 2 และ 3 × 3/2 = 4.5 m"
+        },
+        {
+          "question": "คำนวณ ∫₀² 2x(x² + 1)² dx",
+          "steps": [
+            "ให้ u = x² + 1 ได้ du = 2x dx ขอบ x = 0, 2 ให้ u = 1, 5",
+            "∫₁⁵ u² du = [u³/3]₁⁵ = (125 − 1)/3"
+          ],
+          "answer": "124/3",
+          "check": "กระจายเป็น 2x⁵ + 4x³ + 2x แล้วอินทิเกรตได้ 64/3 + 16 + 4 = 124/3"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "นับทุกพื้นที่เป็นบวกเสมอ",
+          "correction": "ปริพันธ์ปกติสะสมแบบมีเครื่องหมาย ถ้าต้องการพื้นที่รวมให้แยกช่วงหรือใช้ค่าสัมบูรณ์"
+        },
+        {
+          "mistake": "เปลี่ยนเป็น u แต่เก็บขอบ x",
+          "correction": "เขียนคู่ค่าปลายก่อนแทน และตรวจว่าตัวแปรในอินทิกรัลสอดคล้องกัน"
+        },
+        {
+          "mistake": "เติม C ในคำตอบจำกัดเขต",
+          "correction": "ค่าคงตัวหักล้างกันเมื่อประเมินปลายทั้งคู่"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "ถ้า ∫₀³ f(x) dx = −4 แล้ว ∫₃⁰ f(x) dx เป็นเท่าไร",
+          "hint": "สลับลำดับการลบ",
+          "solution": [
+            "F(3) − F(0) = −4",
+            "F(0) − F(3) = 4"
+          ],
+          "answer": "4"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "หา ∫₀¹ x eˣ dx",
+          "hint": "แยกส่วนให้ u = x",
+          "solution": [
+            "ปฏิยานุพันธ์คือ (x − 1)eˣ",
+            "0 − (−1) = 1"
+          ],
+          "answer": "1"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "พื้นที่ใต้ y = 2x บน [0, 1] หมุนรอบแกน x ให้ปริมาตรเท่าไร",
+          "hint": "ใช้รัศมีตามความสูง",
+          "solution": [
+            "พื้นที่หน้าตัด π(2x)² = 4πx²",
+            "∫₀¹ 4πx² dx = 4π[ x³/3 ]₀¹"
+          ],
+          "answer": "4π/3 ลูกบาศก์หน่วย"
+        }
+      ],
+      "recap": [
+        "การสะสมสุทธิหักช่วงถอยหลัง จึงได้ 2.5 m ส่วนระยะทางนับทั้งสองช่วงรวม 6.5 m",
+        "ลองจัดรูปแล้วดูว่าเหมาะกับแทนตัวแปร แยกส่วน หรือแยกเศษส่วน ตรวจปฏิยานุพันธ์ด้วยการหาอนุพันธ์กลับ"
+      ],
+      "exitCheck": [
+        {
+          "question": "หารีมันน์ปลายขวา 2 ช่วงเท่ากันของ x² บน [0, 2]",
+          "hint": "ขวาคือ 1 กับ 2",
+          "solution": "Δx = 1 จึงได้ (1² + 2²) × 1 = 5 เป็นค่าประมาณสูงไป",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "หา ∫3x² e^(x³) dx",
+          "hint": "ให้ u = x³",
+          "solution": "du = 3x² dx จึงได้ e^(x³) + C",
+          "review": 3,
+          "outcome": 2
+        },
+        {
+          "question": "∫₂^∞ 1/x² dx ลู่เข้าหรือไม่",
+          "hint": "ใช้ขอบบน b",
+          "solution": "[−1/x]₂ᵇ = 1/2 − 1/b ลู่เข้าสู่ 1/2",
+          "review": 7,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่าง",
+          "method": "ตรวจการกระจัดด้วยพื้นที่และปฏิยานุพันธ์ ตรวจการแทนตัวแปรด้วยการกระจายพหุนาม"
+        },
+        {
+          "item": "ตรวจแบบฝึกและท้ายบท",
+          "method": "ตรวจปริมาตรด้วยสูตรกรวยรัศมี 2 สูง 1 ได้ π × 2² × 1/3 และตรวจผลรวม 5 เทียบกับค่าจริง 8/3"
+        }
+      ]
+    },
+    "en": {
+      "visual": {
+        "axes": "Horizontal t (s), vertical v (m/s), area in m.",
+        "controls": "Vary the upper bound and count n. Overlay left rectangles and distinguish positive and negative regions.",
+        "predict": "If we stop at 4 s, do displacement and distance agree?",
+        "observe": "Two triangles of 2 m cancel. Displacement is 0 m and distance 4 m.",
+        "alt": "The line from (0, −2) through (2, 0) to (5, 3) has signed areas −2 and +4.5 m."
+      },
+      "title": "Integrals and integration techniques",
+      "subtitle": "Accumulate changes, choose an integration method and check by differentiation.",
+      "hook": "A robot moves with velocity v(t) = t − 2 m/s from 0 to 5 s. Why is the distance travelled larger than the magnitude of displacement?",
+      "outcomes": [
+        "Build a Riemann sum and distinguish net change from total amount.",
+        "Use the fundamental theorem and select a method from the integrand.",
+        "Set bounds for areas and volumes and test improper integrals for convergence."
+      ],
+      "prerequisites": [
+        {
+          "question": "What does a constant velocity of −2 m/s for 3 s give?",
+          "explanation": "Displacement −6 m and distance 6 m. The sign carries direction and distance counts magnitude."
+        },
+        {
+          "question": "Why do x² and x² + 7 have the same derivative?",
+          "explanation": "A constant differentiates to zero. Both give 2x, so reversal needs an arbitrary constant."
+        }
+      ],
+      "intuition": [
+        "At constant rate, change equals rate times duration. For a varying rate, split time into short intervals with nearly constant rates. Multiply and add. Finer partitions can approach a definite value.",
+        "Below the time axis the robot travels backward. This subtracts from final position but adds to the distance covered."
+      ],
+      "glossary": [
+        {
+          "term": "∫ₐᵇ f(x) dx",
+          "meaning": "A definite integral from a to b. Here f is the integrand and dx identifies the variable and suggests a slice width. Result units multiply units of f by units of x."
+        },
+        {
+          "term": "n, Δx, xⱼ, Σ",
+          "meaning": "n counts intervals, Δx is their width and xⱼ samples interval j. The symbol Σ sums terms over index j."
+        },
+        {
+          "term": "F, C, [F(x)]ₐᵇ",
+          "meaning": "F is an antiderivative satisfying F′ = f. C is any constant. The evaluation bracket means F(b) − F(a)."
+        },
+        {
+          "term": "u, du, w, dw",
+          "meaning": "Auxiliary variables change the form. For u = g(x), du = g′(x) dx. The pair w and dw is used in integration by parts."
+        },
+        {
+          "term": "t, v(t), ∣v∣",
+          "meaning": "t is numerical time in seconds s. Velocity v has units metres per second m/s. Speed ∣v∣ is nonnegative."
+        },
+        {
+          "term": "ln, e, θ, π",
+          "meaning": "ln is the natural logarithm with base e. Calculus angles θ are in radians and π represents a half turn."
+        },
+        {
+          "term": "A, B, b, ds",
+          "meaning": "A and B are coefficients to determine in partial fractions. The letter b can stand for a temporary upper bound before a limit. The symbol ds denotes an infinitesimal arc length."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Partition, multiply, add and take a limit",
+          "body": [
+            "For a < b divide [a, b] into n equal pieces with Δx = (b − a)/n. Choose xⱼ in each. Summing f(xⱼ)Δx from j = 1 to n gives a Riemann sum. For continuous f the limit as n → ∞ is ∫ₐᵇ f(x) dx for any such sample choices.",
+            "Try f(x) = x on [0, 2]. With 2 intervals of width 1 the left sum is 0 + 1 = 1 and the right sum is 1 + 2 = 3. The triangle area is 2. With 4 intervals the sums narrow to 1.5 and 2.5."
+          ]
+        },
+        {
+          "heading": "Connect area and differentiation",
+          "body": [
+            "For continuous f set S(x) = ∫ₐˣ f(t) dt. Increasing the upper limit adds approximately f(x) times the added width. Divide by that width and take a limit to get S′(x) = f(x), the first fundamental theorem.",
+            "If F′ = f, then S and F differ by a constant. Using S(a) = 0 gives ∫ₐᵇ f(x) dx = F(b) − F(a). Reversing bounds changes sign. Splitting at an interior point and adding preserves the integral.",
+            "An indefinite integral gives the family F(x) + C on an interval. For example ∫xⁿ dx = x^(n+1)/(n+1) + C when n ≠ −1 wherever valid. For n = −1 use ∫(1/x) dx = ln∣x∣ + C on an interval avoiding zero."
+          ]
+        },
+        {
+          "heading": "Try substitution for a composition",
+          "body": [
+            "Look for f(g(x))g′(x) by reversing the chain rule. Let u = g(x) and group g′(x) dx as du. Change both variable and bounds, or substitute back before using original bounds.",
+            "For ∫2x cos(x²) dx let u = x². Then ∫cos u du = sin u + C = sin(x²) + C. Check by differentiating."
+          ]
+        },
+        {
+          "heading": "Products that simplify on differentiation",
+          "body": [
+            "The product rule gives d(uw) = u dw + w du. Rearrange and integrate to obtain ∫u dw = uw − ∫w du. Choose u to simplify on differentiation and dw to integrate easily.",
+            "For ∫x eˣ dx take u = x and dw = eˣ dx. Then du = dx and w = eˣ, giving x eˣ − ∫eˣ dx = (x − 1)eˣ + C."
+          ]
+        },
+        {
+          "heading": "Distinguish two trigonometric methods",
+          "body": [
+            "For existing trigonometric factors use identities. Since sin²x = (1 − cos(2x))/2, ∫sin²x dx = x/2 − sin(2x)/4 + C. The denominator 4 also compensates for the derivative of 2x.",
+            "For a radical √(9 − x²) introduce x = 3 sin θ on −π/2 ≤ θ ≤ π/2. Since cos θ ≥ 0 the radical becomes 3 cos θ and dx = 3 cos θ dθ. Thus ∫ dx/√(9 − x²) = ∫dθ = arcsin(x/3) + C for −3 < x < 3. Here arcsin returns the inverse sine angle in the selected interval."
+          ]
+        },
+        {
+          "heading": "Split rational functions",
+          "body": [
+            "If the numerator degree is at least the denominator degree, divide first. Factor the denominator. For 1/[x(x + 1)] = A/x + B/(x + 1), clearing denominators gives 1 = A(x + 1) + Bx. Setting x = 0 and −1 in this polynomial identity gives A = 1 and B = −1.",
+            "The antiderivative is ln∣x∣ − ln∣x + 1∣ + C on intervals avoiding 0 and −1. Repeated linear factors require terms for each power. An irreducible quadratic takes a linear numerator."
+          ]
+        },
+        {
+          "heading": "Replace infinities or singularities with limits",
+          "body": [
+            "For ∫₁^∞ 1/x² dx replace ∞ by b first. Evaluate [−1/x]₁ᵇ = 1 − 1/b, then take b → ∞ to obtain 1. In contrast ∫₁^∞ 1/x dx gives unbounded ln b and diverges, although both integrands approach 0.",
+            "An interior singularity requires separate one-sided limits. The integral of 1/x from −1 to 1 diverges because neither side is finite. Opposite divergences cannot cancel in the ordinary improper integral."
+          ]
+        },
+        {
+          "heading": "Choose a slice for the geometry",
+          "body": [
+            "For area between curves, multiply top minus bottom by dx. On [0, 1], x lies above x², so ∫₀¹(x − x²) dx = 1/2 − 1/3 = 1/6 square units. Split wherever the curves change order.",
+            "Rotate the area under y = x from 0 to 1 about the x-axis. Disk radius x gives volume ∫₀¹ πx² dx = π/3 cubic units. For a hole, subtract the inner disk area.",
+            "For a smooth graph y of x the arc element is ds = √(1 + (dy/dx)²) dx by Pythagoras. Rotating y ≥ 0 about the x-axis, integrate the bands 2πy ds. For y = x on [0, 1] the length is √2 and lateral area is π√2."
+          ]
+        }
+      ],
+      "workedExamples": [
+        {
+          "question": "Use the graph to find displacement and distance in the first 5 s.",
+          "steps": [
+            "Solve t − 2 = 0 for t = 2. Split where the velocity changes sign.",
+            "An antiderivative F(t) = t²/2 − 2t gives F(0) = 0, F(2) = −2 and F(5) = 2.5.",
+            "Interval changes are −2 and 4.5. Add signed changes for displacement and magnitudes for distance."
+          ],
+          "answer": "Displacement +2.5 m and distance 6.5 m.",
+          "check": "Triangle areas are 2 × 2/2 = 2 and 3 × 3/2 = 4.5 m."
+        },
+        {
+          "question": "Evaluate ∫₀² 2x(x² + 1)² dx.",
+          "steps": [
+            "Set u = x² + 1, so du = 2x dx. Bounds x = 0, 2 become u = 1, 5.",
+            "∫₁⁵ u² du = [u³/3]₁⁵ = (125 − 1)/3"
+          ],
+          "answer": "124/3",
+          "check": "Expand to 2x⁵ + 4x³ + 2x and integrate to get 64/3 + 16 + 4 = 124/3."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Always counting positive area",
+          "correction": "An ordinary integral is signed. For total area split the interval or use absolute values."
+        },
+        {
+          "mistake": "Using u with the old x bounds",
+          "correction": "Map endpoints before evaluating and keep variables consistent."
+        },
+        {
+          "mistake": "Adding C to a definite answer",
+          "correction": "The same constant cancels between endpoints."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "If ∫₀³ f(x) dx = −4, what is ∫₃⁰ f(x) dx?",
+          "hint": "Reverse the subtraction.",
+          "solution": [
+            "F(3) − F(0) = −4",
+            "F(0) − F(3) = 4"
+          ],
+          "answer": "4"
+        },
+        {
+          "level": "Calculate",
+          "question": "Find ∫₀¹ x eˣ dx.",
+          "hint": "Use parts with u = x.",
+          "solution": [
+            "An antiderivative is (x − 1)eˣ.",
+            "0 − (−1) = 1"
+          ],
+          "answer": "1"
+        },
+        {
+          "level": "Apply",
+          "question": "Rotate the area under y = 2x on [0, 1] about the x-axis. Find the volume.",
+          "hint": "Use the height as radius.",
+          "solution": [
+            "Disk area π(2x)² = 4πx².",
+            "∫₀¹ 4πx² dx = 4π[ x³/3 ]₀¹"
+          ],
+          "answer": "4π/3 cubic units."
+        }
+      ],
+      "recap": [
+        "Net motion subtracts backward travel and gives 2.5 m. Total distance counts both stretches and gives 6.5 m.",
+        "Simplify and look for substitution, parts or partial fractions. Differentiate to check an antiderivative."
+      ],
+      "exitCheck": [
+        {
+          "question": "Find the right sum with 2 equal intervals for x² on [0, 2].",
+          "hint": "Right endpoints are 1 and 2.",
+          "solution": "Δx = 1 gives (1² + 2²) × 1 = 5, an overestimate.",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Find ∫3x² e^(x³) dx.",
+          "hint": "Set u = x³.",
+          "solution": "du = 3x² dx gives e^(x³) + C.",
+          "review": 3,
+          "outcome": 2
+        },
+        {
+          "question": "Does ∫₂^∞ 1/x² dx converge?",
+          "hint": "Use upper bound b.",
+          "solution": "[−1/x]₂ᵇ = 1/2 − 1/b converges to 1/2.",
+          "review": 7,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Example checks",
+          "method": "Check displacement geometrically and by an antiderivative. Cross-check substitution by polynomial expansion."
+        },
+        {
+          "item": "Practice and exit checks",
+          "method": "Check the cone with radius 2 and height 1 using π × 2² × 1/3. Compare the sum 5 with the exact integral 8/3."
+        }
+      ]
+    }
+  }
+]

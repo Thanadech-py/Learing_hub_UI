@@ -30,7 +30,12 @@ export function getTopicData(subjectId, topicId) {
     return null;
   }
 
-  return db.resolveTopicWithDb(legacyTopic, subjectId, topicId);
+  const resolved = db.resolveTopicWithDb(legacyTopic, subjectId, topicId);
+  if (resolved) return resolved;
+  if (subjectId === 'mathematics') {
+    return db.resolveTopicWithDb(null, 'engineering-math-2', topicId);
+  }
+  return null;
 }
 
 export function getAllTopicsForSubject(subjectId) {
@@ -40,7 +45,10 @@ export function getAllTopicsForSubject(subjectId) {
     );
   }
   if (subjectId === 'mathematics') {
-    return getAllMathTopics();
+    return [
+      ...getAllMathTopics(),
+      ...engineeringMath2.topics.map((tp) => db.resolveTopicWithDb(null, 'engineering-math-2', tp.id) || tp),
+    ];
   }
   if (subjectId === 'linear-algebra') {
     return getAllLinearAlgebraTopics();

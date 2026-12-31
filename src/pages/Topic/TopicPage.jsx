@@ -19,6 +19,8 @@ import EquationInspector from '../../components/EquationInspector/EquationInspec
 import CodeSyntaxInspector from '../../components/CodeSyntaxInspector/CodeSyntaxInspector.jsx';
 import ComProgDocView from '../../components/ComProgDocView/ComProgDocView.jsx';
 import MarkdownReader from '../../components/MarkdownReader/MarkdownReader.jsx';
+import GuidedLesson from '../../components/GuidedLesson/GuidedLesson.jsx';
+import { getGuidedLesson } from '../../database/guided/index.js';
 import IntegratedIDE from '../../components/visualizations/comProg/IntegratedIDE.jsx';
 import { getCodeSyntaxForTopic } from '../../data/comProgTopics/codeSyntaxRegistry.js';
 import TopicDownloadBtn from '../../components/TopicDownloadBtn/TopicDownloadBtn.jsx';
@@ -176,6 +178,7 @@ export default function TopicPage() {
   }
 
   const VizComponent = getSubjectVisualization(subjectId, topicId, activeSubPage?.id);
+  const guidedLesson = getGuidedLesson(subjectId, topicId);
 
   if (isComProg && topicId !== 'ros') {
     return (
@@ -290,6 +293,26 @@ export default function TopicPage() {
             </section>
           )}
         />
+
+        {guidedLesson && (
+          <section id="guided-lesson-section" className="topic-section topic-section--comprog-guided" style={{ marginTop: '32px' }}>
+            <div className="topic-section__header">
+              <span className="topic-section__number">GUIDE</span>
+              <div>
+                <h2 className="topic-section__title">
+                  {t('Step-by-Step Guided Lesson', 'บทเรียนปูพื้นทีละขั้น (เริ่มจากศูนย์)')}
+                </h2>
+                <p className="topic-section__desc">
+                  {t(
+                    'Guiding question, prerequisites, worked examples, pitfalls, and check-yourself practice with separate hints and solutions.',
+                    'คำถามนำ ทบทวนพื้นฐาน ตัวอย่างทีละขั้น จุดพลาด และแบบฝึกหัดแยกคำใบ้กับเฉลย'
+                  )}
+                </p>
+              </div>
+            </div>
+            <GuidedLesson lesson={guidedLesson} />
+          </section>
+        )}
 
         {/* Bottom Topic Pagination (Prev / Next Subject Topic) */}
         <footer className="topic-pagination">
@@ -451,7 +474,7 @@ export default function TopicPage() {
               {t('Lab', 'ทดลองโต้ตอบ')}
             </a>
           )}
-          {currentContent.markdownBody && (
+          {(guidedLesson || currentContent.markdownBody) && (
             <a href="#markdown-knowledge-section" className="topic-anchor-btn">
               {t('Lesson', 'เนื้อหา')}
             </a>
@@ -727,7 +750,7 @@ export default function TopicPage() {
           }`}
         >
           {/* Lesson Article (Markdown Knowledge Base) placed first for natural reading flow */}
-          {currentContent.markdownBody && (
+          {(guidedLesson || currentContent.markdownBody) && (
             <section id="markdown-knowledge-section" className="topic-section topic-section--article">
               <div className="topic-section__header">
                 <span className="topic-section__number">{showVizPane ? '02' : '01'}</span>
@@ -737,17 +760,31 @@ export default function TopicPage() {
                   </h2>
                   <p className="topic-section__desc">
                     {t(
-                      'Structured reading notes with inline math, tables, and worked derivations.',
-                      'อ่านไล่ทีละหัวข้อพร้อมสมการ ตารางเปรียบเทียบ และขั้นตอนการพิสูจน์'
+                      'Start from zero: guiding question, prerequisites, plain intuition, worked examples, pitfalls, and check-yourself practice.',
+                      'เริ่มจากศูนย์: คำถามนำ ทบทวนพื้นฐาน ภาพรวม ตัวอย่างทีละขั้น จุดพลาด และแบบฝึกหัดพร้อมคำใบ้กับเฉลยแยกกัน'
                     )}
                   </p>
                 </div>
               </div>
 
-              <MarkdownReader
-                content={currentContent.markdownBody}
-                sourceFile={currentContent._dbMeta?.sourceFile}
-              />
+              {guidedLesson && <GuidedLesson lesson={guidedLesson} />}
+
+              {guidedLesson && currentContent.markdownBody ? (
+                <details className="gl-details gl-audit" style={{ marginTop: '20px' }}>
+                  <summary>{t('Additional reference notes (previous edition)', 'บันทึกอ้างอิงเพิ่มเติม (ฉบับเดิม)')}</summary>
+                  <div style={{ paddingTop: '12px' }}>
+                    <MarkdownReader
+                      content={currentContent.markdownBody}
+                      sourceFile={currentContent._dbMeta?.sourceFile}
+                    />
+                  </div>
+                </details>
+              ) : (
+                <MarkdownReader
+                  content={currentContent.markdownBody}
+                  sourceFile={currentContent._dbMeta?.sourceFile}
+                />
+              )}
             </section>
           )}
 

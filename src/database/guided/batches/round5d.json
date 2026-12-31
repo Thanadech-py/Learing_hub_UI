@@ -1,0 +1,1984 @@
+[
+  {
+    "id": "lorentz-force",
+    "subjectId": "physics",
+    "group": "physics-2",
+    "number": 17,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Physics II - Midterm Handbook TH.pdf",
+        "url": "https://drive.google.com/file/d/1WcokNfRimN4nt18IkG3Iyx1cjfjml7D1/view",
+        "scope": "Physics II · chapter 6"
+      },
+      {
+        "title": "OpenStax · University Physics Volume 2 · Chapter 11",
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/11-summary",
+        "scope": "Force on moving charges q(E + v × B), circular radius in uniform B, and force on a wire."
+      }
+    ],
+    "visualSpec": {
+      "type": "curve",
+      "formula": "F = 2v",
+      "x": [
+        0,
+        10
+      ],
+      "y": [
+        0,
+        20
+      ],
+      "controls": [
+        {
+          "symbol": "v",
+          "min": 0,
+          "max": 10,
+          "step": 0.05,
+          "initial": 2
+        }
+      ],
+      "points": [
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          8,
+          16
+        ]
+      ],
+      "xLabel": "v (m/s)",
+      "yLabel": "F (μN)",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"61\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"start\">F (μN)</text><text x=\"367\" y=\"351\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">v (m/s)</text><text x=\"365\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"19\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"end\">F = 2v</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"62\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"123\" y1=\"70\" x2=\"123\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"123\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"184\" y1=\"70\" x2=\"184\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"184\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"245\" y1=\"70\" x2=\"245\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"245\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">6</text><line x1=\"306\" y1=\"70\" x2=\"306\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"306\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">8</text><line x1=\"367\" y1=\"70\" x2=\"367\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"367\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">10</text><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"51\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"252.4\" x2=\"367\" y2=\"252.4\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"256.4\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">4</text><line x1=\"62\" y1=\"206.8\" x2=\"367\" y2=\"206.8\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"210.8\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">8</text><line x1=\"62\" y1=\"161.2\" x2=\"367\" y2=\"161.2\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"165.2\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">12</text><line x1=\"62\" y1=\"115.6\" x2=\"367\" y2=\"115.6\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"119.6\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">16</text><line x1=\"62\" y1=\"70\" x2=\"367\" y2=\"70\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"74\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><polyline points=\"62,298 63.02,297.24 64.03,296.48 65.05,295.72 66.07,294.96 67.08,294.2 68.1,293.44 69.12,292.68 70.13,291.92 71.15,291.16 72.17,290.4 73.18,289.64 74.2,288.88 75.22,288.12 76.23,287.36 77.25,286.6 78.27,285.84 79.28,285.08 80.3,284.32 81.32,283.56 82.33,282.8 83.35,282.04 84.37,281.28 85.38,280.52 86.4,279.76 87.42,279 88.43,278.24 89.45,277.48 90.47,276.72 91.48,275.96 92.5,275.2 93.52,274.44 94.53,273.68 95.55,272.92 96.57,272.16 97.58,271.4 98.6,270.64 99.62,269.88 100.63,269.12 101.65,268.36 102.67,267.6 103.68,266.84 104.7,266.08 105.72,265.32 106.73,264.56 107.75,263.8 108.77,263.04 109.78,262.28 110.8,261.52 111.82,260.76 112.83,260 113.85,259.24 114.87,258.48 115.88,257.72 116.9,256.96 117.92,256.2 118.93,255.44 119.95,254.68 120.97,253.92 121.98,253.16 123,252.4 124.02,251.64 125.03,250.88 126.05,250.12 127.07,249.36 128.08,248.6 129.1,247.84 130.12,247.08 131.13,246.32 132.15,245.56 133.17,244.8 134.18,244.04 135.2,243.28 136.22,242.52 137.23,241.76 138.25,241 139.27,240.24 140.28,239.48 141.3,238.72 142.32,237.96 143.33,237.2 144.35,236.44 145.37,235.68 146.38,234.92 147.4,234.16 148.42,233.4 149.43,232.64 150.45,231.88 151.47,231.12 152.48,230.36 153.5,229.6 154.52,228.84 155.53,228.08 156.55,227.32 157.57,226.56 158.58,225.8 159.6,225.04 160.62,224.28 161.63,223.52 162.65,222.76 163.67,222 164.68,221.24 165.7,220.48 166.72,219.72 167.73,218.96 168.75,218.2 169.77,217.44 170.78,216.68 171.8,215.92 172.82,215.16 173.83,214.4 174.85,213.64 175.87,212.88 176.88,212.12 177.9,211.36 178.92,210.6 179.93,209.84 180.95,209.08 181.97,208.32 182.98,207.56 184,206.8 185.02,206.04 186.03,205.28 187.05,204.52 188.07,203.76 189.08,203 190.1,202.24 191.12,201.48 192.13,200.72 193.15,199.96 194.17,199.2 195.18,198.44 196.2,197.68 197.22,196.92 198.23,196.16 199.25,195.4 200.27,194.64 201.28,193.88 202.3,193.12 203.32,192.36 204.33,191.6 205.35,190.84 206.37,190.08 207.38,189.32 208.4,188.56 209.42,187.8 210.43,187.04 211.45,186.28 212.47,185.52 213.48,184.76 214.5,184 215.52,183.24 216.53,182.48 217.55,181.72 218.57,180.96 219.58,180.2 220.6,179.44 221.62,178.68 222.63,177.92 223.65,177.16 224.67,176.4 225.68,175.64 226.7,174.88 227.72,174.12 228.73,173.36 229.75,172.6 230.77,171.84 231.78,171.08 232.8,170.32 233.82,169.56 234.83,168.8 235.85,168.04 236.87,167.28 237.88,166.52 238.9,165.76 239.92,165 240.93,164.24 241.95,163.48 242.97,162.72 243.98,161.96 245,161.2 246.02,160.44 247.03,159.68 248.05,158.92 249.07,158.16 250.08,157.4 251.1,156.64 252.12,155.88 253.13,155.12 254.15,154.36 255.17,153.6 256.18,152.84 257.2,152.08 258.22,151.32 259.23,150.56 260.25,149.8 261.27,149.04 262.28,148.28 263.3,147.52 264.32,146.76 265.33,146 266.35,145.24 267.37,144.48 268.38,143.72 269.4,142.96 270.42,142.2 271.43,141.44 272.45,140.68 273.47,139.92 274.48,139.16 275.5,138.4 276.52,137.64 277.53,136.88 278.55,136.12 279.57,135.36 280.58,134.6 281.6,133.84 282.62,133.08 283.63,132.32 284.65,131.56 285.67,130.8 286.68,130.04 287.7,129.28 288.72,128.52 289.73,127.76 290.75,127 291.77,126.24 292.78,125.48 293.8,124.72 294.82,123.96 295.83,123.2 296.85,122.44 297.87,121.68 298.88,120.92 299.9,120.16 300.92,119.4 301.93,118.64 302.95,117.88 303.97,117.12 304.98,116.36 306,115.6 307.02,114.84 308.03,114.08 309.05,113.32 310.07,112.56 311.08,111.8 312.1,111.04 313.12,110.28 314.13,109.52 315.15,108.76 316.17,108 317.18,107.24 318.2,106.48 319.22,105.72 320.23,104.96 321.25,104.2 322.27,103.44 323.28,102.68 324.3,101.92 325.32,101.16 326.33,100.4 327.35,99.64 328.37,98.88 329.38,98.12 330.4,97.36 331.42,96.6 332.43,95.84 333.45,95.08 334.47,94.32 335.48,93.56 336.5,92.8 337.52,92.04 338.53,91.28 339.55,90.52 340.57,89.76 341.58,89 342.6,88.24 343.62,87.48 344.63,86.72 345.65,85.96 346.67,85.2 347.68,84.44 348.7,83.68 349.72,82.92 350.73,82.16 351.75,81.4 352.77,80.64 353.78,79.88 354.8,79.12 355.82,78.36 356.83,77.6 357.85,76.84 358.87,76.08 359.88,75.32 360.9,74.56 361.92,73.8 362.93,73.04 363.95,72.28 364.97,71.52 365.98,70.76 367,70\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"392\" y1=\"33\" x2=\"392\" y2=\"338\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"466\" y=\"50\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">v (m/s)</text><text x=\"466\" y=\"71\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">↓</text><text x=\"466\" y=\"94\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">F (μN)</text><line x1=\"123\" y1=\"298\" x2=\"123\" y2=\"252.4\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"252.4\" x2=\"123\" y2=\"252.4\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"123\" cy=\"252.4\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><circle cx=\"411\" cy=\"139\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><text x=\"468\" y=\"132\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><text x=\"468\" y=\"155\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">4</text><line x1=\"407\" y1=\"167\" x2=\"520\" y2=\"167\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"184\" y1=\"298\" x2=\"184\" y2=\"206.8\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"206.8\" x2=\"184\" y2=\"206.8\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"184\" cy=\"206.8\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"411\" cy=\"211\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"468\" y=\"204\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><text x=\"468\" y=\"227\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">8</text><line x1=\"407\" y1=\"239\" x2=\"520\" y2=\"239\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"306\" y1=\"298\" x2=\"306\" y2=\"115.6\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"115.6\" x2=\"306\" y2=\"115.6\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"306\" cy=\"115.6\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><circle cx=\"411\" cy=\"283\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><text x=\"468\" y=\"276\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">8</text><text x=\"468\" y=\"299\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#7141aa\" text-anchor=\"middle\">16</text><line x1=\"407\" y1=\"311\" x2=\"520\" y2=\"311\" stroke=\"#dbe6ed\" stroke-width=\"1\" /></svg>"
+    },
+    "th": {
+      "title": "แรงลอเรนซ์",
+      "subtitle": "ทำนายการเบนของประจุเคลื่อนที่",
+      "hook": "สนามแม่เหล็กหักเลี้ยวประจุโดยไม่เพิ่มอัตราเร็วได้อย่างไร",
+      "outcomes": [
+        "กำหนดทิศแรงรวม",
+        "หาขนาดแรงและรัศมี",
+        "หาแรงบนลวด"
+      ],
+      "prerequisites": [
+        {
+          "question": "แกน x ครอส y ได้อะไร",
+          "explanation": "i × j = k"
+        },
+        {
+          "question": "sin 90° = ?",
+          "explanation": "1"
+        }
+      ],
+      "intuition": [
+        "แรงแม่เหล็กตั้งฉากกับความเร็วทุกขณะ จึงเปลี่ยนทิศได้โดยไม่ทำงานต่อประจุจุด",
+        "แยกแรงไฟฟ้าที่ทำงานได้ออกจากแรงแม่เหล็กที่เปลี่ยนทิศ"
+      ],
+      "glossary": [
+        {
+          "term": "q, E, v, B",
+          "meaning": "ประจุ C สนามไฟฟ้า N/C ความเร็ว m/s สนามแม่เหล็ก T"
+        },
+        {
+          "term": "θ, v⊥, r, m",
+          "meaning": "มุมระหว่าง v กับ B อัตราเร็วตั้งฉาก m/s รัศมี m มวล kg"
+        },
+        {
+          "term": "I, ℓ, F",
+          "meaning": "กระแส A เวกเตอร์ความยาวตามกระแส m แรง N"
+        }
+      ],
+      "model": [
+        {
+          "heading": "กำหนดทิศแรงรวม",
+          "body": [
+            "หา v × B ด้วยมือขวา บวกสนามไฟฟ้าแบบเวกเตอร์แล้วคูณประจุมีเครื่องหมาย",
+            "F = q(E + v × B)"
+          ]
+        },
+        {
+          "heading": "หาขนาดแรงและรัศมี",
+          "body": [
+            "ในสนามแม่เหล็กสม่ำเสมอล้วนที่ความเร็วต่ำกว่าแสงมาก ใช้แรงแม่เหล็กเป็นแรงสู่ศูนย์กลาง ส่วนขนานทำให้เป็นเกลียว กราฟใช้ 4 μC ตั้งฉาก 0.5 T",
+            "v⊥ = v sin θ, Fmag = ∣q∣v⊥B, r = mv⊥/(∣q∣B)",
+            "ในภาพ θ = 90° จึงแทน v⊥ ด้วย v ได้ ใช้ประจุเป็น μC กับสนามเป็น T และความเร็วเป็น m/s แล้วแรงออกมาใน μN"
+          ]
+        },
+        {
+          "heading": "หาแรงบนลวด",
+          "body": [
+            "รวมแรงต่อพาหะในลวดตรงช่วงที่อยู่ในสนามสม่ำเสมอ ใช้ทิศกระแสตามแบบแผน",
+            "F = Iℓ × B"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกนนอน v (m/s) และแกนตั้ง F (μN)",
+        "controls": "เลื่อนค่า v โดยคงค่าอื่นตามสมการ F = 2v",
+        "predict": "จาก v = 2 m/s ไป v = 4 m/s ค่า F เปลี่ยนอย่างไร",
+        "observe": "F = 4 μN → F = 8 μN · ที่มุมเดิม แรงแปรตามอัตราเร็ว",
+        "alt": "แกนนอน v (m/s) และแกนตั้ง F (μN) · F = 2v · 2 m/s → 4 μN, 4 m/s → 8 μN, 8 m/s → 16 μN. ที่มุมเดิม แรงแปรตามอัตราเร็ว"
+      },
+      "workedExamples": [
+        {
+          "question": "+2 μC เคลื่อน +x ที่ 3 m/s ใน B ตาม +z ขนาด 0.5 T โดย E เป็นศูนย์ หาแรง",
+          "steps": [
+            "i × k = −j",
+            "Fmag = 2×3×0.5 μN"
+          ],
+          "answer": "−3j μN",
+          "check": "F·v = 0, ∣F∣/q = 1.5 N/C"
+        },
+        {
+          "question": "อนุภาค m = 2×10⁻⁶ kg, q = 4 μC ที่ 6 m/s ตั้งฉากสนามแม่เหล็กล้วน 0.5 T หา r",
+          "steps": [
+            "F = 4×6×0.5 = 12 μN",
+            "r = 2×36/12 m"
+          ],
+          "answer": "6 m",
+          "check": "v/r = 1 rad/s = ∣q∣B/m"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ลืมกลับทิศประจุลบ",
+          "correction": "กลับทิศหลังคำนวณครอส"
+        },
+        {
+          "mistake": "ใช้ความเร็วทั้งหมดหารัศมีเกลียว",
+          "correction": "ใช้ส่วนตั้งฉาก"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "ประจุหยุดนิ่งในสนามแม่เหล็กล้วนมีแรงไหม",
+          "hint": "v = 0",
+          "solution": [
+            "v × B = 0"
+          ],
+          "answer": "0 N"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ใช้สมการกราฟหา F เมื่อ v = 4 m/s",
+          "hint": "F = 2v",
+          "solution": [
+            "แทนค่าในหน่วยตามแกน v = 4 m/s",
+            "F = 4×4×0.5 = 8 μN"
+          ],
+          "answer": "F = 8 μN"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ลวดยาว 0.2 m รับ 3 A ตั้งฉากสนาม 0.5 T หาแรง",
+          "hint": "IℓB",
+          "solution": [
+            "3×0.2×0.5"
+          ],
+          "answer": "0.3 N"
+        }
+      ],
+      "recap": [
+        "แยกแรงไฟฟ้าที่ทำงานได้ออกจากแรงแม่เหล็กที่เปลี่ยนทิศ",
+        "v⊥ = v sin θ, Fmag = ∣q∣v⊥B, r = mv⊥/(∣q∣B)",
+        "ที่มุมเดิม แรงแปรตามอัตราเร็ว"
+      ],
+      "exitCheck": [
+        {
+          "question": "ถ้า v ขนาน B แรงแม่เหล็กเท่าไร",
+          "hint": "sin 0°",
+          "solution": "0 N",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "จากแบบจำลองในภาพ เมื่อ v = 8 m/s จะได้ F เท่าไร",
+          "hint": "F = 2v",
+          "solution": "F = 4×8×0.5 = 16 μN",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "กลับกระแสโดยคง B เดิม แรงบนลวดเปลี่ยนอย่างไร",
+          "hint": "ℓ เปลี่ยนทิศ",
+          "solution": "กลับทิศ",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างที่ 1",
+          "method": "F·v = 0, ∣F∣/q = 1.5 N/C"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่ 2",
+          "method": "v/r = 1 rad/s = ∣q∣B/m"
+        }
+      ]
+    },
+    "en": {
+      "title": "Lorentz force",
+      "subtitle": "Predict the deflection of moving charges",
+      "hook": "How does magnetism bend a path without increasing speed?",
+      "outcomes": [
+        "Determine total force direction",
+        "Find magnetic force and radius",
+        "Find force on a wire"
+      ],
+      "prerequisites": [
+        {
+          "question": "Unit x crossed with unit y?",
+          "explanation": "i × j = k"
+        },
+        {
+          "question": "sin 90° = ?",
+          "explanation": "1"
+        }
+      ],
+      "intuition": [
+        "Magnetic force stays perpendicular to velocity. It turns the path without doing work on a point charge.",
+        "Electric force can do work while magnetic force redirects motion."
+      ],
+      "glossary": [
+        {
+          "term": "q, E, v, B",
+          "meaning": "Charge C, electric field N/C, velocity m/s and magnetic field T"
+        },
+        {
+          "term": "θ, v⊥, r, m",
+          "meaning": "Angle between v and B, perpendicular speed m/s, radius m and mass kg"
+        },
+        {
+          "term": "I, ℓ, F",
+          "meaning": "Current A, length vector along current m and force N"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Determine total force direction",
+          "body": [
+            "Use the right hand for v × B. Add the electric field vector and multiply by signed charge.",
+            "F = q(E + v × B)"
+          ]
+        },
+        {
+          "heading": "Find magnetic force and radius",
+          "body": [
+            "In a uniform magnetic field alone at nonrelativistic speeds, magnetic force supplies centripetal force. Parallel motion gives a helix. The graph uses 4 μC perpendicular to 0.5 T.",
+            "v⊥ = v sin θ, Fmag = ∣q∣v⊥B, r = mv⊥/(∣q∣B)",
+            "Here θ = 90° so v⊥ equals v. Charge in μC times field in T and speed in m/s gives force in μN."
+          ]
+        },
+        {
+          "heading": "Find force on a wire",
+          "body": [
+            "Sum carrier forces along the straight portion in a uniform field. Use conventional current direction.",
+            "F = Iℓ × B"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal v (m/s) and vertical F (μN)",
+        "controls": "Adjust v with the other parameters fixed by F = 2v",
+        "predict": "From v = 2 m/s to v = 4 m/s how does F change?",
+        "observe": "F = 4 μN → F = 8 μN · Force scales with speed at fixed angle.",
+        "alt": "Horizontal v (m/s) and vertical F (μN) · F = 2v · 2 m/s → 4 μN, 4 m/s → 8 μN, 8 m/s → 16 μN. Force scales with speed at fixed angle."
+      },
+      "workedExamples": [
+        {
+          "question": "+2 μC moves along +x at 3 m/s with 0.5 T along +z and zero E. Force?",
+          "steps": [
+            "i × k = −j",
+            "Fmag = 2×3×0.5 μN"
+          ],
+          "answer": "−3j μN",
+          "check": "F·v = 0, ∣F∣/q = 1.5 N/C"
+        },
+        {
+          "question": "Particle m = 2×10⁻⁶ kg, q = 4 μC at 6 m/s perpendicular to a pure 0.5 T field. Radius?",
+          "steps": [
+            "F = 4×6×0.5 = 12 μN",
+            "r = 2×36/12 m"
+          ],
+          "answer": "6 m",
+          "check": "v/r = 1 rad/s = ∣q∣B/m"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Missing negative charge reversal",
+          "correction": "Reverse after the cross product."
+        },
+        {
+          "mistake": "Using total speed for helix radius",
+          "correction": "Use perpendicular speed."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Magnetic force on a stationary charge?",
+          "hint": "v = 0",
+          "solution": [
+            "v × B = 0"
+          ],
+          "answer": "0 N"
+        },
+        {
+          "level": "Calculate",
+          "question": "Use the plotted model to find F at v = 4 m/s",
+          "hint": "F = 2v",
+          "solution": [
+            "Use the axis units and substitute v = 4 m/s",
+            "F = 4×4×0.5 = 8 μN"
+          ],
+          "answer": "F = 8 μN"
+        },
+        {
+          "level": "Apply",
+          "question": "Wire length 0.2 m at 3 A perpendicular to 0.5 T. Force?",
+          "hint": "IℓB",
+          "solution": [
+            "3×0.2×0.5"
+          ],
+          "answer": "0.3 N"
+        }
+      ],
+      "recap": [
+        "Electric force can do work while magnetic force redirects motion.",
+        "v⊥ = v sin θ, Fmag = ∣q∣v⊥B, r = mv⊥/(∣q∣B)",
+        "Force scales with speed at fixed angle."
+      ],
+      "exitCheck": [
+        {
+          "question": "Magnetic force for v parallel to B?",
+          "hint": "sin 0°",
+          "solution": "0 N",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "In the plotted model, at v = 8 m/s what is F?",
+          "hint": "F = 2v",
+          "solution": "F = 4×8×0.5 = 16 μN",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Reverse current at fixed B. Wire force?",
+          "hint": "ℓ reverses.",
+          "solution": "Reverses",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Check example 1",
+          "method": "F·v = 0, ∣F∣/q = 1.5 N/C"
+        },
+        {
+          "item": "Check example 2",
+          "method": "v/r = 1 rad/s = ∣q∣B/m"
+        }
+      ]
+    }
+  },
+  {
+    "id": "induction",
+    "subjectId": "physics",
+    "group": "physics-2",
+    "number": 18,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Physics II - Midterm Handbook TH.pdf",
+        "url": "https://drive.google.com/file/d/1WcokNfRimN4nt18IkG3Iyx1cjfjml7D1/view",
+        "scope": "Physics II · chapter 7"
+      },
+      {
+        "title": "OpenStax · University Physics Volume 2 · Chapter 13",
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/13-summary",
+        "scope": "Magnetic flux, Faraday's law ε = −N dΦ/dt, Lenz's opposition rule, and flux–emf graphs."
+      }
+    ],
+    "visualSpec": {
+      "type": "curve",
+      "formula": "Φ = 6 − 2t",
+      "x": [
+        0,
+        3
+      ],
+      "y": [
+        0,
+        6
+      ],
+      "controls": [
+        {
+          "symbol": "t",
+          "min": 0,
+          "max": 3,
+          "step": 0.015,
+          "initial": 0.6
+        }
+      ],
+      "points": [
+        [
+          0.6,
+          4.8
+        ],
+        [
+          1.5,
+          3
+        ],
+        [
+          2.4,
+          1.2
+        ]
+      ],
+      "xLabel": "t (s)",
+      "yLabel": "Φ (mWb)",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"61\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"start\">Φ (mWb)</text><text x=\"367\" y=\"351\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">t (s)</text><text x=\"365\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"19\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"end\">Φ = 6 − 2t</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"62\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"138.25\" y1=\"70\" x2=\"138.25\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"138.25\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0.75</text><line x1=\"214.5\" y1=\"70\" x2=\"214.5\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"214.5\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1.5</text><line x1=\"290.75\" y1=\"70\" x2=\"290.75\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"290.75\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2.25</text><line x1=\"367\" y1=\"70\" x2=\"367\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"367\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"51\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"241\" x2=\"367\" y2=\"241\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"245\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1.5</text><line x1=\"62\" y1=\"184\" x2=\"367\" y2=\"184\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"188\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"62\" y1=\"127\" x2=\"367\" y2=\"127\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"131\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">4.5</text><line x1=\"62\" y1=\"70\" x2=\"367\" y2=\"70\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"74\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">6</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><polyline points=\"62,70 63.02,70.76 64.03,71.52 65.05,72.28 66.07,73.04 67.08,73.8 68.1,74.56 69.12,75.32 70.13,76.08 71.15,76.84 72.17,77.6 73.18,78.36 74.2,79.12 75.22,79.88 76.23,80.64 77.25,81.4 78.27,82.16 79.28,82.92 80.3,83.68 81.32,84.44 82.33,85.2 83.35,85.96 84.37,86.72 85.38,87.48 86.4,88.24 87.42,89 88.43,89.76 89.45,90.52 90.47,91.28 91.48,92.04 92.5,92.8 93.52,93.56 94.53,94.32 95.55,95.08 96.57,95.84 97.58,96.6 98.6,97.36 99.62,98.12 100.63,98.88 101.65,99.64 102.67,100.4 103.68,101.16 104.7,101.92 105.72,102.68 106.73,103.44 107.75,104.2 108.77,104.96 109.78,105.72 110.8,106.48 111.82,107.24 112.83,108 113.85,108.76 114.87,109.52 115.88,110.28 116.9,111.04 117.92,111.8 118.93,112.56 119.95,113.32 120.97,114.08 121.98,114.84 123,115.6 124.02,116.36 125.03,117.12 126.05,117.88 127.07,118.64 128.08,119.4 129.1,120.16 130.12,120.92 131.13,121.68 132.15,122.44 133.17,123.2 134.18,123.96 135.2,124.72 136.22,125.48 137.23,126.24 138.25,127 139.27,127.76 140.28,128.52 141.3,129.28 142.32,130.04 143.33,130.8 144.35,131.56 145.37,132.32 146.38,133.08 147.4,133.84 148.42,134.6 149.43,135.36 150.45,136.12 151.47,136.88 152.48,137.64 153.5,138.4 154.52,139.16 155.53,139.92 156.55,140.68 157.57,141.44 158.58,142.2 159.6,142.96 160.62,143.72 161.63,144.48 162.65,145.24 163.67,146 164.68,146.76 165.7,147.52 166.72,148.28 167.73,149.04 168.75,149.8 169.77,150.56 170.78,151.32 171.8,152.08 172.82,152.84 173.83,153.6 174.85,154.36 175.87,155.12 176.88,155.88 177.9,156.64 178.92,157.4 179.93,158.16 180.95,158.92 181.97,159.68 182.98,160.44 184,161.2 185.02,161.96 186.03,162.72 187.05,163.48 188.07,164.24 189.08,165 190.1,165.76 191.12,166.52 192.13,167.28 193.15,168.04 194.17,168.8 195.18,169.56 196.2,170.32 197.22,171.08 198.23,171.84 199.25,172.6 200.27,173.36 201.28,174.12 202.3,174.88 203.32,175.64 204.33,176.4 205.35,177.16 206.37,177.92 207.38,178.68 208.4,179.44 209.42,180.2 210.43,180.96 211.45,181.72 212.47,182.48 213.48,183.24 214.5,184 215.52,184.76 216.53,185.52 217.55,186.28 218.57,187.04 219.58,187.8 220.6,188.56 221.62,189.32 222.63,190.08 223.65,190.84 224.67,191.6 225.68,192.36 226.7,193.12 227.72,193.88 228.73,194.64 229.75,195.4 230.77,196.16 231.78,196.92 232.8,197.68 233.82,198.44 234.83,199.2 235.85,199.96 236.87,200.72 237.88,201.48 238.9,202.24 239.92,203 240.93,203.76 241.95,204.52 242.97,205.28 243.98,206.04 245,206.8 246.02,207.56 247.03,208.32 248.05,209.08 249.07,209.84 250.08,210.6 251.1,211.36 252.12,212.12 253.13,212.88 254.15,213.64 255.17,214.4 256.18,215.16 257.2,215.92 258.22,216.68 259.23,217.44 260.25,218.2 261.27,218.96 262.28,219.72 263.3,220.48 264.32,221.24 265.33,222 266.35,222.76 267.37,223.52 268.38,224.28 269.4,225.04 270.42,225.8 271.43,226.56 272.45,227.32 273.47,228.08 274.48,228.84 275.5,229.6 276.52,230.36 277.53,231.12 278.55,231.88 279.57,232.64 280.58,233.4 281.6,234.16 282.62,234.92 283.63,235.68 284.65,236.44 285.67,237.2 286.68,237.96 287.7,238.72 288.72,239.48 289.73,240.24 290.75,241 291.77,241.76 292.78,242.52 293.8,243.28 294.82,244.04 295.83,244.8 296.85,245.56 297.87,246.32 298.88,247.08 299.9,247.84 300.92,248.6 301.93,249.36 302.95,250.12 303.97,250.88 304.98,251.64 306,252.4 307.02,253.16 308.03,253.92 309.05,254.68 310.07,255.44 311.08,256.2 312.1,256.96 313.12,257.72 314.13,258.48 315.15,259.24 316.17,260 317.18,260.76 318.2,261.52 319.22,262.28 320.23,263.04 321.25,263.8 322.27,264.56 323.28,265.32 324.3,266.08 325.32,266.84 326.33,267.6 327.35,268.36 328.37,269.12 329.38,269.88 330.4,270.64 331.42,271.4 332.43,272.16 333.45,272.92 334.47,273.68 335.48,274.44 336.5,275.2 337.52,275.96 338.53,276.72 339.55,277.48 340.57,278.24 341.58,279 342.6,279.76 343.62,280.52 344.63,281.28 345.65,282.04 346.67,282.8 347.68,283.56 348.7,284.32 349.72,285.08 350.73,285.84 351.75,286.6 352.77,287.36 353.78,288.12 354.8,288.88 355.82,289.64 356.83,290.4 357.85,291.16 358.87,291.92 359.88,292.68 360.9,293.44 361.92,294.2 362.93,294.96 363.95,295.72 364.97,296.48 365.98,297.24 367,298\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"392\" y1=\"33\" x2=\"392\" y2=\"338\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"466\" y=\"50\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">t (s)</text><text x=\"466\" y=\"71\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">↓</text><text x=\"466\" y=\"94\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">Φ (mWb)</text><line x1=\"123\" y1=\"298\" x2=\"123\" y2=\"115.60000000000002\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"115.60000000000002\" x2=\"123\" y2=\"115.60000000000002\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"123\" cy=\"115.60000000000002\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><circle cx=\"411\" cy=\"139\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><text x=\"468\" y=\"132\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0.6</text><text x=\"468\" y=\"155\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">4.8</text><line x1=\"407\" y1=\"167\" x2=\"520\" y2=\"167\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"214.5\" y1=\"298\" x2=\"214.5\" y2=\"184\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"184\" x2=\"214.5\" y2=\"184\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"214.5\" cy=\"184\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"411\" cy=\"211\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"468\" y=\"204\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1.5</text><text x=\"468\" y=\"227\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">3</text><line x1=\"407\" y1=\"239\" x2=\"520\" y2=\"239\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"306\" y1=\"298\" x2=\"306\" y2=\"252.4\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"252.4\" x2=\"306\" y2=\"252.4\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"306\" cy=\"252.4\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><circle cx=\"411\" cy=\"283\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><text x=\"468\" y=\"276\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2.4</text><text x=\"468\" y=\"299\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#7141aa\" text-anchor=\"middle\">1.2</text><line x1=\"407\" y1=\"311\" x2=\"520\" y2=\"311\" stroke=\"#dbe6ed\" stroke-width=\"1\" /></svg>"
+    },
+    "th": {
+      "title": "การเหนี่ยวนำของฟาราเดย์และเลนซ์",
+      "subtitle": "อ่านแรงเคลื่อนไฟฟ้าจากความชันฟลักซ์",
+      "hook": "ทำไมแม่เหล็กที่หยุดนิ่งใกล้ขดลวดนิ่งจึงไม่เหนี่ยวนำแรงดันคงอยู่",
+      "outcomes": [
+        "กำหนดทิศฟลักซ์",
+        "แปลงความชันเป็นแรงดัน",
+        "ใช้กฎของเลนซ์"
+      ],
+      "prerequisites": [
+        {
+          "question": "1 Wb/s = ?",
+          "explanation": "1 V"
+        },
+        {
+          "question": "25 cm² = ?",
+          "explanation": "25×10⁻⁴ = 0.0025 m²"
+        }
+      ],
+      "intuition": [
+        "ขดลวดตอบสนองต่อการเปลี่ยนฟลักซ์ ฟลักซ์มากแต่คงที่ให้ความชันศูนย์",
+        "ใช้ความชันหาขนาดและตรวจทิศด้วยกฎของเลนซ์"
+      ],
+      "glossary": [
+        {
+          "term": "B, A, θ, Φ",
+          "meaning": "สนาม T พื้นที่ m² มุมกับปกติ ฟลักซ์ต่อรอบ Wb"
+        },
+        {
+          "term": "N, ε, t",
+          "meaning": "จำนวนรอบ แรงเคลื่อนไฟฟ้า V เวลา s"
+        },
+        {
+          "term": "I, R",
+          "meaning": "กระแส A ความต้านทาน Ω"
+        }
+      ],
+      "model": [
+        {
+          "heading": "กำหนดทิศฟลักซ์",
+          "body": [
+            "เลือกเวกเตอร์ปกติผิวก่อน สนามสม่ำเสมอมีเพียงส่วนตั้งฉากผิวที่ผ่านวง",
+            "Φ = BA cos θ"
+          ]
+        },
+        {
+          "heading": "แปลงความชันเป็นแรงดัน",
+          "body": [
+            "เมื่อทุกวงรับฟลักซ์เท่ากัน ความชันช่วงสั้นบอกอัตราเปลี่ยน กราฟลดลง 2 mWb ทุกวินาที",
+            "ε = −N dΦ/dt, ε_avg = −NΔΦ/Δt",
+            "ที่ t = 0 ฟลักซ์ต่อรอบเป็น 6 mWb จากนั้นลบออก 2 mWb ต่อวินาที หาค่าแรงดันเป็นโวลต์ต้องเปลี่ยน mWb เป็น Wb ก่อน"
+          ]
+        },
+        {
+          "heading": "ใช้กฎของเลนซ์",
+          "body": [
+            "ชี้โป้งตามปกติบวก นิ้วโค้งบอกทิศกระแสบวก ในวงปิดที่มีแต่ความต้านทาน กระแสสร้างสนามต้านการเปลี่ยนฟลักซ์ภายนอก",
+            "I = ε/R"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกนนอน t (s) และแกนตั้ง Φ (mWb)",
+        "controls": "เลื่อนค่า t โดยคงค่าอื่นตามสมการ Φ = 6 − 2t",
+        "predict": "จาก t = 0.6 s ไป t = 1.5 s ค่า Φ เปลี่ยนอย่างไร",
+        "observe": "Φ = 4.8 mWb → Φ = 3 mWb · ฟลักซ์ลดเชิงเส้นจึงได้แรงดันบวกคงที่",
+        "alt": "แกนนอน t (s) และแกนตั้ง Φ (mWb) · Φ = 6 − 2t · 0.6 s → 4.8 mWb, 1.5 s → 3 mWb, 2.4 s → 1.2 mWb. ฟลักซ์ลดเชิงเส้นจึงได้แรงดันบวกคงที่"
+      },
+      "workedExamples": [
+        {
+          "question": "จากกราฟ ขด 100 รอบ ช่วง 0 ถึง 3 s หาแรงดันเฉลี่ย",
+          "steps": [
+            "ΔΦ = −6 mWb = −0.006 Wb",
+            "ε = −100(−0.006)/3"
+          ],
+          "answer": "+0.2 V",
+          "check": "εΔt = 0.6 V·s = −NΔΦ"
+        },
+        {
+          "question": "วงปิด 4 Ω มี 200 รอบ พื้นที่ 25 cm² สนามพุ่งออกลดเชิงเส้น 0.5 เป็น 0.1 T ใน 0.02 s หากระแส เลือกปกติออก",
+          "steps": [
+            "ΔΦ = 0.0025(−0.4) = −0.001 Wb",
+            "ε = 200×0.001/0.02 = 10 V"
+          ],
+          "answer": "2.5 A ทวนเข็ม",
+          "check": "IR = 2.5×4 = 10 V"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ต้านสนามเสมอ",
+          "correction": "ต้านการเปลี่ยนฟลักซ์"
+        },
+        {
+          "mistake": "นับรอบซ้ำ",
+          "correction": "ดูว่าให้ Φ หรือ NΦ"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "ฟลักซ์เป็นศูนย์ชั่วขณะ ε ต้องศูนย์ไหม",
+          "hint": "ดูความชัน",
+          "solution": [
+            "กราฟตัดศูนย์ด้วยความชันไม่ศูนย์ได้"
+          ],
+          "answer": "ไม่จำเป็น"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ใช้สมการกราฟหา Φ เมื่อ t = 1.5 s",
+          "hint": "Φ = 6 − 2t",
+          "solution": [
+            "แทนค่าในหน่วยตามแกน t = 1.5 s",
+            "Φ = 6−2×1.5 = 3 mWb"
+          ],
+          "answer": "Φ = 3 mWb"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "สนาม 0.4 T ตั้งฉากแผ่น 0.3 m² ตามปกติบวก หาฟลักซ์",
+          "hint": "θ = 0°",
+          "solution": [
+            "0.4×0.3"
+          ],
+          "answer": "0.12 Wb"
+        }
+      ],
+      "recap": [
+        "ใช้ความชันหาขนาดและตรวจทิศด้วยกฎของเลนซ์",
+        "ε = −N dΦ/dt, ε_avg = −NΔΦ/Δt",
+        "ฟลักซ์ลดเชิงเส้นจึงได้แรงดันบวกคงที่"
+      ],
+      "exitCheck": [
+        {
+          "question": "สนามขนานระนาบ ฟลักซ์เท่าไร",
+          "hint": "cos 90°",
+          "solution": "0 Wb",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "จากแบบจำลองในภาพ เมื่อ t = 2.4 s จะได้ Φ เท่าไร",
+          "hint": "Φ = 6 − 2t",
+          "solution": "Φ = 6−2×2.4 = 1.2 mWb",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "สนามออกเพิ่มขึ้น วงต้านทานเหนี่ยวนำทางไหน",
+          "hint": "สร้างสนามเข้า",
+          "solution": "ตามเข็ม",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างที่ 1",
+          "method": "εΔt = 0.6 V·s = −NΔΦ"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่ 2",
+          "method": "IR = 2.5×4 = 10 V"
+        }
+      ]
+    },
+    "en": {
+      "title": "Faraday and Lenz induction",
+      "subtitle": "Read emf from flux slope",
+      "hook": "Why does a stationary magnet beside a stationary coil give no sustained emf?",
+      "outcomes": [
+        "Orient flux",
+        "Convert slope to emf",
+        "Apply Lenz’s law"
+      ],
+      "prerequisites": [
+        {
+          "question": "1 Wb/s = ?",
+          "explanation": "1 V"
+        },
+        {
+          "question": "25 cm² = ?",
+          "explanation": "25×10⁻⁴ = 0.0025 m²"
+        }
+      ],
+      "intuition": [
+        "A coil responds to changing flux. Even large constant flux has zero slope.",
+        "Use slope for magnitude and Lenz’s law to check direction."
+      ],
+      "glossary": [
+        {
+          "term": "B, A, θ, Φ",
+          "meaning": "Field T, area m², angle to normal and flux per turn Wb"
+        },
+        {
+          "term": "N, ε, t",
+          "meaning": "Turns, emf V and time s"
+        },
+        {
+          "term": "I, R",
+          "meaning": "Current A and resistance Ω"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Orient flux",
+          "body": [
+            "Choose the area normal. For a flat loop in uniform field only the component normal to its plane contributes.",
+            "Φ = BA cos θ"
+          ]
+        },
+        {
+          "heading": "Convert slope to emf",
+          "body": [
+            "For equal flux in every turn, local slope gives the rate of change. Here flux falls by 2 mWb each second.",
+            "ε = −N dΦ/dt, ε_avg = −NΔΦ/Δt",
+            "At t = 0 the flux per turn is 6 mWb. Subtract 2 mWb per second. Convert mWb to Wb before computing volts."
+          ]
+        },
+        {
+          "heading": "Apply Lenz’s law",
+          "body": [
+            "Thumb along positive normal defines positive circulation by curled fingers. In a closed resistive loop induced current opposes the external flux change.",
+            "I = ε/R"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal t (s) and vertical Φ (mWb)",
+        "controls": "Adjust t with the other parameters fixed by Φ = 6 − 2t",
+        "predict": "From t = 0.6 s to t = 1.5 s how does Φ change?",
+        "observe": "Φ = 4.8 mWb → Φ = 3 mWb · Linearly falling flux gives constant positive emf.",
+        "alt": "Horizontal t (s) and vertical Φ (mWb) · Φ = 6 − 2t · 0.6 s → 4.8 mWb, 1.5 s → 3 mWb, 2.4 s → 1.2 mWb. Linearly falling flux gives constant positive emf."
+      },
+      "workedExamples": [
+        {
+          "question": "Using the graph for 100 turns from 0 to 3 s find average emf.",
+          "steps": [
+            "ΔΦ = −6 mWb = −0.006 Wb",
+            "ε = −100(−0.006)/3"
+          ],
+          "answer": "+0.2 V",
+          "check": "εΔt = 0.6 V·s = −NΔΦ"
+        },
+        {
+          "question": "Closed 4 Ω coil with 200 turns of 25 cm². Outward normal and outward field falling linearly from 0.5 to 0.1 T in 0.02 s. Current?",
+          "steps": [
+            "ΔΦ = 0.0025(−0.4) = −0.001 Wb",
+            "ε = 200×0.001/0.02 = 10 V"
+          ],
+          "answer": "2.5 A counterclockwise",
+          "check": "IR = 2.5×4 = 10 V"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Always opposing the field",
+          "correction": "Oppose the change in flux."
+        },
+        {
+          "mistake": "Counting turns twice",
+          "correction": "Check for Φ or NΦ."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Does zero instantaneous flux imply zero emf?",
+          "hint": "Inspect slope.",
+          "solution": [
+            "A zero crossing can have nonzero slope."
+          ],
+          "answer": "No"
+        },
+        {
+          "level": "Calculate",
+          "question": "Use the plotted model to find Φ at t = 1.5 s",
+          "hint": "Φ = 6 − 2t",
+          "solution": [
+            "Use the axis units and substitute t = 1.5 s",
+            "Φ = 6−2×1.5 = 3 mWb"
+          ],
+          "answer": "Φ = 3 mWb"
+        },
+        {
+          "level": "Apply",
+          "question": "Field 0.4 T along positive normal of 0.3 m². Flux?",
+          "hint": "θ = 0°",
+          "solution": [
+            "0.4×0.3"
+          ],
+          "answer": "0.12 Wb"
+        }
+      ],
+      "recap": [
+        "Use slope for magnitude and Lenz’s law to check direction.",
+        "ε = −N dΦ/dt, ε_avg = −NΔΦ/Δt",
+        "Linearly falling flux gives constant positive emf."
+      ],
+      "exitCheck": [
+        {
+          "question": "Field parallel to loop plane. Flux?",
+          "hint": "cos 90°",
+          "solution": "0 Wb",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "In the plotted model, at t = 2.4 s what is Φ?",
+          "hint": "Φ = 6 − 2t",
+          "solution": "Φ = 6−2×2.4 = 1.2 mWb",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Increasing outward field. Resistive loop current direction?",
+          "hint": "Produce inward field.",
+          "solution": "Clockwise",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Check example 1",
+          "method": "εΔt = 0.6 V·s = −NΔΦ"
+        },
+        {
+          "item": "Check example 2",
+          "method": "IR = 2.5×4 = 10 V"
+        }
+      ]
+    }
+  },
+  {
+    "id": "inductance",
+    "subjectId": "physics",
+    "group": "physics-2",
+    "number": 19,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Physics II - Midterm Handbook TH.pdf",
+        "url": "https://drive.google.com/file/d/1WcokNfRimN4nt18IkG3Iyx1cjfjml7D1/view",
+        "scope": "Physics II · chapter 8"
+      },
+      {
+        "title": "OpenStax · University Physics Volume 2 · Chapter 14",
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/14-summary",
+        "scope": "Self-inductance, stored magnetic energy, and RL step response with time constant τ = L/R."
+      }
+    ],
+    "visualSpec": {
+      "type": "curve",
+      "formula": "i = 2(1−exp(−t/5))",
+      "x": [
+        0,
+        25
+      ],
+      "y": [
+        0,
+        2
+      ],
+      "controls": [
+        {
+          "symbol": "t",
+          "min": 0,
+          "max": 25,
+          "step": 0.125,
+          "initial": 5
+        }
+      ],
+      "points": [
+        [
+          5,
+          1.2642
+        ],
+        [
+          10,
+          1.7293
+        ],
+        [
+          15,
+          1.9004
+        ]
+      ],
+      "xLabel": "t (ms)",
+      "yLabel": "i (A)",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"61\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"start\">i (A)</text><text x=\"367\" y=\"351\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">t (ms)</text><text x=\"365\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"end\">i = 2(1−exp(−t/5))</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"62\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"123\" y1=\"70\" x2=\"123\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"123\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">5</text><line x1=\"184\" y1=\"70\" x2=\"184\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"184\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">10</text><line x1=\"245\" y1=\"70\" x2=\"245\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"245\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">15</text><line x1=\"306\" y1=\"70\" x2=\"306\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"306\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">20</text><line x1=\"367\" y1=\"70\" x2=\"367\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"367\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">25</text><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"51\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"241\" x2=\"367\" y2=\"241\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"245\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0.5</text><line x1=\"62\" y1=\"184\" x2=\"367\" y2=\"184\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"188\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"62\" y1=\"127\" x2=\"367\" y2=\"127\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"131\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1.5</text><line x1=\"62\" y1=\"70\" x2=\"367\" y2=\"70\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"74\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><polyline points=\"62,298 63.02,294.23 64.03,290.53 65.05,286.88 66.07,283.3 67.08,279.77 68.1,276.3 69.12,272.89 70.13,269.54 71.15,266.24 72.17,263 73.18,259.81 74.2,256.67 75.22,253.59 76.23,250.55 77.25,247.57 78.27,244.63 79.28,241.75 80.3,238.91 81.32,236.11 82.33,233.37 83.35,230.67 84.37,228.01 85.38,225.4 86.4,222.83 87.42,220.31 88.43,217.82 89.45,215.38 90.47,212.98 91.48,210.61 92.5,208.29 93.52,206 94.53,203.76 95.55,201.54 96.57,199.37 97.58,197.23 98.6,195.13 99.62,193.06 100.63,191.03 101.65,189.03 102.67,187.06 103.68,185.12 104.7,183.22 105.72,181.35 106.73,179.51 107.75,177.7 108.77,175.92 109.78,174.17 110.8,172.45 111.82,170.75 112.83,169.09 113.85,167.45 114.87,165.84 115.88,164.26 116.9,162.7 117.92,161.17 118.93,159.66 119.95,158.18 120.97,156.72 121.98,155.29 123,153.88 124.02,152.49 125.03,151.13 126.05,149.79 127.07,148.47 128.08,147.17 129.1,145.89 130.12,144.64 131.13,143.41 132.15,142.19 133.17,141 134.18,139.83 135.2,138.67 136.22,137.54 137.23,136.42 138.25,135.32 139.27,134.24 140.28,133.18 141.3,132.14 142.32,131.11 143.33,130.1 144.35,129.11 145.37,128.13 146.38,127.17 147.4,126.22 148.42,125.29 149.43,124.38 150.45,123.48 151.47,122.6 152.48,121.73 153.5,120.87 154.52,120.03 155.53,119.21 156.55,118.39 157.57,117.59 158.58,116.81 159.6,116.03 160.62,115.27 161.63,114.52 162.65,113.79 163.67,113.06 164.68,112.35 165.7,111.65 166.72,110.96 167.73,110.29 168.75,109.62 169.77,108.97 170.78,108.32 171.8,107.69 172.82,107.07 173.83,106.45 174.85,105.85 175.87,105.26 176.88,104.67 177.9,104.1 178.92,103.54 179.93,102.98 180.95,102.44 181.97,101.9 182.98,101.38 184,100.86 185.02,100.35 186.03,99.84 187.05,99.35 188.07,98.87 189.08,98.39 190.1,97.92 191.12,97.46 192.13,97 193.15,96.56 194.17,96.12 195.18,95.69 196.2,95.26 197.22,94.85 198.23,94.43 199.25,94.03 200.27,93.63 201.28,93.24 202.3,92.86 203.32,92.48 204.33,92.11 205.35,91.74 206.37,91.38 207.38,91.03 208.4,90.68 209.42,90.34 210.43,90.01 211.45,89.67 212.47,89.35 213.48,89.03 214.5,88.72 215.52,88.41 216.53,88.1 217.55,87.8 218.57,87.51 219.58,87.22 220.6,86.93 221.62,86.65 222.63,86.38 223.65,86.11 224.67,85.84 225.68,85.58 226.7,85.32 227.72,85.07 228.73,84.82 229.75,84.58 230.77,84.33 231.78,84.1 232.8,83.86 233.82,83.64 234.83,83.41 235.85,83.19 236.87,82.97 237.88,82.76 238.9,82.55 239.92,82.34 240.93,82.13 241.95,81.93 242.97,81.74 243.98,81.54 245,81.35 246.02,81.16 247.03,80.98 248.05,80.8 249.07,80.62 250.08,80.44 251.1,80.27 252.12,80.1 253.13,79.93 254.15,79.77 255.17,79.61 256.18,79.45 257.2,79.29 258.22,79.14 259.23,78.99 260.25,78.84 261.27,78.69 262.28,78.55 263.3,78.41 264.32,78.27 265.33,78.13 266.35,78 267.37,77.87 268.38,77.74 269.4,77.61 270.42,77.48 271.43,77.36 272.45,77.24 273.47,77.12 274.48,77 275.5,76.89 276.52,76.77 277.53,76.66 278.55,76.55 279.57,76.44 280.58,76.33 281.6,76.23 282.62,76.13 283.63,76.03 284.65,75.93 285.67,75.83 286.68,75.73 287.7,75.64 288.72,75.54 289.73,75.45 290.75,75.36 291.77,75.27 292.78,75.19 293.8,75.1 294.82,75.02 295.83,74.93 296.85,74.85 297.87,74.77 298.88,74.69 299.9,74.62 300.92,74.54 301.93,74.46 302.95,74.39 303.97,74.32 304.98,74.25 306,74.18 307.02,74.11 308.03,74.04 309.05,73.97 310.07,73.91 311.08,73.84 312.1,73.78 313.12,73.72 314.13,73.65 315.15,73.59 316.17,73.53 317.18,73.48 318.2,73.42 319.22,73.36 320.23,73.31 321.25,73.25 322.27,73.2 323.28,73.15 324.3,73.09 325.32,73.04 326.33,72.99 327.35,72.94 328.37,72.89 329.38,72.85 330.4,72.8 331.42,72.75 332.43,72.71 333.45,72.66 334.47,72.62 335.48,72.58 336.5,72.53 337.52,72.49 338.53,72.45 339.55,72.41 340.57,72.37 341.58,72.33 342.6,72.29 343.62,72.25 344.63,72.22 345.65,72.18 346.67,72.14 347.68,72.11 348.7,72.07 349.72,72.04 350.73,72.01 351.75,71.97 352.77,71.94 353.78,71.91 354.8,71.88 355.82,71.85 356.83,71.81 357.85,71.78 358.87,71.76 359.88,71.73 360.9,71.7 361.92,71.67 362.93,71.64 363.95,71.62 364.97,71.59 365.98,71.56 367,71.54\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"392\" y1=\"33\" x2=\"392\" y2=\"338\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"466\" y=\"50\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">t (ms)</text><text x=\"466\" y=\"71\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">↓</text><text x=\"466\" y=\"94\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">i (A)</text><line x1=\"123\" y1=\"298\" x2=\"123\" y2=\"153.8812\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"153.8812\" x2=\"123\" y2=\"153.8812\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"123\" cy=\"153.8812\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><circle cx=\"411\" cy=\"139\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><text x=\"468\" y=\"132\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">5</text><text x=\"468\" y=\"155\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">1.2642</text><line x1=\"407\" y1=\"167\" x2=\"520\" y2=\"167\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"184\" y1=\"298\" x2=\"184\" y2=\"100.8598\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"100.8598\" x2=\"184\" y2=\"100.8598\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"184\" cy=\"100.8598\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"411\" cy=\"211\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"468\" y=\"204\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">10</text><text x=\"468\" y=\"227\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">1.7293</text><line x1=\"407\" y1=\"239\" x2=\"520\" y2=\"239\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"245\" y1=\"298\" x2=\"245\" y2=\"81.3544\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"81.3544\" x2=\"245\" y2=\"81.3544\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"245\" cy=\"81.3544\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><circle cx=\"411\" cy=\"283\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><text x=\"468\" y=\"276\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">15</text><text x=\"468\" y=\"299\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#7141aa\" text-anchor=\"middle\">1.9004</text><line x1=\"407\" y1=\"311\" x2=\"520\" y2=\"311\" stroke=\"#dbe6ed\" stroke-width=\"1\" /></svg>"
+    },
+    "th": {
+      "title": "ความเหนี่ยวนำและวงจร RL",
+      "subtitle": "ทำไมกระแสต้องใช้เวลาจึงจะคงตัว",
+      "hook": "ทำไมกระแสขดลวดไม่กระโดดตามแรงดันขั้นบันได",
+      "outcomes": [
+        "แยกแรงดันกับแรงเคลื่อนเหนี่ยวนำ",
+        "หาค่าคงตัวเวลา",
+        "หาพลังงานและการลดกระแส"
+      ],
+      "prerequisites": [
+        {
+          "question": "30 mH = ?",
+          "explanation": "0.030 H"
+        },
+        {
+          "question": "e⁰ = ?",
+          "explanation": "1"
+        }
+      ],
+      "intuition": [
+        "การเปลี่ยนกระแสเปลี่ยนสนามของขดลวดเองและเหนี่ยวนำแรงดันต้านการเปลี่ยนนั้น",
+        "แรงดันจำกัดทำให้กระแสขดลวดต่อเนื่องในเวลา"
+      ],
+      "glossary": [
+        {
+          "term": "L, i, v_L",
+          "meaning": "ความเหนี่ยวนำ H กระแส A แรงดันตก V"
+        },
+        {
+          "term": "V, R, τ, t",
+          "meaning": "แหล่งจ่าย V ความต้านทาน Ω ค่าคงตัวเวลาและเวลา s"
+        },
+        {
+          "term": "U, I₀",
+          "meaning": "พลังงานสนาม J กระแสเริ่มต้น A"
+        },
+        {
+          "term": "e, exp, t/τ",
+          "meaning": "e ≈ 2.71828, exp(x) = eˣ และ t/τ เป็นจำนวนค่าคงตัวเวลาที่ผ่านไป"
+        }
+      ],
+      "model": [
+        {
+          "heading": "แยกแรงดันกับแรงเคลื่อนเหนี่ยวนำ",
+          "body": [
+            "ขดลวดเชิงเส้นมีฟลักซ์คล้อง NΦ แปรตามกระแส วัดแรงดันตกจากขั้วที่กระแสเข้า จะตรงข้ามแรงเคลื่อนเหนี่ยวนำ",
+            "NΦ = Li, v_L = L di/dt, ε = −L di/dt"
+          ]
+        },
+        {
+          "heading": "หาค่าคงตัวเวลา",
+          "body": [
+            "R คือความต้านทานของทางเดินกระแส ตัวต้านทานมีแรงดันตก Ri ในทางอนุกรมกระแสผ่านทุกชิ้นเท่ากันและแรงดันตกรวมเท่ากับแหล่งจ่าย",
+            "เริ่มจากกระแสศูนย์ ต่อแรงดันคงที่เข้าวงจรอนุกรม เมื่อ i เพิ่ม แรงดันตกที่ R สูงขึ้นจึงเหลือเร่งกระแสน้อยลง กราฟใช้เวลา ms",
+            "V = Ri+L di/dt, τ = L/R, i = (V/R)(1−e^(−t/τ))",
+            "กราฟใช้แหล่ง 12 V, R = 6 Ω และ L = 30 mH จึงมี τ = 5 ms เลขชี้กำลัง −t/τ ไม่มีหน่วย เมื่อหารเวลาต้องใช้หน่วยเดียวกัน"
+          ]
+        },
+        {
+          "heading": "หาพลังงานและการลดกระแส",
+          "body": [
+            "รวมกำลัง v_L i ตามเวลาได้พลังงาน เมื่อนำแหล่งจ่ายออกโดยยังมีทางปิดผ่าน R กระแสค่อย ๆ ลด",
+            "U = Li²/2, i = I₀e^(−t/τ)"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกนนอน t (ms) และแกนตั้ง i (A)",
+        "controls": "เลื่อนค่า t โดยคงค่าอื่นตามสมการ i = 2(1−exp(−t/5))",
+        "predict": "จาก t = 5 ms ไป t = 10 ms ค่า i เปลี่ยนอย่างไร",
+        "observe": "i = 1.2642 A → i = 1.7293 A · กระแสเข้าใกล้ 2 A ช้าลงเรื่อย ๆ",
+        "alt": "แกนนอน t (ms) และแกนตั้ง i (A) · i = 2(1−exp(−t/5)) · 5 ms → 1.2642 A, 10 ms → 1.7293 A, 15 ms → 1.9004 A. กระแสเข้าใกล้ 2 A ช้าลงเรื่อย ๆ"
+      },
+      "workedExamples": [
+        {
+          "question": "วงจรอนุกรม 12 V, 6 Ω, 30 mH เริ่มกระแสศูนย์ หา i ที่ 5 ms",
+          "steps": [
+            "τ = 0.03/6 = 0.005 s, I∞ = 12/6 = 2 A",
+            "i = 2(1−e⁻¹)"
+          ],
+          "answer": "≈ 1.2642 A",
+          "check": "Ri + v_L ≈ 7.585 + 4.415 = 12 V"
+        },
+        {
+          "question": "ขด 30 mH ที่ 2 A เก็บพลังงานเท่าไร",
+          "steps": [
+            "L = 0.03 H",
+            "U = 0.03×4/2"
+          ],
+          "answer": "0.06 J",
+          "check": "√(2×0.06/0.03) = 2 A"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้ RC แทน L/R",
+          "correction": "H/Ω = s"
+        },
+        {
+          "mistake": "คิดว่าครบหนึ่ง τ แล้วคงที่",
+          "correction": "ยังเหลือส่วนต่าง e⁻¹"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "กระแสคงที่แล้วแรงดันขดอุดมคติเท่าไร",
+          "hint": "di/dt",
+          "solution": [
+            "ความชันศูนย์"
+          ],
+          "answer": "0 V"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ใช้สมการกราฟหา i เมื่อ t = 10 ms",
+          "hint": "i = 2(1−exp(−t/5))",
+          "solution": [
+            "แทนค่าในหน่วยตามแกน t = 10 ms",
+            "i = 2(1−e⁻²) ≈ 1.7293 A"
+          ],
+          "answer": "i = 1.7293 A"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "กระแสเริ่ม 2 A ลดผ่าน R หลังหนึ่ง τ เหลือเท่าไร",
+          "hint": "I₀e⁻¹",
+          "solution": [
+            "2/2.71828"
+          ],
+          "answer": "≈ 0.736 A"
+        }
+      ],
+      "recap": [
+        "แรงดันจำกัดทำให้กระแสขดลวดต่อเนื่องในเวลา",
+        "V = Ri+L di/dt, τ = L/R, i = (V/R)(1−e^(−t/τ))",
+        "กระแสเข้าใกล้ 2 A ช้าลงเรื่อย ๆ"
+      ],
+      "exitCheck": [
+        {
+          "question": "กระแสเพิ่ม 3 A/s ที่ 2 H แรงดันตกเท่าไร",
+          "hint": "L di/dt",
+          "solution": "6 V",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "จากแบบจำลองในภาพ เมื่อ t = 15 ms จะได้ i เท่าไร",
+          "hint": "i = 2(1−exp(−t/5))",
+          "solution": "i = 2(1−e⁻³) ≈ 1.9004 A",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "เพิ่มกระแสสองเท่า U เปลี่ยนอย่างไร",
+          "hint": "U ∝ i²",
+          "solution": "4U",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างที่ 1",
+          "method": "Ri + v_L ≈ 7.585 + 4.415 = 12 V"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่ 2",
+          "method": "√(2×0.06/0.03) = 2 A"
+        }
+      ]
+    },
+    "en": {
+      "title": "Inductance and RL circuits",
+      "subtitle": "Why current takes time to settle",
+      "hook": "Why does coil current not jump with a voltage step?",
+      "outcomes": [
+        "Separate voltage drop and induced emf",
+        "Find the time constant",
+        "Find energy and decay"
+      ],
+      "prerequisites": [
+        {
+          "question": "30 mH = ?",
+          "explanation": "0.030 H"
+        },
+        {
+          "question": "e⁰ = ?",
+          "explanation": "1"
+        }
+      ],
+      "intuition": [
+        "Changing current changes the coil’s own field and induces an emf opposing that change.",
+        "Finite voltage keeps inductor current continuous."
+      ],
+      "glossary": [
+        {
+          "term": "L, i, v_L",
+          "meaning": "Inductance H, current A and voltage drop V"
+        },
+        {
+          "term": "V, R, τ, t",
+          "meaning": "Supply V, resistance Ω, time constant and time s"
+        },
+        {
+          "term": "U, I₀",
+          "meaning": "Field energy J and initial current A"
+        },
+        {
+          "term": "e, exp, t/τ",
+          "meaning": "e ≈ 2.71828, exp(x) = eˣ and t/τ counts elapsed time constants"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Separate voltage drop and induced emf",
+          "body": [
+            "Linear flux linkage NΦ scales with current. The voltage drop measured from the current entry terminal opposes the induced emf.",
+            "NΦ = Li, v_L = L di/dt, ε = −L di/dt"
+          ]
+        },
+        {
+          "heading": "Find the time constant",
+          "body": [
+            "R is the loop resistance. A resistor drops voltage Ri. Series elements carry the same current and their voltage drops sum to the supply voltage.",
+            "Apply a DC step to a series loop with zero initial current. As i grows the resistor takes more voltage, reducing the rate of rise. Plot time is in ms.",
+            "V = Ri+L di/dt, τ = L/R, i = (V/R)(1−e^(−t/τ))",
+            "For a 12 V source, R = 6 Ω and L = 30 mH the time constant is 5 ms. Use matching time units to make the exponent −t/τ dimensionless."
+          ]
+        },
+        {
+          "heading": "Find energy and decay",
+          "body": [
+            "Integrate v_L i over time for energy. With the source removed and a closed path through R, current decays.",
+            "U = Li²/2, i = I₀e^(−t/τ)"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal t (ms) and vertical i (A)",
+        "controls": "Adjust t with the other parameters fixed by i = 2(1−exp(−t/5))",
+        "predict": "From t = 5 ms to t = 10 ms how does i change?",
+        "observe": "i = 1.2642 A → i = 1.7293 A · Current approaches 2 A more slowly over time.",
+        "alt": "Horizontal t (ms) and vertical i (A) · i = 2(1−exp(−t/5)) · 5 ms → 1.2642 A, 10 ms → 1.7293 A, 15 ms → 1.9004 A. Current approaches 2 A more slowly over time."
+      },
+      "workedExamples": [
+        {
+          "question": "Series 12 V, 6 Ω and 30 mH from zero current. Find i at 5 ms.",
+          "steps": [
+            "τ = 0.03/6 = 0.005 s, I∞ = 12/6 = 2 A",
+            "i = 2(1−e⁻¹)"
+          ],
+          "answer": "≈ 1.2642 A",
+          "check": "Ri + v_L ≈ 7.585 + 4.415 = 12 V"
+        },
+        {
+          "question": "Stored energy at 30 mH and 2 A?",
+          "steps": [
+            "L = 0.03 H",
+            "U = 0.03×4/2"
+          ],
+          "answer": "0.06 J",
+          "check": "√(2×0.06/0.03) = 2 A"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Using RC for an RL loop",
+          "correction": "H/Ω = s"
+        },
+        {
+          "mistake": "Assuming complete settling at one τ",
+          "correction": "Fractional gap remains e⁻¹."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Ideal inductor drop at steady current?",
+          "hint": "di/dt",
+          "solution": [
+            "Zero slope."
+          ],
+          "answer": "0 V"
+        },
+        {
+          "level": "Calculate",
+          "question": "Use the plotted model to find i at t = 10 ms",
+          "hint": "i = 2(1−exp(−t/5))",
+          "solution": [
+            "Use the axis units and substitute t = 10 ms",
+            "i = 2(1−e⁻²) ≈ 1.7293 A"
+          ],
+          "answer": "i = 1.7293 A"
+        },
+        {
+          "level": "Apply",
+          "question": "Initial 2 A decays through R. Current after one τ?",
+          "hint": "I₀e⁻¹",
+          "solution": [
+            "2/2.71828"
+          ],
+          "answer": "≈ 0.736 A"
+        }
+      ],
+      "recap": [
+        "Finite voltage keeps inductor current continuous.",
+        "V = Ri+L di/dt, τ = L/R, i = (V/R)(1−e^(−t/τ))",
+        "Current approaches 2 A more slowly over time."
+      ],
+      "exitCheck": [
+        {
+          "question": "Drop at 3 A/s through 2 H?",
+          "hint": "L di/dt",
+          "solution": "6 V",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "In the plotted model, at t = 15 ms what is i?",
+          "hint": "i = 2(1−exp(−t/5))",
+          "solution": "i = 2(1−e⁻³) ≈ 1.9004 A",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Double current. Energy change?",
+          "hint": "U ∝ i²",
+          "solution": "4U",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Check example 1",
+          "method": "Ri + v_L ≈ 7.585 + 4.415 = 12 V"
+        },
+        {
+          "item": "Check example 2",
+          "method": "√(2×0.06/0.03) = 2 A"
+        }
+      ]
+    }
+  },
+  {
+    "id": "basic-circuits",
+    "subjectId": "physics",
+    "group": "physics-2",
+    "number": 20,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Physics II - Midterm Handbook TH.pdf",
+        "url": "https://drive.google.com/file/d/1WcokNfRimN4nt18IkG3Iyx1cjfjml7D1/view",
+        "scope": "Physics II · chapter 10"
+      },
+      {
+        "title": "OpenStax · University Physics Volume 2 · Chapter 9",
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/9-summary",
+        "scope": "Ohm's law, power, KCL/KVL, unloaded voltage dividers, RC charging τ = RC, and ideal diodes."
+      },
+      {
+        "title": "OpenStax · University Physics Volume 2 · Chapter 10",
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/10-summary",
+        "scope": "Ohm's law, power, KCL/KVL, unloaded voltage dividers, RC charging τ = RC, and ideal diodes."
+      }
+    ],
+    "visualSpec": {
+      "type": "curve",
+      "formula": "V_C = 6(1−exp(−t/10))",
+      "x": [
+        0,
+        50
+      ],
+      "y": [
+        0,
+        6
+      ],
+      "controls": [
+        {
+          "symbol": "t",
+          "min": 0,
+          "max": 50,
+          "step": 0.25,
+          "initial": 10
+        }
+      ],
+      "points": [
+        [
+          10,
+          3.7927
+        ],
+        [
+          20,
+          5.188
+        ],
+        [
+          30,
+          5.7013
+        ]
+      ],
+      "xLabel": "t (ms)",
+      "yLabel": "V_C (V)",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"61\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"start\">V_C (V)</text><text x=\"367\" y=\"351\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">t (ms)</text><text x=\"365\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"end\">V_C = 6(1−exp(−t/10))</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"62\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"123\" y1=\"70\" x2=\"123\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"123\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">10</text><line x1=\"184\" y1=\"70\" x2=\"184\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"184\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">20</text><line x1=\"245\" y1=\"70\" x2=\"245\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"245\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">30</text><line x1=\"306\" y1=\"70\" x2=\"306\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"306\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">40</text><line x1=\"367\" y1=\"70\" x2=\"367\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"367\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">50</text><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"51\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"241\" x2=\"367\" y2=\"241\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"245\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1.5</text><line x1=\"62\" y1=\"184\" x2=\"367\" y2=\"184\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"188\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"62\" y1=\"127\" x2=\"367\" y2=\"127\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"131\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">4.5</text><line x1=\"62\" y1=\"70\" x2=\"367\" y2=\"70\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"74\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">6</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><polyline points=\"62,298 63.02,294.23 64.03,290.53 65.05,286.88 66.07,283.3 67.08,279.77 68.1,276.3 69.12,272.89 70.13,269.54 71.15,266.24 72.17,263 73.18,259.81 74.2,256.67 75.22,253.59 76.23,250.55 77.25,247.57 78.27,244.63 79.28,241.75 80.3,238.91 81.32,236.11 82.33,233.37 83.35,230.67 84.37,228.01 85.38,225.4 86.4,222.83 87.42,220.31 88.43,217.82 89.45,215.38 90.47,212.98 91.48,210.61 92.5,208.29 93.52,206 94.53,203.76 95.55,201.54 96.57,199.37 97.58,197.23 98.6,195.13 99.62,193.06 100.63,191.03 101.65,189.03 102.67,187.06 103.68,185.12 104.7,183.22 105.72,181.35 106.73,179.51 107.75,177.7 108.77,175.92 109.78,174.17 110.8,172.45 111.82,170.75 112.83,169.09 113.85,167.45 114.87,165.84 115.88,164.26 116.9,162.7 117.92,161.17 118.93,159.66 119.95,158.18 120.97,156.72 121.98,155.29 123,153.88 124.02,152.49 125.03,151.13 126.05,149.79 127.07,148.47 128.08,147.17 129.1,145.89 130.12,144.64 131.13,143.41 132.15,142.19 133.17,141 134.18,139.83 135.2,138.67 136.22,137.54 137.23,136.42 138.25,135.32 139.27,134.24 140.28,133.18 141.3,132.14 142.32,131.11 143.33,130.1 144.35,129.11 145.37,128.13 146.38,127.17 147.4,126.22 148.42,125.29 149.43,124.38 150.45,123.48 151.47,122.6 152.48,121.73 153.5,120.87 154.52,120.03 155.53,119.21 156.55,118.39 157.57,117.59 158.58,116.81 159.6,116.03 160.62,115.27 161.63,114.52 162.65,113.79 163.67,113.06 164.68,112.35 165.7,111.65 166.72,110.96 167.73,110.29 168.75,109.62 169.77,108.97 170.78,108.32 171.8,107.69 172.82,107.07 173.83,106.45 174.85,105.85 175.87,105.26 176.88,104.67 177.9,104.1 178.92,103.54 179.93,102.98 180.95,102.44 181.97,101.9 182.98,101.38 184,100.86 185.02,100.35 186.03,99.84 187.05,99.35 188.07,98.87 189.08,98.39 190.1,97.92 191.12,97.46 192.13,97 193.15,96.56 194.17,96.12 195.18,95.69 196.2,95.26 197.22,94.85 198.23,94.43 199.25,94.03 200.27,93.63 201.28,93.24 202.3,92.86 203.32,92.48 204.33,92.11 205.35,91.74 206.37,91.38 207.38,91.03 208.4,90.68 209.42,90.34 210.43,90.01 211.45,89.67 212.47,89.35 213.48,89.03 214.5,88.72 215.52,88.41 216.53,88.1 217.55,87.8 218.57,87.51 219.58,87.22 220.6,86.93 221.62,86.65 222.63,86.38 223.65,86.11 224.67,85.84 225.68,85.58 226.7,85.32 227.72,85.07 228.73,84.82 229.75,84.58 230.77,84.33 231.78,84.1 232.8,83.86 233.82,83.64 234.83,83.41 235.85,83.19 236.87,82.97 237.88,82.76 238.9,82.55 239.92,82.34 240.93,82.13 241.95,81.93 242.97,81.74 243.98,81.54 245,81.35 246.02,81.16 247.03,80.98 248.05,80.8 249.07,80.62 250.08,80.44 251.1,80.27 252.12,80.1 253.13,79.93 254.15,79.77 255.17,79.61 256.18,79.45 257.2,79.29 258.22,79.14 259.23,78.99 260.25,78.84 261.27,78.69 262.28,78.55 263.3,78.41 264.32,78.27 265.33,78.13 266.35,78 267.37,77.87 268.38,77.74 269.4,77.61 270.42,77.48 271.43,77.36 272.45,77.24 273.47,77.12 274.48,77 275.5,76.89 276.52,76.77 277.53,76.66 278.55,76.55 279.57,76.44 280.58,76.33 281.6,76.23 282.62,76.13 283.63,76.03 284.65,75.93 285.67,75.83 286.68,75.73 287.7,75.64 288.72,75.54 289.73,75.45 290.75,75.36 291.77,75.27 292.78,75.19 293.8,75.1 294.82,75.02 295.83,74.93 296.85,74.85 297.87,74.77 298.88,74.69 299.9,74.62 300.92,74.54 301.93,74.46 302.95,74.39 303.97,74.32 304.98,74.25 306,74.18 307.02,74.11 308.03,74.04 309.05,73.97 310.07,73.91 311.08,73.84 312.1,73.78 313.12,73.72 314.13,73.65 315.15,73.59 316.17,73.53 317.18,73.48 318.2,73.42 319.22,73.36 320.23,73.31 321.25,73.25 322.27,73.2 323.28,73.15 324.3,73.09 325.32,73.04 326.33,72.99 327.35,72.94 328.37,72.89 329.38,72.85 330.4,72.8 331.42,72.75 332.43,72.71 333.45,72.66 334.47,72.62 335.48,72.58 336.5,72.53 337.52,72.49 338.53,72.45 339.55,72.41 340.57,72.37 341.58,72.33 342.6,72.29 343.62,72.25 344.63,72.22 345.65,72.18 346.67,72.14 347.68,72.11 348.7,72.07 349.72,72.04 350.73,72.01 351.75,71.97 352.77,71.94 353.78,71.91 354.8,71.88 355.82,71.85 356.83,71.81 357.85,71.78 358.87,71.76 359.88,71.73 360.9,71.7 361.92,71.67 362.93,71.64 363.95,71.62 364.97,71.59 365.98,71.56 367,71.54\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"392\" y1=\"33\" x2=\"392\" y2=\"338\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"466\" y=\"50\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">t (ms)</text><text x=\"466\" y=\"71\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">↓</text><text x=\"466\" y=\"94\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">V_C (V)</text><line x1=\"123\" y1=\"298\" x2=\"123\" y2=\"153.8774\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"153.8774\" x2=\"123\" y2=\"153.8774\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"123\" cy=\"153.8774\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><circle cx=\"411\" cy=\"139\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><text x=\"468\" y=\"132\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">10</text><text x=\"468\" y=\"155\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">3.7927</text><line x1=\"407\" y1=\"167\" x2=\"520\" y2=\"167\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"184\" y1=\"298\" x2=\"184\" y2=\"100.856\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"100.856\" x2=\"184\" y2=\"100.856\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"184\" cy=\"100.856\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"411\" cy=\"211\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"468\" y=\"204\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">20</text><text x=\"468\" y=\"227\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">5.188</text><line x1=\"407\" y1=\"239\" x2=\"520\" y2=\"239\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"245\" y1=\"298\" x2=\"245\" y2=\"81.35060000000001\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"81.35060000000001\" x2=\"245\" y2=\"81.35060000000001\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"245\" cy=\"81.35060000000001\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><circle cx=\"411\" cy=\"283\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><text x=\"468\" y=\"276\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">30</text><text x=\"468\" y=\"299\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#7141aa\" text-anchor=\"middle\">5.7013</text><line x1=\"407\" y1=\"311\" x2=\"520\" y2=\"311\" stroke=\"#dbe6ed\" stroke-width=\"1\" /></svg>"
+    },
+    "th": {
+      "title": "วงจรพื้นฐานและ RC",
+      "subtitle": "ไล่กระแสและแรงดันก่อนดูการตอบสนองตามเวลา",
+      "hook": "ทำไมต่อโหลดแล้วแรงดันจากวงจรแบ่งแรงดันลดลง",
+      "outcomes": [
+        "ใช้กฎโอห์มและเคอร์ชอฟฟ์",
+        "คำนวณการชาร์จ RC",
+        "วิเคราะห์โหลดและไดโอด"
+      ],
+      "prerequisites": [
+        {
+          "question": "10 kΩ = ?",
+          "explanation": "10×1000 = 10000 Ω"
+        },
+        {
+          "question": "1 μF = ?",
+          "explanation": "10⁻⁶ F"
+        }
+      ],
+      "intuition": [
+        "โหลดเปิดทางไหลขนานกับตัวต้านทานล่าง ความต้านทานสมมูลส่วนนั้นจึงลดและรับส่วนแบ่งแรงดันน้อยลง",
+        "ระบุจุดต่อและเงื่อนไขเริ่มต้นก่อนเลือกสูตร"
+      ],
+      "glossary": [
+        {
+          "term": "V, I, R, P",
+          "meaning": "แรงดัน V กระแส A ความต้านทาน Ω กำลัง W"
+        },
+        {
+          "term": "C, τ, t, V_C",
+          "meaning": "ความจุ F ค่าคงตัวเวลา s เวลา s แรงดันตัวเก็บประจุ V"
+        },
+        {
+          "term": "R₁, R₂, R_L, Vₒ",
+          "meaning": "ตัวต้านทานบน ล่าง โหลด Ω และแรงดันออก V"
+        },
+        {
+          "term": "e, exp, t/τ",
+          "meaning": "e ≈ 2.71828, exp(x) = eˣ และ t/τ เป็นจำนวนค่าคงตัวเวลาที่ผ่านไป"
+        }
+      ],
+      "model": [
+        {
+          "heading": "ใช้กฎโอห์มและเคอร์ชอฟฟ์",
+          "body": [
+            "กระแสคือประจุต่อเวลา ที่จุดต่อไม่มีประจุสะสมกระแสเข้ารวมเท่ากับออก (KCL) รอบวงปิดผลรวมการเปลี่ยนแรงดันเป็นศูนย์ (KVL)",
+            "V = IR, P = VI, Rseries = ΣRᵢ, 1/Rparallel = Σ(1/Rᵢ)"
+          ]
+        },
+        {
+          "heading": "คำนวณการชาร์จ RC",
+          "body": [
+            "ต่อแหล่งคงที่ผ่าน R ไปยัง C ที่ว่าง แรงดัน C เพิ่มทำให้กระแสลด กราฟใช้ 6 V, 10 kΩ, 1 μF โดยใส่เวลา ms",
+            "τ = RC, V_C = Vᵢ(1−e^(−t/τ)), I = (Vᵢ−V_C)/R",
+            "เมื่อประจุสะสมบนแผ่นมากขึ้น แรงดันคร่อม R ลดลงจนเกือบศูนย์ หากถอดแหล่งจ่ายแล้วคายประจุผ่าน R แรงดันจะลดตาม V_C = V₀e^(−t/τ)"
+          ]
+        },
+        {
+          "heading": "วิเคราะห์โหลดและไดโอด",
+          "body": [
+            "อนุกรมมีกระแสร่วม ขนานมีแรงดันร่วม เมื่อมีโหลดแทน R₂ ด้วยค่าขนาน ไดโอดอุดมคติขณะนำมีแรงดันศูนย์ ขณะไบอัสกลับกระแสศูนย์",
+            "Vₒ = VᵢR₂/(R₁+R₂), R₂′ = R₂R_L/(R₂+R_L)",
+            "ไดโอดอุดมคติยอมให้กระแสตามแบบแผนไหลจากแอโนดไปแคโทด ทดสอบโดยสมมติว่าไดโอดเปิดวงจร ถ้าแรงดันแอโนดสูงกว่าคาโทดให้คำนวณใหม่ด้วยแบบจำลองลัดวงจร"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกนนอน t (ms) และแกนตั้ง V_C (V)",
+        "controls": "เลื่อนค่า t โดยคงค่าอื่นตามสมการ V_C = 6(1−exp(−t/10))",
+        "predict": "จาก t = 10 ms ไป t = 20 ms ค่า V_C เปลี่ยนอย่างไร",
+        "observe": "V_C = 3.7927 V → V_C = 5.188 V · หลังหนึ่งค่าคงตัวเวลาได้ประมาณ 63.2% ของแรงดันสุดท้าย",
+        "alt": "แกนนอน t (ms) และแกนตั้ง V_C (V) · V_C = 6(1−exp(−t/10)) · 10 ms → 3.7927 V, 20 ms → 5.188 V, 30 ms → 5.7013 V. หลังหนึ่งค่าคงตัวเวลาได้ประมาณ 63.2% ของแรงดันสุดท้าย"
+      },
+      "workedExamples": [
+        {
+          "question": "แบ่ง 6 V ด้วย 10 kΩ สองตัว หาแรงดันก่อนและหลังต่อโหลด 10 kΩ",
+          "steps": [
+            "Vₒ = 6×10/20 = 3 V",
+            "R₂′ = 5 kΩ, Vₒ′ = 6×5/15"
+          ],
+          "answer": "3 V → 2 V",
+          "check": "(6−2)/10 = 2/10+2/10 = 0.4 mA"
+        },
+        {
+          "question": "กราฟ RC หลัง 10 ms มีกระแสเท่าไร",
+          "steps": [
+            "τ = 10000×10⁻⁶ s = 10 ms",
+            "V_C ≈ 3.793 V, I = (6−3.793)/10000 A"
+          ],
+          "answer": "≈ 0.221 mA",
+          "check": "I₀/e = 0.6/e ≈ 0.221 mA"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้สูตรแบ่งแรงดันเดิมทั้งที่มีโหลด",
+          "correction": "รวมขนานก่อน"
+        },
+        {
+          "mistake": "คิดว่าไดโอดอุดมคตินำทุกทิศ",
+          "correction": "ตรวจขั้วแอโนดและแคโทด"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "แรงดันตกเท่ากันทุกตัวในอนุกรมไหม",
+          "hint": "V = IR",
+          "solution": [
+            "กระแสร่วมแต่ R อาจต่างกัน"
+          ],
+          "answer": "ขึ้นกับ R"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ใช้สมการกราฟหา V_C เมื่อ t = 20 ms",
+          "hint": "V_C = 6(1−exp(−t/10))",
+          "solution": [
+            "แทนค่าในหน่วยตามแกน t = 20 ms",
+            "V_C = 6(1−e⁻²) ≈ 5.188 V"
+          ],
+          "answer": "V_C = 5.188 V"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ต่อ 6 Ω กับ 3 Ω ขนานที่ 12 V กระแสรวมเท่าไร",
+          "hint": "KCL",
+          "solution": [
+            "12/6+12/3 = 2+4"
+          ],
+          "answer": "6 A"
+        }
+      ],
+      "recap": [
+        "ระบุจุดต่อและเงื่อนไขเริ่มต้นก่อนเลือกสูตร",
+        "τ = RC, V_C = Vᵢ(1−e^(−t/τ)), I = (Vᵢ−V_C)/R",
+        "หลังหนึ่งค่าคงตัวเวลาได้ประมาณ 63.2% ของแรงดันสุดท้าย"
+      ],
+      "exitCheck": [
+        {
+          "question": "ตัวต้านทานรับ 4 V และ 0.5 A กำลังเท่าไร",
+          "hint": "VI",
+          "solution": "2 W",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "จากแบบจำลองในภาพ เมื่อ t = 30 ms จะได้ V_C เท่าไร",
+          "hint": "V_C = 6(1−exp(−t/10))",
+          "solution": "V_C = 6(1−e⁻³) ≈ 5.7013 V",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ไดโอดอุดมคติไบอัสกลับมีกระแสเท่าไร",
+          "hint": "เหมือนวงจรเปิด",
+          "solution": "0 A",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างที่ 1",
+          "method": "(6−2)/10 = 2/10+2/10 = 0.4 mA"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่ 2",
+          "method": "I₀/e = 0.6/e ≈ 0.221 mA"
+        }
+      ]
+    },
+    "en": {
+      "title": "Basic circuits and RC",
+      "subtitle": "Trace current and voltage before studying transients",
+      "hook": "Why does a load lower a divider’s output?",
+      "outcomes": [
+        "Apply Ohm’s and Kirchhoff’s laws",
+        "Calculate RC charging",
+        "Analyse loads and diodes"
+      ],
+      "prerequisites": [
+        {
+          "question": "10 kΩ = ?",
+          "explanation": "10×1000 = 10000 Ω"
+        },
+        {
+          "question": "1 μF = ?",
+          "explanation": "10⁻⁶ F"
+        }
+      ],
+      "intuition": [
+        "A load creates a parallel path across the lower resistor, reducing that branch’s equivalent resistance and voltage share.",
+        "Identify nodes and initial conditions before selecting a formula."
+      ],
+      "glossary": [
+        {
+          "term": "V, I, R, P",
+          "meaning": "Voltage V, current A, resistance Ω and power W"
+        },
+        {
+          "term": "C, τ, t, V_C",
+          "meaning": "Capacitance F, time constant s, time s and capacitor voltage V"
+        },
+        {
+          "term": "R₁, R₂, R_L, Vₒ",
+          "meaning": "Upper, lower and load resistances in Ω and output voltage V"
+        },
+        {
+          "term": "e, exp, t/τ",
+          "meaning": "e ≈ 2.71828, exp(x) = eˣ and t/τ counts elapsed time constants"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Apply Ohm’s and Kirchhoff’s laws",
+          "body": [
+            "Current is charge flow per time. At a node with no accumulation inflow equals outflow (KCL). Signed voltage changes around a circuit loop sum to zero (KVL).",
+            "V = IR, P = VI, Rseries = ΣRᵢ, 1/Rparallel = Σ(1/Rᵢ)"
+          ]
+        },
+        {
+          "heading": "Calculate RC charging",
+          "body": [
+            "Drive an uncharged C through R with a constant source. Rising capacitor voltage reduces current. The plot uses 6 V, 10 kΩ and 1 μF with time in ms.",
+            "τ = RC, V_C = Vᵢ(1−e^(−t/τ)), I = (Vᵢ−V_C)/R",
+            "As charge builds, the voltage across R falls toward zero. Disconnecting the source and discharging through R gives V_C = V₀e^(−t/τ)."
+          ]
+        },
+        {
+          "heading": "Analyse loads and diodes",
+          "body": [
+            "Series parts share current. Parallel parts share voltage. Replace R₂ by the lower parallel equivalent under load. An ideal conducting diode has zero drop and a reverse-biased one has zero current.",
+            "Vₒ = VᵢR₂/(R₁+R₂), R₂′ = R₂R_L/(R₂+R_L)",
+            "An ideal diode allows conventional current from anode to cathode. First assume an open circuit. If the anode voltage exceeds the cathode voltage, recompute with a short circuit."
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal t (ms) and vertical V_C (V)",
+        "controls": "Adjust t with the other parameters fixed by V_C = 6(1−exp(−t/10))",
+        "predict": "From t = 10 ms to t = 20 ms how does V_C change?",
+        "observe": "V_C = 3.7927 V → V_C = 5.188 V · One time constant gives about 63.2% of final voltage.",
+        "alt": "Horizontal t (ms) and vertical V_C (V) · V_C = 6(1−exp(−t/10)) · 10 ms → 3.7927 V, 20 ms → 5.188 V, 30 ms → 5.7013 V. One time constant gives about 63.2% of final voltage."
+      },
+      "workedExamples": [
+        {
+          "question": "Divide 6 V with two 10 kΩ resistors. Find output before and after a 10 kΩ load.",
+          "steps": [
+            "Vₒ = 6×10/20 = 3 V",
+            "R₂′ = 5 kΩ, Vₒ′ = 6×5/15"
+          ],
+          "answer": "3 V → 2 V",
+          "check": "(6−2)/10 = 2/10+2/10 = 0.4 mA"
+        },
+        {
+          "question": "For the plotted RC circuit find current at 10 ms.",
+          "steps": [
+            "τ = 10000×10⁻⁶ s = 10 ms",
+            "V_C ≈ 3.793 V, I = (6−3.793)/10000 A"
+          ],
+          "answer": "≈ 0.221 mA",
+          "check": "I₀/e = 0.6/e ≈ 0.221 mA"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Ignoring divider loading",
+          "correction": "Reduce the parallel branch first."
+        },
+        {
+          "mistake": "Assuming both directions conduct",
+          "correction": "Check anode and cathode polarity."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Equal voltage drops for every series resistor?",
+          "hint": "V = IR",
+          "solution": [
+            "Same current but R can differ."
+          ],
+          "answer": "Depends on R"
+        },
+        {
+          "level": "Calculate",
+          "question": "Use the plotted model to find V_C at t = 20 ms",
+          "hint": "V_C = 6(1−exp(−t/10))",
+          "solution": [
+            "Use the axis units and substitute t = 20 ms",
+            "V_C = 6(1−e⁻²) ≈ 5.188 V"
+          ],
+          "answer": "V_C = 5.188 V"
+        },
+        {
+          "level": "Apply",
+          "question": "Parallel 6 Ω and 3 Ω across 12 V. Total current?",
+          "hint": "KCL",
+          "solution": [
+            "12/6+12/3 = 2+4"
+          ],
+          "answer": "6 A"
+        }
+      ],
+      "recap": [
+        "Identify nodes and initial conditions before selecting a formula.",
+        "τ = RC, V_C = Vᵢ(1−e^(−t/τ)), I = (Vᵢ−V_C)/R",
+        "One time constant gives about 63.2% of final voltage."
+      ],
+      "exitCheck": [
+        {
+          "question": "Power at 4 V and 0.5 A?",
+          "hint": "VI",
+          "solution": "2 W",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "In the plotted model, at t = 30 ms what is V_C?",
+          "hint": "V_C = 6(1−exp(−t/10))",
+          "solution": "V_C = 6(1−e⁻³) ≈ 5.7013 V",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Ideal reverse-biased diode current?",
+          "hint": "Model an open circuit.",
+          "solution": "0 A",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Check example 1",
+          "method": "(6−2)/10 = 2/10+2/10 = 0.4 mA"
+        },
+        {
+          "item": "Check example 2",
+          "method": "I₀/e = 0.6/e ≈ 0.221 mA"
+        }
+      ]
+    }
+  },
+  {
+    "id": "alternating-current",
+    "subjectId": "physics",
+    "group": "physics-2",
+    "number": 21,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Physics II - Midterm Handbook TH.pdf",
+        "url": "https://drive.google.com/file/d/1WcokNfRimN4nt18IkG3Iyx1cjfjml7D1/view",
+        "scope": "Physics II · chapter 9"
+      },
+      {
+        "title": "OpenStax · University Physics Volume 2 · Chapter 15",
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/15-summary",
+        "scope": "Peak vs RMS values, inductive and capacitive reactance, series RLC impedance, power, and resonance."
+      }
+    ],
+    "visualSpec": {
+      "type": "curve",
+      "formula": "v = 10 sin(πt/10)",
+      "x": [
+        0,
+        40
+      ],
+      "y": [
+        -10,
+        10
+      ],
+      "controls": [
+        {
+          "symbol": "t",
+          "min": 0,
+          "max": 40,
+          "step": 0.2,
+          "initial": 5
+        }
+      ],
+      "points": [
+        [
+          5,
+          10
+        ],
+        [
+          15,
+          -10
+        ],
+        [
+          20,
+          0
+        ]
+      ],
+      "xLabel": "t (ms)",
+      "yLabel": "v (V)",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"61\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"start\">v (V)</text><text x=\"367\" y=\"351\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">t (ms)</text><text x=\"365\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"end\">v = 10 sin(πt/10)</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"62\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"123\" y1=\"70\" x2=\"123\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"123\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">8</text><line x1=\"184\" y1=\"70\" x2=\"184\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"184\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">16</text><line x1=\"245\" y1=\"70\" x2=\"245\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"245\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">24</text><line x1=\"306\" y1=\"70\" x2=\"306\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"306\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">32</text><line x1=\"367\" y1=\"70\" x2=\"367\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"367\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">40</text><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-10</text><line x1=\"62\" y1=\"252.4\" x2=\"367\" y2=\"252.4\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"256.4\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-6</text><line x1=\"62\" y1=\"206.8\" x2=\"367\" y2=\"206.8\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"210.8\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-2</text><line x1=\"62\" y1=\"161.2\" x2=\"367\" y2=\"161.2\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"165.2\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"62\" y1=\"115.6\" x2=\"367\" y2=\"115.6\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"119.6\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">6</text><line x1=\"62\" y1=\"70\" x2=\"367\" y2=\"70\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"74\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">10</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><polyline points=\"62,184 63.02,179.23 64.03,174.46 65.05,169.71 66.07,164.99 67.08,160.3 68.1,155.65 69.12,151.05 70.13,146.51 71.15,142.03 72.17,137.63 73.18,133.31 74.2,129.08 75.22,124.94 76.23,120.91 77.25,116.99 78.27,113.19 79.28,109.51 80.3,105.96 81.32,102.55 82.33,99.28 83.35,96.16 84.37,93.2 85.38,90.39 86.4,87.75 87.42,85.27 88.43,82.97 89.45,80.85 90.47,78.91 91.48,77.15 92.5,75.58 93.52,74.2 94.53,73.01 95.55,72.02 96.57,71.22 97.58,70.62 98.6,70.22 99.62,70.03 100.63,70.03 101.65,70.22 102.67,70.62 103.68,71.22 104.7,72.02 105.72,73.01 106.73,74.2 107.75,75.58 108.77,77.15 109.78,78.91 110.8,80.85 111.82,82.97 112.83,85.27 113.85,87.75 114.87,90.39 115.88,93.2 116.9,96.16 117.92,99.28 118.93,102.55 119.95,105.96 120.97,109.51 121.98,113.19 123,116.99 124.02,120.91 125.03,124.94 126.05,129.08 127.07,133.31 128.08,137.63 129.1,142.03 130.12,146.51 131.13,151.05 132.15,155.65 133.17,160.3 134.18,164.99 135.2,169.71 136.22,174.46 137.23,179.23 138.25,184 139.27,188.77 140.28,193.54 141.3,198.29 142.32,203.01 143.33,207.7 144.35,212.35 145.37,216.95 146.38,221.49 147.4,225.97 148.42,230.37 149.43,234.69 150.45,238.92 151.47,243.06 152.48,247.09 153.5,251.01 154.52,254.81 155.53,258.49 156.55,262.04 157.57,265.45 158.58,268.72 159.6,271.84 160.62,274.8 161.63,277.61 162.65,280.25 163.67,282.73 164.68,285.03 165.7,287.15 166.72,289.09 167.73,290.85 168.75,292.42 169.77,293.8 170.78,294.99 171.8,295.98 172.82,296.78 173.83,297.38 174.85,297.78 175.87,297.97 176.88,297.97 177.9,297.78 178.92,297.38 179.93,296.78 180.95,295.98 181.97,294.99 182.98,293.8 184,292.42 185.02,290.85 186.03,289.09 187.05,287.15 188.07,285.03 189.08,282.73 190.1,280.25 191.12,277.61 192.13,274.8 193.15,271.84 194.17,268.72 195.18,265.45 196.2,262.04 197.22,258.49 198.23,254.81 199.25,251.01 200.27,247.09 201.28,243.06 202.3,238.92 203.32,234.69 204.33,230.37 205.35,225.97 206.37,221.49 207.38,216.95 208.4,212.35 209.42,207.7 210.43,203.01 211.45,198.29 212.47,193.54 213.48,188.77 214.5,184 215.52,179.23 216.53,174.46 217.55,169.71 218.57,164.99 219.58,160.3 220.6,155.65 221.62,151.05 222.63,146.51 223.65,142.03 224.67,137.63 225.68,133.31 226.7,129.08 227.72,124.94 228.73,120.91 229.75,116.99 230.77,113.19 231.78,109.51 232.8,105.96 233.82,102.55 234.83,99.28 235.85,96.16 236.87,93.2 237.88,90.39 238.9,87.75 239.92,85.27 240.93,82.97 241.95,80.85 242.97,78.91 243.98,77.15 245,75.58 246.02,74.2 247.03,73.01 248.05,72.02 249.07,71.22 250.08,70.62 251.1,70.22 252.12,70.03 253.13,70.03 254.15,70.22 255.17,70.62 256.18,71.22 257.2,72.02 258.22,73.01 259.23,74.2 260.25,75.58 261.27,77.15 262.28,78.91 263.3,80.85 264.32,82.97 265.33,85.27 266.35,87.75 267.37,90.39 268.38,93.2 269.4,96.16 270.42,99.28 271.43,102.55 272.45,105.96 273.47,109.51 274.48,113.19 275.5,116.99 276.52,120.91 277.53,124.94 278.55,129.08 279.57,133.31 280.58,137.63 281.6,142.03 282.62,146.51 283.63,151.05 284.65,155.65 285.67,160.3 286.68,164.99 287.7,169.71 288.72,174.46 289.73,179.23 290.75,184 291.77,188.77 292.78,193.54 293.8,198.29 294.82,203.01 295.83,207.7 296.85,212.35 297.87,216.95 298.88,221.49 299.9,225.97 300.92,230.37 301.93,234.69 302.95,238.92 303.97,243.06 304.98,247.09 306,251.01 307.02,254.81 308.03,258.49 309.05,262.04 310.07,265.45 311.08,268.72 312.1,271.84 313.12,274.8 314.13,277.61 315.15,280.25 316.17,282.73 317.18,285.03 318.2,287.15 319.22,289.09 320.23,290.85 321.25,292.42 322.27,293.8 323.28,294.99 324.3,295.98 325.32,296.78 326.33,297.38 327.35,297.78 328.37,297.97 329.38,297.97 330.4,297.78 331.42,297.38 332.43,296.78 333.45,295.98 334.47,294.99 335.48,293.8 336.5,292.42 337.52,290.85 338.53,289.09 339.55,287.15 340.57,285.03 341.58,282.73 342.6,280.25 343.62,277.61 344.63,274.8 345.65,271.84 346.67,268.72 347.68,265.45 348.7,262.04 349.72,258.49 350.73,254.81 351.75,251.01 352.77,247.09 353.78,243.06 354.8,238.92 355.82,234.69 356.83,230.37 357.85,225.97 358.87,221.49 359.88,216.95 360.9,212.35 361.92,207.7 362.93,203.01 363.95,198.29 364.97,193.54 365.98,188.77 367,184\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"392\" y1=\"33\" x2=\"392\" y2=\"338\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"466\" y=\"50\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">t (ms)</text><text x=\"466\" y=\"71\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">↓</text><text x=\"466\" y=\"94\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">v (V)</text><line x1=\"100.125\" y1=\"298\" x2=\"100.125\" y2=\"70\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"70\" x2=\"100.125\" y2=\"70\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"100.125\" cy=\"70\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><circle cx=\"411\" cy=\"139\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><text x=\"468\" y=\"132\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">5</text><text x=\"468\" y=\"155\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">10</text><line x1=\"407\" y1=\"167\" x2=\"520\" y2=\"167\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"176.375\" y1=\"298\" x2=\"176.375\" y2=\"298\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"298\" x2=\"176.375\" y2=\"298\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"176.375\" cy=\"298\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"411\" cy=\"211\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"468\" y=\"204\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">15</text><text x=\"468\" y=\"227\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">-10</text><line x1=\"407\" y1=\"239\" x2=\"520\" y2=\"239\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"214.5\" y1=\"298\" x2=\"214.5\" y2=\"184\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"184\" x2=\"214.5\" y2=\"184\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"214.5\" cy=\"184\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><circle cx=\"411\" cy=\"283\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><text x=\"468\" y=\"276\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">20</text><text x=\"468\" y=\"299\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#7141aa\" text-anchor=\"middle\">0</text><line x1=\"407\" y1=\"311\" x2=\"520\" y2=\"311\" stroke=\"#dbe6ed\" stroke-width=\"1\" /></svg>"
+    },
+    "th": {
+      "title": "กระแสสลับและการสั่นพ้อง",
+      "subtitle": "จากคลื่นไซน์สู่กำลังจริงใน RLC อนุกรม",
+      "hook": "ถ้าแรงดันเฉลี่ยเป็นศูนย์ ทำไมตัวต้านทานยังร้อน",
+      "outcomes": [
+        "แปลงยอดเป็น RMS",
+        "เชื่อมรูปคลื่นกับรีแอกแตนซ์",
+        "หากำลังและเรโซแนนซ์"
+      ],
+      "prerequisites": [
+        {
+          "question": "20 ms กี่วินาที",
+          "explanation": "0.020 s"
+        },
+        {
+          "question": "กำลังในตัวต้านทานคืออะไร",
+          "explanation": "P = VI = I²R"
+        }
+      ],
+      "intuition": [
+        "แรงดันและกระแสของตัวต้านทานกลับทิศพร้อมกัน ผลคูณจึงไม่ติดลบ ค่ารากกำลังสองเฉลี่ยบอกผลความร้อนเทียบกับไฟตรง",
+        "แยกค่าขณะหนึ่ง ค่ายอด และ RMS ก่อนคำนวณกำลัง"
+      ],
+      "glossary": [
+        {
+          "term": "Vₚ, Vᵣₘₛ, f, T",
+          "meaning": "แรงดันยอดและค่าประสิทธิผล V ความถี่ Hz คาบ s"
+        },
+        {
+          "term": "ω, L, C, X_L, X_C",
+          "meaning": "ความถี่เชิงมุม rad/s ความเหนี่ยวนำ H ความจุ F รีแอกแตนซ์ Ω"
+        },
+        {
+          "term": "R, Z, φ, P",
+          "meaning": "ความต้านทานและอิมพีแดนซ์ Ω มุมแรงดันเทียบกระแส กำลังจริง W"
+        }
+      ],
+      "model": [
+        {
+          "heading": "แปลงยอดเป็น RMS",
+          "body": [
+            "ยกกำลังสอง เฉลี่ยหนึ่งคาบ แล้วถอดราก สำหรับไซน์ไม่มีออฟเซต ค่าเฉลี่ยกำลังสองของไซน์เท่ากับครึ่งหนึ่ง",
+            "Vᵣₘₛ = Vₚ/√2, Vpp = 2Vₚ, f = 1/T"
+          ]
+        },
+        {
+          "heading": "เชื่อมรูปคลื่นกับรีแอกแตนซ์",
+          "body": [
+            "กราฟเป็นไซน์ 50 Hz เริ่มที่ศูนย์ เวลาเป็น ms ยิ่งความถี่สูงขดยิ่งต้านการเปลี่ยนกระแส แต่รีแอกแตนซ์ตัวเก็บประจุยิ่งลด",
+            "v = Vₚ sin(ωt), ω = 2πf, X_L = ωL, X_C = 1/(ωC)",
+            "จาก f = 50 Hz ได้ T = 20 ms หนึ่งในสี่คาบให้ยอดบวก สามในสี่คาบให้ยอดลบ ถ้าแทน t เป็น ms มุมเรเดียนจะเท่ากับ πt/10"
+          ]
+        },
+        {
+          "heading": "หากำลังและเรโซแนนซ์",
+          "body": [
+            "วงจรอนุกรมในสภาวะไซน์คงตัว รีแอกแตนซ์หักล้างกันที่เรโซแนนซ์ กระแสสูงสุดเมื่อแรงดัน RMS คงที่และ R คงที่เป็นบวก ถ้า X_L มากกว่า X_C กระแสล้าหลัง",
+            "∣Z∣ = √(R²+(X_L−X_C)²), Iᵣₘₛ = Vᵣₘₛ/∣Z∣, cos φ = R/∣Z∣, P = Iᵣₘₛ²R, f₀ = 1/(2π√(LC))",
+            "tan φ = (X_L−X_C)/R, P = Vᵣₘₛ Iᵣₘₛ cos φ"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกนนอน t (ms) และแกนตั้ง v (V)",
+        "controls": "เลื่อนค่า t โดยคงค่าอื่นตามสมการ v = 10 sin(πt/10)",
+        "predict": "จาก t = 5 ms ไป t = 15 ms ค่า v เปลี่ยนอย่างไร",
+        "observe": "v = 10 V → v = -10 V · เวลาห่างครึ่งคาบ แรงดันกลับเครื่องหมาย",
+        "alt": "แกนนอน t (ms) และแกนตั้ง v (V) · v = 10 sin(πt/10) · 5 ms → 10 V, 15 ms → -10 V, 20 ms → 0 V. เวลาห่างครึ่งคาบ แรงดันกลับเครื่องหมาย"
+      },
+      "workedExamples": [
+        {
+          "question": "ป้อนไซน์ยอด 10 V ให้ 5 Ω ล้วน หากำลังเฉลี่ย",
+          "steps": [
+            "Vᵣₘₛ = 10/√2 V",
+            "P = (100/2)/5"
+          ],
+          "answer": "10 W",
+          "check": "Ppeak = 100/5 = 20 W, Pavg = 20/2 = 10 W"
+        },
+        {
+          "question": "อนุกรม R = 30 Ω, L = 20 mH, C = 100 μF ที่ ω = 1000 rad/s และ 12 V RMS หา I และ P",
+          "steps": [
+            "X_L = 20 Ω, X_C = 10 Ω, ∣Z∣ = √1000 Ω",
+            "I = 12/√1000 A, P = 144×30/1000 W"
+          ],
+          "answer": "≈ 0.3795 A, 4.32 W",
+          "check": "VI cos φ = 12×(12/√1000)×(30/√1000) = 4.32 W"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้ยอดแทน RMS",
+          "correction": "แปลงก่อนหากำลังเฉลี่ย"
+        },
+        {
+          "mistake": "บวกรีแอกแตนซ์ทั้งสอง",
+          "correction": "เฟสต่างกันจึงใช้ผลต่างในอนุกรม"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "เมื่อ X_L = X_C จะเหลืออิมพีแดนซ์อะไร",
+          "hint": "ดูผลต่าง",
+          "solution": [
+            "X_L−X_C = 0"
+          ],
+          "answer": "∣Z∣ = R"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ใช้สมการกราฟหา v เมื่อ t = 15 ms",
+          "hint": "v = 10 sin(πt/10)",
+          "solution": [
+            "แทนค่าในหน่วยตามแกน t = 15 ms",
+            "v = 10 sin(3π/2) = -10 V"
+          ],
+          "answer": "v = -10 V"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "หา f₀ เมื่อ L = 20 mH, C = 100 μF",
+          "hint": "แปลงเป็น H และ F",
+          "solution": [
+            "1/(2π√(0.02×0.0001))"
+          ],
+          "answer": "≈ 112.54 Hz"
+        }
+      ],
+      "recap": [
+        "แยกค่าขณะหนึ่ง ค่ายอด และ RMS ก่อนคำนวณกำลัง",
+        "v = Vₚ sin(ωt), ω = 2πf, X_L = ωL, X_C = 1/(ωC)",
+        "เวลาห่างครึ่งคาบ แรงดันกลับเครื่องหมาย"
+      ],
+      "exitCheck": [
+        {
+          "question": "ไซน์ยอด 12 V มี Vpp เท่าไร",
+          "hint": "2Vₚ",
+          "solution": "24 V",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "จากแบบจำลองในภาพ เมื่อ t = 20 ms จะได้ v เท่าไร",
+          "hint": "v = 10 sin(πt/10)",
+          "solution": "v = 10 sin(2π) = 0 V",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ที่เรโซแนนซ์ 12 V RMS กับ R = 30 Ω ได้ I เท่าไร",
+          "hint": "∣Z∣ = R",
+          "solution": "0.4 A RMS",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างที่ 1",
+          "method": "Ppeak = 100/5 = 20 W, Pavg = 20/2 = 10 W"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่ 2",
+          "method": "VI cos φ = 12×(12/√1000)×(30/√1000) = 4.32 W"
+        }
+      ]
+    },
+    "en": {
+      "title": "Alternating current and resonance",
+      "subtitle": "From sine waves to real power in series RLC",
+      "hook": "Why does a resistor warm under zero mean voltage?",
+      "outcomes": [
+        "Convert peak to RMS",
+        "Connect the waveform to reactance",
+        "Find power and resonance"
+      ],
+      "prerequisites": [
+        {
+          "question": "Convert 20 ms to seconds.",
+          "explanation": "0.020 s"
+        },
+        {
+          "question": "Power in a resistor?",
+          "explanation": "P = VI = I²R"
+        }
+      ],
+      "intuition": [
+        "Resistor voltage and current reverse together. Their product stays nonnegative. The root mean square gives the equivalent DC heating effect.",
+        "Distinguish instantaneous, peak and RMS values before calculating power."
+      ],
+      "glossary": [
+        {
+          "term": "Vₚ, Vᵣₘₛ, f, T",
+          "meaning": "Peak and effective voltages V, frequency Hz and period s"
+        },
+        {
+          "term": "ω, L, C, X_L, X_C",
+          "meaning": "Angular frequency rad/s, inductance H, capacitance F and reactances Ω"
+        },
+        {
+          "term": "R, Z, φ, P",
+          "meaning": "Resistance and impedance Ω, voltage phase relative to current and real power W"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Convert peak to RMS",
+          "body": [
+            "Square, average over a cycle and take the root. A pure sine with no offset has mean squared sine of one half.",
+            "Vᵣₘₛ = Vₚ/√2, Vpp = 2Vₚ, f = 1/T"
+          ]
+        },
+        {
+          "heading": "Connect the waveform to reactance",
+          "body": [
+            "The plot is a 50 Hz sine starting at zero with time in ms. Higher frequency increases inductive opposition but reduces capacitive reactance.",
+            "v = Vₚ sin(ωt), ω = 2πf, X_L = ωL, X_C = 1/(ωC)",
+            "For f = 50 Hz the period is 20 ms. The positive and negative peaks occur at quarter and three-quarter cycle. Time in ms gives phase πt/10 radians."
+          ]
+        },
+        {
+          "heading": "Find power and resonance",
+          "body": [
+            "In sinusoidal steady state series reactances cancel at resonance. Current peaks at fixed RMS supply and fixed positive R. Current lags when X_L exceeds X_C.",
+            "∣Z∣ = √(R²+(X_L−X_C)²), Iᵣₘₛ = Vᵣₘₛ/∣Z∣, cos φ = R/∣Z∣, P = Iᵣₘₛ²R, f₀ = 1/(2π√(LC))",
+            "tan φ = (X_L−X_C)/R, P = Vᵣₘₛ Iᵣₘₛ cos φ"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal t (ms) and vertical v (V)",
+        "controls": "Adjust t with the other parameters fixed by v = 10 sin(πt/10)",
+        "predict": "From t = 5 ms to t = 15 ms how does v change?",
+        "observe": "v = 10 V → v = -10 V · Half a cycle reverses the voltage sign.",
+        "alt": "Horizontal t (ms) and vertical v (V) · v = 10 sin(πt/10) · 5 ms → 10 V, 15 ms → -10 V, 20 ms → 0 V. Half a cycle reverses the voltage sign."
+      },
+      "workedExamples": [
+        {
+          "question": "Pure 5 Ω resistor driven by 10 V peak sine. Average power?",
+          "steps": [
+            "Vᵣₘₛ = 10/√2 V",
+            "P = (100/2)/5"
+          ],
+          "answer": "10 W",
+          "check": "Ppeak = 100/5 = 20 W, Pavg = 20/2 = 10 W"
+        },
+        {
+          "question": "Series R = 30 Ω, L = 20 mH, C = 100 μF at ω = 1000 rad/s with 12 V RMS. Find I and P.",
+          "steps": [
+            "X_L = 20 Ω, X_C = 10 Ω, ∣Z∣ = √1000 Ω",
+            "I = 12/√1000 A, P = 144×30/1000 W"
+          ],
+          "answer": "≈ 0.3795 A, 4.32 W",
+          "check": "VI cos φ = 12×(12/√1000)×(30/√1000) = 4.32 W"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Using peak for RMS",
+          "correction": "Convert before finding mean power."
+        },
+        {
+          "mistake": "Adding both reactances",
+          "correction": "Opposite reactive phases require subtraction in series."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "What remains when X_L = X_C?",
+          "hint": "Look at the difference.",
+          "solution": [
+            "X_L−X_C = 0"
+          ],
+          "answer": "∣Z∣ = R"
+        },
+        {
+          "level": "Calculate",
+          "question": "Use the plotted model to find v at t = 15 ms",
+          "hint": "v = 10 sin(πt/10)",
+          "solution": [
+            "Use the axis units and substitute t = 15 ms",
+            "v = 10 sin(3π/2) = -10 V"
+          ],
+          "answer": "v = -10 V"
+        },
+        {
+          "level": "Apply",
+          "question": "Find f₀ for L = 20 mH and C = 100 μF.",
+          "hint": "Convert to H and F.",
+          "solution": [
+            "1/(2π√(0.02×0.0001))"
+          ],
+          "answer": "≈ 112.54 Hz"
+        }
+      ],
+      "recap": [
+        "Distinguish instantaneous, peak and RMS values before calculating power.",
+        "v = Vₚ sin(ωt), ω = 2πf, X_L = ωL, X_C = 1/(ωC)",
+        "Half a cycle reverses the voltage sign."
+      ],
+      "exitCheck": [
+        {
+          "question": "Peak-to-peak for a 12 V peak sine?",
+          "hint": "2Vₚ",
+          "solution": "24 V",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "In the plotted model, at t = 20 ms what is v?",
+          "hint": "v = 10 sin(πt/10)",
+          "solution": "v = 10 sin(2π) = 0 V",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "At resonance with 12 V RMS and R = 30 Ω find I.",
+          "hint": "∣Z∣ = R",
+          "solution": "0.4 A RMS",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Check example 1",
+          "method": "Ppeak = 100/5 = 20 W, Pavg = 20/2 = 10 W"
+        },
+        {
+          "item": "Check example 2",
+          "method": "VI cos φ = 12×(12/√1000)×(30/√1000) = 4.32 W"
+        }
+      ]
+    }
+  }
+]

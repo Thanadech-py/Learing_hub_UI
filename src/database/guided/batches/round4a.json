@@ -1,0 +1,2148 @@
+[
+  {
+    "id": "functions-surfaces-contours",
+    "subjectId": "mathematics",
+    "group": "math-2-midterm",
+    "number": 8,
+    "level": "Beginner",
+    "sources": [
+      {
+        "title": "040283112 · Engineering Mathematics II · Syllabus 2/2569",
+        "url": "https://drive.google.com/file/d/1bTzEoDgSD4XxnyyGMinoJlm_y5f2cPsy/view",
+        "scope": "Teaching outline, week 1 · page 3"
+      },
+      {
+        "title": "Week 1",
+        "url": "https://drive.google.com/file/d/1Cco6W9WQRVpRJ0GXkXj-iAlug_kG5fFa/view",
+        "scope": "Instructor material · Functions, surfaces and contours"
+      },
+      {
+        "title": "OpenStax Calculus 3",
+        "url": "https://drive.google.com/file/d/17qksTC2n8jkPwpwabWDa2tKt1iW2XHwX/view",
+        "scope": "§4.1 and 2.6"
+      },
+      {
+        "title": "Ch. 4 Key Concepts - Calculus Volume 3 ∣ OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-3/pages/4-key-concepts",
+        "scope": "OpenStax Calculus Vol. 3 §4.1 and 2.6"
+      }
+    ],
+    "visualSpec": {
+      "type": "contours",
+      "formula": "x² + y² = k",
+      "x": [
+        -2.3,
+        2.3
+      ],
+      "y": [
+        -2.3,
+        2.3
+      ],
+      "controls": [
+        {
+          "symbol": "k",
+          "min": 0,
+          "max": 4,
+          "step": 0.25,
+          "initial": 2
+        }
+      ],
+      "points": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1.4142135623730951
+        ],
+        [
+          3,
+          1.7320508075688772
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><line x1=\"44\" y1=\"180\" x2=\"316\" y2=\"180\" stroke=\"#17334b\" stroke-width=\"2\" /><line x1=\"180\" y1=\"316\" x2=\"180\" y2=\"44\" stroke=\"#17334b\" stroke-width=\"2\" /><text x=\"331\" y=\"185\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x</text><text x=\"180\" y=\"31\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y</text><text x=\"61.739130434782595\" y=\"339\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-2</text><text x=\"22\" y=\"303.2608695652174\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-2</text><line x1=\"61.739130434782595\" y1=\"313.04347826086956\" x2=\"61.739130434782595\" y2=\"307.1304347826087\" stroke=\"#17334b\" stroke-width=\"2\" /><line x1=\"46.95652173913042\" y1=\"298.2608695652174\" x2=\"52.8695652173913\" y2=\"298.2608695652174\" stroke=\"#17334b\" stroke-width=\"2\" /><text x=\"120.8695652173913\" y=\"339\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-1</text><text x=\"22\" y=\"244.1304347826087\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-1</text><line x1=\"120.8695652173913\" y1=\"313.04347826086956\" x2=\"120.8695652173913\" y2=\"307.1304347826087\" stroke=\"#17334b\" stroke-width=\"2\" /><line x1=\"46.95652173913042\" y1=\"239.1304347826087\" x2=\"52.8695652173913\" y2=\"239.1304347826087\" stroke=\"#17334b\" stroke-width=\"2\" /><text x=\"239.1304347826087\" y=\"339\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><text x=\"22\" y=\"125.86956521739131\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"239.1304347826087\" y1=\"313.04347826086956\" x2=\"239.1304347826087\" y2=\"307.1304347826087\" stroke=\"#17334b\" stroke-width=\"2\" /><line x1=\"46.95652173913042\" y1=\"120.86956521739131\" x2=\"52.8695652173913\" y2=\"120.86956521739131\" stroke=\"#17334b\" stroke-width=\"2\" /><text x=\"298.2608695652174\" y=\"339\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><text x=\"22\" y=\"66.7391304347826\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"298.2608695652174\" y1=\"313.04347826086956\" x2=\"298.2608695652174\" y2=\"307.1304347826087\" stroke=\"#17334b\" stroke-width=\"2\" /><line x1=\"46.95652173913042\" y1=\"61.739130434782595\" x2=\"52.8695652173913\" y2=\"61.739130434782595\" stroke=\"#17334b\" stroke-width=\"2\" /><polyline points=\"239.13,180 239.05,176.91 238.81,173.82 238.4,170.75 237.84,167.71 237.12,164.7 236.24,161.73 235.2,158.81 234.02,155.95 232.69,153.16 231.21,150.43 229.59,147.8 227.84,145.24 225.95,142.79 223.94,140.43 221.81,138.19 219.57,136.06 217.21,134.05 214.76,132.16 212.2,130.41 209.57,128.79 206.84,127.31 204.05,125.98 201.19,124.8 198.27,123.76 195.3,122.88 192.29,122.16 189.25,121.6 186.18,121.19 183.09,120.95 180,120.87 176.91,120.95 173.82,121.19 170.75,121.6 167.71,122.16 164.7,122.88 161.73,123.76 158.81,124.8 155.95,125.98 153.16,127.31 150.43,128.79 147.8,130.41 145.24,132.16 142.79,134.05 140.43,136.06 138.19,138.19 136.06,140.43 134.05,142.79 132.16,145.24 130.41,147.8 128.79,150.43 127.31,153.16 125.98,155.95 124.8,158.81 123.76,161.73 122.88,164.7 122.16,167.71 121.6,170.75 121.19,173.82 120.95,176.91 120.87,180 120.95,183.09 121.19,186.18 121.6,189.25 122.16,192.29 122.88,195.3 123.76,198.27 124.8,201.19 125.98,204.05 127.31,206.84 128.79,209.57 130.41,212.2 132.16,214.76 134.05,217.21 136.06,219.57 138.19,221.81 140.43,223.94 142.79,225.95 145.24,227.84 147.8,229.59 150.43,231.21 153.16,232.69 155.95,234.02 158.81,235.2 161.73,236.24 164.7,237.12 167.71,237.84 170.75,238.4 173.82,238.81 176.91,239.05 180,239.13 183.09,239.05 186.18,238.81 189.25,238.4 192.29,237.84 195.3,237.12 198.27,236.24 201.19,235.2 204.05,234.02 206.84,232.69 209.57,231.21 212.2,229.59 214.76,227.84 217.21,225.95 219.57,223.94 221.81,221.81 223.94,219.57 225.95,217.21 227.84,214.76 229.59,212.2 231.21,209.57 232.69,206.84 234.02,204.05 235.2,201.19 236.24,198.27 237.12,195.3 237.84,192.29 238.4,189.25 238.81,186.18 239.05,183.09 239.13,180\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"239.1304347826087\" cy=\"180\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#1663ac\"/><polyline points=\"263.62,180 263.51,175.62 263.16,171.26 262.59,166.92 261.8,162.61 260.77,158.36 259.53,154.16 258.07,150.03 256.39,145.99 254.51,142.04 252.42,138.19 250.13,134.46 247.65,130.85 244.99,127.37 242.14,124.05 239.13,120.87 235.95,117.86 232.63,115.01 229.15,112.35 225.54,109.87 221.81,107.58 217.96,105.49 214.01,103.61 209.97,101.93 205.84,100.47 201.64,99.23 197.39,98.2 193.08,97.41 188.74,96.84 184.38,96.49 180,96.38 175.62,96.49 171.26,96.84 166.92,97.41 162.61,98.2 158.36,99.23 154.16,100.47 150.03,101.93 145.99,103.61 142.04,105.49 138.19,107.58 134.46,109.87 130.85,112.35 127.37,115.01 124.05,117.86 120.87,120.87 117.86,124.05 115.01,127.37 112.35,130.85 109.87,134.46 107.58,138.19 105.49,142.04 103.61,145.99 101.93,150.03 100.47,154.16 99.23,158.36 98.2,162.61 97.41,166.92 96.84,171.26 96.49,175.62 96.38,180 96.49,184.38 96.84,188.74 97.41,193.08 98.2,197.39 99.23,201.64 100.47,205.84 101.93,209.97 103.61,214.01 105.49,217.96 107.58,221.81 109.87,225.54 112.35,229.15 115.01,232.63 117.86,235.95 120.87,239.13 124.05,242.14 127.37,244.99 130.85,247.65 134.46,250.13 138.19,252.42 142.04,254.51 145.99,256.39 150.03,258.07 154.16,259.53 158.36,260.77 162.61,261.8 166.92,262.59 171.26,263.16 175.62,263.51 180,263.62 184.38,263.51 188.74,263.16 193.08,262.59 197.39,261.8 201.64,260.77 205.84,259.53 209.97,258.07 214.01,256.39 217.96,254.51 221.81,252.42 225.54,250.13 229.15,247.65 232.63,244.99 235.95,242.14 239.13,239.13 242.14,235.95 244.99,232.63 247.65,229.15 250.13,225.54 252.42,221.81 254.51,217.96 256.39,214.01 258.07,209.97 259.53,205.84 260.77,201.64 261.8,197.39 262.59,193.08 263.16,188.74 263.51,184.38 263.62,180\" stroke=\"#007768\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"263.623062818583\" cy=\"180\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><polyline points=\"282.42,180 282.28,174.64 281.86,169.29 281.16,163.98 280.18,158.71 278.93,153.49 277.4,148.35 275.61,143.3 273.56,138.34 271.25,133.5 268.7,128.79 265.89,124.22 262.86,119.8 259.59,115.55 256.11,111.47 252.42,107.58 248.53,103.89 244.45,100.41 240.2,97.14 235.78,94.11 231.21,91.3 226.5,88.75 221.66,86.44 216.7,84.39 211.65,82.6 206.51,81.07 201.29,79.82 196.02,78.84 190.71,78.14 185.36,77.72 180,77.58 174.64,77.72 169.29,78.14 163.98,78.84 158.71,79.82 153.49,81.07 148.35,82.6 143.3,84.39 138.34,86.44 133.5,88.75 128.79,91.3 124.22,94.11 119.8,97.14 115.55,100.41 111.47,103.89 107.58,107.58 103.89,111.47 100.41,115.55 97.14,119.8 94.11,124.22 91.3,128.79 88.75,133.5 86.44,138.34 84.39,143.3 82.6,148.35 81.07,153.49 79.82,158.71 78.84,163.98 78.14,169.29 77.72,174.64 77.58,180 77.72,185.36 78.14,190.71 78.84,196.02 79.82,201.29 81.07,206.51 82.6,211.65 84.39,216.7 86.44,221.66 88.75,226.5 91.3,231.21 94.11,235.78 97.14,240.2 100.41,244.45 103.89,248.53 107.58,252.42 111.47,256.11 115.55,259.59 119.8,262.86 124.22,265.89 128.79,268.7 133.5,271.25 138.34,273.56 143.3,275.61 148.35,277.4 153.49,278.93 158.71,280.18 163.98,281.16 169.29,281.86 174.64,282.28 180,282.42 185.36,282.28 190.71,281.86 196.02,281.16 201.29,280.18 206.51,278.93 211.65,277.4 216.7,275.61 221.66,273.56 226.5,271.25 231.21,268.7 235.78,265.89 240.2,262.86 244.45,259.59 248.53,256.11 252.42,252.42 256.11,248.53 259.59,244.45 262.86,240.2 265.89,235.78 268.7,231.21 271.25,226.5 273.56,221.66 275.61,216.7 277.4,211.65 278.93,206.51 280.18,201.29 281.16,196.02 281.86,190.71 282.28,185.36 282.42,180\" stroke=\"#b44518\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"282.41691731711626\" cy=\"180\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><polyline points=\"298.26,180 298.1,173.81 297.61,167.64 296.8,161.5 295.68,155.41 294.23,149.39 292.47,143.46 290.41,137.62 288.04,131.9 285.37,126.31 282.42,120.87 279.18,115.59 275.68,110.49 271.91,105.58 267.88,100.87 263.62,96.38 259.13,92.12 254.42,88.09 249.51,84.32 244.41,80.82 239.13,77.58 233.69,74.63 228.1,71.96 222.38,69.59 216.54,67.53 210.61,65.77 204.59,64.32 198.5,63.2 192.36,62.39 186.19,61.9 180,61.74 173.81,61.9 167.64,62.39 161.5,63.2 155.41,64.32 149.39,65.77 143.46,67.53 137.62,69.59 131.9,71.96 126.31,74.63 120.87,77.58 115.59,80.82 110.49,84.32 105.58,88.09 100.87,92.12 96.38,96.38 92.12,100.87 88.09,105.58 84.32,110.49 80.82,115.59 77.58,120.87 74.63,126.31 71.96,131.9 69.59,137.62 67.53,143.46 65.77,149.39 64.32,155.41 63.2,161.5 62.39,167.64 61.9,173.81 61.74,180 61.9,186.19 62.39,192.36 63.2,198.5 64.32,204.59 65.77,210.61 67.53,216.54 69.59,222.38 71.96,228.1 74.63,233.69 77.58,239.13 80.82,244.41 84.32,249.51 88.09,254.42 92.12,259.13 96.38,263.62 100.87,267.88 105.58,271.91 110.49,275.68 115.59,279.18 120.87,282.42 126.31,285.37 131.9,288.04 137.62,290.41 143.46,292.47 149.39,294.23 155.41,295.68 161.5,296.8 167.64,297.61 173.81,298.1 180,298.26 186.19,298.1 192.36,297.61 198.5,296.8 204.59,295.68 210.61,294.23 216.54,292.47 222.38,290.41 228.1,288.04 233.69,285.37 239.13,282.42 244.41,279.18 249.51,275.68 254.42,271.91 259.13,267.88 263.62,263.62 267.88,259.13 271.91,254.42 275.68,249.51 279.18,244.41 282.42,239.13 285.37,233.69 288.04,228.1 290.41,222.38 292.47,216.54 294.23,210.61 295.68,204.59 296.8,198.5 297.61,192.36 298.1,186.19 298.26,180\" stroke=\"#17334b\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"298.2608695652174\" cy=\"180\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#17334b\"/><line x1=\"350\" y1=\"29\" x2=\"350\" y2=\"339\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"69\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x² + y² = k</text><line x1=\"366\" y1=\"88\" x2=\"524\" y2=\"88\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"125\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">k = 1     r = 1</text><text x=\"445\" y=\"167\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">k = 2     r = √2</text><text x=\"445\" y=\"209\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">k = 3     r = √3</text><text x=\"445\" y=\"251\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">k = 4     r = 2</text><text x=\"445\" y=\"293\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">r = √k</text></svg>"
+    },
+    "week": 1,
+    "sourceReview": {
+      "syllabusChecked": true,
+      "weeklyMaterialChecked": true,
+      "keepDraft": false,
+      "webReviewPending": true
+    },
+    "th": {
+      "title": "ฟังก์ชันหลายตัวแปร ผิวและเส้นระดับ",
+      "subtitle": "อ่านความสูง รูปตัด และแผนที่จากสมการเดียว",
+      "hook": "มองแผนที่แผ่นเดียว รู้ได้อย่างไรว่าตรงไหนชัน",
+      "outcomes": [
+        "หาโดเมน",
+        "อ่านเส้นระดับ",
+        "จำแนกรูปตัดและผิว"
+      ],
+      "prerequisites": [
+        {
+          "question": "√(4 − x) ใช้ได้เมื่อใด",
+          "explanation": "4 − x ≥ 0 จึงได้ x ≤ 4"
+        },
+        {
+          "question": "จุด (3,4) ไกลจากศูนย์เท่าไร",
+          "explanation": "√(3² + 4²) = 5"
+        }
+      ],
+      "intuition": [
+        "เซนเซอร์วัดความสูงที่ตำแหน่ง (x,y) ได้ค่า z หนึ่งค่า เซตของตำแหน่งที่วัดได้คือโดเมน เมื่อนำตำแหน่งและความสูงมาวางรวมกัน เราจะเห็นผิวในสามมิติ",
+        "ลองเดินตามแกน x โดยให้ y คงที่ จะเห็นรูปตัดด้านข้าง ถ้าเปลี่ยนมาตรึงความสูงแล้วลากเส้นผ่านทุกตำแหน่งที่สูงเท่ากัน จะได้เส้นระดับ"
+      ],
+      "glossary": [
+        {
+          "term": "x,y,z",
+          "meaning": "ตำแหน่งสองแกนกับความสูงในหน่วยพิกัด"
+        },
+        {
+          "term": "k, r",
+          "meaning": "ระดับคงที่และระยะจากจุดกำเนิด"
+        },
+        {
+          "term": "f, T",
+          "meaning": "กฎให้ผลลัพธ์เดียวต่ออินพุตที่ยอมรับ"
+        },
+        {
+          "term": "ln, √",
+          "meaning": "ลอการิทึมธรรมชาติและรากที่สองไม่ติดลบ"
+        }
+      ],
+      "model": [
+        {
+          "heading": "หาโดเมน",
+          "body": [
+            "ตรวจเงื่อนไขพร้อมกัน ทั้งตัวส่วนไม่เป็นศูนย์ ใต้รากคู่ไม่ติดลบ และใน ln ต้องบวก",
+            "เช่น √(y−x)/x รับได้เมื่อ y ≥ x และ x ≠ 0 จุด (1,1) จึงใช้ได้ แต่ (0,1) ใช้ไม่ได้เพราะตัวส่วนเป็นศูนย์"
+          ]
+        },
+        {
+          "heading": "อ่านเส้นระดับ",
+          "body": [
+            "เมื่อ z = x² + y² รูปตัดแนวตั้งผ่านแกน z เป็นพาราโบลา เมื่อมองจากด้านบน เส้นที่มีความสูงเพิ่มทีละเท่า ๆ กันจะเป็นวงที่ชิดกันขึ้นเมื่อออกห่างจากศูนย์กลาง",
+            "แทน z = k ก่อนวาดในระนาบ xy ระดับติดลบของผิวนี้ไม่มีจุด ส่วน k = 0 เหลือจุดเดียว",
+            "z = x²+y² = k     ⇒     r = √k    (k ≥ 0)"
+          ]
+        },
+        {
+          "heading": "จำแนกรูปตัดและผิว",
+          "body": [
+            "การตรึง x หรือ y ให้รูปตัดแนวตั้ง การตรึงผลลัพธ์ของฟังก์ชันสามตัวแปรมักให้ผิวในอวกาศ",
+            "จำแนกผิวกำลังสองโดยจัดกำลังสองสมบูรณ์และทำข้างขวาให้เป็น 1 ถ้ากำลังสองทั้งสามมีเครื่องหมายบวกจะได้ทรงรี ถ้าลบหนึ่งพจน์จะได้ไฮเพอร์โบลอยด์แผ่นเดียว ถ้าลบสองพจน์จะได้สองแผ่น",
+            "เทียบ x²+y² = z² (กรวยคู่), x²+y² = 4 (ทรงกระบอกที่ z เป็นอิสระ) และ z = x²−y² (อานม้า) สำหรับผิวทรงกลม ตำแหน่งภายในแผ่นวงกลมที่ฉายลงบนระนาบ xy ให้ความสูงสองค่า จึงต้องแยกผิวบนกับผิวล่าง"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "x,y สเกลเท่ากัน",
+        "controls": "เลื่อน k เพื่อเน้นวง",
+        "predict": "เพิ่ม k จาก 1 ไป 4 แล้วรัศมีเพิ่มกี่เท่า",
+        "observe": "รัศมีเพิ่มเป็น 2 เท่า",
+        "alt": "เส้นระดับของ z = x² + y² ที่ความสูง 1, 2, 3 และ 4 ลองไล่ตามแกน x บวก"
+      },
+      "workedExamples": [
+        {
+          "question": "ถ้า h = √(9−x²−y²) เซนเซอร์ไปตรงไหนได้บ้าง และเส้น h = 2 มีรูปร่างอย่างไร",
+          "steps": [
+            "จำนวนใต้รากต้องไม่ติดลบ ย้ายข้างได้ x²+y² ≤ 9 จึงไปได้ทั่วแผ่นวงกลมรัศมี 3 รวมขอบ",
+            "แทนค่าความสูง จะได้ √(9−x²−y²) = 2 ทั้งสองข้างไม่ติดลบจึงยกกำลังสองได้ 9−x²−y² = 4",
+            "ได้วงกลมรัศมี √5 ลองจุด (2,1) จะได้ √(9−4−1) = 2 พอดี ผิวทั้งหมดคือครึ่งทรงกลมด้านบน"
+          ],
+          "answer": "x²+y² ≤ 9, r = √5",
+          "check": "ที่ r = 3 ได้ h = 0 และที่ r = √5 ได้ h² + r² = 4 + 5 = 9"
+        },
+        {
+          "question": "เซตระดับ T = 9 ของ T(x,y,z) = x²+y²+z² คืออะไร",
+          "steps": [
+            "x²+y²+z² = 9",
+            "หาค่าระยะโดยถอดราก"
+          ],
+          "answer": "ทุกจุดห่างจากจุดกำเนิด 3 หน่วย เมื่อมีสามตัวแปรจึงได้ผิวระดับเป็นผิวทรงกลม",
+          "check": "(1,2,2) ให้ 1 + 4 + 4 = 9"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "วาดแค่ขอบของโดเมนราก",
+          "correction": "รวมภายในที่ผ่านเงื่อนไขด้วย"
+        },
+        {
+          "mistake": "เทียบระยะเส้นระดับต่างช่วง",
+          "correction": "ใช้ช่วงความสูงเท่ากัน"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "ทำไม x²+y² = 4 จึงเป็นผิวในสามมิติ",
+          "hint": "ตัวแปรใดหายไป",
+          "solution": [
+            "ลอง z = 0 และ z = 1",
+            "ทุกค่า z ให้รูปตัดเป็นวงกลมเดิม เมื่อซ้อนกันจึงเป็นทรงกระบอก"
+          ],
+          "answer": "ทรงกระบอก"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "หาโดเมนของ ln(y−x²)",
+          "hint": "ตรวจภายใน ln",
+          "solution": [
+            "y − x² > 0",
+            "ในลอการิทึมต้องเป็นบวก จึงได้ y > x² ไม่รวมเส้นพาราโบลา"
+          ],
+          "answer": "y > x²"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ตัด z = x²−y² ตามแนวแกนทั้งสองบนพื้น",
+          "hint": "ตรึงทีละแกน",
+          "solution": [
+            "เปรียบเทียบ (1,0) กับ (0,1)",
+            "เมื่อ y = 0 ได้ z = x² เมื่อ x = 0 ได้ z = −y² ความโค้งสวนทางกันจึงเป็นผิวอานม้า"
+          ],
+          "answer": "โค้งสวนทางกัน"
+        }
+      ],
+      "recap": [
+        "เดินจากรัศมี 1 ถึง √2 แล้วเทียบกับจาก √3 ถึง 2 ทั้งคู่สูงขึ้นหนึ่งหน่วย แต่ช่วงหลังเดินแนวราบสั้นกว่า เมื่อระดับสูงขึ้นเท่า ๆ กัน เส้นที่อยู่ชิดกันจึงบอกว่าทางที่เดินข้ามเส้นนั้นชันกว่า",
+        "รัศมีเพิ่มเป็น 2 เท่า"
+      ],
+      "exitCheck": [
+        {
+          "question": "√(1−x²−y²) รับ (1,1) ไหม",
+          "hint": "ดูใต้ราก",
+          "solution": "ไม่ เพราะ 1 − 2 = −1",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "k = 16 ให้รัศมีใด",
+          "hint": "ถอดราก",
+          "solution": "√16 = 4",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ตรึง y = 2 ใน z = x²+y² ได้อะไร",
+          "hint": "แทน y",
+          "solution": "z = x² + 4",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "ที่ r = 3 ได้ h = 0 และที่ r = √5 ได้ h² + r² = 4 + 5 = 9"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "(1,2,2) ให้ 1 + 4 + 4 = 9"
+        },
+        {
+          "item": "เอกสารประจำสัปดาห์",
+          "method": "ตรวจเทียบหัวข้อกับแผนการสอนและเอกสารผู้สอนสัปดาห์ 1 แล้ว รอตรวจหน้าเว็บ"
+        }
+      ],
+      "note": "ตรวจเทียบหัวข้อกับแผนการสอนและเอกสารผู้สอนสัปดาห์ 1 แล้ว รอตรวจหน้าเว็บ"
+    },
+    "en": {
+      "title": "Functions, surfaces and contours",
+      "subtitle": "Read heights, slices and maps from one equation.",
+      "hook": "How can a flat map tell us how steep a hill is?",
+      "outcomes": [
+        "Find the domain",
+        "Read contours",
+        "Classify slices and surfaces"
+      ],
+      "prerequisites": [
+        {
+          "question": "When is √(4 − x) real?",
+          "explanation": "4 − x ≥ 0 gives x ≤ 4."
+        },
+        {
+          "question": "How far is (3,4) from zero?",
+          "explanation": "√(3² + 4²) = 5"
+        }
+      ],
+      "intuition": [
+        "A sensor at (x,y) reports one height z. The domain is the set of allowed locations. Plotting each location with its reading builds a surface.",
+        "Hold y fixed and walk along x to see a side profile. Hold height fixed instead and trace all locations with that reading to obtain a contour."
+      ],
+      "glossary": [
+        {
+          "term": "x,y,z",
+          "meaning": "Planar coordinates and height in coordinate units"
+        },
+        {
+          "term": "k, r",
+          "meaning": "Fixed level and distance from the origin"
+        },
+        {
+          "term": "f, T",
+          "meaning": "Rules giving one output per allowed input"
+        },
+        {
+          "term": "ln, √",
+          "meaning": "Natural logarithm and nonnegative square root"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Find the domain",
+          "body": [
+            "Intersect all restrictions. Denominators cannot vanish, even roots require nonnegative inputs and ln needs positive arguments.",
+            "For √(y−x)/x require y ≥ x and x ≠ 0. The point (1,1) works. At (0,1) the denominator vanishes."
+          ]
+        },
+        {
+          "heading": "Read contours",
+          "body": [
+            "For z = x² + y², vertical sections are parabolas. Overhead, equal height steps give rings that crowd together as you move outward.",
+            "Set z = k and draw in the xy-plane. This surface has no negative levels and k = 0 leaves one point.",
+            "z = x²+y² = k     ⇒     r = √k    (k ≥ 0)"
+          ]
+        },
+        {
+          "heading": "Classify slices and surfaces",
+          "body": [
+            "Fixing x or y gives a vertical slice. Fixing the output of a three-variable function often gives a surface in space.",
+            "To classify a quadric, first center it and normalize the constant. A sum of three positive squares equal to 1 gives an ellipsoid. One negative square gives a one-sheet hyperboloid and two give two sheets.",
+            "Compare x²+y² = z² (cone), x²+y² = 4 (cylinder, free z) and z = x²−y² (saddle). The sphere requires two height branches except on its equator."
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Equal x,y scales",
+        "controls": "Vary k to highlight a ring.",
+        "predict": "How does radius scale from k = 1 to 4?",
+        "observe": "Radius grows by a factor of 2.",
+        "alt": "Contours of z = x² + y² at heights 1, 2, 3 and 4. Follow the positive x-axis."
+      },
+      "workedExamples": [
+        {
+          "question": "For h = √(9−x²−y²), where can the sensor go? What shape is the contour h = 2?",
+          "steps": [
+            "The radicand must be nonnegative. Rearrange to x²+y² ≤ 9, a filled disk of radius 3 including its rim.",
+            "Set √(9−x²−y²) = 2. Both sides are nonnegative, so squaring gives 9−x²−y² = 4.",
+            "The contour is a circle of radius √5. Test (2,1) to get √(9−4−1) = 2. The whole surface is the upper hemisphere."
+          ],
+          "answer": "x²+y² ≤ 9, r = √5",
+          "check": "At r = 3, h = 0. At r = √5, h² + r² = 4 + 5 = 9."
+        },
+        {
+          "question": "What is the level set T = 9 of T(x,y,z) = x²+y²+z²?",
+          "steps": [
+            "x²+y²+z² = 9",
+            "Take the square root to recover distance."
+          ],
+          "answer": "Each point is distance 3 from the origin. Three inputs give a spherical level surface.",
+          "check": "(1,2,2) gives 1 + 4 + 4 = 9."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Drawing just the rim for a square-root domain",
+          "correction": "Include allowed interior points."
+        },
+        {
+          "mistake": "Comparing unequal contour increments",
+          "correction": "Use equal height increments."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Why is x²+y² = 4 a surface in space?",
+          "hint": "Which variable is absent?",
+          "solution": [
+            "Try z = 0 and z = 1.",
+            "Every z gives the same circle. Stack these circles to form a cylinder."
+          ],
+          "answer": "Cylinder"
+        },
+        {
+          "level": "Calculate",
+          "question": "Find the domain of ln(y−x²).",
+          "hint": "Inspect the argument of ln.",
+          "solution": [
+            "y − x² > 0",
+            "The argument must be positive, so y > x². Exclude the parabola itself."
+          ],
+          "answer": "y > x²"
+        },
+        {
+          "level": "Apply",
+          "question": "Slice z = x²−y² along the two coordinate axes in the base.",
+          "hint": "Fix one axis at a time.",
+          "solution": [
+            "Compare (1,0) with (0,1).",
+            "Set y = 0 for z = x² and x = 0 for z = −y². Opposite curvatures reveal a saddle."
+          ],
+          "answer": "Opposite curvatures"
+        }
+      ],
+      "recap": [
+        "Walk from radius 1 to √2, then from √3 to 2. Both climbs gain one unit of height, but the second takes less horizontal travel. Closer contours for equal height steps mean a steeper slope across them.",
+        "Radius grows by a factor of 2."
+      ],
+      "exitCheck": [
+        {
+          "question": "Does √(1−x²−y²) accept (1,1)?",
+          "hint": "Check the radicand.",
+          "solution": "No, since 1 − 2 = −1.",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Radius at k = 16?",
+          "hint": "Take a root.",
+          "solution": "√16 = 4",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Slice z = x²+y² at y = 2.",
+          "hint": "Substitute y.",
+          "solution": "z = x² + 4",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "At r = 3, h = 0. At r = √5, h² + r² = 4 + 5 = 9."
+        },
+        {
+          "item": "Second example check",
+          "method": "(1,2,2) gives 1 + 4 + 4 = 9."
+        },
+        {
+          "item": "Weekly instructor material",
+          "method": "Scope checked against the syllabus and Week 1 instructor material. Web review pending."
+        }
+      ],
+      "note": "Scope checked against the syllabus and Week 1 instructor material. Web review pending."
+    }
+  },
+  {
+    "id": "limits-and-continuity",
+    "subjectId": "mathematics",
+    "group": "math-2-midterm",
+    "number": 9,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "040283112 · Engineering Mathematics II · Syllabus 2/2569",
+        "url": "https://drive.google.com/file/d/1bTzEoDgSD4XxnyyGMinoJlm_y5f2cPsy/view",
+        "scope": "Teaching outline, week 2 · page 3"
+      },
+      {
+        "title": "Week 2",
+        "url": "https://drive.google.com/file/d/17xShd1aCtzuwvJQZQD7cb2GvFWIsucVv/view",
+        "scope": "Instructor material · Limits and continuity"
+      },
+      {
+        "title": "OpenStax Calculus 3",
+        "url": "https://drive.google.com/file/d/17qksTC2n8jkPwpwabWDa2tKt1iW2XHwX/view",
+        "scope": "§4.2"
+      },
+      {
+        "title": "Ch. 4 Key Concepts - Calculus Volume 3 ∣ OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-3/pages/4-key-concepts",
+        "scope": "OpenStax Calculus Vol. 3 §4.2"
+      }
+    ],
+    "visualSpec": {
+      "type": "paths",
+      "formula": "f = xy/(x²+y²)",
+      "x": [
+        -1,
+        1
+      ],
+      "y": [
+        -1,
+        1
+      ],
+      "controls": [
+        {
+          "symbol": "m",
+          "min": -3,
+          "max": 3,
+          "step": 0.25,
+          "initial": 1
+        }
+      ],
+      "points": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0.5
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><line x1=\"44\" y1=\"316\" x2=\"44\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"44\" y=\"201\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-1</text><line x1=\"316\" y1=\"316\" x2=\"316\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"316\" y=\"201\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"44\" y1=\"316\" x2=\"316\" y2=\"316\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"171\" y=\"321\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-1</text><line x1=\"44\" y1=\"44\" x2=\"316\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"171\" y=\"49\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"44\" y1=\"180\" x2=\"316\" y2=\"180\" stroke=\"#17334b\" stroke-width=\"2\" /><line x1=\"180\" y1=\"316\" x2=\"180\" y2=\"44\" stroke=\"#17334b\" stroke-width=\"2\" /><text x=\"331\" y=\"185\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x</text><text x=\"180\" y=\"31\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y</text><line x1=\"44\" y1=\"180\" x2=\"316\" y2=\"180\" stroke=\"#1663ac\" stroke-width=\"4\" /><line x1=\"180\" y1=\"316\" x2=\"180\" y2=\"44\" stroke=\"#1663ac\" stroke-width=\"4\" /><line x1=\"44\" y1=\"316\" x2=\"316\" y2=\"44\" stroke=\"#b44518\" stroke-width=\"4\" /><circle cx=\"180\" cy=\"180\" r=\"8\" stroke=\"#17334b\" stroke-width=\"2\" fill=\"white\"/><line x1=\"350\" y1=\"29\" x2=\"350\" y2=\"339\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"69\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">xy / (x² + y²)</text><line x1=\"366\" y1=\"88\" x2=\"524\" y2=\"88\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"125\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">x = 0   →   0</text><text x=\"445\" y=\"167\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">y = 0   →   0</text><text x=\"445\" y=\"209\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">y = x   →   1/2</text><text x=\"445\" y=\"251\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">(x,y) ≠ (0,0)</text></svg>"
+    },
+    "week": 2,
+    "sourceReview": {
+      "syllabusChecked": true,
+      "weeklyMaterialChecked": true,
+      "keepDraft": false,
+      "webReviewPending": true
+    },
+    "th": {
+      "title": "ลิมิตและความต่อเนื่อง",
+      "subtitle": "แยกการหักล้างด้วยเส้นทางจากการพิสูจน์ด้วยขอบเขต",
+      "hook": "ถ้าเดินเข้าหาจุดเดียวกันสองทางแล้วได้ค่าเท่ากัน ทางที่สามจะให้ค่าต่างออกไปได้ไหม",
+      "outcomes": [
+        "เปรียบเทียบเส้นทาง",
+        "ใช้ทฤษฎีบทบีบ",
+        "เติมค่าให้ต่อเนื่อง"
+      ],
+      "prerequisites": [
+        {
+          "question": "เมื่อใดใช้การแทนค่าผลหารได้",
+          "explanation": "เมื่อทั้งคู่ต่อเนื่องและตัวส่วนไม่เป็นศูนย์"
+        },
+        {
+          "question": "0/0 สรุปอะไรได้ไหม",
+          "explanation": "ยังไม่ได้ เช่น x/x กับ x²/x ให้ลิมิตต่างกันที่ 0"
+        }
+      ],
+      "intuition": [
+        "ลิมิตบอกแนวโน้มของค่ารอบจุดเป้าหมาย แม้ไม่มีเซนเซอร์ที่จุดนั้นเลยก็ยังหาลิมิตได้ บนระนาบมีทางเข้าใกล้ทั้งเส้นตรงและเส้นโค้งไม่จำกัดจำนวน",
+        "ถ้าลิมิตเท่ากับ L จุดในโดเมนทุกจุดที่ใกล้พอต้องให้ค่าใกล้ L เมื่อพบสองทางที่ผลต่างกันก็หักล้างได้ทันที แต่การลองไม่กี่ทางแล้วตรงกันยังพิสูจน์ไม่ได้"
+      ],
+      "glossary": [
+        {
+          "term": "m, L",
+          "meaning": "ความชันเส้นทางและลิมิตเป้าหมาย"
+        },
+        {
+          "term": "r, C, p",
+          "meaning": "ระยะ √(x²+y²) ค่าคงตัวบวก และเลขชี้กำลังบวก"
+        },
+        {
+          "term": "g(0,0)",
+          "meaning": "ค่าจริงที่จุดต้นกำเนิด"
+        },
+        {
+          "term": "∣f−L∣, θ",
+          "meaning": "ขนาดความต่างจากลิมิต และมุมจากแกน x บวกในระนาบ"
+        }
+      ],
+      "model": [
+        {
+          "heading": "เปรียบเทียบเส้นทาง",
+          "body": [
+            "เริ่มจากแทนค่าเมื่อสูตรต่อเนื่อง ถ้าได้ 0/0 ยังตัดสินไม่ได้ ลองเปรียบเทียบเส้นทางเมื่อตัวเศษและตัวส่วนเล็กลงเร็วพอ ๆ กัน",
+            "แทน y = mx แล้วให้ x เข้าหาศูนย์ ถ้าค่าลิมิตที่ได้ขึ้นกับ m ลิมิตสองตัวแปรจะไม่มีอยู่"
+          ]
+        },
+        {
+          "heading": "ใช้ทฤษฎีบทบีบ",
+          "body": [
+            "หาขอบบนที่ไม่ขึ้นกับเส้นทาง ถ้าเลือก r เล็กแล้วขอบบนหดสู่ศูนย์ ความผิดพลาดก็หดตาม",
+            "0 ≤ ∣f − L∣ ≤ C rᵖ    (p > 0, C > 0)    ⇒    f → L",
+            "ถ้าจะพิสูจน์ ให้ใช้ r เป็นระยะจากจุดกำเนิด เพราะ ∣x∣ ≤ r และ ∣y∣ ≤ r ถ้าจัดรูปจนขอบเขตบนเหลือกำลังบวกของ r ความคลาดเคลื่อนจะลดลงจนถึงศูนย์",
+            "เช่น ถ้า ∣f∣ ≤ 2r และต้องการ ∣f∣ < 0.01 เพียงเลือก 0 < r < 0.005 ไม่ว่าจะเดินเข้ามาจากทิศใด"
+          ]
+        },
+        {
+          "heading": "เติมค่าให้ต่อเนื่อง",
+          "body": [
+            "ถ้าต้องการพิสูจน์ว่ามีลิมิต ให้หาขอบเขตที่ใช้ได้ทุกทิศ ฟังก์ชันต่อเนื่องเมื่อมีค่าที่จุดนั้น มีลิมิต และสองค่านี้เท่ากัน",
+            "พิสูจน์ลิมิตก่อนแล้วจึงเทียบค่าที่จุด ถ้าลิมิตไม่มีอยู่การเติมเพียงจุดเดียวไม่ช่วย"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกน x,y ไร้หน่วย",
+        "controls": "ปรับ m ใน y = mx",
+        "predict": "เส้นตรงให้ค่าใด",
+        "observe": "อัตราส่วน m/(1+m²) ต่างกันได้แม้จะเข้าใกล้จุดเดียวกัน",
+        "alt": "สำหรับ f = xy/(x²+y²) เดินตามแกนไหนก็ได้ 0 แต่ตามเส้น y = x จะได้ 1/2 ตลอดทางก่อนถึงจุดกำเนิด"
+      },
+      "workedExamples": [
+        {
+          "question": "กำหนด g = x²y/(x²+y²) นอกจุดกำเนิด ต้องเติม g(0,0) เท่าไรจึงต่อเนื่อง",
+          "steps": [
+            "แยก y ออกมา จะเหลือ x²/(x²+y²) ซึ่งอยู่ระหว่าง 0 กับ 1 เพราะตัวส่วนบวกกำลังสองเพิ่มเข้าไป",
+            "จึงได้ ∣g∣ ≤ ∣y∣ ≤ √(x²+y²) ขอบเขตนี้ใช้ได้แม้เข้าใกล้ตามทางโค้งหรือทางวน",
+            "ระยะลู่เข้าศูนย์ ทฤษฎีบทบีบจึงให้ลิมิตเป็น 0 เลือก g(0,0) = 0 เพื่อให้ค่าที่จุดตรงกับลิมิต"
+          ],
+          "answer": "g(0,0) = 0",
+          "check": "ใช้พิกัดขั้วได้ g = r cos²θ sin θ จึงมีขนาดไม่เกิน r เพราะไซน์และโคไซน์มีขนาดไม่เกิน 1"
+        },
+        {
+          "question": "ลอง y = mx และ y = x² กับ x²y/(x⁴+y²) ที่จุดกำเนิด",
+          "steps": [
+            "y = mx ⇒ mx³/(x⁴ + m²x²)",
+            "y = x² ⇒ x⁴/(2x⁴) = 1/2 เมื่อ x ≠ 0"
+          ],
+          "answer": "เมื่อ m ไม่เป็นศูนย์ ได้ mx/(x²+m²) → 0 ทั้งสองแกนก็ได้ 0 แต่พาราโบลาให้ 1/2 จึงไม่มีลิมิต",
+          "check": "ที่ (0.1,0) ได้ 0 แต่ (0.1,0.01) ได้ 1/2 และผลต่างคงอยู่เมื่อย่อเส้นทาง"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ทุกเส้นตรงตรงกันจึงสรุปทันที",
+          "correction": "ต้องครอบคลุมเส้นโค้งด้วย"
+        },
+        {
+          "mistake": "ใช้ค่า ณ จุดแทนลิมิตเสมอ",
+          "correction": "ตรวจความต่อเนื่องก่อน"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "หาลิมิต (x²+y)/(x+y) เมื่อ (x,y) เข้าใกล้ (2,1)",
+          "hint": "ตรวจตัวส่วนก่อน",
+          "solution": [
+            "2 + 1 = 3",
+            "ตัวส่วนเข้าใกล้ 3 จึงแทนค่าได้ (4+1)/3 = 5/3"
+          ],
+          "answer": "5/3"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "กำหนดค่าที่จุดกำเนิดให้ xy/(x²+y²) ต่อเนื่องได้หรือไม่",
+          "hint": "ลองแกนกับแนวทแยง",
+          "solution": [
+            "แทน y = 0 และ y = x",
+            "ไม่ได้ บน y = x ได้ x²/(2x²) = 1/2 แต่บน y = 0 ได้ 0 จึงไม่มีลิมิตร่วม"
+          ],
+          "answer": "เติมไม่ได้"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "หาขอบเขตของ x³/(x²+y²) ใกล้จุดกำเนิด",
+          "hint": "แยกตัวประกอบ x",
+          "solution": [
+            "0 ≤ x²/(x²+y²) ≤ 1 เมื่อ r > 0",
+            "ดึง x ออกมา ค่าสัมบูรณ์ทั้งหมดจึงไม่เกิน ∣x∣ ซึ่งลู่เข้าศูนย์"
+          ],
+          "answer": "ลิมิต 0"
+        }
+      ],
+      "recap": [
+        "สำหรับ xy/(x²+y²) เดินตามทั้งสองแกนได้ศูนย์ แต่เดินทแยง y = x ได้ 1/2 เส้นทางที่ขัดกันก็พอหักล้างลิมิตได้ ส่วนการยืนยันว่ามีต้องหาเหตุผลที่ครอบคลุมทุกทิศ",
+        "อัตราส่วน m/(1+m²) ต่างกันได้แม้จะเข้าใกล้จุดเดียวกัน"
+      ],
+      "exitCheck": [
+        {
+          "question": "ในรูปถ้า y = −x ได้เท่าไร",
+          "hint": "ลบที่เศษ",
+          "solution": "−x²/(2x²) = −1/2",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "ถ้า ∣f∣ ≤ 2r² แล้วลิมิตเมื่อ r → 0 คืออะไร",
+          "hint": "บีบจากสองด้าน",
+          "solution": "−2r² ≤ f ≤ 2r² ⇒ 0",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ลิมิต 5 แต่ค่าเดิม 3 แก้อย่างไร",
+          "hint": "เทียบกับลิมิต",
+          "solution": "เปลี่ยนเป็น 5",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "ใช้พิกัดขั้วได้ g = r cos²θ sin θ จึงมีขนาดไม่เกิน r เพราะไซน์และโคไซน์มีขนาดไม่เกิน 1"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "ที่ (0.1,0) ได้ 0 แต่ (0.1,0.01) ได้ 1/2 และผลต่างคงอยู่เมื่อย่อเส้นทาง"
+        },
+        {
+          "item": "เอกสารประจำสัปดาห์",
+          "method": "ตรวจเทียบหัวข้อกับแผนการสอนและเอกสารผู้สอนสัปดาห์ 2 แล้ว รอตรวจหน้าเว็บ"
+        }
+      ],
+      "note": "ตรวจเทียบหัวข้อกับแผนการสอนและเอกสารผู้สอนสัปดาห์ 2 แล้ว รอตรวจหน้าเว็บ"
+    },
+    "en": {
+      "title": "Limits and continuity",
+      "subtitle": "Separate path counterexamples from bounds that prove a limit.",
+      "hook": "If two routes give the same reading, can a third disagree?",
+      "outcomes": [
+        "Compare paths",
+        "Apply squeezing",
+        "Extend continuously"
+      ],
+      "prerequisites": [
+        {
+          "question": "When can a quotient be evaluated by substitution?",
+          "explanation": "When both parts are continuous and the denominator is nonzero."
+        },
+        {
+          "question": "Does 0/0 determine a limit?",
+          "explanation": "No. The limits of x/x and x²/x differ at 0."
+        }
+      ],
+      "intuition": [
+        "A limit describes readings near the target. The sensor at the target may even be missing. In the plane there are infinitely many straight and curved approaches.",
+        "A single limit L requires every sufficiently close allowed point to give a value close to L. Two conflicting paths disprove it. Matching paths alone cannot prove it."
+      ],
+      "glossary": [
+        {
+          "term": "m, L",
+          "meaning": "Path slope and proposed limit"
+        },
+        {
+          "term": "r, C, p",
+          "meaning": "Distance √(x²+y²), positive constant and positive exponent"
+        },
+        {
+          "term": "g(0,0)",
+          "meaning": "Actual value at the origin"
+        },
+        {
+          "term": "∣f−L∣, θ",
+          "meaning": "Absolute error from the proposed limit and polar angle from the positive x-axis"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Compare paths",
+          "body": [
+            "Start with substitution where the expression is continuous. A result of 0/0 leaves the question open. Compare paths if numerator and denominator shrink at similar rates.",
+            "Set y = mx and take x toward zero. If the resulting limit depends on m, the two-variable limit fails."
+          ]
+        },
+        {
+          "heading": "Apply squeezing",
+          "body": [
+            "Find a path-independent upper bound. If it shrinks to zero with r, the error must follow.",
+            "0 ≤ ∣f − L∣ ≤ C rᵖ    (p > 0, C > 0)    ⇒    f → L",
+            "For a proof, measure distance r from the origin. Since ∣x∣ ≤ r and ∣y∣ ≤ r, a leftover power of r can force the error down to zero.",
+            "For instance, if ∣f∣ ≤ 2r and the goal is ∣f∣ < 0.01, it suffices to take 0 < r < 0.005 in any direction."
+          ]
+        },
+        {
+          "heading": "Extend continuously",
+          "body": [
+            "To establish a limit, try a bound that covers all directions. A function is continuous when the point value exists, the limit exists and they agree.",
+            "Establish the limit before comparing the point value. No single assignment repairs a missing limit."
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Unitless axes x,y",
+        "controls": "Change m in y = mx.",
+        "predict": "What does each straight path give?",
+        "observe": "The ratio m/(1+m²) varies even at the same destination.",
+        "alt": "For f = xy/(x²+y²), the axes give 0. The diagonal y = x gives 1/2 all the way in."
+      },
+      "workedExamples": [
+        {
+          "question": "Set g = x²y/(x²+y²) away from the origin. Which value g(0,0) makes g continuous?",
+          "steps": [
+            "Factor out y. The ratio x²/(x²+y²) lies between 0 and 1 because the denominator includes another square.",
+            "Thus ∣g∣ ≤ ∣y∣ ≤ √(x²+y²). This bound works even if the path curves or spirals.",
+            "The distance tends to zero, so the squeeze theorem gives limit 0. Set g(0,0) = 0 to match it."
+          ],
+          "answer": "g(0,0) = 0",
+          "check": "Polar substitution gives g = r cos²θ sin θ, bounded in magnitude by r since sine and cosine have magnitude at most 1."
+        },
+        {
+          "question": "Try y = mx and y = x² for x²y/(x⁴+y²) at the origin.",
+          "steps": [
+            "y = mx ⇒ mx³/(x⁴ + m²x²)",
+            "y = x² ⇒ x⁴/(2x⁴) = 1/2 for x ≠ 0."
+          ],
+          "answer": "Each nonzero slope gives mx/(x²+m²) → 0. Both axes give 0. The parabola gives 1/2, so the limit fails.",
+          "check": "At (0.1,0) get 0 versus 1/2 at (0.1,0.01). The gap persists along the paths."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Relying on straight paths alone",
+          "correction": "Curves must also be covered."
+        },
+        {
+          "mistake": "Equating point values with limits automatically",
+          "correction": "Check continuity first."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Evaluate (x²+y)/(x+y) as (x,y) approaches (2,1).",
+          "hint": "Test the denominator first.",
+          "solution": [
+            "2 + 1 = 3",
+            "The denominator tends to 3, so substitute to get (4+1)/3 = 5/3."
+          ],
+          "answer": "5/3"
+        },
+        {
+          "level": "Calculate",
+          "question": "Can any choice at the origin repair xy/(x²+y²)?",
+          "hint": "Compare an axis and the diagonal.",
+          "solution": [
+            "Use y = 0 and y = x.",
+            "No. On y = x the ratio is x²/(2x²) = 1/2, while y = 0 gives 0. No common limit exists."
+          ],
+          "answer": "No continuous extension"
+        },
+        {
+          "level": "Apply",
+          "question": "Bound x³/(x²+y²) near the origin.",
+          "hint": "Factor out x.",
+          "solution": [
+            "0 ≤ x²/(x²+y²) ≤ 1 for r > 0.",
+            "Factor out x. The absolute value is at most ∣x∣, which tends to zero."
+          ],
+          "answer": "Limit 0"
+        }
+      ],
+      "recap": [
+        "Both axes give zero for xy/(x²+y²), yet the diagonal gives 1/2. A single conflicting path rules out a common limit. For existence, find an estimate that works in every direction.",
+        "The ratio m/(1+m²) varies even at the same destination."
+      ],
+      "exitCheck": [
+        {
+          "question": "What does y = −x give in the diagram?",
+          "hint": "Negate the numerator.",
+          "solution": "−x²/(2x²) = −1/2",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "If ∣f∣ ≤ 2r² what is the limit as r → 0?",
+          "hint": "Squeeze both sides.",
+          "solution": "−2r² ≤ f ≤ 2r² ⇒ 0",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Limit 5 but value 3. How to repair?",
+          "hint": "Match the limit.",
+          "solution": "Set it to 5.",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "Polar substitution gives g = r cos²θ sin θ, bounded in magnitude by r since sine and cosine have magnitude at most 1."
+        },
+        {
+          "item": "Second example check",
+          "method": "At (0.1,0) get 0 versus 1/2 at (0.1,0.01). The gap persists along the paths."
+        },
+        {
+          "item": "Weekly instructor material",
+          "method": "Scope checked against the syllabus and Week 2 instructor material. Web review pending."
+        }
+      ],
+      "note": "Scope checked against the syllabus and Week 2 instructor material. Web review pending."
+    }
+  },
+  {
+    "id": "partial-derivatives",
+    "subjectId": "mathematics",
+    "group": "math-2-midterm",
+    "number": 10,
+    "level": "Beginner",
+    "sources": [
+      {
+        "title": "040283112 · Engineering Mathematics II · Syllabus 2/2569",
+        "url": "https://drive.google.com/file/d/1bTzEoDgSD4XxnyyGMinoJlm_y5f2cPsy/view",
+        "scope": "Teaching outline, week 3 · page 3"
+      },
+      {
+        "title": "Week 3",
+        "url": "https://drive.google.com/file/d/1hPRfwmEv3c3jAuiDg6_8UCLBNVAdekJE/view",
+        "scope": "Instructor material · Partial derivatives"
+      },
+      {
+        "title": "OpenStax Calculus 3",
+        "url": "https://drive.google.com/file/d/17qksTC2n8jkPwpwabWDa2tKt1iW2XHwX/view",
+        "scope": "§4.3"
+      },
+      {
+        "title": "Ch. 4 Key Concepts - Calculus Volume 3 ∣ OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-3/pages/4-key-concepts",
+        "scope": "OpenStax Calculus Vol. 3 §4.3"
+      }
+    ],
+    "visualSpec": {
+      "type": "slices",
+      "formula": "z = x² + 2y²",
+      "x": [
+        0,
+        2
+      ],
+      "y": [
+        0,
+        10
+      ],
+      "controls": [
+        {
+          "symbol": "h",
+          "min": -0.9,
+          "max": 1,
+          "step": 0.1,
+          "initial": 0.2
+        }
+      ],
+      "points": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          9
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><line x1=\"44\" y1=\"316\" x2=\"44\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"44\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"180\" y1=\"316\" x2=\"180\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"180\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"316\" y1=\"316\" x2=\"316\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"316\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"44\" y1=\"261.6\" x2=\"316\" y2=\"261.6\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"266.6\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"44\" y1=\"207.2\" x2=\"316\" y2=\"207.2\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"212.2\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">4</text><line x1=\"44\" y1=\"152.8\" x2=\"316\" y2=\"152.8\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"157.8\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">6</text><line x1=\"44\" y1=\"98.4\" x2=\"316\" y2=\"98.4\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"103.4\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">8</text><line x1=\"44\" y1=\"44\" x2=\"316\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"49\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">10</text><line x1=\"44\" y1=\"316\" x2=\"316\" y2=\"316\" stroke=\"#17334b\" stroke-width=\"2\" /><line x1=\"44\" y1=\"316\" x2=\"44\" y2=\"44\" stroke=\"#17334b\" stroke-width=\"2\" /><text x=\"331\" y=\"321\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">u</text><text x=\"44\" y=\"31\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">z</text><polyline points=\"44,261.6 47.78,261.58 51.56,261.52 55.33,261.41 59.11,261.26 62.89,261.08 66.67,260.84 70.44,260.57 74.22,260.26 78,259.9 81.78,259.5 85.56,259.06 89.33,258.58 93.11,258.05 96.89,257.49 100.67,256.88 104.44,256.23 108.22,255.53 112,254.8 115.78,254.02 119.56,253.2 123.33,252.34 127.11,251.44 130.89,250.5 134.67,249.51 138.44,248.48 142.22,247.41 146,246.3 149.78,245.15 153.56,243.95 157.33,242.71 161.11,241.43 164.89,240.11 168.67,238.74 172.44,237.34 176.22,235.89 180,234.4 183.78,232.87 187.56,231.29 191.33,229.68 195.11,228.02 198.89,226.32 202.67,224.58 206.44,222.79 210.22,220.97 214,219.1 217.78,217.19 221.56,215.24 225.33,213.24 229.11,211.21 232.89,209.13 236.67,207.01 240.44,204.85 244.22,202.65 248,200.4 251.78,198.11 255.56,195.78 259.33,193.41 263.11,191 266.89,188.54 270.67,186.04 274.44,183.5 278.22,180.92 282,178.3 285.78,175.63 289.56,172.93 293.33,170.18 297.11,167.39 300.89,164.55 304.67,161.68 308.44,158.76 312.22,155.8 316,152.8\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"44,288.8 47.78,288.76 51.56,288.63 55.33,288.42 59.11,288.13 62.89,287.75 66.67,287.29 70.44,286.74 74.22,286.11 78,285.4 81.78,284.6 85.56,283.72 89.33,282.76 93.11,281.71 96.89,280.57 100.67,279.36 104.44,278.05 108.22,276.67 112,275.2 115.78,273.65 119.56,272.01 123.33,270.29 127.11,268.48 130.89,266.6 134.67,264.62 138.44,262.57 142.22,260.42 146,258.2 149.78,255.89 153.56,253.5 157.33,251.02 161.11,248.46 164.89,245.82 168.67,243.09 172.44,240.28 176.22,237.38 180,234.4 183.78,231.34 187.56,228.19 191.33,224.96 195.11,221.64 198.89,218.24 202.67,214.76 206.44,211.19 210.22,207.54 214,203.8 217.78,199.98 221.56,196.08 225.33,192.09 229.11,188.02 232.89,183.86 236.67,179.62 240.44,175.3 244.22,170.89 248,166.4 251.78,161.82 255.56,157.17 259.33,152.42 263.11,147.6 266.89,142.68 270.67,137.69 274.44,132.61 278.22,127.45 282,122.2 285.78,116.87 289.56,111.45 293.33,105.96 297.11,100.37 300.89,94.71 304.67,88.96 308.44,83.12 312.22,77.2 316,71.2\" stroke=\"#007768\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"234.4\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><line x1=\"350\" y1=\"29\" x2=\"350\" y2=\"339\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"69\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">z = x² + 2y²</text><line x1=\"366\" y1=\"88\" x2=\"524\" y2=\"88\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"125\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">x = u, y = 1</text><text x=\"445\" y=\"167\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">z = u² + 2</text><text x=\"445\" y=\"209\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">x = 1, y = u</text><text x=\"445\" y=\"251\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">z = 1 + 2u²</text><text x=\"445\" y=\"293\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">(u,z) = (1,3)</text></svg>"
+    },
+    "week": 3,
+    "sourceReview": {
+      "syllabusChecked": true,
+      "weeklyMaterialChecked": true,
+      "keepDraft": false,
+      "webReviewPending": true
+    },
+    "th": {
+      "title": "อนุพันธ์ย่อย",
+      "subtitle": "วัดการเปลี่ยนแปลงทีละแกน",
+      "hook": "ทำไมจุดเดียวบนเนินจึงมีความชันได้สองค่า",
+      "outcomes": [
+        "ตรึงตัวแปรให้ถูก",
+        "อ่านความชันจากลิมิต",
+        "ตรวจอนุพันธ์ผสม"
+      ],
+      "prerequisites": [
+        {
+          "question": "อนุพันธ์ของ cx² เมื่อ c คงที่คืออะไร",
+          "explanation": "2cx เพราะ c ไม่แปรตาม x"
+        },
+        {
+          "question": "1 cm เท่ากับกี่เมตร",
+          "explanation": "1/100 = 0.01 m"
+        }
+      ],
+      "intuition": [
+        "ที่ (a,b) ล็อกปุ่ม y ไว้ที่ b แล้วขยับ x ความสูงจะเปลี่ยนตามกราฟตัวแปรเดียว f(x,b) ความชันเส้นสัมผัสที่ x = a คืออนุพันธ์ย่อยเทียบกับ x",
+        "สลับมาล็อก x เพื่อวัดความชันอีกแนว ตัวที่ตรึงไว้ถ้าคูณอยู่ก็ยังเป็นตัวคูณ ถ้าทั้งพจน์มีแต่ตัวที่ตรึง อนุพันธ์ของพจน์นั้นจึงจะเป็นศูนย์"
+      ],
+      "glossary": [
+        {
+          "term": "∂, fₓ, fᵧ",
+          "meaning": "สัญลักษณ์อนุพันธ์ย่อยและความชันตาม x หรือ y"
+        },
+        {
+          "term": "a,b,h",
+          "meaning": "พิกัดเริ่มและระยะเปลี่ยนตามแกน"
+        },
+        {
+          "term": "Tₓᵧ",
+          "meaning": "หาอนุพันธ์ T ตาม x แล้วตาม y หน่วย °C/m² ในตัวอย่าง"
+        },
+        {
+          "term": "u, ΔT",
+          "meaning": "พิกัดที่เปลี่ยนในรูปตัดและอุณหภูมิที่เปลี่ยนเป็น °C"
+        }
+      ],
+      "model": [
+        {
+          "heading": "ตรึงตัวแปรให้ถูก",
+          "body": [
+            "สำหรับ x²y เมื่อเปลี่ยน x ให้มอง y เป็นตัวคูณคงที่จึงได้ 2xy ถ้าเปลี่ยน y ได้ x²",
+            "เครื่องหมายบอกว่าขยับตัวแปรไปทางบวกเล็กน้อยแล้วค่าจะเพิ่มหรือลด หน่วยคือหน่วยผลลัพธ์ต่อหนึ่งหน่วยของตัวแปรที่ขยับ"
+          ]
+        },
+        {
+          "heading": "อ่านความชันจากลิมิต",
+          "body": [
+            "ใช้ h ไม่เป็นศูนย์สร้างเส้นตัดก่อน ในรูป z = x²+2y² ที่ (1,1) ผลหารตาม x คือ 2+h และตาม y คือ 4+2h",
+            "fₓ(a,b) = lim [f(a+h,b) − f(a,b)] / h     (h → 0)",
+            "ระยะก้าว h ให้ความชันเฉลี่ย เมื่อลด h เข้าหาศูนย์จะได้ความชัน ณ จุดนั้นถ้าลิมิตมีอยู่ ให้แทนค่าจุดหลังหาอนุพันธ์",
+            "ถ้าเปลี่ยนเฉพาะ y ไปเล็กน้อย h เมตร ใช้ ΔT ≈ Tᵧ h ได้ หน่วย °C/m คูณ m ให้ °C"
+          ]
+        },
+        {
+          "heading": "ตรวจอนุพันธ์ผสม",
+          "body": [
+            "อนุพันธ์ย่อยอันดับสองตามแกนเดิมบอกการเปลี่ยนความชันตามแกนนั้น ส่วนอนุพันธ์ผสมบอกว่าอีกแกนเปลี่ยนความชันเดิมอย่างไร",
+            "หาอนุพันธ์ของ fₓ ต่อด้วย y จะได้ fₓᵧ ถ้าอนุพันธ์ผสมทั้งสองต่อเนื่องในบริเวณรอบจุด ทฤษฎีบทของแคลโรต์ให้สลับลำดับได้"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แนวนอนพิกัดที่เปลี่ยน แนวตั้ง z",
+        "controls": "เลื่อน h บนรูปตัดทั้งคู่",
+        "predict": "ก้าวบวกเท่ากัน รูปตัดใดเพิ่มมากกว่า",
+        "observe": "แนว y เพิ่มเป็นสองเท่าของแนว x ในตัวอย่างนี้",
+        "alt": "รูปตัดสองแนวของ z = x²+2y² ผ่าน (1,1,3) แนว y ชันกว่า ณ จุดนี้"
+      },
+      "workedExamples": [
+        {
+          "question": "ให้ T = x²y+3y² หน่วย °C และระยะเป็น m หาอัตราการเปลี่ยนทั้งสองแนวที่ (2,1)",
+          "steps": [
+            "ตรึง y พจน์ x²y ให้ 2xy ส่วน 3y² คงที่ จึงได้ Tₓ(2,1) = 4 °C/m",
+            "ตรึง x ตัวคูณของ y คือ x² จึงได้ Tᵧ = x²+6y เมื่อแทน (2,1) ได้ 10 °C/m",
+            "ก้าวไปทาง +y 1 เซนติเมตร คาดว่าจะร้อนขึ้น 10 × 0.01 = 0.10 °C ค่าจริงเพิ่ม 0.1003 °C ส่วนต่างเกิดจากความโค้ง"
+          ],
+          "answer": "Tₓ = 4 °C/m, Tᵧ = 10 °C/m",
+          "check": "ใช้ผลต่างกลางช่วงก้าว 0.01 m ผลต่างอุณหภูมิสองข้างตาม x และ y เป็น 0.08 และ 0.20 °C หารด้วย 0.02 m ได้ 4 และ 10"
+        },
+        {
+          "question": "ใช้นิยามหา fₓ ของ f = x²+y",
+          "steps": [
+            "f(x+h,y) = x² + 2xh + h² + y",
+            "ตัด x² และ y หลังลบค่าเดิม"
+          ],
+          "answer": "ตัวเศษคือ 2xh+h² หารด้วย h ก่อนแล้วหาลิมิตของ 2x+h จึงได้ 2x",
+          "check": "กฎกำลังให้ (x²)′ = 2x ส่วน y คงที่"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "แทนตัวเลขก่อนหาอนุพันธ์",
+          "correction": "เก็บตัวแปรที่กำลังเปลี่ยนไว้"
+        },
+        {
+          "mistake": "ถือว่าผลจากความชันแม่นตรงทุกระยะ",
+          "correction": "ตรวจความโค้งและขนาดก้าว"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "หา ∂(7y+xy)/∂x",
+          "hint": "ตรึง y",
+          "solution": [
+            "7y คงที่ ส่วน xy เป็นเส้นตรงตาม x",
+            "ตรึง y พจน์แรกให้ 0 พจน์หลังให้ y"
+          ],
+          "answer": "y"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "หาความชันสองแนวของ z = x²+2y² ที่ (1,1)",
+          "hint": "แยกเส้นตัดตามแกน",
+          "solution": [
+            "เมื่อ y = 1 ได้ x²+2 เมื่อ x = 1 ได้ 1+2y²",
+            "ที่ (1,1) ได้ 2x = 2 และ 4y = 4 ก้าวเล็กเท่ากันตาม y จึงเปลี่ยนมากเป็นสองเท่าโดยประมาณ"
+          ],
+          "answer": "fₓ = 2, fᵧ = 4"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "หา Tₓᵧ และ Tᵧₓ ของตัวอย่าง",
+          "hint": "เริ่มจากอนุพันธ์อันดับแรก",
+          "solution": [
+            "Tₓ = 2xy, Tᵧ = x² + 6y",
+            "ดิฟ 2xy ตาม y และ x²+6y ตาม x ทั้งคู่ได้ 2x ทุกจุด"
+          ],
+          "answer": "Tₓᵧ = Tᵧₓ = 2x"
+        }
+      ],
+      "recap": [
+        "บน z = x²+2y² ที่ (1,1) ก้าวตาม x ไป 0.01 จะสูงขึ้น 0.0201 แต่ก้าวตาม y เท่ากันจะสูงขึ้น 0.0402 เริ่มที่ความสูงเดียวกันจึงมีความชันต่างกันได้เพราะเดินคนละทาง",
+        "แนว y เพิ่มเป็นสองเท่าของแนว x ในตัวอย่างนี้"
+      ],
+      "exitCheck": [
+        {
+          "question": "∂(xy²)/∂y เท่าไร",
+          "hint": "ตรึง x",
+          "solution": "2xy",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "ผลหาร 4+2h มุ่งที่ใดเมื่อ h → 0",
+          "hint": "แทนหลังจัดรูป",
+          "solution": "4",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ถ้า Tₓᵧ = 2x ที่ x = 2 มีค่าเท่าไร",
+          "hint": "แทนพิกัด",
+          "solution": "4 °C/m²",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "ใช้ผลต่างกลางช่วงก้าว 0.01 m ผลต่างอุณหภูมิสองข้างตาม x และ y เป็น 0.08 และ 0.20 °C หารด้วย 0.02 m ได้ 4 และ 10"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "กฎกำลังให้ (x²)′ = 2x ส่วน y คงที่"
+        },
+        {
+          "item": "เอกสารประจำสัปดาห์",
+          "method": "ตรวจเทียบหัวข้อกับแผนการสอนและเอกสารผู้สอนสัปดาห์ 3 แล้ว รอตรวจหน้าเว็บ"
+        }
+      ],
+      "note": "ตรวจเทียบหัวข้อกับแผนการสอนและเอกสารผู้สอนสัปดาห์ 3 แล้ว รอตรวจหน้าเว็บ"
+    },
+    "en": {
+      "title": "Partial derivatives",
+      "subtitle": "Measure change along one coordinate at a time.",
+      "hook": "How can one point on a hill have two different slopes?",
+      "outcomes": [
+        "Hold the correct variable fixed",
+        "Read slope from a limit",
+        "Check mixed partials"
+      ],
+      "prerequisites": [
+        {
+          "question": "Differentiate cx² with fixed c.",
+          "explanation": "2cx because c is independent of x."
+        },
+        {
+          "question": "Convert 1 cm to metres.",
+          "explanation": "1/100 = 0.01 m"
+        }
+      ],
+      "intuition": [
+        "At (a,b), lock the y control at b. As x moves, the height follows a single curve f(x,b). Its tangent slope at x = a is the partial derivative with respect to x.",
+        "Lock x instead to measure the other slope. A fixed factor stays as a multiplier. A term containing only the fixed variable differentiates to zero."
+      ],
+      "glossary": [
+        {
+          "term": "∂, fₓ, fᵧ",
+          "meaning": "Partial derivative symbol and slopes along x or y"
+        },
+        {
+          "term": "a,b,h",
+          "meaning": "Starting coordinates and a signed axial increment"
+        },
+        {
+          "term": "Tₓᵧ",
+          "meaning": "Differentiate T in x then y, in °C/m² here"
+        },
+        {
+          "term": "u, ΔT",
+          "meaning": "Varying slice coordinate and temperature change in °C"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Hold the correct variable fixed",
+          "body": [
+            "For x²y, holding y fixed gives 2xy in the x direction. Changing y gives x².",
+            "The sign tells you whether a small positive step raises or lowers the reading. The units are output units per unit of the input you changed."
+          ]
+        },
+        {
+          "heading": "Read slope from a limit",
+          "body": [
+            "Build a secant with nonzero h. For z = x²+2y² at (1,1) the x quotient is 2+h and the y quotient is 4+2h.",
+            "fₓ(a,b) = lim [f(a+h,b) − f(a,b)] / h     (h → 0)",
+            "A finite step h gives an average rate. Shrinking h gives the instantaneous slope if the limit exists. Substitute the point after differentiating.",
+            "For a small change h metres in y alone use ΔT ≈ Tᵧ h. The units °C/m times m give °C."
+          ]
+        },
+        {
+          "heading": "Check mixed partials",
+          "body": [
+            "A pure second derivative measures how an axial slope changes on that axis. A mixed derivative measures how the other coordinate changes that slope.",
+            "Differentiate fₓ with respect to y to get fₓᵧ. If the mixed partials are continuous in a neighborhood, Clairaut’s theorem lets you swap the order."
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal varying coordinate, vertical z",
+        "controls": "Move h on both slices.",
+        "predict": "For equal positive steps which slice rises more?",
+        "observe": "Here the y slice rises twice as much as the x slice.",
+        "alt": "Two slices of z = x²+2y² at (1,1,3). The y slice is steeper at this point."
+      },
+      "workedExamples": [
+        {
+          "question": "For T = x²y+3y² in °C and distances in m, find both rates at (2,1).",
+          "steps": [
+            "Freeze y. The x² term contributes 2xy and 3y² is constant. Thus Tₓ(2,1) = 4 °C/m.",
+            "Freeze x. The factor x² multiplies y, so Tᵧ = x²+6y. At (2,1) this is 10 °C/m.",
+            "A 1 cm step along +y predicts a rise of 10 × 0.01 = 0.10 °C. The actual rise is 0.1003 °C because of curvature."
+          ],
+          "answer": "Tₓ = 4 °C/m, Tᵧ = 10 °C/m",
+          "check": "With centred steps 0.01 m the x and y temperature differences are 0.08 and 0.20 °C. Dividing by 0.02 m returns 4 and 10."
+        },
+        {
+          "question": "Recover fₓ for f = x²+y from the definition.",
+          "steps": [
+            "f(x+h,y) = x² + 2xh + h² + y",
+            "Cancel x² and y after subtracting the original."
+          ],
+          "answer": "The numerator is 2xh+h². Divide by h before taking the limit to obtain the limit of 2x+h, namely 2x.",
+          "check": "The power rule gives (x²)′ = 2x with y constant."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Substituting all numbers before differentiating",
+          "correction": "Retain the varying variable."
+        },
+        {
+          "mistake": "Treating a linear estimate as exact over all steps",
+          "correction": "Check curvature and step size."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Find ∂(7y+xy)/∂x.",
+          "hint": "Freeze y.",
+          "solution": [
+            "7y is constant and xy is linear in x.",
+            "Treat y as constant. The first term gives 0 and the second gives y."
+          ],
+          "answer": "y"
+        },
+        {
+          "level": "Calculate",
+          "question": "Find the two slopes of z = x²+2y² at (1,1).",
+          "hint": "Separate the two slices.",
+          "solution": [
+            "At y = 1 get x²+2. At x = 1 get 1+2y².",
+            "At (1,1), 2x = 2 and 4y = 4. A small y step gives twice the first-order change."
+          ],
+          "answer": "fₓ = 2, fᵧ = 4"
+        },
+        {
+          "level": "Apply",
+          "question": "Compute Tₓᵧ and Tᵧₓ in the example.",
+          "hint": "Start from first partials.",
+          "solution": [
+            "Tₓ = 2xy, Tᵧ = x² + 6y",
+            "Differentiate 2xy in y and x²+6y in x. Both give 2x everywhere."
+          ],
+          "answer": "Tₓᵧ = Tᵧₓ = 2x"
+        }
+      ],
+      "recap": [
+        "On z = x²+2y² at (1,1), a step of 0.01 along x adds 0.0201 to z. Along y it adds 0.0402. The same starting height can have different rates because the paths differ.",
+        "Here the y slice rises twice as much as the x slice."
+      ],
+      "exitCheck": [
+        {
+          "question": "Find ∂(xy²)/∂y.",
+          "hint": "Hold x fixed.",
+          "solution": "2xy",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Where does 4+2h tend as h → 0?",
+          "hint": "Substitute after simplifying.",
+          "solution": "4",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Evaluate Tₓᵧ = 2x at x = 2.",
+          "hint": "Insert the coordinate.",
+          "solution": "4 °C/m²",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "With centred steps 0.01 m the x and y temperature differences are 0.08 and 0.20 °C. Dividing by 0.02 m returns 4 and 10."
+        },
+        {
+          "item": "Second example check",
+          "method": "The power rule gives (x²)′ = 2x with y constant."
+        },
+        {
+          "item": "Weekly instructor material",
+          "method": "Scope checked against the syllabus and Week 3 instructor material. Web review pending."
+        }
+      ],
+      "note": "Scope checked against the syllabus and Week 3 instructor material. Web review pending."
+    }
+  },
+  {
+    "id": "chain-rule-implicit",
+    "subjectId": "mathematics",
+    "group": "math-2-midterm",
+    "number": 11,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "040283112 · Engineering Mathematics II · Syllabus 2/2569",
+        "url": "https://drive.google.com/file/d/1bTzEoDgSD4XxnyyGMinoJlm_y5f2cPsy/view",
+        "scope": "Teaching outline, week 4 · page 3"
+      },
+      {
+        "title": "Week 3 · chain rule only",
+        "url": "https://drive.google.com/file/d/1hPRfwmEv3c3jAuiDg6_8UCLBNVAdekJE/view",
+        "scope": "Supplementary coverage, not the full Week 4 lecture"
+      },
+      {
+        "title": "OpenStax Calculus 3",
+        "url": "https://drive.google.com/file/d/17qksTC2n8jkPwpwabWDa2tKt1iW2XHwX/view",
+        "scope": "§4.5"
+      },
+      {
+        "title": "Ch. 4 Key Concepts - Calculus Volume 3 ∣ OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-3/pages/4-key-concepts",
+        "scope": "OpenStax Calculus Vol. 3 §4.5"
+      }
+    ],
+    "visualSpec": {
+      "type": "paths-rate",
+      "formula": "T = x² + 3y",
+      "x": [
+        0,
+        2
+      ],
+      "y": [
+        -3,
+        5
+      ],
+      "controls": [
+        {
+          "symbol": "t",
+          "min": 0,
+          "max": 2,
+          "step": 0.1,
+          "initial": 1
+        }
+      ],
+      "points": [
+        [
+          1,
+          4,
+          -3,
+          1
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"270\" y=\"37\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"21\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">T = x² + 3y      ·      t = 1 s</text><polyline points=\"70,183 172,102 368,102 470,183\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"117\" y=\"90\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">dx/dt = 2</text><text x=\"416\" y=\"90\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">Tₓ = 2</text><polyline points=\"143,117.91 157,113.91 152,126.91\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"421,151.21 435,155.21 430,142.21\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"70,183 172,262 368,262 470,183\" stroke=\"#007768\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"117\" y=\"286\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">dy/dt = −1</text><text x=\"416\" y=\"286\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">Tᵧ = 3</text><polyline points=\"143,246.48 157,250.38 152,237.7\" stroke=\"#007768\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"421,214.01 435,210.11 430,222.79\" stroke=\"#007768\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"29\" y=\"160\" width=\"56\" height=\"46\" rx=\"12\" fill=\"#17334b\"/><text x=\"57\" y=\"189\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"19\" font-weight=\"600\" fill=\"white\" text-anchor=\"middle\">t</text><rect x=\"185\" y=\"79\" width=\"170\" height=\"46\" rx=\"12\" fill=\"#1663ac\"/><text x=\"270\" y=\"108\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"19\" font-weight=\"600\" fill=\"white\" text-anchor=\"middle\">x = t²</text><rect x=\"185\" y=\"239\" width=\"170\" height=\"46\" rx=\"12\" fill=\"#007768\"/><text x=\"270\" y=\"268\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"19\" font-weight=\"600\" fill=\"white\" text-anchor=\"middle\">y = 2−t</text><rect x=\"455\" y=\"160\" width=\"56\" height=\"46\" rx=\"12\" fill=\"#17334b\"/><text x=\"483\" y=\"189\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"19\" font-weight=\"600\" fill=\"white\" text-anchor=\"middle\">T</text><text x=\"270\" y=\"190\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">dT/dt = 4 − 3</text><text x=\"270\" y=\"338\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"22\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">+1 °C/s</text></svg>"
+    },
+    "week": 4,
+    "sourceReview": {
+      "syllabusChecked": true,
+      "weeklyMaterialChecked": false,
+      "keepDraft": true,
+      "webReviewPending": true
+    },
+    "th": {
+      "title": "กฎลูกโซ่และอนุพันธ์โดยปริยาย",
+      "subtitle": "รวมอัตราหลายเส้นทางและหาอนุพันธ์บนผิวที่กำหนดโดยสมการ",
+      "hook": "เมื่อหุ่นยนต์พาเซนเซอร์เคลื่อนผ่านแผนที่อุณหภูมิ อะไรเป็นตัวกำหนดว่าร้อนขึ้นเร็วแค่ไหน",
+      "outcomes": [
+        "ติดตามการพึ่งพา",
+        "รวมอัตราที่มีเครื่องหมาย",
+        "หาอนุพันธ์โดยปริยาย"
+      ],
+      "prerequisites": [
+        {
+          "question": "ถ้า x = t² แล้ว x′ คืออะไร",
+          "explanation": "dx/dt = 2t"
+        },
+        {
+          "question": "ผลรวม 4 กับ −3 เป็นเท่าไร",
+          "explanation": "1 เพราะสองส่วนหักล้างกันบางส่วน"
+        }
+      ],
+      "intuition": [
+        "แยกแผนที่ออกจากการเคลื่อนที่ Tₓ บอกว่าอุณหภูมิเปลี่ยนกี่องศาต่อเมตร ส่วน x′ บอกความเร็วตามแกน x เป็นเมตรต่อวินาที",
+        "คูณอัตราตามแต่ละเส้นทางจากเวลาไปสู่อุณหภูมิ แล้วบวกผลโดยเก็บเครื่องหมายไว้ เพราะพิกัดทั้งสองเปลี่ยนพร้อมกัน"
+      ],
+      "glossary": [
+        {
+          "term": "t, x′, y′",
+          "meaning": "เวลาเป็นวินาทีและความเร็วตามแกน หน่วย m/s"
+        },
+        {
+          "term": "Tₓ, Tᵧ",
+          "meaning": "ความไวเชิงพื้นที่ °C/m คูณ m/s ได้ °C/s"
+        },
+        {
+          "term": "F, F_z",
+          "meaning": "สมการข้อจำกัดและความชันย่อยตาม z"
+        },
+        {
+          "term": "s, Tₜ",
+          "meaning": "ตัวแปรอิสระอีกตัวและอัตราเปลี่ยนอุณหภูมิตามเวลาที่ตำแหน่งคงที่"
+        }
+      ],
+      "model": [
+        {
+          "heading": "ติดตามการพึ่งพา",
+          "body": [
+            "วาด t แตกไป x และ y แล้วรวมที่ T ตรวจทุกเส้นทางจากตัวแปรต้นถึงปลาย",
+            "ถ้า x และ y ขึ้นกับ s,t เมื่อหา ∂T/∂s ให้ตามเฉพาะทางที่เริ่มจาก s และตรึง t ไว้ตลอด"
+          ]
+        },
+        {
+          "heading": "รวมอัตราที่มีเครื่องหมาย",
+          "body": [
+            "dT/dt = Tₓ dx/dt + Tᵧ dy/dt",
+            "สำหรับ T(x,y,t) ต้องบวก Tₜ ที่ตรึงตำแหน่งเข้าไปด้วย ถ้าแผนที่ไม่ขึ้นกับเวลาโดยตรงพจน์นี้เป็นศูนย์",
+            "อ่านแต่ละพจน์จากขวาไปซ้าย เริ่มจากเคลื่อนกี่เมตรต่อวินาที คูณด้วยอุณหภูมิที่เปลี่ยนต่อเมตรตามแกนนั้น แล้วบวกผลที่มีเครื่องหมาย"
+          ]
+        },
+        {
+          "heading": "หาอนุพันธ์โดยปริยาย",
+          "body": [
+            "สำหรับเงื่อนไขเรียบ F(x,y,z) = 0 ที่ z ขึ้นกับ x,y เมื่อเปลี่ยน x โดยตรึง y ผลรวมการเปลี่ยนแปลงของ F ต้องเป็นศูนย์",
+            "เมื่อ F มีอนุพันธ์อันดับหนึ่งต่อเนื่องและ F_z ไม่เป็นศูนย์ที่จุดบนผิว เราแก้เฉพาะบริเวณนั้นให้ z ขึ้นกับ x,y ได้",
+            "จึงได้ Fₓ + F_z zₓ = 0 หรือ zₓ = −Fₓ/F_z เมื่อ F_z ≠ 0 ถ้า x²+y²+z² = 9 จะได้ −x/z เมื่อ z ≠ 0"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แผนภาพพึ่งพา อัตราหน่วย °C/s",
+        "controls": "ปรับ t เพื่ออัปเดตกิ่งทั้งสอง",
+        "predict": "ที่ t = 1 กิ่งใดทำให้อุณหภูมิลด",
+        "observe": "กิ่ง y ให้ −3 °C/s แม้ผลรวมเป็นบวก",
+        "alt": "สองเส้นทางไปถึง T แต่ละทางให้อัตราพร้อมเครื่องหมายในหน่วย °C/s"
+      },
+      "workedExamples": [
+        {
+          "question": "กำหนด T = x²+3y, x = t² และ y = 2−t จงหาอัตราที่ t = 1",
+          "steps": [
+            "เมื่อ t = 1 เซนเซอร์อยู่ที่ (1,1) อัตราตามตำแหน่งคือ Tₓ = 2x = 2 และ Tᵧ = 3",
+            "ความเร็วคือ (2t,−1) = (2,−1) แต่ละแนวมีส่วนเท่ากับ 2×2 = 4 และ 3×(−1) = −3",
+            "อัตราสุทธิคือ +1 °C/s ตรวจโดยแทนก่อนจะได้ T = t⁴+6−3t อนุพันธ์คือ 4t³−3 ซึ่งเท่ากับ 1 ที่ t = 1"
+          ],
+          "answer": "+1 °C/s",
+          "check": "คำนวณจาก T(t) = t⁴+6−3t โดยตรง อนุพันธ์ที่ 1 คือ 4−3 = 1"
+        },
+        {
+          "question": "ให้ T = x²+3y+t, x = t² และ y = 2−t จงหา dT/dt ที่ t = 1",
+          "steps": [
+            "เมื่อ x,y ตรึงอยู่ ∂t/∂t = 1",
+            "เก็บผลจากการเคลื่อนที่เดิม 4 และ −3"
+          ],
+          "answer": "เวลาเปลี่ยน T โดยตรงเพิ่มอีก 1 จึงได้รวม 1+4−3 = 2 °C/s",
+          "check": "แทนก่อนจะได้ t⁴+6−2t อนุพันธ์ที่ 1 เท่ากับ 2"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ลืมกิ่งของ y",
+          "correction": "ไล่เส้นทางตามตัวแปรที่เปลี่ยนทั้งหมด"
+        },
+        {
+          "mistake": "หารด้วย F_z ที่ศูนย์",
+          "correction": "สูตรนี้ใช้ไม่ได้ ต้องตรวจผิวแยก"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "ถ้า T(x,y) มีเพียง x ที่เปลี่ยนตามเวลา สูตร dT/dt จะเหลืออะไร",
+          "hint": "ความเร็วแกนใดหายไป",
+          "solution": [
+            "y คงที่ให้ y′ = 0",
+            "เมื่อ dy/dt = 0 จะเหลือเฉพาะ Tₓ dx/dt"
+          ],
+          "answer": "Tₓx′"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ให้ z = xy, x = st และ y = s+t หา ∂z/∂s",
+          "hint": "ใช้กฎผลคูณ",
+          "solution": [
+            "xₛ = t, yₛ = 1",
+            "ตรึง t จะได้ yt+x = (s+t)t+st = 2st+t²"
+          ],
+          "answer": "2st + t²"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "หา zₓ ที่ (1,2,2) บนทรงกลมรัศมี 3 ศูนย์กลางที่จุดกำเนิด",
+          "hint": "กำหนด F = x²+y²+z²−9",
+          "solution": [
+            "Fₓ = 2x, F_z = 2z",
+            "จาก 2x+2zzₓ = 0 ได้ −x/z = −1/2"
+          ],
+          "answer": "−1/2"
+        }
+      ],
+      "recap": [
+        "ถ้า Tₓ = 2 และ Tᵧ = 3 เมื่อเคลื่อนที่ด้วยความเร็ว (3,−2) จะได้ 2×3 + 3×(−2) = 0 หุ่นยังเคลื่อนอยู่แม้ค่าอุณหภูมิจะคงที่ชั่วขณะ",
+        "กิ่ง y ให้ −3 °C/s แม้ผลรวมเป็นบวก"
+      ],
+      "exitCheck": [
+        {
+          "question": "เมื่อ y = 2−t แล้ว y′ เป็นเท่าไร",
+          "hint": "ดูเครื่องหมาย",
+          "solution": "−1",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "ถ้า Tₓ = 2, Tᵧ = 3 และความเร็ว (3,−2) อัตรารวมเท่าไร",
+          "hint": "คูณตามเส้นทาง",
+          "solution": "6 − 6 = 0 °C/s",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "บนทรงกลมเดิมที่ (1,2,2) หา zᵧ",
+          "hint": "สลับ x เป็น y",
+          "solution": "−y/z = −1",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "คำนวณจาก T(t) = t⁴+6−3t โดยตรง อนุพันธ์ที่ 1 คือ 4−3 = 1"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "แทนก่อนจะได้ t⁴+6−2t อนุพันธ์ที่ 1 เท่ากับ 2"
+        },
+        {
+          "item": "เอกสารประจำสัปดาห์",
+          "method": "คงสถานะ Draft สำหรับสัปดาห์ 4 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้ เอกสารสัปดาห์ 3 ครอบคลุมกฎลูกโซ่เพียงบางส่วนของบทนี้"
+        }
+      ],
+      "note": "คงสถานะ Draft สำหรับสัปดาห์ 4 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้ เอกสารสัปดาห์ 3 ครอบคลุมกฎลูกโซ่เพียงบางส่วนของบทนี้"
+    },
+    "en": {
+      "title": "Chain rule and implicit differentiation",
+      "subtitle": "Combine paths of change and differentiate a surface given implicitly.",
+      "hook": "If both wheels move a sensor across a heat map, what sets its rate of warming?",
+      "outcomes": [
+        "Trace dependencies",
+        "Combine signed rates",
+        "Differentiate implicitly"
+      ],
+      "prerequisites": [
+        {
+          "question": "If x = t² find x′.",
+          "explanation": "dx/dt = 2t"
+        },
+        {
+          "question": "Add 4 and −3.",
+          "explanation": "1 because the contributions partly cancel."
+        }
+      ],
+      "intuition": [
+        "Separate the map from the motion. Tₓ tells us how many degrees per metre the field changes. The speed component x′ tells us metres per second.",
+        "Multiply along each path from time to temperature. Add the two signed rates since the coordinates change simultaneously."
+      ],
+      "glossary": [
+        {
+          "term": "t, x′, y′",
+          "meaning": "Time in seconds and velocity components in m/s"
+        },
+        {
+          "term": "Tₓ, Tᵧ",
+          "meaning": "Spatial sensitivity in °C/m times m/s gives °C/s"
+        },
+        {
+          "term": "F, F_z",
+          "meaning": "Constraint function and partial derivative in z"
+        },
+        {
+          "term": "s, Tₜ",
+          "meaning": "Another independent parameter and time rate of temperature at a fixed position"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Trace dependencies",
+          "body": [
+            "Branch from t to x and y, then join at T. Account for each path from input to output.",
+            "For x(s,t), y(s,t), follow only branches from s when finding ∂T/∂s. Hold t fixed along the way."
+          ]
+        },
+        {
+          "heading": "Combine signed rates",
+          "body": [
+            "dT/dt = Tₓ dx/dt + Tᵧ dy/dt",
+            "For T(x,y,t) include Tₜ at fixed location. A time-independent map contributes no direct term.",
+            "Read each product right to left. Multiply metres per second by the temperature change per metre along that axis. Then add the signed contributions."
+          ]
+        },
+        {
+          "heading": "Differentiate implicitly",
+          "body": [
+            "For a smooth constraint F(x,y,z) = 0 with z depending on x,y, changing x at fixed y keeps the total change of F at zero.",
+            "If F has continuous first partials and F_z is nonzero at a surface point, z can locally be expressed in terms of x,y.",
+            "This gives Fₓ + F_z zₓ = 0, so zₓ = −Fₓ/F_z if F_z ≠ 0. For x²+y²+z² = 9 this becomes −x/z where z ≠ 0."
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Dependency diagram with rates in °C/s",
+        "controls": "Vary t to update both branches.",
+        "predict": "Which branch cools at t = 1?",
+        "observe": "The y branch contributes −3 °C/s despite a positive total.",
+        "alt": "Both paths arrive at T. Each contributes a signed rate in °C/s."
+      },
+      "workedExamples": [
+        {
+          "question": "Take T = x²+3y, x = t² and y = 2−t. Find the rate at t = 1.",
+          "steps": [
+            "At t = 1 the sensor is at (1,1). The spatial rates are Tₓ = 2x = 2 and Tᵧ = 3.",
+            "The velocity is (2t,−1) = (2,−1). The two contributions are 2×2 = 4 and 3×(−1) = −3.",
+            "The net rate is +1 °C/s. Check by substituting first. T = t⁴+6−3t gives 4t³−3 = 1 at t = 1."
+          ],
+          "answer": "+1 °C/s",
+          "check": "Direct differentiation of T(t) = t⁴+6−3t at 1 gives 4−3 = 1."
+        },
+        {
+          "question": "For T = x²+3y+t, x = t² and y = 2−t, find dT/dt at t = 1.",
+          "steps": [
+            "At fixed x,y the direct term is ∂t/∂t = 1.",
+            "Keep motion contributions 4 and −3."
+          ],
+          "answer": "The direct time dependence adds 1. The total is 1+4−3 = 2 °C/s.",
+          "check": "Substitute first for t⁴+6−2t. Its derivative at 1 is 2."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Missing the y branch",
+          "correction": "Trace every changing input."
+        },
+        {
+          "mistake": "Dividing by vanishing F_z",
+          "correction": "The formula fails there. Inspect the surface separately."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "How does dT/dt simplify for T(x,y) if only x varies with time?",
+          "hint": "Which speed vanishes?",
+          "solution": [
+            "Fixed y gives y′ = 0.",
+            "Then dy/dt = 0. Only Tₓ dx/dt contributes."
+          ],
+          "answer": "Tₓx′"
+        },
+        {
+          "level": "Calculate",
+          "question": "For z = xy, x = st and y = s+t, find ∂z/∂s.",
+          "hint": "Use the product rule.",
+          "solution": [
+            "xₛ = t, yₛ = 1",
+            "At fixed t the result is yt+x = (s+t)t+st = 2st+t²."
+          ],
+          "answer": "2st + t²"
+        },
+        {
+          "level": "Apply",
+          "question": "Find zₓ at (1,2,2) on the sphere of radius 3 centered at zero.",
+          "hint": "Set F = x²+y²+z²−9.",
+          "solution": [
+            "Fₓ = 2x, F_z = 2z",
+            "From 2x+2zzₓ = 0 obtain −x/z = −1/2."
+          ],
+          "answer": "−1/2"
+        }
+      ],
+      "recap": [
+        "If Tₓ = 2 and Tᵧ = 3, moving at (3,−2) gives 2×3 + 3×(−2) = 0. The robot is moving even though its temperature reading is momentarily steady.",
+        "The y branch contributes −3 °C/s despite a positive total."
+      ],
+      "exitCheck": [
+        {
+          "question": "Find y′ for y = 2−t.",
+          "hint": "Inspect the sign.",
+          "solution": "−1",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "For Tₓ = 2, Tᵧ = 3 and velocity (3,−2) find the net rate.",
+          "hint": "Multiply along paths.",
+          "solution": "6 − 6 = 0 °C/s",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Find zᵧ on the same sphere at (1,2,2).",
+          "hint": "Use y in place of x.",
+          "solution": "−y/z = −1",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "Direct differentiation of T(t) = t⁴+6−3t at 1 gives 4−3 = 1."
+        },
+        {
+          "item": "Second example check",
+          "method": "Substitute first for t⁴+6−2t. Its derivative at 1 is 2."
+        },
+        {
+          "item": "Weekly instructor material",
+          "method": "Keep Week 4 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located. Week 3 covers only the chain-rule part of this lesson."
+        }
+      ],
+      "note": "Keep Week 4 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located. Week 3 covers only the chain-rule part of this lesson."
+    }
+  },
+  {
+    "id": "local-extrema-saddle",
+    "subjectId": "mathematics",
+    "group": "math-2-midterm",
+    "number": 12,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "040283112 · Engineering Mathematics II · Syllabus 2/2569",
+        "url": "https://drive.google.com/file/d/1bTzEoDgSD4XxnyyGMinoJlm_y5f2cPsy/view",
+        "scope": "Teaching outline, week 5 · page 3"
+      },
+      {
+        "title": "OpenStax Calculus 3",
+        "url": "https://drive.google.com/file/d/17qksTC2n8jkPwpwabWDa2tKt1iW2XHwX/view",
+        "scope": "§4.7"
+      },
+      {
+        "title": "Ch. 4 Key Concepts - Calculus Volume 3 ∣ OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-3/pages/4-key-concepts",
+        "scope": "OpenStax Calculus Vol. 3 §4.7"
+      }
+    ],
+    "visualSpec": {
+      "type": "saddle",
+      "formula": "z = x² − y²",
+      "x": [
+        -2,
+        2
+      ],
+      "y": [
+        -4,
+        4
+      ],
+      "controls": [
+        {
+          "symbol": "h",
+          "min": 0,
+          "max": 2,
+          "step": 0.1,
+          "initial": 1
+        }
+      ],
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><line x1=\"44\" y1=\"316\" x2=\"44\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"44\" y=\"201\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-2</text><line x1=\"112\" y1=\"316\" x2=\"112\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"112\" y=\"201\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-1</text><line x1=\"248\" y1=\"316\" x2=\"248\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"248\" y=\"201\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"316\" y1=\"316\" x2=\"316\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"316\" y=\"201\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"44\" y1=\"316\" x2=\"316\" y2=\"316\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"171\" y=\"321\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-4</text><line x1=\"44\" y1=\"248\" x2=\"316\" y2=\"248\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"171\" y=\"253\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-2</text><line x1=\"44\" y1=\"112\" x2=\"316\" y2=\"112\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"171\" y=\"117\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"44\" y1=\"44\" x2=\"316\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"171\" y=\"49\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">4</text><line x1=\"44\" y1=\"180\" x2=\"316\" y2=\"180\" stroke=\"#17334b\" stroke-width=\"2\" /><line x1=\"180\" y1=\"316\" x2=\"180\" y2=\"44\" stroke=\"#17334b\" stroke-width=\"2\" /><text x=\"331\" y=\"185\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">h</text><text x=\"180\" y=\"31\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">z</text><polyline points=\"44,44 47.78,51.45 51.56,58.69 55.33,65.72 59.11,72.54 62.89,79.15 66.67,85.56 70.44,91.75 74.22,97.73 78,103.5 81.78,109.06 85.56,114.41 89.33,119.56 93.11,124.49 96.89,129.21 100.67,133.72 104.44,138.02 108.22,142.12 112,146 115.78,149.67 119.56,153.14 123.33,156.39 127.11,159.43 130.89,162.27 134.67,164.89 138.44,167.3 142.22,169.51 146,171.5 149.78,173.28 153.56,174.86 157.33,176.22 161.11,177.38 164.89,178.32 168.67,179.06 172.44,179.58 176.22,179.9 180,180 183.78,179.9 187.56,179.58 191.33,179.06 195.11,178.32 198.89,177.38 202.67,176.22 206.44,174.86 210.22,173.28 214,171.5 217.78,169.51 221.56,167.3 225.33,164.89 229.11,162.27 232.89,159.43 236.67,156.39 240.44,153.14 244.22,149.67 248,146 251.78,142.12 255.56,138.02 259.33,133.72 263.11,129.21 266.89,124.49 270.67,119.56 274.44,114.41 278.22,109.06 282,103.5 285.78,97.73 289.56,91.75 293.33,85.56 297.11,79.15 300.89,72.54 304.67,65.72 308.44,58.69 312.22,51.45 316,44\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"44,316 47.78,308.55 51.56,301.31 55.33,294.28 59.11,287.46 62.89,280.85 66.67,274.44 70.44,268.25 74.22,262.27 78,256.5 81.78,250.94 85.56,245.59 89.33,240.44 93.11,235.51 96.89,230.79 100.67,226.28 104.44,221.98 108.22,217.88 112,214 115.78,210.33 119.56,206.86 123.33,203.61 127.11,200.57 130.89,197.73 134.67,195.11 138.44,192.7 142.22,190.49 146,188.5 149.78,186.72 153.56,185.14 157.33,183.78 161.11,182.62 164.89,181.68 168.67,180.94 172.44,180.42 176.22,180.1 180,180 183.78,180.1 187.56,180.42 191.33,180.94 195.11,181.68 198.89,182.62 202.67,183.78 206.44,185.14 210.22,186.72 214,188.5 217.78,190.49 221.56,192.7 225.33,195.11 229.11,197.73 232.89,200.57 236.67,203.61 240.44,206.86 244.22,210.33 248,214 251.78,217.88 255.56,221.98 259.33,226.28 263.11,230.79 266.89,235.51 270.67,240.44 274.44,245.59 278.22,250.94 282,256.5 285.78,262.27 289.56,268.25 293.33,274.44 297.11,280.85 300.89,287.46 304.67,294.28 308.44,301.31 312.22,308.55 316,316\" stroke=\"#007768\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"180\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><line x1=\"350\" y1=\"29\" x2=\"350\" y2=\"339\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"69\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">z = x² − y²</text><line x1=\"366\" y1=\"88\" x2=\"524\" y2=\"88\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"125\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">(h,0) → h²</text><text x=\"445\" y=\"167\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">(0,h) → −h²</text><text x=\"445\" y=\"209\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">(0,0) → 0</text><text x=\"445\" y=\"251\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">D = −4</text></svg>"
+    },
+    "week": 5,
+    "sourceReview": {
+      "syllabusChecked": true,
+      "weeklyMaterialChecked": false,
+      "keepDraft": true,
+      "webReviewPending": true
+    },
+    "th": {
+      "title": "จุดสุดขีดเฉพาะที่และจุดอาน",
+      "subtitle": "แยกจุดสูงสุด ต่ำสุด และอานด้วยความโค้ง",
+      "hook": "เซนเซอร์วัดความชันได้ศูนย์ทั้งสองแกน แปลว่าถึงก้นแอ่งแล้วหรือยัง",
+      "outcomes": [
+        "หาจุดนิ่ง",
+        "คำนวณตัวจำแนก",
+        "วิเคราะห์เมื่อเกณฑ์ยังไม่ตัดสิน"
+      ],
+      "prerequisites": [
+        {
+          "question": "ความชันศูนย์ของ x² ที่ใด",
+          "explanation": "2x = 0 ⇒ x = 0"
+        },
+        {
+          "question": "ค่า x² และ −x² ต่างกันอย่างไร",
+          "explanation": "นอกศูนย์ตัวแรกบวก ตัวหลังลบ"
+        }
+      ],
+      "intuition": [
+        "ที่ยอดหรือก้นแอ่งภายในผิวเรียบ ความชันตามทั้งสองแกนต้องเป็นศูนย์ ถ้าแกนใดชันอยู่ ก้าวสั้น ๆ สองทิศตรงข้ามกันย่อมทำให้ค่าสูงขึ้นทางหนึ่งและต่ำลงอีกทางหนึ่ง",
+        "แก้ fₓ = fᵧ = 0 จะได้จุดนิ่งที่ต้องตรวจต่อ จุดกลางอานม้าก็ราบเช่นกัน แต่ผิวโค้งขึ้นในทิศหนึ่งและโค้งลงในอีกทิศ"
+      ],
+      "glossary": [
+        {
+          "term": "∇f",
+          "meaning": "เวกเตอร์ความชัน (fₓ,fᵧ)"
+        },
+        {
+          "term": "fₓₓ, fᵧᵧ, fₓᵧ",
+          "meaning": "ความโค้งตามแกนและอนุพันธ์ผสม"
+        },
+        {
+          "term": "D",
+          "meaning": "ตัวบอกเครื่องหมายความโค้งร่วม"
+        },
+        {
+          "term": "(a,b), h",
+          "meaning": "จุดที่กำลังทดสอบ และระยะก้าวตามแนวตัด"
+        }
+      ],
+      "model": [
+        {
+          "heading": "หาจุดนิ่ง",
+          "body": [
+            "ตั้งอนุพันธ์ย่อยทั้งสองเป็นศูนย์แล้วแก้พร้อมกัน จุดนิ่งอาจยังไม่ใช่ค่าสุดขีด",
+            "อนุพันธ์อันดับสองวัดการเปลี่ยนของความชัน พจน์ผสมมีผลเพราะแนวที่โค้งมากที่สุดอาจเอียงออกจากแกนพิกัด",
+            "เฉพาะที่หมายถึงเทียบกับทุกจุดใกล้เคียง ถ้าค่าบางจุดสูงกว่าและบางจุดต่ำกว่าเสมอไม่ว่าจะมองใกล้เพียงใด จุดนิ่งนั้นเป็นจุดอาน"
+          ]
+        },
+        {
+          "heading": "คำนวณตัวจำแนก",
+          "body": [
+            "หาอนุพันธ์อันดับสองก่อนแทนพิกัด ค่า D คือดีเทอร์มิแนนต์ของเมทริกซ์อนุพันธ์อันดับสองที่เรียกว่าเฮสเซียน",
+            "D = fₓₓ fᵧᵧ − (fₓᵧ)²",
+            "เมื่ออนุพันธ์อันดับสองต่อเนื่องรอบจุดนิ่ง ถ้า D > 0 ความโค้งหลักมีเครื่องหมายตรงกัน ถ้า fₓₓ > 0เป็นค่าต่ำสุดเฉพาะที่ ถ้า fₓₓ < 0เป็นค่าสูงสุดเฉพาะที่"
+          ]
+        },
+        {
+          "heading": "วิเคราะห์เมื่อเกณฑ์ยังไม่ตัดสิน",
+          "body": [
+            "ถ้า D = 0 ให้ตรวจเครื่องหมายของ f(x,y) − f(a,b) รอบจุด (a,b) ถ้าสลับบวกและลบได้ใกล้แค่ไหนก็ได้ แสดงว่าเป็นอาน",
+            "ถ้า D < 0 เป็นจุดอาน ถ้า D = 0 ต้องกลับไปดูฟังก์ชันเดิม ส่วนขอบเขตกับจุดที่หาอนุพันธ์ไม่ได้ต้องตรวจแยก"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แนวนอนระยะตามแกน แนวตั้ง z",
+        "controls": "ปรับระยะ h",
+        "predict": "ที่ h = 1 ได้สองความสูงใด",
+        "observe": "ได้ 1 และ −1 จึงยืนยันอาน",
+        "alt": "ที่จุดกำเนิด z = x²−y² โค้งขึ้นบน y = 0 และโค้งลงบน x = 0"
+      },
+      "workedExamples": [
+        {
+          "question": "จำแนกจุดนิ่งของ f = x²+xy+y²−6x",
+          "steps": [
+            "ให้ความชันทั้งคู่เป็นศูนย์ได้ 2x+y = 6 และ x+2y = 0 แทน x = −2y จึงได้ −3y = 6",
+            "ที่ (4,−2) ได้ fₓₓ = 2, fᵧᵧ = 2 และ fₓᵧ = 1 ดังนั้น D = 4−1 = 3 > 0",
+            "เพราะ fₓₓ เป็นบวก จึงเป็นจุดต่ำสุดเฉพาะที่ ค่าที่จุดนี้คือ 16−8+4−24 = −12"
+          ],
+          "answer": "ต่ำสุด −12 ที่ (4,−2)",
+          "check": "f + 12 = (x − 4 + (y + 2)/2)² + 3(y + 2)²/4 ≥ 0"
+        },
+        {
+          "question": "ดูแค่แกนทั้งสองพอไหมสำหรับ x²+4xy+y² ที่จุดกำเนิด",
+          "steps": [
+            "บนแกนเหลือ x² หรือ y²",
+            "แทน y = −x เพื่อทดสอบทิศเอียง"
+          ],
+          "answer": "บนแกนทั้งสองค่าบวกเมื่อออกจากศูนย์ แต่ y = −x ให้ −2x² จึงเป็นจุดอาน",
+          "check": "D = 4 − 16 = −12 < 0"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "D บวกหมายถึงต่ำสุดเสมอ",
+          "correction": "ตรวจเครื่องหมาย fₓₓ ด้วย"
+        },
+        {
+          "mistake": "ใช้เกณฑ์ภายในกับขอบ",
+          "correction": "จำกัดฟังก์ชันลงบนขอบแล้วตรวจปลาย"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "จำแนกจุดกำเนิดของ −x²−y²",
+          "hint": "ดูเครื่องหมายกำลังสอง",
+          "solution": [
+            "fₓₓ = fᵧᵧ = −2, fₓᵧ = 0",
+            "D = 4 และ fₓₓ = −2 จึงเป็นจุดสูงสุดเฉพาะที่"
+          ],
+          "answer": "จุดสูงสุดเฉพาะที่"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ฟังก์ชัน xy มี D ที่จุดกำเนิดเท่าไร",
+          "hint": "หาอนุพันธ์ผสม",
+          "solution": [
+            "fₓ = y ⇒ fₓᵧ = 1",
+            "D = 0×0−1² = −1 บน y = x กับ y = −x ค่าต่างเครื่องหมายกันจึงเป็นจุดอาน"
+          ],
+          "answer": "D = −1"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "พิจารณา x⁴+y⁴ ที่จุดกำเนิด",
+          "hint": "ตรวจค่าฟังก์ชันโดยตรง",
+          "solution": [
+            "x⁴ ≥ 0, y⁴ ≥ 0",
+            "แม้ D = 0 แต่ผลบวกไม่ติดลบและเป็นศูนย์ที่นี่จุดเดียว จึงต่ำสุดอย่างเคร่งครัด"
+          ],
+          "answer": "ต่ำสุดที่ศูนย์"
+        }
+      ],
+      "recap": [
+        "ที่กลางผิว z = x²−y² ความชันทั้งสองเป็นศูนย์ ก้าวตาม x ไป 0.1 จะสูงขึ้น 0.01 แต่ก้าวตาม y เท่ากันจะต่ำลง 0.01 จึงต้องจำแนกจุดนิ่งให้ได้ก่อน",
+        "ได้ 1 และ −1 จึงยืนยันอาน"
+      ],
+      "exitCheck": [
+        {
+          "question": "จุดนิ่งของ (x−1)²+y² คืออะไร",
+          "hint": "ตั้งความชันเป็นศูนย์",
+          "solution": "2(x−1) = 2y = 0 ⇒ (1,0)",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "ถ้าอนุพันธ์อันดับสองตามแกนเป็น 2 และ 3 พจน์ผสม 1 หา D",
+          "hint": "ลบกำลังสอง",
+          "solution": "2×3 − 1 = 5",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ที่ศูนย์ x⁴−y⁴ เป็นอะไร",
+          "hint": "เดินตามแกน",
+          "solution": "อาน เพราะ x⁴ บวกและ −y⁴ ลบนอกศูนย์",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "f + 12 = (x − 4 + (y + 2)/2)² + 3(y + 2)²/4 ≥ 0"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "D = 4 − 16 = −12 < 0"
+        },
+        {
+          "item": "เอกสารประจำสัปดาห์",
+          "method": "คงสถานะ Draft สำหรับสัปดาห์ 5 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้"
+        }
+      ],
+      "note": "คงสถานะ Draft สำหรับสัปดาห์ 5 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้"
+    },
+    "en": {
+      "title": "Local extrema and saddle points",
+      "subtitle": "Separate peaks, minima and saddles by curvature.",
+      "hook": "A level sensor reads zero slope in both directions. Have we reached the bottom?",
+      "outcomes": [
+        "Locate stationary points",
+        "Compute the discriminant",
+        "Resolve inconclusive cases"
+      ],
+      "prerequisites": [
+        {
+          "question": "Where does x² have zero slope?",
+          "explanation": "2x = 0 ⇒ x = 0"
+        },
+        {
+          "question": "How do x² and −x² differ?",
+          "explanation": "Away from zero the first is positive and the second negative."
+        }
+      ],
+      "intuition": [
+        "At a smooth interior peak or valley, neither axis can have a nonzero slope. Otherwise one small step could raise the height and the opposite step could lower it.",
+        "Solving fₓ = fᵧ = 0 gives stationary candidates. A saddle is also flat at its center but bends up in one direction and down in another."
+      ],
+      "glossary": [
+        {
+          "term": "∇f",
+          "meaning": "Gradient vector (fₓ,fᵧ)"
+        },
+        {
+          "term": "fₓₓ, fᵧᵧ, fₓᵧ",
+          "meaning": "Axial second derivatives and mixed partial"
+        },
+        {
+          "term": "D",
+          "meaning": "Discriminant combining the curvatures"
+        },
+        {
+          "term": "(a,b), h",
+          "meaning": "Candidate point and step along a slice"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Locate stationary points",
+          "body": [
+            "Set both first partials to zero and solve simultaneously. A stationary point need not be extreme.",
+            "Second derivatives measure how slopes change. The mixed term matters because the steepest bending directions can be tilted away from the axes.",
+            "Local means comparing with all sufficiently close points. A stationary point with both higher and lower values in every neighbourhood is a saddle."
+          ]
+        },
+        {
+          "heading": "Compute the discriminant",
+          "body": [
+            "Find second partials before inserting coordinates. D is the determinant of the matrix of second partials called the Hessian.",
+            "D = fₓₓ fᵧᵧ − (fₓᵧ)²",
+            "For continuous second partials near a stationary point, D > 0 means matching curvature signs. Use fₓₓ > 0 for a local minimum and fₓₓ < 0 for a local maximum."
+          ]
+        },
+        {
+          "heading": "Resolve inconclusive cases",
+          "body": [
+            "If D = 0 inspect f(x,y) − f(a,b) near (a,b). Both signs arbitrarily close imply a saddle.",
+            "D < 0 signals a saddle. If D = 0, examine the original function. Separately check boundaries and points where derivatives fail."
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal signed axial coordinate, vertical z",
+        "controls": "Vary step h.",
+        "predict": "Which two heights occur at h = 1?",
+        "observe": "The heights 1 and −1 confirm a saddle.",
+        "alt": "At the origin, z = x²−y² bends upward on y = 0 and downward on x = 0."
+      },
+      "workedExamples": [
+        {
+          "question": "Classify the stationary point of f = x²+xy+y²−6x.",
+          "steps": [
+            "The two slopes vanish when 2x+y = 6 and x+2y = 0. Substitute x = −2y to get −3y = 6.",
+            "At (4,−2), fₓₓ = 2, fᵧᵧ = 2 and fₓᵧ = 1. Hence D = 4−1 = 3 > 0.",
+            "Since fₓₓ is positive, this is a local minimum. Its value is 16−8+4−24 = −12."
+          ],
+          "answer": "Minimum −12 at (4,−2)",
+          "check": "f + 12 = (x − 4 + (y + 2)/2)² + 3(y + 2)²/4 ≥ 0"
+        },
+        {
+          "question": "Is testing the axes enough for x²+4xy+y² at zero?",
+          "steps": [
+            "On the axes only x² or y² remains.",
+            "Test a tilted direction with y = −x."
+          ],
+          "answer": "Both axes give positive values away from zero but y = −x gives −2x². The origin is a saddle.",
+          "check": "D = 4 − 16 = −12 < 0"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Positive D always means a minimum",
+          "correction": "Also check the sign of fₓₓ."
+        },
+        {
+          "mistake": "Applying an interior test to an edge",
+          "correction": "Restrict to the edge and inspect endpoints."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Classify the origin for −x²−y².",
+          "hint": "Inspect square signs.",
+          "solution": [
+            "fₓₓ = fᵧᵧ = −2, fₓᵧ = 0",
+            "D = 4 and fₓₓ = −2. It is a local maximum."
+          ],
+          "answer": "Local maximum"
+        },
+        {
+          "level": "Calculate",
+          "question": "What is D for xy at the origin?",
+          "hint": "Find the mixed partial.",
+          "solution": [
+            "fₓ = y ⇒ fₓᵧ = 1",
+            "D = 0×0−1² = −1. Signs differ along y = x and y = −x, giving a saddle."
+          ],
+          "answer": "D = −1"
+        },
+        {
+          "level": "Apply",
+          "question": "Decide the case x⁴+y⁴ at zero.",
+          "hint": "Inspect the function directly.",
+          "solution": [
+            "x⁴ ≥ 0, y⁴ ≥ 0",
+            "D = 0 but the sum is nonnegative and vanishes only there. This is a strict minimum."
+          ],
+          "answer": "Minimum at zero"
+        }
+      ],
+      "recap": [
+        "At the center of z = x²−y² both slopes vanish. A step of 0.1 in x raises the height by 0.01, but the same step in y lowers it by 0.01. A stationary point still needs classification.",
+        "The heights 1 and −1 confirm a saddle."
+      ],
+      "exitCheck": [
+        {
+          "question": "Locate the stationary point of (x−1)²+y².",
+          "hint": "Set slopes to zero.",
+          "solution": "2(x−1) = 2y = 0 ⇒ (1,0)",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "For pure second derivatives 2 and 3 and mixed 1 find D.",
+          "hint": "Subtract the square.",
+          "solution": "2×3 − 1 = 5",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Classify x⁴−y⁴ at zero.",
+          "hint": "Follow the axes.",
+          "solution": "Saddle, since x⁴ is positive and −y⁴ negative away from zero.",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "f + 12 = (x − 4 + (y + 2)/2)² + 3(y + 2)²/4 ≥ 0"
+        },
+        {
+          "item": "Second example check",
+          "method": "D = 4 − 16 = −12 < 0"
+        },
+        {
+          "item": "Weekly instructor material",
+          "method": "Keep Week 5 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located."
+        }
+      ],
+      "note": "Keep Week 5 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located."
+    }
+  }
+]

@@ -1,0 +1,1987 @@
+[
+  {
+    "id": "kinematics",
+    "subjectId": "physics",
+    "group": "physics-1",
+    "number": 2,
+    "level": "Beginner",
+    "sources": [
+      {
+        "title": "Physics - 01 Kinematics & 2D Motion.pdf",
+        "url": "https://drive.google.com/file/d/1WnkYKQdmaPKRd6VQ6nNr0WkcUp0kVE3f/view",
+        "scope": "Physics I · kinematics"
+      },
+      {
+        "title": "OpenStax · University Physics Volume 1 · Chapter 3",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/3-summary",
+        "scope": "Describe 1D-motion and 2D-Motion with displacement, velocity, and acceleration."
+      },
+      {
+        "title": "OpenStax · University Physics Volume 1 · Chapter 4",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/4-summary",
+        "scope": "Describe 1D-motion and 2D-Motion with displacement, velocity, and acceleration."
+      }
+    ],
+    "visualSpec": {
+      "type": "curve",
+      "formula": "v = 2 + 3t",
+      "x": [
+        0,
+        4
+      ],
+      "y": [
+        0,
+        15
+      ],
+      "controls": [
+        {
+          "symbol": "t",
+          "min": 0,
+          "max": 4,
+          "step": 0.02,
+          "initial": 1
+        }
+      ],
+      "points": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "xLabel": "t (s)",
+      "yLabel": "v (m/s)",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"61\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"start\">v (m/s)</text><text x=\"367\" y=\"351\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">t (s)</text><text x=\"365\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"19\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"end\">v = 2 + 3t</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"62\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"138.25\" y1=\"70\" x2=\"138.25\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"138.25\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"214.5\" y1=\"70\" x2=\"214.5\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"214.5\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"290.75\" y1=\"70\" x2=\"290.75\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"290.75\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"367\" y1=\"70\" x2=\"367\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"367\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"51\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"252.4\" x2=\"367\" y2=\"252.4\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"256.4\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"62\" y1=\"206.8\" x2=\"367\" y2=\"206.8\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"210.8\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">6</text><line x1=\"62\" y1=\"161.2\" x2=\"367\" y2=\"161.2\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"165.2\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">9</text><line x1=\"62\" y1=\"115.6\" x2=\"367\" y2=\"115.6\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"119.6\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">12</text><line x1=\"62\" y1=\"70\" x2=\"367\" y2=\"70\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"74\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">15</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><polygon fill=\"#d9edf5\" opacity=\".7\" points=\"62,298 62.00,267.60 63.02,266.99 64.03,266.38 65.05,265.78 66.07,265.17 67.08,264.56 68.10,263.95 69.12,263.34 70.13,262.74 71.15,262.13 72.17,261.52 73.18,260.91 74.20,260.30 75.22,259.70 76.23,259.09 77.25,258.48 78.27,257.87 79.28,257.26 80.30,256.66 81.32,256.05 82.33,255.44 83.35,254.83 84.37,254.22 85.38,253.62 86.40,253.01 87.42,252.40 88.43,251.79 89.45,251.18 90.47,250.58 91.48,249.97 92.50,249.36 93.52,248.75 94.53,248.14 95.55,247.54 96.57,246.93 97.58,246.32 98.60,245.71 99.62,245.10 100.63,244.50 101.65,243.89 102.67,243.28 103.68,242.67 104.70,242.06 105.72,241.46 106.73,240.85 107.75,240.24 108.77,239.63 109.78,239.02 110.80,238.42 111.82,237.81 112.83,237.20 113.85,236.59 114.87,235.98 115.88,235.38 116.90,234.77 117.92,234.16 118.93,233.55 119.95,232.94 120.97,232.34 121.98,231.73 123.00,231.12 124.02,230.51 125.03,229.90 126.05,229.30 127.07,228.69 128.08,228.08 129.10,227.47 130.12,226.86 131.13,226.26 132.15,225.65 133.17,225.04 134.18,224.43 135.20,223.82 136.22,223.22 137.23,222.61 138.25,222.00 139.27,221.39 140.28,220.78 141.30,220.18 142.32,219.57 143.33,218.96 144.35,218.35 145.37,217.74 146.38,217.14 147.40,216.53 148.42,215.92 149.43,215.31 150.45,214.70 151.47,214.10 152.48,213.49 153.50,212.88 154.52,212.27 155.53,211.66 156.55,211.06 157.57,210.45 158.58,209.84 159.60,209.23 160.62,208.62 161.63,208.02 162.65,207.41 163.67,206.80 164.68,206.19 165.70,205.58 166.72,204.98 167.73,204.37 168.75,203.76 169.77,203.15 170.78,202.54 171.80,201.94 172.82,201.33 173.83,200.72 174.85,200.11 175.87,199.50 176.88,198.90 177.90,198.29 178.92,197.68 179.93,197.07 180.95,196.46 181.97,195.86 182.98,195.25 184.00,194.64 185.02,194.03 186.03,193.42 187.05,192.82 188.07,192.21 189.08,191.60 190.10,190.99 191.12,190.38 192.13,189.78 193.15,189.17 194.17,188.56 195.18,187.95 196.20,187.34 197.22,186.74 198.23,186.13 199.25,185.52 200.27,184.91 201.28,184.30 202.30,183.70 203.32,183.09 204.33,182.48 205.35,181.87 206.37,181.26 207.38,180.66 208.40,180.05 209.42,179.44 210.43,178.83 211.45,178.22 212.47,177.62 213.48,177.01 214.50,176.40 215.52,175.79 216.53,175.18 217.55,174.58 218.57,173.97 219.58,173.36 220.60,172.75 221.62,172.14 222.63,171.54 223.65,170.93 224.67,170.32 225.68,169.71 226.70,169.10 227.72,168.50 228.73,167.89 229.75,167.28 230.77,166.67 231.78,166.06 232.80,165.46 233.82,164.85 234.83,164.24 235.85,163.63 236.87,163.02 237.88,162.42 238.90,161.81 239.92,161.20 240.93,160.59 241.95,159.98 242.97,159.38 243.98,158.77 245.00,158.16 246.02,157.55 247.03,156.94 248.05,156.34 249.07,155.73 250.08,155.12 251.10,154.51 252.12,153.90 253.13,153.30 254.15,152.69 255.17,152.08 256.18,151.47 257.20,150.86 258.22,150.26 259.23,149.65 260.25,149.04 261.27,148.43 262.28,147.82 263.30,147.22 264.32,146.61 265.33,146.00 266.35,145.39 267.37,144.78 268.38,144.18 269.40,143.57 270.42,142.96 271.43,142.35 272.45,141.74 273.47,141.14 274.48,140.53 275.50,139.92 276.52,139.31 277.53,138.70 278.55,138.10 279.57,137.49 280.58,136.88 281.60,136.27 282.62,135.66 283.63,135.06 284.65,134.45 285.67,133.84 286.68,133.23 287.70,132.62 288.72,132.02 289.73,131.41 290.75,130.80 291.77,130.19 292.78,129.58 293.80,128.98 294.82,128.37 295.83,127.76 296.85,127.15 297.87,126.54 298.88,125.94 299.90,125.33 300.92,124.72 301.93,124.11 302.95,123.50 303.97,122.90 304.98,122.29 306.00,121.68 307.02,121.07 308.03,120.46 309.05,119.86 310.07,119.25 311.08,118.64 312.10,118.03 313.12,117.42 314.13,116.82 315.15,116.21 316.17,115.60 317.18,114.99 318.20,114.38 319.22,113.78 320.23,113.17 321.25,112.56 322.27,111.95 323.28,111.34 324.30,110.74 325.32,110.13 326.33,109.52 327.35,108.91 328.37,108.30 329.38,107.70 330.40,107.09 331.42,106.48 332.43,105.87 333.45,105.26 334.47,104.66 335.48,104.05 336.50,103.44 337.52,102.83 338.53,102.22 339.55,101.62 340.57,101.01 341.58,100.40 342.60,99.79 343.62,99.18 344.63,98.58 345.65,97.97 346.67,97.36 347.68,96.75 348.70,96.14 349.72,95.54 350.73,94.93 351.75,94.32 352.77,93.71 353.78,93.10 354.80,92.50 355.82,91.89 356.83,91.28 357.85,90.67 358.87,90.06 359.88,89.46 360.90,88.85 361.92,88.24 362.93,87.63 363.95,87.02 364.97,86.42 365.98,85.81 367.00,85.20 367,298\"/><polyline points=\"62,267.6 63.02,266.99 64.03,266.38 65.05,265.78 66.07,265.17 67.08,264.56 68.1,263.95 69.12,263.34 70.13,262.74 71.15,262.13 72.17,261.52 73.18,260.91 74.2,260.3 75.22,259.7 76.23,259.09 77.25,258.48 78.27,257.87 79.28,257.26 80.3,256.66 81.32,256.05 82.33,255.44 83.35,254.83 84.37,254.22 85.38,253.62 86.4,253.01 87.42,252.4 88.43,251.79 89.45,251.18 90.47,250.58 91.48,249.97 92.5,249.36 93.52,248.75 94.53,248.14 95.55,247.54 96.57,246.93 97.58,246.32 98.6,245.71 99.62,245.1 100.63,244.5 101.65,243.89 102.67,243.28 103.68,242.67 104.7,242.06 105.72,241.46 106.73,240.85 107.75,240.24 108.77,239.63 109.78,239.02 110.8,238.42 111.82,237.81 112.83,237.2 113.85,236.59 114.87,235.98 115.88,235.38 116.9,234.77 117.92,234.16 118.93,233.55 119.95,232.94 120.97,232.34 121.98,231.73 123,231.12 124.02,230.51 125.03,229.9 126.05,229.3 127.07,228.69 128.08,228.08 129.1,227.47 130.12,226.86 131.13,226.26 132.15,225.65 133.17,225.04 134.18,224.43 135.2,223.82 136.22,223.22 137.23,222.61 138.25,222 139.27,221.39 140.28,220.78 141.3,220.18 142.32,219.57 143.33,218.96 144.35,218.35 145.37,217.74 146.38,217.14 147.4,216.53 148.42,215.92 149.43,215.31 150.45,214.7 151.47,214.1 152.48,213.49 153.5,212.88 154.52,212.27 155.53,211.66 156.55,211.06 157.57,210.45 158.58,209.84 159.6,209.23 160.62,208.62 161.63,208.02 162.65,207.41 163.67,206.8 164.68,206.19 165.7,205.58 166.72,204.98 167.73,204.37 168.75,203.76 169.77,203.15 170.78,202.54 171.8,201.94 172.82,201.33 173.83,200.72 174.85,200.11 175.87,199.5 176.88,198.9 177.9,198.29 178.92,197.68 179.93,197.07 180.95,196.46 181.97,195.86 182.98,195.25 184,194.64 185.02,194.03 186.03,193.42 187.05,192.82 188.07,192.21 189.08,191.6 190.1,190.99 191.12,190.38 192.13,189.78 193.15,189.17 194.17,188.56 195.18,187.95 196.2,187.34 197.22,186.74 198.23,186.13 199.25,185.52 200.27,184.91 201.28,184.3 202.3,183.7 203.32,183.09 204.33,182.48 205.35,181.87 206.37,181.26 207.38,180.66 208.4,180.05 209.42,179.44 210.43,178.83 211.45,178.22 212.47,177.62 213.48,177.01 214.5,176.4 215.52,175.79 216.53,175.18 217.55,174.58 218.57,173.97 219.58,173.36 220.6,172.75 221.62,172.14 222.63,171.54 223.65,170.93 224.67,170.32 225.68,169.71 226.7,169.1 227.72,168.5 228.73,167.89 229.75,167.28 230.77,166.67 231.78,166.06 232.8,165.46 233.82,164.85 234.83,164.24 235.85,163.63 236.87,163.02 237.88,162.42 238.9,161.81 239.92,161.2 240.93,160.59 241.95,159.98 242.97,159.38 243.98,158.77 245,158.16 246.02,157.55 247.03,156.94 248.05,156.34 249.07,155.73 250.08,155.12 251.1,154.51 252.12,153.9 253.13,153.3 254.15,152.69 255.17,152.08 256.18,151.47 257.2,150.86 258.22,150.26 259.23,149.65 260.25,149.04 261.27,148.43 262.28,147.82 263.3,147.22 264.32,146.61 265.33,146 266.35,145.39 267.37,144.78 268.38,144.18 269.4,143.57 270.42,142.96 271.43,142.35 272.45,141.74 273.47,141.14 274.48,140.53 275.5,139.92 276.52,139.31 277.53,138.7 278.55,138.1 279.57,137.49 280.58,136.88 281.6,136.27 282.62,135.66 283.63,135.06 284.65,134.45 285.67,133.84 286.68,133.23 287.7,132.62 288.72,132.02 289.73,131.41 290.75,130.8 291.77,130.19 292.78,129.58 293.8,128.98 294.82,128.37 295.83,127.76 296.85,127.15 297.87,126.54 298.88,125.94 299.9,125.33 300.92,124.72 301.93,124.11 302.95,123.5 303.97,122.9 304.98,122.29 306,121.68 307.02,121.07 308.03,120.46 309.05,119.86 310.07,119.25 311.08,118.64 312.1,118.03 313.12,117.42 314.13,116.82 315.15,116.21 316.17,115.6 317.18,114.99 318.2,114.38 319.22,113.78 320.23,113.17 321.25,112.56 322.27,111.95 323.28,111.34 324.3,110.74 325.32,110.13 326.33,109.52 327.35,108.91 328.37,108.3 329.38,107.7 330.4,107.09 331.42,106.48 332.43,105.87 333.45,105.26 334.47,104.66 335.48,104.05 336.5,103.44 337.52,102.83 338.53,102.22 339.55,101.62 340.57,101.01 341.58,100.4 342.6,99.79 343.62,99.18 344.63,98.58 345.65,97.97 346.67,97.36 347.68,96.75 348.7,96.14 349.72,95.54 350.73,94.93 351.75,94.32 352.77,93.71 353.78,93.1 354.8,92.5 355.82,91.89 356.83,91.28 357.85,90.67 358.87,90.06 359.88,89.46 360.9,88.85 361.92,88.24 362.93,87.63 363.95,87.02 364.97,86.42 365.98,85.81 367,85.2\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"392\" y1=\"33\" x2=\"392\" y2=\"338\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"466\" y=\"50\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">t (s)</text><text x=\"466\" y=\"71\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">↓</text><text x=\"466\" y=\"94\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">v (m/s)</text><line x1=\"138.25\" y1=\"298\" x2=\"138.25\" y2=\"222\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"222\" x2=\"138.25\" y2=\"222\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"138.25\" cy=\"222\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><circle cx=\"411\" cy=\"139\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><text x=\"468\" y=\"132\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><text x=\"468\" y=\"155\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">5</text><line x1=\"407\" y1=\"167\" x2=\"520\" y2=\"167\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"214.5\" y1=\"298\" x2=\"214.5\" y2=\"176.4\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"176.4\" x2=\"214.5\" y2=\"176.4\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"214.5\" cy=\"176.4\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"411\" cy=\"211\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"468\" y=\"204\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><text x=\"468\" y=\"227\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">8</text><line x1=\"407\" y1=\"239\" x2=\"520\" y2=\"239\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"290.75\" y1=\"298\" x2=\"290.75\" y2=\"130.8\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"130.8\" x2=\"290.75\" y2=\"130.8\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"290.75\" cy=\"130.8\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><circle cx=\"411\" cy=\"283\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><text x=\"468\" y=\"276\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><text x=\"468\" y=\"299\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#7141aa\" text-anchor=\"middle\">11</text><line x1=\"407\" y1=\"311\" x2=\"520\" y2=\"311\" stroke=\"#dbe6ed\" stroke-width=\"1\" /></svg>"
+    },
+    "th": {
+      "title": "การเคลื่อนที่",
+      "subtitle": "จากรอยล้อสู่เส้นทางกลางอากาศ",
+      "hook": "รถวิ่งกลับจุดเดิม ความเร็วเฉลี่ยเท่าไร",
+      "outcomes": [
+        "แยกระยะทางกับการกระจัด",
+        "อ่านกราฟความเร็ว",
+        "แยกการเคลื่อนที่สองแกน"
+      ],
+      "prerequisites": [
+        {
+          "question": "ไปจาก 5 ถึง 2 m เปลี่ยนเท่าไร",
+          "explanation": "2−5 = −3 m"
+        },
+        {
+          "question": "ความชันกราฟคืออะไร",
+          "explanation": "การเปลี่ยนแนวตั้งหารด้วยการเปลี่ยนแนวนอน"
+        }
+      ],
+      "intuition": [
+        "มาตรวัดระยะนับทุกช่วง แต่การกระจัดดูแค่ต้นกับปลาย เที่ยวไปกลับจึงมีความเร็วเฉลี่ยศูนย์",
+        "พื้นที่ใต้กราฟ v ให้การกระจัด ส่วนความชันให้ความเร่ง"
+      ],
+      "glossary": [
+        {
+          "term": "x, Δx, t",
+          "meaning": "ตำแหน่งและการกระจัด m เวลา s"
+        },
+        {
+          "term": "u, v, a",
+          "meaning": "ความเร็วต้นและปลาย m/s ความเร่ง m/s²"
+        },
+        {
+          "term": "g, uₓ, uᵧ",
+          "meaning": "ขนาดความเร่งโน้มถ่วง m/s² และความเร็วต้นตามแกน m/s"
+        }
+      ],
+      "model": [
+        {
+          "heading": "แยกระยะทางกับการกระจัด",
+          "body": [
+            "เลือกทิศบวกก่อน ความชันกราฟตำแหน่งให้ความเร็ว ถ้าเปลี่ยนทิศให้รวมความยาวแต่ละช่วงเพื่อหาระยะทาง",
+            "Δx = x₂−x₁, v̄ = Δx/Δt"
+          ]
+        },
+        {
+          "heading": "อ่านกราฟความเร็ว",
+          "body": [
+            "เมื่อ a คงที่ กราฟ v เป็นเส้นตรง พื้นที่มีเครื่องหมายใต้เส้นคือสี่เหลี่ยมบวกสามเหลี่ยม",
+            "v = u+at, Δx = ut+at²/2, v² = u²+2aΔx",
+            "เลือกรถที่เริ่มด้วยความเร็ว 2 m/s และเพิ่มความเร็ว 3 m/s ทุกวินาที เส้นจึงเริ่มเหนือศูนย์ จุดตัดแกนตั้งบอกความเร็วต้น ไม่ใช่ระยะทาง"
+          ]
+        },
+        {
+          "heading": "แยกการเคลื่อนที่สองแกน",
+          "body": [
+            "ละแรงต้าน เลือกขึ้นเป็นบวก แกนนอนเร็วคงตัว แกนตั้งเร่งลง ใช้เวลาเดียวกัน",
+            "Δx = uₓt, Δy = uᵧt−gt²/2"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกนนอน t (s) และแกนตั้ง v (m/s)",
+        "controls": "เลื่อนค่า t โดยคงค่าอื่นตามสมการ v = 2 + 3t",
+        "predict": "จาก t = 1 s ไป t = 3 s ค่า v เปลี่ยนอย่างไร",
+        "observe": "v = 5 m/s → v = 11 m/s · ความชันคงที่ 3 m/s²",
+        "alt": "แกนนอน t (s) และแกนตั้ง v (m/s) · v = 2 + 3t · 1 s → 5 m/s, 3 s → 11 m/s, 2 s → 8 m/s. ความชันคงที่ 3 m/s² พื้นที่สีฟ้าแสดงการกระจัด"
+      },
+      "workedExamples": [
+        {
+          "question": "รถเริ่ม 2 m/s เร่งคงที่ 3 m/s² นาน 4 s ไปไกลเท่าไร",
+          "steps": [
+            "v = 2+3×4 = 14 m/s",
+            "Δx = 2×4+3×16/2"
+          ],
+          "answer": "32 m",
+          "check": "(2+14)×4/2 = 32 m"
+        },
+        {
+          "question": "ยิงแนวราบ 6 m/s จากสูง 5 m ให้ g = 10 m/s² หาพิสัย",
+          "steps": [
+            "−5 = −10t²/2 ⇒ t = 1 s",
+            "Δx = 6×1"
+          ],
+          "answer": "6 m",
+          "check": "t = 6/6 = 1 s ⇒ Δy = −5 m"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ความเร็วลบแปลว่าช้าลง",
+          "correction": "ดูว่า v กับ a สวนทางกันไหม"
+        },
+        {
+          "mistake": "ใช้สูตรเร่งคงที่ทุกกรณี",
+          "correction": "ถ้า a เปลี่ยนให้หาพื้นที่ใต้กราฟ v"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "ที่ยอดวิถีความเร่งหายไหม",
+          "hint": "ดูแรงโน้มถ่วง",
+          "solution": [
+            "ความเร็วแนวดิ่งเป็นศูนย์ชั่วขณะ แต่แรงโน้มถ่วงยังอยู่"
+          ],
+          "answer": "aᵧ = −g"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ใช้สมการกราฟหา v เมื่อ t = 3 s",
+          "hint": "v = 2 + 3t",
+          "solution": [
+            "แทนค่าในหน่วยตามแกน t = 3 s",
+            "v = 2+3×3 = 11 m/s"
+          ],
+          "answer": "v = 11 m/s"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "เบรกจาก 8 m/s ด้วย a = −2 m/s² ระยะหยุดเท่าไร",
+          "hint": "v = 0",
+          "solution": [
+            "t = 8/2 = 4 s, Δx = 8×4/2"
+          ],
+          "answer": "16 m"
+        }
+      ],
+      "recap": [
+        "พื้นที่ใต้กราฟ v ให้การกระจัด ส่วนความชันให้ความเร่ง",
+        "v = u+at, Δx = ut+at²/2, v² = u²+2aΔx",
+        "ความชันคงที่ 3 m/s²"
+      ],
+      "exitCheck": [
+        {
+          "question": "เดินไป 3 m กลับ 1 m ระยะทางเท่าไร",
+          "hint": "บวกความยาว",
+          "solution": "3+1 = 4 m",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "จากแบบจำลองในภาพ เมื่อ t = 2 s จะได้ v เท่าไร",
+          "hint": "v = 2 + 3t",
+          "solution": "v = 2+3×2 = 8 m/s",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ตกอิสระจากหยุดนิ่ง 2 s ที่ g = 10 m/s² ลงกี่เมตร",
+          "hint": "gt²/2",
+          "solution": "10×4/2 = 20 m",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างที่ 1",
+          "method": "(2+14)×4/2 = 32 m"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่ 2",
+          "method": "t = 6/6 = 1 s ⇒ Δy = −5 m"
+        }
+      ]
+    },
+    "en": {
+      "title": "Kinematics",
+      "subtitle": "From wheel tracks to flight paths",
+      "hook": "A cart returns to its start. What is its average velocity?",
+      "outcomes": [
+        "Distinguish distance and displacement",
+        "Read velocity graphs",
+        "Separate two axes"
+      ],
+      "prerequisites": [
+        {
+          "question": "Change from 5 to 2 m?",
+          "explanation": "2−5 = −3 m"
+        },
+        {
+          "question": "What is slope?",
+          "explanation": "Vertical change divided by horizontal change."
+        }
+      ],
+      "intuition": [
+        "An odometer counts every segment. Displacement compares endpoints, so a round trip has zero average velocity.",
+        "Area under v gives displacement and slope gives acceleration."
+      ],
+      "glossary": [
+        {
+          "term": "x, Δx, t",
+          "meaning": "Position and displacement in m, time in s"
+        },
+        {
+          "term": "u, v, a",
+          "meaning": "Initial and final velocities in m/s, acceleration in m/s²"
+        },
+        {
+          "term": "g, uₓ, uᵧ",
+          "meaning": "Gravity magnitude in m/s² and initial components in m/s"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Distinguish distance and displacement",
+          "body": [
+            "Choose a positive direction. Position slope gives velocity. Add segment lengths across reversals for distance.",
+            "Δx = x₂−x₁, v̄ = Δx/Δt"
+          ]
+        },
+        {
+          "heading": "Read velocity graphs",
+          "body": [
+            "At constant a the velocity line is straight. Signed area underneath is a rectangle plus a triangle.",
+            "v = u+at, Δx = ut+at²/2, v² = u²+2aΔx",
+            "A cart starts at 2 m/s and gains 3 m/s each second. The line starts above zero because the vertical intercept gives initial velocity."
+          ]
+        },
+        {
+          "heading": "Separate two axes",
+          "body": [
+            "Neglect drag and take up as positive. Horizontal velocity stays constant while vertical velocity falls. Both share one clock.",
+            "Δx = uₓt, Δy = uᵧt−gt²/2"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal t (s) and vertical v (m/s)",
+        "controls": "Adjust t with the other parameters fixed by v = 2 + 3t",
+        "predict": "From t = 1 s to t = 3 s how does v change?",
+        "observe": "v = 5 m/s → v = 11 m/s · Slope stays at 3 m/s².",
+        "alt": "Horizontal t (s) and vertical v (m/s) · v = 2 + 3t · 1 s → 5 m/s, 3 s → 11 m/s, 2 s → 8 m/s. Slope stays at 3 m/s². Shading shows displacement."
+      },
+      "workedExamples": [
+        {
+          "question": "A cart starts at 2 m/s and accelerates at 3 m/s² for 4 s. Distance?",
+          "steps": [
+            "v = 2+3×4 = 14 m/s",
+            "Δx = 2×4+3×16/2"
+          ],
+          "answer": "32 m",
+          "check": "(2+14)×4/2 = 32 m"
+        },
+        {
+          "question": "Launch horizontally at 6 m/s from 5 m with g = 10 m/s². Find range.",
+          "steps": [
+            "−5 = −10t²/2 ⇒ t = 1 s",
+            "Δx = 6×1"
+          ],
+          "answer": "6 m",
+          "check": "t = 6/6 = 1 s ⇒ Δy = −5 m"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Negative velocity means slowing",
+          "correction": "Compare the signs of v and a."
+        },
+        {
+          "mistake": "Assuming constant acceleration everywhere",
+          "correction": "For varying a use signed area under v."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Does acceleration vanish at the apex?",
+          "hint": "Consider gravity.",
+          "solution": [
+            "Vertical velocity briefly vanishes while gravity persists."
+          ],
+          "answer": "aᵧ = −g"
+        },
+        {
+          "level": "Calculate",
+          "question": "Use the plotted model to find v at t = 3 s",
+          "hint": "v = 2 + 3t",
+          "solution": [
+            "Use the axis units and substitute t = 3 s",
+            "v = 2+3×3 = 11 m/s"
+          ],
+          "answer": "v = 11 m/s"
+        },
+        {
+          "level": "Apply",
+          "question": "Brake from 8 m/s at −2 m/s². Stopping distance?",
+          "hint": "v = 0",
+          "solution": [
+            "t = 8/2 = 4 s, Δx = 8×4/2"
+          ],
+          "answer": "16 m"
+        }
+      ],
+      "recap": [
+        "Area under v gives displacement and slope gives acceleration.",
+        "v = u+at, Δx = ut+at²/2, v² = u²+2aΔx",
+        "Slope stays at 3 m/s²."
+      ],
+      "exitCheck": [
+        {
+          "question": "Walk 3 m out and 1 m back. Distance?",
+          "hint": "Add lengths.",
+          "solution": "3+1 = 4 m",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "In the plotted model, at t = 2 s what is v?",
+          "hint": "v = 2 + 3t",
+          "solution": "v = 2+3×2 = 8 m/s",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Drop from rest for 2 s at g = 10 m/s². Fall distance?",
+          "hint": "gt²/2",
+          "solution": "10×4/2 = 20 m",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Check example 1",
+          "method": "(2+14)×4/2 = 32 m"
+        },
+        {
+          "item": "Check example 2",
+          "method": "t = 6/6 = 1 s ⇒ Δy = −5 m"
+        }
+      ]
+    }
+  },
+  {
+    "id": "newtons-laws",
+    "subjectId": "physics",
+    "group": "physics-1",
+    "number": 3,
+    "level": "Beginner",
+    "sources": [
+      {
+        "title": "Physics - 02 Newton's Laws & Dynamics.pdf",
+        "url": "https://drive.google.com/file/d/1wLqMAs7uA4c1icBzkZJjDvc34wz8BUJX/view",
+        "scope": "Physics I · newtons-laws"
+      },
+      {
+        "title": "OpenStax · University Physics Volume 1 · Chapter 5",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/5-summary",
+        "scope": "How forces cause motion: inertia, F = ma, and action–reaction."
+      },
+      {
+        "title": "OpenStax · University Physics Volume 1 · Chapter 6",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/6-summary",
+        "scope": "How forces cause motion: inertia, F = ma, and action–reaction."
+      }
+    ],
+    "visualSpec": {
+      "type": "curve",
+      "formula": "a = F/4",
+      "x": [
+        -8,
+        12
+      ],
+      "y": [
+        -2,
+        3
+      ],
+      "controls": [
+        {
+          "symbol": "F",
+          "min": -8,
+          "max": 12,
+          "step": 0.1,
+          "initial": 4
+        }
+      ],
+      "points": [
+        [
+          4,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          -4,
+          -1
+        ]
+      ],
+      "xLabel": "F (N)",
+      "yLabel": "a (m/s²)",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"61\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"start\">a (m/s²)</text><text x=\"367\" y=\"351\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">F (N)</text><text x=\"365\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"19\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"end\">a = F/4</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"62\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-8</text><line x1=\"123\" y1=\"70\" x2=\"123\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"123\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-4</text><line x1=\"184\" y1=\"70\" x2=\"184\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"184\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"245\" y1=\"70\" x2=\"245\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"245\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"306\" y1=\"70\" x2=\"306\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"306\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">8</text><line x1=\"367\" y1=\"70\" x2=\"367\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"367\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">12</text><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-2</text><line x1=\"62\" y1=\"252.4\" x2=\"367\" y2=\"252.4\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"256.4\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-1</text><line x1=\"62\" y1=\"206.8\" x2=\"367\" y2=\"206.8\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"51\" y=\"210.8\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"161.2\" x2=\"367\" y2=\"161.2\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"165.2\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"62\" y1=\"115.6\" x2=\"367\" y2=\"115.6\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"119.6\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"62\" y1=\"70\" x2=\"367\" y2=\"70\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"74\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><polyline points=\"62,298 63.02,297.24 64.03,296.48 65.05,295.72 66.07,294.96 67.08,294.2 68.1,293.44 69.12,292.68 70.13,291.92 71.15,291.16 72.17,290.4 73.18,289.64 74.2,288.88 75.22,288.12 76.23,287.36 77.25,286.6 78.27,285.84 79.28,285.08 80.3,284.32 81.32,283.56 82.33,282.8 83.35,282.04 84.37,281.28 85.38,280.52 86.4,279.76 87.42,279 88.43,278.24 89.45,277.48 90.47,276.72 91.48,275.96 92.5,275.2 93.52,274.44 94.53,273.68 95.55,272.92 96.57,272.16 97.58,271.4 98.6,270.64 99.62,269.88 100.63,269.12 101.65,268.36 102.67,267.6 103.68,266.84 104.7,266.08 105.72,265.32 106.73,264.56 107.75,263.8 108.77,263.04 109.78,262.28 110.8,261.52 111.82,260.76 112.83,260 113.85,259.24 114.87,258.48 115.88,257.72 116.9,256.96 117.92,256.2 118.93,255.44 119.95,254.68 120.97,253.92 121.98,253.16 123,252.4 124.02,251.64 125.03,250.88 126.05,250.12 127.07,249.36 128.08,248.6 129.1,247.84 130.12,247.08 131.13,246.32 132.15,245.56 133.17,244.8 134.18,244.04 135.2,243.28 136.22,242.52 137.23,241.76 138.25,241 139.27,240.24 140.28,239.48 141.3,238.72 142.32,237.96 143.33,237.2 144.35,236.44 145.37,235.68 146.38,234.92 147.4,234.16 148.42,233.4 149.43,232.64 150.45,231.88 151.47,231.12 152.48,230.36 153.5,229.6 154.52,228.84 155.53,228.08 156.55,227.32 157.57,226.56 158.58,225.8 159.6,225.04 160.62,224.28 161.63,223.52 162.65,222.76 163.67,222 164.68,221.24 165.7,220.48 166.72,219.72 167.73,218.96 168.75,218.2 169.77,217.44 170.78,216.68 171.8,215.92 172.82,215.16 173.83,214.4 174.85,213.64 175.87,212.88 176.88,212.12 177.9,211.36 178.92,210.6 179.93,209.84 180.95,209.08 181.97,208.32 182.98,207.56 184,206.8 185.02,206.04 186.03,205.28 187.05,204.52 188.07,203.76 189.08,203 190.1,202.24 191.12,201.48 192.13,200.72 193.15,199.96 194.17,199.2 195.18,198.44 196.2,197.68 197.22,196.92 198.23,196.16 199.25,195.4 200.27,194.64 201.28,193.88 202.3,193.12 203.32,192.36 204.33,191.6 205.35,190.84 206.37,190.08 207.38,189.32 208.4,188.56 209.42,187.8 210.43,187.04 211.45,186.28 212.47,185.52 213.48,184.76 214.5,184 215.52,183.24 216.53,182.48 217.55,181.72 218.57,180.96 219.58,180.2 220.6,179.44 221.62,178.68 222.63,177.92 223.65,177.16 224.67,176.4 225.68,175.64 226.7,174.88 227.72,174.12 228.73,173.36 229.75,172.6 230.77,171.84 231.78,171.08 232.8,170.32 233.82,169.56 234.83,168.8 235.85,168.04 236.87,167.28 237.88,166.52 238.9,165.76 239.92,165 240.93,164.24 241.95,163.48 242.97,162.72 243.98,161.96 245,161.2 246.02,160.44 247.03,159.68 248.05,158.92 249.07,158.16 250.08,157.4 251.1,156.64 252.12,155.88 253.13,155.12 254.15,154.36 255.17,153.6 256.18,152.84 257.2,152.08 258.22,151.32 259.23,150.56 260.25,149.8 261.27,149.04 262.28,148.28 263.3,147.52 264.32,146.76 265.33,146 266.35,145.24 267.37,144.48 268.38,143.72 269.4,142.96 270.42,142.2 271.43,141.44 272.45,140.68 273.47,139.92 274.48,139.16 275.5,138.4 276.52,137.64 277.53,136.88 278.55,136.12 279.57,135.36 280.58,134.6 281.6,133.84 282.62,133.08 283.63,132.32 284.65,131.56 285.67,130.8 286.68,130.04 287.7,129.28 288.72,128.52 289.73,127.76 290.75,127 291.77,126.24 292.78,125.48 293.8,124.72 294.82,123.96 295.83,123.2 296.85,122.44 297.87,121.68 298.88,120.92 299.9,120.16 300.92,119.4 301.93,118.64 302.95,117.88 303.97,117.12 304.98,116.36 306,115.6 307.02,114.84 308.03,114.08 309.05,113.32 310.07,112.56 311.08,111.8 312.1,111.04 313.12,110.28 314.13,109.52 315.15,108.76 316.17,108 317.18,107.24 318.2,106.48 319.22,105.72 320.23,104.96 321.25,104.2 322.27,103.44 323.28,102.68 324.3,101.92 325.32,101.16 326.33,100.4 327.35,99.64 328.37,98.88 329.38,98.12 330.4,97.36 331.42,96.6 332.43,95.84 333.45,95.08 334.47,94.32 335.48,93.56 336.5,92.8 337.52,92.04 338.53,91.28 339.55,90.52 340.57,89.76 341.58,89 342.6,88.24 343.62,87.48 344.63,86.72 345.65,85.96 346.67,85.2 347.68,84.44 348.7,83.68 349.72,82.92 350.73,82.16 351.75,81.4 352.77,80.64 353.78,79.88 354.8,79.12 355.82,78.36 356.83,77.6 357.85,76.84 358.87,76.08 359.88,75.32 360.9,74.56 361.92,73.8 362.93,73.04 363.95,72.28 364.97,71.52 365.98,70.76 367,70\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"392\" y1=\"33\" x2=\"392\" y2=\"338\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"466\" y=\"50\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">F (N)</text><text x=\"466\" y=\"71\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">↓</text><text x=\"466\" y=\"94\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">a (m/s²)</text><line x1=\"123\" y1=\"298\" x2=\"123\" y2=\"252.4\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"252.4\" x2=\"123\" y2=\"252.4\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"123\" cy=\"252.4\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><circle cx=\"411\" cy=\"139\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><text x=\"468\" y=\"132\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-4</text><text x=\"468\" y=\"155\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">-1</text><line x1=\"407\" y1=\"167\" x2=\"520\" y2=\"167\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"245\" y1=\"298\" x2=\"245\" y2=\"161.2\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"161.2\" x2=\"245\" y2=\"161.2\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"245\" cy=\"161.2\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"411\" cy=\"211\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"468\" y=\"204\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><text x=\"468\" y=\"227\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">1</text><line x1=\"407\" y1=\"239\" x2=\"520\" y2=\"239\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"306\" y1=\"298\" x2=\"306\" y2=\"115.6\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"115.6\" x2=\"306\" y2=\"115.6\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"306\" cy=\"115.6\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><circle cx=\"411\" cy=\"283\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><text x=\"468\" y=\"276\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">8</text><text x=\"468\" y=\"299\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#7141aa\" text-anchor=\"middle\">2</text><line x1=\"407\" y1=\"311\" x2=\"520\" y2=\"311\" stroke=\"#dbe6ed\" stroke-width=\"1\" /></svg>"
+    },
+    "th": {
+      "title": "กฎของนิวตัน",
+      "subtitle": "แยกแรงที่กระทำต่อวัตถุชิ้นเดียว",
+      "hook": "รถต้องมีแรงลัพธ์ไปข้างหน้าเพื่อรักษาความเร็วหรือไม่",
+      "outcomes": [
+        "วาดแรงบนวัตถุ",
+        "หาอัตราเร่งรายแกน",
+        "จับคู่แรงกิริยาและปฏิกิริยา"
+      ],
+      "prerequisites": [
+        {
+          "question": "1 N เท่ากับอะไร",
+          "explanation": "1 kg·m/s²"
+        },
+        {
+          "question": "แรงขวา 7 N ซ้าย 3 N รวมเท่าไร",
+          "explanation": "7−3 = +4 N"
+        }
+      ],
+      "intuition": [
+        "บนพื้นราบ แรงขับอาจพอดีกับแรงต้าน รถจึงเคลื่อนด้วยความเร็วคงเดิมได้",
+        "เลือกวัตถุก่อนรวมแรงเสมอ"
+      ],
+      "glossary": [
+        {
+          "term": "m, g, N",
+          "meaning": "มวล kg ความเร่งโน้มถ่วง m/s² แรงปกติหน่วยนิวตัน"
+        },
+        {
+          "term": "F, a, μ",
+          "meaning": "แรงลัพธ์ N ความเร่ง m/s² สัมประสิทธิ์เสียดทานไร้หน่วย"
+        },
+        {
+          "term": "F_AB, F_BA",
+          "meaning": "แรงที่ A ทำต่อ B และกลับกัน หน่วย N"
+        }
+      ],
+      "model": [
+        {
+          "heading": "วาดแรงบนวัตถุ",
+          "body": [
+            "แยกวัตถุ วาดน้ำหนักลงและแรงปกติตั้งฉากผิว ในกรอบเฉื่อยแรงรวมศูนย์ทำให้ความเร็วคงตัว",
+            "W = mg, ΣF = 0 ⇒ a = 0"
+          ]
+        },
+        {
+          "heading": "หาอัตราเร่งรายแกน",
+          "body": [
+            "มวลคงที่ให้รวมแรงตามแกน แรงเสียดทานสถิตปรับได้จนถึงขีดจำกัด เมื่อไถลใช้ค่าสัมประสิทธิ์จลน์",
+            "ΣFₓ = maₓ, ∣fₛ∣ ≤ μₛN, ∣fₖ∣ = μₖN",
+            "กราฟใช้มวล 4 kg และให้ F เป็นแรงลัพธ์มีเครื่องหมาย เช่น เมื่อแรงทางซ้ายมากกว่า แรงรวมและความเร่งเป็นลบแม้รถยังเคลื่อนไปขวา"
+          ]
+        },
+        {
+          "heading": "จับคู่แรงกิริยาและปฏิกิริยา",
+          "body": [
+            "แรงคู่เกิดพร้อมกันบนคนละวัตถุ รวมแล้วหักล้างเฉพาะเมื่อเลือกระบบที่รวมทั้งคู่",
+            "F_AB = −F_BA"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกนนอน F (N) และแกนตั้ง a (m/s²)",
+        "controls": "เลื่อนค่า F โดยคงค่าอื่นตามสมการ a = F/4",
+        "predict": "จาก F = 4 N ไป F = 8 N ค่า a เปลี่ยนอย่างไร",
+        "observe": "a = 1 m/s² → a = 2 m/s² · แรงกลับทิศ ความเร่งกลับทิศด้วย",
+        "alt": "แกนนอน F (N) และแกนตั้ง a (m/s²) · a = F/4 · 4 N → 1 m/s², 8 N → 2 m/s², -4 N → -1 m/s². แรงกลับทิศ ความเร่งกลับทิศด้วย"
+      },
+      "workedExamples": [
+        {
+          "question": "ลากกล่องไถล 4 kg แนวราบ 18 N ที่ μₖ = 0.2 และ g = 10 m/s² หา a",
+          "steps": [
+            "N = 4×10 = 40 N, fₖ = 8 N",
+            "a = (18−8)/4"
+          ],
+          "answer": "2.5 m/s²",
+          "check": "4×2.5+8 = 18 N"
+        },
+        {
+          "question": "กล่องนิ่งถูกดัน 6 N ตามพื้น เมื่อ N = 30 N และ μₛ = 0.3 หาแรงเสียดทาน",
+          "steps": [
+            "fₛ,max = 0.3×30 = 9 N",
+            "6 < 9 ⇒ a = 0"
+          ],
+          "answer": "6 N สวนแรงดัน",
+          "check": "6−6 = 0 N"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้ N = mg เสมอ",
+          "correction": "แก้สมการตั้งฉากผิวก่อน"
+        },
+        {
+          "mistake": "เติมแรงตามทิศความเร็ว",
+          "correction": "ใส่เฉพาะแรงจากปฏิสัมพันธ์"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "น้ำหนักกับแรงปกติเป็นคู่กฎข้อสามไหม",
+          "hint": "ดูผู้รับแรง",
+          "solution": [
+            "ทั้งสองกระทำต่อกล่อง"
+          ],
+          "answer": "ไม่ใช่"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ใช้สมการกราฟหา a เมื่อ F = 8 N",
+          "hint": "a = F/4",
+          "solution": [
+            "แทนค่าในหน่วยตามแกน F = 8 N",
+            "a = 8/4 = 2 m/s²"
+          ],
+          "answer": "a = 2 m/s²"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "วัตถุ 2 kg บนพื้นเอียงลื่น 30° ให้ g = 10 m/s² หา a ลงตามพื้น",
+          "hint": "mg sin θ",
+          "solution": [
+            "2×10×0.5 = 10 N, a = 10/2"
+          ],
+          "answer": "5 m/s²"
+        }
+      ],
+      "recap": [
+        "เลือกวัตถุก่อนรวมแรงเสมอ",
+        "ΣFₓ = maₓ, ∣fₛ∣ ≤ μₛN, ∣fₖ∣ = μₖN",
+        "แรงกลับทิศ ความเร่งกลับทิศด้วย"
+      ],
+      "exitCheck": [
+        {
+          "question": "ลอยไปโดยแรงรวมศูนย์จะหยุดไหม",
+          "hint": "a = 0",
+          "solution": "ความเร็วเดิมคงอยู่",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "จากแบบจำลองในภาพ เมื่อ F = -4 N จะได้ a เท่าไร",
+          "hint": "a = F/4",
+          "solution": "a = (−4)/4 = -1 m/s²",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ล้อผลักพื้นไปหลัง 9 N พื้นผลักล้อเท่าไร",
+          "hint": "F_AB = −F_BA",
+          "solution": "9 N ไปหน้า",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างที่ 1",
+          "method": "4×2.5+8 = 18 N"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่ 2",
+          "method": "6−6 = 0 N"
+        }
+      ]
+    },
+    "en": {
+      "title": "Newton’s laws",
+      "subtitle": "Isolate forces on one body",
+      "hook": "Does cruising straight at steady speed require forward net force?",
+      "outcomes": [
+        "Draw a free-body diagram",
+        "Solve acceleration by axis",
+        "Pair interaction forces"
+      ],
+      "prerequisites": [
+        {
+          "question": "What is 1 N?",
+          "explanation": "1 kg·m/s²"
+        },
+        {
+          "question": "7 N right and 3 N left. Net?",
+          "explanation": "7−3 = +4 N"
+        }
+      ],
+      "intuition": [
+        "On level ground drive can balance drag. The cart keeps its velocity.",
+        "Choose the body before adding forces."
+      ],
+      "glossary": [
+        {
+          "term": "m, g, N",
+          "meaning": "Mass in kg, gravitational acceleration in m/s² and normal force in newtons"
+        },
+        {
+          "term": "F, a, μ",
+          "meaning": "Net force in N, acceleration in m/s² and dimensionless friction coefficient"
+        },
+        {
+          "term": "F_AB, F_BA",
+          "meaning": "Forces by A on B and vice versa in N"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Draw a free-body diagram",
+          "body": [
+            "Isolate one body. Draw weight down and the normal perpendicular to contact. In an inertial frame zero net force preserves velocity.",
+            "W = mg, ΣF = 0 ⇒ a = 0"
+          ]
+        },
+        {
+          "heading": "Solve acceleration by axis",
+          "body": [
+            "For constant mass sum signed components. Static friction adjusts up to a limit. Sliding uses kinetic friction.",
+            "ΣFₓ = maₓ, ∣fₛ∣ ≤ μₛN, ∣fₖ∣ = μₖN",
+            "For the plotted 4 kg mass, F is signed net force. A stronger leftward force gives negative acceleration even while the cart is still moving right."
+          ]
+        },
+        {
+          "heading": "Pair interaction forces",
+          "body": [
+            "Partners act simultaneously on different bodies. They cancel internally when the system contains both.",
+            "F_AB = −F_BA"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal F (N) and vertical a (m/s²)",
+        "controls": "Adjust F with the other parameters fixed by a = F/4",
+        "predict": "From F = 4 N to F = 8 N how does a change?",
+        "observe": "a = 1 m/s² → a = 2 m/s² · Reversing net force reverses acceleration.",
+        "alt": "Horizontal F (N) and vertical a (m/s²) · a = F/4 · 4 N → 1 m/s², 8 N → 2 m/s², -4 N → -1 m/s². Reversing net force reverses acceleration."
+      },
+      "workedExamples": [
+        {
+          "question": "Pull a sliding 4 kg box horizontally with 18 N. Find a for μₖ = 0.2 and g = 10 m/s².",
+          "steps": [
+            "N = 4×10 = 40 N, fₖ = 8 N",
+            "a = (18−8)/4"
+          ],
+          "answer": "2.5 m/s²",
+          "check": "4×2.5+8 = 18 N"
+        },
+        {
+          "question": "A resting box is pushed horizontally with 6 N. For N = 30 N and μₛ = 0.3 find friction.",
+          "steps": [
+            "fₛ,max = 0.3×30 = 9 N",
+            "6 < 9 ⇒ a = 0"
+          ],
+          "answer": "6 N opposite the push",
+          "check": "6−6 = 0 N"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Always setting N = mg",
+          "correction": "Solve the normal direction first."
+        },
+        {
+          "mistake": "Adding a force for velocity",
+          "correction": "Include only actual interactions."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Are weight and normal a third-law pair?",
+          "hint": "Identify the receiver.",
+          "solution": [
+            "Both act on the box."
+          ],
+          "answer": "No"
+        },
+        {
+          "level": "Calculate",
+          "question": "Use the plotted model to find a at F = 8 N",
+          "hint": "a = F/4",
+          "solution": [
+            "Use the axis units and substitute F = 8 N",
+            "a = 8/4 = 2 m/s²"
+          ],
+          "answer": "a = 2 m/s²"
+        },
+        {
+          "level": "Apply",
+          "question": "A 2 kg block slides on a smooth 30° incline with g = 10 m/s². Downhill acceleration?",
+          "hint": "mg sin θ",
+          "solution": [
+            "2×10×0.5 = 10 N, a = 10/2"
+          ],
+          "answer": "5 m/s²"
+        }
+      ],
+      "recap": [
+        "Choose the body before adding forces.",
+        "ΣFₓ = maₓ, ∣fₛ∣ ≤ μₛN, ∣fₖ∣ = μₖN",
+        "Reversing net force reverses acceleration."
+      ],
+      "exitCheck": [
+        {
+          "question": "Will a coasting body stop under zero net force?",
+          "hint": "a = 0",
+          "solution": "Velocity stays unchanged.",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "In the plotted model, at F = -4 N what is a?",
+          "hint": "a = F/4",
+          "solution": "a = (−4)/4 = -1 m/s²",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Wheel pushes ground back with 9 N. Ground on wheel?",
+          "hint": "F_AB = −F_BA",
+          "solution": "9 N forward",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Check example 1",
+          "method": "4×2.5+8 = 18 N"
+        },
+        {
+          "item": "Check example 2",
+          "method": "6−6 = 0 N"
+        }
+      ]
+    }
+  },
+  {
+    "id": "work-and-energy",
+    "subjectId": "physics",
+    "group": "physics-1",
+    "number": 4,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Physics - 03 Work, Energy & Momentum.pdf",
+        "url": "https://drive.google.com/file/d/1spqGrx6eJWIQQZi6j4-am3SzcLIDlbdv/view",
+        "scope": "Physics I · work-and-energy"
+      },
+      {
+        "title": "OpenStax · University Physics Volume 1 · Chapter 7",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/7-summary",
+        "scope": "Kinetic and potential energy, work, power, and conservation."
+      },
+      {
+        "title": "OpenStax · University Physics Volume 1 · Chapter 8",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/8-summary",
+        "scope": "Kinetic and potential energy, work, power, and conservation."
+      }
+    ],
+    "visualSpec": {
+      "type": "curve",
+      "formula": "K = v²",
+      "x": [
+        0,
+        6
+      ],
+      "y": [
+        0,
+        36
+      ],
+      "controls": [
+        {
+          "symbol": "v",
+          "min": 0,
+          "max": 6,
+          "step": 0.03,
+          "initial": 2
+        }
+      ],
+      "points": [
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          5,
+          25
+        ]
+      ],
+      "xLabel": "v (m/s)",
+      "yLabel": "K (J)",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"61\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"start\">K (J)</text><text x=\"367\" y=\"351\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">v (m/s)</text><text x=\"365\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"19\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"end\">K = v²</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"62\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"138.25\" y1=\"70\" x2=\"138.25\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"138.25\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1.5</text><line x1=\"214.5\" y1=\"70\" x2=\"214.5\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"214.5\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"290.75\" y1=\"70\" x2=\"290.75\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"290.75\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4.5</text><line x1=\"367\" y1=\"70\" x2=\"367\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"367\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">6</text><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"51\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"241\" x2=\"367\" y2=\"241\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"245\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">9</text><line x1=\"62\" y1=\"184\" x2=\"367\" y2=\"184\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"188\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">18</text><line x1=\"62\" y1=\"127\" x2=\"367\" y2=\"127\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"131\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">27</text><line x1=\"62\" y1=\"70\" x2=\"367\" y2=\"70\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"74\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">36</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><polyline points=\"62,298 63.02,298 64.03,297.99 65.05,297.98 66.07,297.96 67.08,297.94 68.1,297.91 69.12,297.88 70.13,297.84 71.15,297.79 72.17,297.75 73.18,297.69 74.2,297.64 75.22,297.57 76.23,297.5 77.25,297.43 78.27,297.35 79.28,297.27 80.3,297.18 81.32,297.09 82.33,296.99 83.35,296.88 84.37,296.77 85.38,296.66 86.4,296.54 87.42,296.42 88.43,296.29 89.45,296.15 90.47,296.01 91.48,295.87 92.5,295.72 93.52,295.57 94.53,295.41 95.55,295.24 96.57,295.07 97.58,294.9 98.6,294.72 99.62,294.53 100.63,294.34 101.65,294.15 102.67,293.95 103.68,293.74 104.7,293.53 105.72,293.32 106.73,293.1 107.75,292.87 108.77,292.64 109.78,292.4 110.8,292.16 111.82,291.92 112.83,291.67 113.85,291.41 114.87,291.15 115.88,290.88 116.9,290.61 117.92,290.34 118.93,290.06 119.95,289.77 120.97,289.48 121.98,289.18 123,288.88 124.02,288.57 125.03,288.26 126.05,287.95 127.07,287.62 128.08,287.3 129.1,286.96 130.12,286.63 131.13,286.29 132.15,285.94 133.17,285.59 134.18,285.23 135.2,284.87 136.22,284.5 137.23,284.13 138.25,283.75 139.27,283.37 140.28,282.98 141.3,282.59 142.32,282.19 143.33,281.79 144.35,281.38 145.37,280.97 146.38,280.55 147.4,280.12 148.42,279.7 149.43,279.26 150.45,278.83 151.47,278.38 152.48,277.93 153.5,277.48 154.52,277.02 155.53,276.56 156.55,276.09 157.57,275.62 158.58,275.14 159.6,274.65 160.62,274.16 161.63,273.67 162.65,273.17 163.67,272.67 164.68,272.16 165.7,271.64 166.72,271.12 167.73,270.6 168.75,270.07 169.77,269.54 170.78,269 171.8,268.45 172.82,267.9 173.83,267.35 174.85,266.79 175.87,266.22 176.88,265.65 177.9,265.08 178.92,264.5 179.93,263.91 180.95,263.32 181.97,262.73 182.98,262.13 184,261.52 185.02,260.91 186.03,260.29 187.05,259.67 188.07,259.05 189.08,258.42 190.1,257.78 191.12,257.14 192.13,256.49 193.15,255.84 194.17,255.19 195.18,254.53 196.2,253.86 197.22,253.19 198.23,252.51 199.25,251.83 200.27,251.14 201.28,250.45 202.3,249.76 203.32,249.05 204.33,248.35 205.35,247.63 206.37,246.92 207.38,246.2 208.4,245.47 209.42,244.74 210.43,244 211.45,243.26 212.47,242.51 213.48,241.76 214.5,241 215.52,240.24 216.53,239.47 217.55,238.7 218.57,237.92 219.58,237.14 220.6,236.35 221.62,235.56 222.63,234.76 223.65,233.95 224.67,233.15 225.68,232.33 226.7,231.52 227.72,230.69 228.73,229.86 229.75,229.03 230.77,228.19 231.78,227.35 232.8,226.5 233.82,225.65 234.83,224.79 235.85,223.92 236.87,223.05 237.88,222.18 238.9,221.3 239.92,220.42 240.93,219.53 241.95,218.63 242.97,217.73 243.98,216.83 245,215.92 246.02,215.01 247.03,214.09 248.05,213.16 249.07,212.23 250.08,211.3 251.1,210.36 252.12,209.41 253.13,208.46 254.15,207.51 255.17,206.55 256.18,205.58 257.2,204.61 258.22,203.64 259.23,202.66 260.25,201.67 261.27,200.68 262.28,199.68 263.3,198.68 264.32,197.68 265.33,196.67 266.35,195.65 267.37,194.63 268.38,193.6 269.4,192.57 270.42,191.54 271.43,190.5 272.45,189.45 273.47,188.4 274.48,187.34 275.5,186.28 276.52,185.21 277.53,184.14 278.55,183.07 279.57,181.98 280.58,180.9 281.6,179.8 282.62,178.71 283.63,177.61 284.65,176.5 285.67,175.39 286.68,174.27 287.7,173.15 288.72,172.02 289.73,170.89 290.75,169.75 291.77,168.61 292.78,167.46 293.8,166.31 294.82,165.15 295.83,163.99 296.85,162.82 297.87,161.65 298.88,160.47 299.9,159.28 300.92,158.1 301.93,156.9 302.95,155.71 303.97,154.5 304.98,153.29 306,152.08 307.02,150.86 308.03,149.64 309.05,148.41 310.07,147.18 311.08,145.94 312.1,144.69 313.12,143.44 314.13,142.19 315.15,140.93 316.17,139.67 317.18,138.4 318.2,137.12 319.22,135.84 320.23,134.56 321.25,133.27 322.27,131.98 323.28,130.68 324.3,129.37 325.32,128.06 326.33,126.75 327.35,125.43 328.37,124.1 329.38,122.77 330.4,121.44 331.42,120.1 332.43,118.75 333.45,117.4 334.47,116.05 335.48,114.69 336.5,113.32 337.52,111.95 338.53,110.57 339.55,109.19 340.57,107.81 341.58,106.42 342.6,105.02 343.62,103.62 344.63,102.21 345.65,100.8 346.67,99.39 347.68,97.97 348.7,96.54 349.72,95.11 350.73,93.67 351.75,92.23 352.77,90.78 353.78,89.33 354.8,87.88 355.82,86.41 356.83,84.95 357.85,83.47 358.87,82 359.88,80.52 360.9,79.03 361.92,77.54 362.93,76.04 363.95,74.54 364.97,73.03 365.98,71.52 367,70\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"392\" y1=\"33\" x2=\"392\" y2=\"338\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"466\" y=\"50\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">v (m/s)</text><text x=\"466\" y=\"71\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">↓</text><text x=\"466\" y=\"94\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">K (J)</text><line x1=\"163.66666666666669\" y1=\"298\" x2=\"163.66666666666669\" y2=\"272.6666666666667\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"272.6666666666667\" x2=\"163.66666666666669\" y2=\"272.6666666666667\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"163.66666666666669\" cy=\"272.6666666666667\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><circle cx=\"411\" cy=\"139\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><text x=\"468\" y=\"132\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><text x=\"468\" y=\"155\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">4</text><line x1=\"407\" y1=\"167\" x2=\"520\" y2=\"167\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"265.33333333333337\" y1=\"298\" x2=\"265.33333333333337\" y2=\"196.66666666666669\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"196.66666666666669\" x2=\"265.33333333333337\" y2=\"196.66666666666669\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"265.33333333333337\" cy=\"196.66666666666669\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"411\" cy=\"211\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"468\" y=\"204\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><text x=\"468\" y=\"227\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">16</text><line x1=\"407\" y1=\"239\" x2=\"520\" y2=\"239\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"316.16666666666663\" y1=\"298\" x2=\"316.16666666666663\" y2=\"139.66666666666666\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"139.66666666666666\" x2=\"316.16666666666663\" y2=\"139.66666666666666\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"316.16666666666663\" cy=\"139.66666666666666\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><circle cx=\"411\" cy=\"283\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><text x=\"468\" y=\"276\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">5</text><text x=\"468\" y=\"299\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#7141aa\" text-anchor=\"middle\">25</text><line x1=\"407\" y1=\"311\" x2=\"520\" y2=\"311\" stroke=\"#dbe6ed\" stroke-width=\"1\" /></svg>"
+    },
+    "th": {
+      "title": "งานและพลังงาน",
+      "subtitle": "ตามพลังงานจากแรงสู่ความเร็ว",
+      "hook": "ทำไมถือของนิ่งแล้วงานกลต่อของเป็นศูนย์",
+      "outcomes": [
+        "คำนวณงานมีเครื่องหมาย",
+        "เชื่อมงานกับความเร็ว",
+        "ทำบัญชีพลังงานและกำลัง"
+      ],
+      "prerequisites": [
+        {
+          "question": "1 J คืออะไร",
+          "explanation": "1 N·m"
+        },
+        {
+          "question": "cos 90° = ?",
+          "explanation": "0"
+        }
+      ],
+      "intuition": [
+        "งานวัดพลังงานที่แรงส่งผ่านการกระจัด เมื่อของไม่ขยับ กล้ามเนื้อยังใช้พลังงานภายในได้",
+        "เครื่องหมายงานบอกทิศการถ่ายเทพลังงาน"
+      ],
+      "glossary": [
+        {
+          "term": "F, d, θ, W",
+          "meaning": "แรง N ระยะตามเส้นตรง m มุมระหว่างแรงกับการกระจัด งาน J"
+        },
+        {
+          "term": "K, m, v",
+          "meaning": "พลังงานจลน์ J มวล kg อัตราเร็ว m/s"
+        },
+        {
+          "term": "U, h, k, x, P",
+          "meaning": "พลังงานศักย์ J ความสูง m ค่าสปริง N/m ระยะยืด m กำลัง W"
+        },
+        {
+          "term": "u, a, g, Δt",
+          "meaning": "อัตราเร็วต้นในตัวอย่าง m/s ความเร่งและขนาดความเร่งโน้มถ่วง m/s² ช่วงเวลา s"
+        }
+      ],
+      "model": [
+        {
+          "heading": "คำนวณงานมีเครื่องหมาย",
+          "body": [
+            "ฉายแรงคงที่ตามทางก่อนคูณระยะ หากแรงเปลี่ยนให้รวมพื้นที่มีเครื่องหมายใต้กราฟแรงตามทาง",
+            "W = Fd cos θ"
+          ]
+        },
+        {
+          "heading": "เชื่อมงานกับความเร็ว",
+          "body": [
+            "แทน F = ma และ 2ad = v²−u² ในงานแนวตรง จะได้ผลต่างพลังงานจลน์ กราฟใช้มวล 2 kg",
+            "Wnet = ΔK, K = mv²/2",
+            "ถ้ามวล 2 kg ตัวคูณ m/2 มีค่าเชิงตัวเลขเท่ากับ 1 ใช้ความเร็วใน m/s จึงอ่านค่าพลังงานเป็น J จากกำลังสองของตัวเลขได้ทันที"
+          ]
+        },
+        {
+          "heading": "ทำบัญชีพลังงานและกำลัง",
+          "body": [
+            "เลือกศูนย์ความสูง แรงโน้มถ่วงกับสปริงเก็บใน U งานแรงอื่นเปลี่ยน K+U กำลังเฉลี่ยคืองานต่อเวลา",
+            "U = mgh+kx²/2, Δ(K+U) = Wother, P̄ = W/Δt"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกนนอน v (m/s) และแกนตั้ง K (J)",
+        "controls": "เลื่อนค่า v โดยคงค่าอื่นตามสมการ K = v²",
+        "predict": "จาก v = 2 m/s ไป v = 4 m/s ค่า K เปลี่ยนอย่างไร",
+        "observe": "K = 4 J → K = 16 J · เพิ่มอัตราเร็วสองเท่า พลังงานจลน์เพิ่มเป็นสี่เท่า",
+        "alt": "แกนนอน v (m/s) และแกนตั้ง K (J) · K = v² · 2 m/s → 4 J, 4 m/s → 16 J, 5 m/s → 25 J. เพิ่มอัตราเร็วสองเท่า พลังงานจลน์เพิ่มเป็นสี่เท่า"
+      },
+      "workedExamples": [
+        {
+          "question": "ลาก 2 kg จากหยุดนิ่งด้วยแรงลัพธ์ตามทาง 8 N ระยะ 2 m หา v",
+          "steps": [
+            "W = 8×2 = 16 J",
+            "v = √(2×16/2)"
+          ],
+          "answer": "4 m/s",
+          "check": "a = 8/2 = 4 m/s², v² = 2×4×2 = 16 m²/s²"
+        },
+        {
+          "question": "ปล่อยของจากสูง 5 m ไม่ต้านอากาศ g = 10 m/s² หาความเร็วก่อนตกถึงพื้น",
+          "steps": [
+            "mgh = mv²/2",
+            "v = √(2×10×5)"
+          ],
+          "answer": "10 m/s",
+          "check": "t = 1 s, gt = 10 m/s"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้งานแรงเดียวแทนงานรวม",
+          "correction": "รวมงานของทุกแรงก่อนหา ΔK"
+        },
+        {
+          "mistake": "นับน้ำหนักซ้ำ",
+          "correction": "เลือกงานโน้มถ่วงหรือ ΔU อย่างใดอย่างหนึ่ง"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "แรงตั้งฉากกับทางทำงานไหม",
+          "hint": "cos 90°",
+          "solution": [
+            "องค์ประกอบตามทางเป็นศูนย์"
+          ],
+          "answer": "0 J"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ใช้สมการกราฟหา K เมื่อ v = 4 m/s",
+          "hint": "K = v²",
+          "solution": [
+            "แทนค่าในหน่วยตามแกน v = 4 m/s",
+            "K = 2×4²/2 = 16 J"
+          ],
+          "answer": "K = 16 J"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ยกของหนัก 60 N ขึ้นตรง 3 m สม่ำเสมอใน 4 s หากำลังยก",
+          "hint": "P̄ = W/Δt",
+          "solution": [
+            "W = 60×3 = 180 J"
+          ],
+          "answer": "45 W"
+        }
+      ],
+      "recap": [
+        "เครื่องหมายงานบอกทิศการถ่ายเทพลังงาน",
+        "Wnet = ΔK, K = mv²/2",
+        "เพิ่มอัตราเร็วสองเท่า พลังงานจลน์เพิ่มเป็นสี่เท่า"
+      ],
+      "exitCheck": [
+        {
+          "question": "แรงต้าน 2 N ตลอด 3 m ทำงานเท่าไร",
+          "hint": "cos 180° = −1",
+          "solution": "−2×3 = −6 J",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "จากแบบจำลองในภาพ เมื่อ v = 5 m/s จะได้ K เท่าไร",
+          "hint": "K = v²",
+          "solution": "K = 2×5²/2 = 25 J",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "สปริง 100 N/m ยืด 0.2 m เก็บเท่าไร",
+          "hint": "kx²/2",
+          "solution": "100×0.04/2 = 2 J",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างที่ 1",
+          "method": "a = 8/2 = 4 m/s², v² = 2×4×2 = 16 m²/s²"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่ 2",
+          "method": "t = 1 s, gt = 10 m/s"
+        }
+      ]
+    },
+    "en": {
+      "title": "Work and energy",
+      "subtitle": "Trace energy from forces to motion",
+      "hook": "Why is mechanical work on a stationary load zero?",
+      "outcomes": [
+        "Compute signed work",
+        "Relate work and speed",
+        "Balance energy and power"
+      ],
+      "prerequisites": [
+        {
+          "question": "What is 1 J?",
+          "explanation": "1 N·m"
+        },
+        {
+          "question": "cos 90° = ?",
+          "explanation": "0"
+        }
+      ],
+      "intuition": [
+        "Work measures energy transferred through displacement. Muscles can consume energy while a load stays still.",
+        "The sign of work tracks energy transfer."
+      ],
+      "glossary": [
+        {
+          "term": "F, d, θ, W",
+          "meaning": "Force in N, straight displacement length in m, included angle and work in J"
+        },
+        {
+          "term": "K, m, v",
+          "meaning": "Kinetic energy in J, mass in kg and speed in m/s"
+        },
+        {
+          "term": "U, h, k, x, P",
+          "meaning": "Potential energy in J, height in m, spring stiffness in N/m, extension in m and power in W"
+        },
+        {
+          "term": "u, a, g, Δt",
+          "meaning": "Initial speed in the example in m/s, acceleration and gravity magnitude in m/s², time interval in s"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Compute signed work",
+          "body": [
+            "Project a constant force onto the path before multiplying by distance. For varying force sum signed area under its tangential component.",
+            "W = Fd cos θ"
+          ]
+        },
+        {
+          "heading": "Relate work and speed",
+          "body": [
+            "Insert F = ma and 2ad = v²−u² into straight-line work to obtain the kinetic energy difference. The graph uses 2 kg.",
+            "Wnet = ΔK, K = mv²/2",
+            "With 2 kg, the numerical factor m/2 is 1. Square the speed expressed in m/s to obtain the numerical energy in J."
+          ]
+        },
+        {
+          "heading": "Balance energy and power",
+          "body": [
+            "Choose a height datum. Include gravity and springs in U. Other work changes K+U. Average power divides work by elapsed time.",
+            "U = mgh+kx²/2, Δ(K+U) = Wother, P̄ = W/Δt"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal v (m/s) and vertical K (J)",
+        "controls": "Adjust v with the other parameters fixed by K = v²",
+        "predict": "From v = 2 m/s to v = 4 m/s how does K change?",
+        "observe": "K = 4 J → K = 16 J · Doubling speed quadruples kinetic energy.",
+        "alt": "Horizontal v (m/s) and vertical K (J) · K = v² · 2 m/s → 4 J, 4 m/s → 16 J, 5 m/s → 25 J. Doubling speed quadruples kinetic energy."
+      },
+      "workedExamples": [
+        {
+          "question": "Pull 2 kg from rest with 8 N net along 2 m. Find v.",
+          "steps": [
+            "W = 8×2 = 16 J",
+            "v = √(2×16/2)"
+          ],
+          "answer": "4 m/s",
+          "check": "a = 8/2 = 4 m/s², v² = 2×4×2 = 16 m²/s²"
+        },
+        {
+          "question": "Drop from 5 m without drag at g = 10 m/s². Impact speed?",
+          "steps": [
+            "mgh = mv²/2",
+            "v = √(2×10×5)"
+          ],
+          "answer": "10 m/s",
+          "check": "t = 1 s, gt = 10 m/s"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Using one force for total work",
+          "correction": "Sum all work for ΔK."
+        },
+        {
+          "mistake": "Counting gravity twice",
+          "correction": "Use gravitational work or ΔU once."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Does perpendicular force do work?",
+          "hint": "cos 90°",
+          "solution": [
+            "The tangential component vanishes."
+          ],
+          "answer": "0 J"
+        },
+        {
+          "level": "Calculate",
+          "question": "Use the plotted model to find K at v = 4 m/s",
+          "hint": "K = v²",
+          "solution": [
+            "Use the axis units and substitute v = 4 m/s",
+            "K = 2×4²/2 = 16 J"
+          ],
+          "answer": "K = 16 J"
+        },
+        {
+          "level": "Apply",
+          "question": "Lift a 60 N weight steadily through 3 m in 4 s. Lifting power?",
+          "hint": "P̄ = W/Δt",
+          "solution": [
+            "W = 60×3 = 180 J"
+          ],
+          "answer": "45 W"
+        }
+      ],
+      "recap": [
+        "The sign of work tracks energy transfer.",
+        "Wnet = ΔK, K = mv²/2",
+        "Doubling speed quadruples kinetic energy."
+      ],
+      "exitCheck": [
+        {
+          "question": "Work by 2 N of drag over 3 m?",
+          "hint": "cos 180° = −1",
+          "solution": "−2×3 = −6 J",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "In the plotted model, at v = 5 m/s what is K?",
+          "hint": "K = v²",
+          "solution": "K = 2×5²/2 = 25 J",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Energy at 0.2 m extension for 100 N/m?",
+          "hint": "kx²/2",
+          "solution": "100×0.04/2 = 2 J",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Check example 1",
+          "method": "a = 8/2 = 4 m/s², v² = 2×4×2 = 16 m²/s²"
+        },
+        {
+          "item": "Check example 2",
+          "method": "t = 1 s, gt = 10 m/s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "momentum",
+    "subjectId": "physics",
+    "group": "physics-1",
+    "number": 5,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Physics - 03 Work, Energy & Momentum.pdf",
+        "url": "https://drive.google.com/file/d/1spqGrx6eJWIQQZi6j4-am3SzcLIDlbdv/view",
+        "scope": "Physics I · momentum"
+      },
+      {
+        "title": "OpenStax · University Physics Volume 1 · Chapter 9",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/9-summary",
+        "scope": "Impulse, collisions, and conservation of linear momentum."
+      }
+    ],
+    "visualSpec": {
+      "type": "curve",
+      "formula": "J = 6t",
+      "x": [
+        0,
+        2
+      ],
+      "y": [
+        0,
+        12
+      ],
+      "controls": [
+        {
+          "symbol": "t",
+          "min": 0,
+          "max": 2,
+          "step": 0.01,
+          "initial": 0.5
+        }
+      ],
+      "points": [
+        [
+          0.5,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1.5,
+          9
+        ]
+      ],
+      "xLabel": "t (s)",
+      "yLabel": "J (N·s)",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"61\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"start\">J (N·s)</text><text x=\"367\" y=\"351\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">t (s)</text><text x=\"365\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"19\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"end\">J = 6t</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"62\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"138.25\" y1=\"70\" x2=\"138.25\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"138.25\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0.5</text><line x1=\"214.5\" y1=\"70\" x2=\"214.5\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"214.5\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"290.75\" y1=\"70\" x2=\"290.75\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"290.75\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1.5</text><line x1=\"367\" y1=\"70\" x2=\"367\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"367\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"51\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"241\" x2=\"367\" y2=\"241\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"245\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"62\" y1=\"184\" x2=\"367\" y2=\"184\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"188\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">6</text><line x1=\"62\" y1=\"127\" x2=\"367\" y2=\"127\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"131\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">9</text><line x1=\"62\" y1=\"70\" x2=\"367\" y2=\"70\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"74\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">12</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><polyline points=\"62,298 63.02,297.24 64.03,296.48 65.05,295.72 66.07,294.96 67.08,294.2 68.1,293.44 69.12,292.68 70.13,291.92 71.15,291.16 72.17,290.4 73.18,289.64 74.2,288.88 75.22,288.12 76.23,287.36 77.25,286.6 78.27,285.84 79.28,285.08 80.3,284.32 81.32,283.56 82.33,282.8 83.35,282.04 84.37,281.28 85.38,280.52 86.4,279.76 87.42,279 88.43,278.24 89.45,277.48 90.47,276.72 91.48,275.96 92.5,275.2 93.52,274.44 94.53,273.68 95.55,272.92 96.57,272.16 97.58,271.4 98.6,270.64 99.62,269.88 100.63,269.12 101.65,268.36 102.67,267.6 103.68,266.84 104.7,266.08 105.72,265.32 106.73,264.56 107.75,263.8 108.77,263.04 109.78,262.28 110.8,261.52 111.82,260.76 112.83,260 113.85,259.24 114.87,258.48 115.88,257.72 116.9,256.96 117.92,256.2 118.93,255.44 119.95,254.68 120.97,253.92 121.98,253.16 123,252.4 124.02,251.64 125.03,250.88 126.05,250.12 127.07,249.36 128.08,248.6 129.1,247.84 130.12,247.08 131.13,246.32 132.15,245.56 133.17,244.8 134.18,244.04 135.2,243.28 136.22,242.52 137.23,241.76 138.25,241 139.27,240.24 140.28,239.48 141.3,238.72 142.32,237.96 143.33,237.2 144.35,236.44 145.37,235.68 146.38,234.92 147.4,234.16 148.42,233.4 149.43,232.64 150.45,231.88 151.47,231.12 152.48,230.36 153.5,229.6 154.52,228.84 155.53,228.08 156.55,227.32 157.57,226.56 158.58,225.8 159.6,225.04 160.62,224.28 161.63,223.52 162.65,222.76 163.67,222 164.68,221.24 165.7,220.48 166.72,219.72 167.73,218.96 168.75,218.2 169.77,217.44 170.78,216.68 171.8,215.92 172.82,215.16 173.83,214.4 174.85,213.64 175.87,212.88 176.88,212.12 177.9,211.36 178.92,210.6 179.93,209.84 180.95,209.08 181.97,208.32 182.98,207.56 184,206.8 185.02,206.04 186.03,205.28 187.05,204.52 188.07,203.76 189.08,203 190.1,202.24 191.12,201.48 192.13,200.72 193.15,199.96 194.17,199.2 195.18,198.44 196.2,197.68 197.22,196.92 198.23,196.16 199.25,195.4 200.27,194.64 201.28,193.88 202.3,193.12 203.32,192.36 204.33,191.6 205.35,190.84 206.37,190.08 207.38,189.32 208.4,188.56 209.42,187.8 210.43,187.04 211.45,186.28 212.47,185.52 213.48,184.76 214.5,184 215.52,183.24 216.53,182.48 217.55,181.72 218.57,180.96 219.58,180.2 220.6,179.44 221.62,178.68 222.63,177.92 223.65,177.16 224.67,176.4 225.68,175.64 226.7,174.88 227.72,174.12 228.73,173.36 229.75,172.6 230.77,171.84 231.78,171.08 232.8,170.32 233.82,169.56 234.83,168.8 235.85,168.04 236.87,167.28 237.88,166.52 238.9,165.76 239.92,165 240.93,164.24 241.95,163.48 242.97,162.72 243.98,161.96 245,161.2 246.02,160.44 247.03,159.68 248.05,158.92 249.07,158.16 250.08,157.4 251.1,156.64 252.12,155.88 253.13,155.12 254.15,154.36 255.17,153.6 256.18,152.84 257.2,152.08 258.22,151.32 259.23,150.56 260.25,149.8 261.27,149.04 262.28,148.28 263.3,147.52 264.32,146.76 265.33,146 266.35,145.24 267.37,144.48 268.38,143.72 269.4,142.96 270.42,142.2 271.43,141.44 272.45,140.68 273.47,139.92 274.48,139.16 275.5,138.4 276.52,137.64 277.53,136.88 278.55,136.12 279.57,135.36 280.58,134.6 281.6,133.84 282.62,133.08 283.63,132.32 284.65,131.56 285.67,130.8 286.68,130.04 287.7,129.28 288.72,128.52 289.73,127.76 290.75,127 291.77,126.24 292.78,125.48 293.8,124.72 294.82,123.96 295.83,123.2 296.85,122.44 297.87,121.68 298.88,120.92 299.9,120.16 300.92,119.4 301.93,118.64 302.95,117.88 303.97,117.12 304.98,116.36 306,115.6 307.02,114.84 308.03,114.08 309.05,113.32 310.07,112.56 311.08,111.8 312.1,111.04 313.12,110.28 314.13,109.52 315.15,108.76 316.17,108 317.18,107.24 318.2,106.48 319.22,105.72 320.23,104.96 321.25,104.2 322.27,103.44 323.28,102.68 324.3,101.92 325.32,101.16 326.33,100.4 327.35,99.64 328.37,98.88 329.38,98.12 330.4,97.36 331.42,96.6 332.43,95.84 333.45,95.08 334.47,94.32 335.48,93.56 336.5,92.8 337.52,92.04 338.53,91.28 339.55,90.52 340.57,89.76 341.58,89 342.6,88.24 343.62,87.48 344.63,86.72 345.65,85.96 346.67,85.2 347.68,84.44 348.7,83.68 349.72,82.92 350.73,82.16 351.75,81.4 352.77,80.64 353.78,79.88 354.8,79.12 355.82,78.36 356.83,77.6 357.85,76.84 358.87,76.08 359.88,75.32 360.9,74.56 361.92,73.8 362.93,73.04 363.95,72.28 364.97,71.52 365.98,70.76 367,70\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"392\" y1=\"33\" x2=\"392\" y2=\"338\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"466\" y=\"50\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">t (s)</text><text x=\"466\" y=\"71\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">↓</text><text x=\"466\" y=\"94\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">J (N·s)</text><line x1=\"138.25\" y1=\"298\" x2=\"138.25\" y2=\"241\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"241\" x2=\"138.25\" y2=\"241\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"138.25\" cy=\"241\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><circle cx=\"411\" cy=\"139\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><text x=\"468\" y=\"132\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0.5</text><text x=\"468\" y=\"155\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">3</text><line x1=\"407\" y1=\"167\" x2=\"520\" y2=\"167\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"214.5\" y1=\"298\" x2=\"214.5\" y2=\"184\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"184\" x2=\"214.5\" y2=\"184\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"214.5\" cy=\"184\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"411\" cy=\"211\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"468\" y=\"204\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><text x=\"468\" y=\"227\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">6</text><line x1=\"407\" y1=\"239\" x2=\"520\" y2=\"239\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"290.75\" y1=\"298\" x2=\"290.75\" y2=\"127\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"127\" x2=\"290.75\" y2=\"127\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"290.75\" cy=\"127\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><circle cx=\"411\" cy=\"283\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><text x=\"468\" y=\"276\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1.5</text><text x=\"468\" y=\"299\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#7141aa\" text-anchor=\"middle\">9</text><line x1=\"407\" y1=\"311\" x2=\"520\" y2=\"311\" stroke=\"#dbe6ed\" stroke-width=\"1\" /></svg>"
+    },
+    "th": {
+      "title": "โมเมนตัมและการดล",
+      "subtitle": "วิเคราะห์แรงระหว่างการชน",
+      "hook": "ทำไมเบาะนุ่มลดแรงเฉลี่ยได้",
+      "outcomes": [
+        "กำหนดโมเมนตัมมีทิศ",
+        "หาการดลจากแรง",
+        "แก้การชน"
+      ],
+      "prerequisites": [
+        {
+          "question": "200 ms = ?",
+          "explanation": "200/1000 = 0.2 s"
+        },
+        {
+          "question": "ขวาบวก ซ้าย 3 m/s เขียนอย่างไร",
+          "explanation": "−3 m/s"
+        }
+      ],
+      "intuition": [
+        "ถ้าต้องหยุดจากความเร็วเดิม การเปลี่ยนโมเมนตัมเท่าเดิม ยืดเวลาหยุดจึงลดแรงเฉลี่ย",
+        "เลือกระบบให้ครอบคลุมคู่ชนแล้วตรวจการดลภายนอก"
+      ],
+      "glossary": [
+        {
+          "term": "p, m, v",
+          "meaning": "โมเมนตัม kg·m/s มวล kg ความเร็ว m/s"
+        },
+        {
+          "term": "J, F̄, Δt",
+          "meaning": "การดล N·s แรงลัพธ์เฉลี่ย N ช่วงเวลา s"
+        },
+        {
+          "term": "u₁,u₂,v, K",
+          "meaning": "ความเร็วก่อนชนและความเร็วร่วม m/s พลังงานจลน์ J"
+        }
+      ],
+      "model": [
+        {
+          "heading": "กำหนดโมเมนตัมมีทิศ",
+          "body": [
+            "คูณมวลกับความเร็วแต่ละแกนแล้วบวกแบบเวกเตอร์ โมเมนตัมรวมศูนย์เกิดได้แม้ทุกชิ้นกำลังวิ่ง",
+            "p = mv, p_total = Σp"
+          ]
+        },
+        {
+          "heading": "หาการดลจากแรง",
+          "body": [
+            "รวมแรงคูณช่วงเวลาย่อย พื้นที่ใต้กราฟแรงกับเวลาคือการดล กราฟในบทใช้แรงคงที่ 6 N",
+            "J = F̄Δt = p_final−p_initial",
+            "แยกกราฟสองชนิด กราฟ F กับ t ใช้พื้นที่ ส่วนกราฟ J กับ t ที่แสดงนี้ให้การดลสะสมโดยตรงและความชันให้แรง ไม่มีหน่วยจูลแม้ใช้ตัวอักษร J"
+          ]
+        },
+        {
+          "heading": "แก้การชน",
+          "body": [
+            "ถ้าการดลภายนอกเล็กมาก โมเมนตัมรวมคงเดิม ชนยืดหยุ่นเก็บ K ด้วย ชนติดกันใช้ความเร็วร่วม",
+            "v = (m₁u₁+m₂u₂)/(m₁+m₂)"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกนนอน t (s) และแกนตั้ง J (N·s)",
+        "controls": "เลื่อนค่า t โดยคงค่าอื่นตามสมการ J = 6t",
+        "predict": "จาก t = 0.5 s ไป t = 1 s ค่า J เปลี่ยนอย่างไร",
+        "observe": "J = 3 N·s → J = 6 N·s · แรงคงที่ทำให้การดลเพิ่มตามเวลา",
+        "alt": "แกนนอน t (s) และแกนตั้ง J (N·s) · J = 6t · 0.5 s → 3 N·s, 1 s → 6 N·s, 1.5 s → 9 N·s. แรงคงที่ทำให้การดลเพิ่มตามเวลา"
+      },
+      "workedExamples": [
+        {
+          "question": "ลูกบอล 0.2 kg จาก +5 เป็น −3 m/s ใน 0.04 s หาแรงเฉลี่ย",
+          "steps": [
+            "J = 0.2(−3−5) = −1.6 N·s",
+            "F̄ = −1.6/0.04"
+          ],
+          "answer": "−40 N",
+          "check": "5+(−40/0.2)×0.04 = −3 m/s"
+        },
+        {
+          "question": "รถ 2 kg วิ่ง 3 m/s ชนติดรถนิ่ง 1 kg บนรางลื่น หา v",
+          "steps": [
+            "p = 2×3+1×0 = 6 kg·m/s",
+            "v = 6/(2+1)"
+          ],
+          "answer": "2 m/s",
+          "check": "Δp₁ = −2 kg·m/s, Δp₂ = +2 kg·m/s"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "บวกอัตราเร็ว",
+          "correction": "กำหนดเครื่องหมายตามแกน"
+        },
+        {
+          "mistake": "ใช้แรงสูงสุดแทนเฉลี่ย",
+          "correction": "หาพื้นที่จริงของพัลส์"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "ชนติดกัน K คงเดิมไหมในตัวอย่าง",
+          "hint": "mv²/2",
+          "solution": [
+            "Kᵢ = 9 J, K_f = 6 J"
+          ],
+          "answer": "ลดลง 3 J"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ใช้สมการกราฟหา J เมื่อ t = 1 s",
+          "hint": "J = 6t",
+          "solution": [
+            "แทนค่าในหน่วยตามแกน t = 1 s",
+            "J = 6×1 = 6 N·s"
+          ],
+          "answer": "J = 6 N·s"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "แรงกับเวลาเป็นสามเหลี่ยม สูง 100 N ฐาน 0.1 s หาการดล",
+          "hint": "พื้นที่สามเหลี่ยม",
+          "solution": [
+            "100×0.1/2"
+          ],
+          "answer": "5 N·s"
+        }
+      ],
+      "recap": [
+        "เลือกระบบให้ครอบคลุมคู่ชนแล้วตรวจการดลภายนอก",
+        "J = F̄Δt = p_final−p_initial",
+        "แรงคงที่ทำให้การดลเพิ่มตามเวลา"
+      ],
+      "exitCheck": [
+        {
+          "question": "มวล 3 kg ที่ −2 m/s มี p เท่าไร",
+          "hint": "mv",
+          "solution": "−6 kg·m/s",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "จากแบบจำลองในภาพ เมื่อ t = 1.5 s จะได้ J เท่าไร",
+          "hint": "J = 6t",
+          "solution": "J = 6×1.5 = 9 N·s",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "รถมวลเท่ากันที่ ±4 m/s ชนติดโดยไร้แรงภายนอก ผลเป็นอย่างไร",
+          "hint": "Σp = 0",
+          "solution": "v = 0 m/s",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างที่ 1",
+          "method": "5+(−40/0.2)×0.04 = −3 m/s"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่ 2",
+          "method": "Δp₁ = −2 kg·m/s, Δp₂ = +2 kg·m/s"
+        }
+      ]
+    },
+    "en": {
+      "title": "Momentum and impulse",
+      "subtitle": "Analyse forces during collisions",
+      "hook": "Why does cushioning reduce average force?",
+      "outcomes": [
+        "Assign signed momentum",
+        "Find impulse from force",
+        "Solve collisions"
+      ],
+      "prerequisites": [
+        {
+          "question": "200 ms = ?",
+          "explanation": "200/1000 = 0.2 s"
+        },
+        {
+          "question": "Right positive. Write 3 m/s left.",
+          "explanation": "−3 m/s"
+        }
+      ],
+      "intuition": [
+        "For the same stop the momentum change is fixed. Spreading it over more time lowers average force.",
+        "Include both participants and check external impulse."
+      ],
+      "glossary": [
+        {
+          "term": "p, m, v",
+          "meaning": "Momentum in kg·m/s, mass in kg and velocity in m/s"
+        },
+        {
+          "term": "J, F̄, Δt",
+          "meaning": "Impulse in N·s, average net force in N and duration in s"
+        },
+        {
+          "term": "u₁,u₂,v, K",
+          "meaning": "Incoming and shared velocities in m/s, kinetic energy in J"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Assign signed momentum",
+          "body": [
+            "Multiply mass by each velocity component and add vectors. Moving objects can have zero total momentum.",
+            "p = mv, p_total = Σp"
+          ]
+        },
+        {
+          "heading": "Find impulse from force",
+          "body": [
+            "Sum force times small time intervals. Signed force–time area gives impulse. Here the plot uses a constant 6 N.",
+            "J = F̄Δt = p_final−p_initial",
+            "Use area on a force–time plot. This impulse–time plot shows cumulative impulse directly and its slope gives force. The symbol J here stands for impulse in N·s."
+          ]
+        },
+        {
+          "heading": "Solve collisions",
+          "body": [
+            "Negligible external impulse preserves total momentum. Elastic collisions also preserve K. Sticking gives one final velocity.",
+            "v = (m₁u₁+m₂u₂)/(m₁+m₂)"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal t (s) and vertical J (N·s)",
+        "controls": "Adjust t with the other parameters fixed by J = 6t",
+        "predict": "From t = 0.5 s to t = 1 s how does J change?",
+        "observe": "J = 3 N·s → J = 6 N·s · Constant force gives impulse proportional to time.",
+        "alt": "Horizontal t (s) and vertical J (N·s) · J = 6t · 0.5 s → 3 N·s, 1 s → 6 N·s, 1.5 s → 9 N·s. Constant force gives impulse proportional to time."
+      },
+      "workedExamples": [
+        {
+          "question": "A 0.2 kg ball changes from +5 to −3 m/s in 0.04 s. Mean force?",
+          "steps": [
+            "J = 0.2(−3−5) = −1.6 N·s",
+            "F̄ = −1.6/0.04"
+          ],
+          "answer": "−40 N",
+          "check": "5+(−40/0.2)×0.04 = −3 m/s"
+        },
+        {
+          "question": "A 2 kg cart at 3 m/s sticks to a stationary 1 kg cart on a smooth track. Find v.",
+          "steps": [
+            "p = 2×3+1×0 = 6 kg·m/s",
+            "v = 6/(2+1)"
+          ],
+          "answer": "2 m/s",
+          "check": "Δp₁ = −2 kg·m/s, Δp₂ = +2 kg·m/s"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Adding speeds",
+          "correction": "Use signed components."
+        },
+        {
+          "mistake": "Using peak as mean",
+          "correction": "Use actual pulse area."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Is K conserved in the sticking example?",
+          "hint": "mv²/2",
+          "solution": [
+            "Kᵢ = 9 J, K_f = 6 J"
+          ],
+          "answer": "Drops by 3 J"
+        },
+        {
+          "level": "Calculate",
+          "question": "Use the plotted model to find J at t = 1 s",
+          "hint": "J = 6t",
+          "solution": [
+            "Use the axis units and substitute t = 1 s",
+            "J = 6×1 = 6 N·s"
+          ],
+          "answer": "J = 6 N·s"
+        },
+        {
+          "level": "Apply",
+          "question": "Triangular force pulse peaks at 100 N over 0.1 s. Impulse?",
+          "hint": "Triangle area",
+          "solution": [
+            "100×0.1/2"
+          ],
+          "answer": "5 N·s"
+        }
+      ],
+      "recap": [
+        "Include both participants and check external impulse.",
+        "J = F̄Δt = p_final−p_initial",
+        "Constant force gives impulse proportional to time."
+      ],
+      "exitCheck": [
+        {
+          "question": "Momentum of 3 kg at −2 m/s?",
+          "hint": "mv",
+          "solution": "−6 kg·m/s",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "In the plotted model, at t = 1.5 s what is J?",
+          "hint": "J = 6t",
+          "solution": "J = 6×1.5 = 9 N·s",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Equal masses at ±4 m/s stick with no external force. Result?",
+          "hint": "Σp = 0",
+          "solution": "v = 0 m/s",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Check example 1",
+          "method": "5+(−40/0.2)×0.04 = −3 m/s"
+        },
+        {
+          "item": "Check example 2",
+          "method": "Δp₁ = −2 kg·m/s, Δp₂ = +2 kg·m/s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "circular-motion",
+    "subjectId": "physics",
+    "group": "physics-1",
+    "number": 6,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Physics - 04 Rotational Dynamics & Angular Momentum.pdf",
+        "url": "https://drive.google.com/file/d/19nisgj2A9suTz9jmFjtkrdEeFViwMxDj/view",
+        "scope": "Physics I · circular-motion"
+      },
+      {
+        "title": "OpenStax · University Physics Volume 1 · Chapter 10",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/10-summary",
+        "scope": "Angular kinematics, moment of inertia, torque, rolling without slipping, and angular momentum."
+      },
+      {
+        "title": "OpenStax · University Physics Volume 1 · Chapter 11",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/11-summary",
+        "scope": "Angular kinematics, moment of inertia, torque, rolling without slipping, and angular momentum."
+      }
+    ],
+    "visualSpec": {
+      "type": "curve",
+      "formula": "aᵣ = v²/2",
+      "x": [
+        0,
+        8
+      ],
+      "y": [
+        0,
+        32
+      ],
+      "controls": [
+        {
+          "symbol": "v",
+          "min": 0,
+          "max": 8,
+          "step": 0.04,
+          "initial": 2
+        }
+      ],
+      "points": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          6,
+          18
+        ]
+      ],
+      "xLabel": "v (m/s)",
+      "yLabel": "aᵣ (m/s²)",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"61\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"start\">aᵣ (m/s²)</text><text x=\"367\" y=\"351\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">v (m/s)</text><text x=\"365\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"19\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"end\">aᵣ = v²/2</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"62\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"138.25\" y1=\"70\" x2=\"138.25\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"138.25\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"214.5\" y1=\"70\" x2=\"214.5\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"214.5\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"290.75\" y1=\"70\" x2=\"290.75\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"290.75\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">6</text><line x1=\"367\" y1=\"70\" x2=\"367\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"367\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">8</text><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"51\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"241\" x2=\"367\" y2=\"241\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"245\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">8</text><line x1=\"62\" y1=\"184\" x2=\"367\" y2=\"184\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"188\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">16</text><line x1=\"62\" y1=\"127\" x2=\"367\" y2=\"127\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"131\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">24</text><line x1=\"62\" y1=\"70\" x2=\"367\" y2=\"70\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"74\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">32</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><polyline points=\"62,298 63.02,298 64.03,297.99 65.05,297.98 66.07,297.96 67.08,297.94 68.1,297.91 69.12,297.88 70.13,297.84 71.15,297.79 72.17,297.75 73.18,297.69 74.2,297.64 75.22,297.57 76.23,297.5 77.25,297.43 78.27,297.35 79.28,297.27 80.3,297.18 81.32,297.09 82.33,296.99 83.35,296.88 84.37,296.77 85.38,296.66 86.4,296.54 87.42,296.42 88.43,296.29 89.45,296.15 90.47,296.01 91.48,295.87 92.5,295.72 93.52,295.57 94.53,295.41 95.55,295.24 96.57,295.07 97.58,294.9 98.6,294.72 99.62,294.53 100.63,294.34 101.65,294.15 102.67,293.95 103.68,293.74 104.7,293.53 105.72,293.32 106.73,293.1 107.75,292.87 108.77,292.64 109.78,292.4 110.8,292.16 111.82,291.92 112.83,291.67 113.85,291.41 114.87,291.15 115.88,290.88 116.9,290.61 117.92,290.34 118.93,290.06 119.95,289.77 120.97,289.48 121.98,289.18 123,288.88 124.02,288.57 125.03,288.26 126.05,287.95 127.07,287.62 128.08,287.3 129.1,286.96 130.12,286.63 131.13,286.29 132.15,285.94 133.17,285.59 134.18,285.23 135.2,284.87 136.22,284.5 137.23,284.13 138.25,283.75 139.27,283.37 140.28,282.98 141.3,282.59 142.32,282.19 143.33,281.79 144.35,281.38 145.37,280.97 146.38,280.55 147.4,280.12 148.42,279.7 149.43,279.26 150.45,278.83 151.47,278.38 152.48,277.93 153.5,277.48 154.52,277.02 155.53,276.56 156.55,276.09 157.57,275.62 158.58,275.14 159.6,274.65 160.62,274.16 161.63,273.67 162.65,273.17 163.67,272.67 164.68,272.16 165.7,271.64 166.72,271.12 167.73,270.6 168.75,270.07 169.77,269.54 170.78,269 171.8,268.45 172.82,267.9 173.83,267.35 174.85,266.79 175.87,266.22 176.88,265.65 177.9,265.08 178.92,264.5 179.93,263.91 180.95,263.32 181.97,262.73 182.98,262.13 184,261.52 185.02,260.91 186.03,260.29 187.05,259.67 188.07,259.05 189.08,258.42 190.1,257.78 191.12,257.14 192.13,256.49 193.15,255.84 194.17,255.19 195.18,254.53 196.2,253.86 197.22,253.19 198.23,252.51 199.25,251.83 200.27,251.14 201.28,250.45 202.3,249.76 203.32,249.05 204.33,248.35 205.35,247.63 206.37,246.92 207.38,246.2 208.4,245.47 209.42,244.74 210.43,244 211.45,243.26 212.47,242.51 213.48,241.76 214.5,241 215.52,240.24 216.53,239.47 217.55,238.7 218.57,237.92 219.58,237.14 220.6,236.35 221.62,235.56 222.63,234.76 223.65,233.95 224.67,233.15 225.68,232.33 226.7,231.52 227.72,230.69 228.73,229.86 229.75,229.03 230.77,228.19 231.78,227.35 232.8,226.5 233.82,225.65 234.83,224.79 235.85,223.92 236.87,223.05 237.88,222.18 238.9,221.3 239.92,220.42 240.93,219.53 241.95,218.63 242.97,217.73 243.98,216.83 245,215.92 246.02,215.01 247.03,214.09 248.05,213.16 249.07,212.23 250.08,211.3 251.1,210.36 252.12,209.41 253.13,208.46 254.15,207.51 255.17,206.55 256.18,205.58 257.2,204.61 258.22,203.64 259.23,202.66 260.25,201.67 261.27,200.68 262.28,199.68 263.3,198.68 264.32,197.68 265.33,196.67 266.35,195.65 267.37,194.63 268.38,193.6 269.4,192.57 270.42,191.54 271.43,190.5 272.45,189.45 273.47,188.4 274.48,187.34 275.5,186.28 276.52,185.21 277.53,184.14 278.55,183.07 279.57,181.98 280.58,180.9 281.6,179.8 282.62,178.71 283.63,177.61 284.65,176.5 285.67,175.39 286.68,174.27 287.7,173.15 288.72,172.02 289.73,170.89 290.75,169.75 291.77,168.61 292.78,167.46 293.8,166.31 294.82,165.15 295.83,163.99 296.85,162.82 297.87,161.65 298.88,160.47 299.9,159.28 300.92,158.1 301.93,156.9 302.95,155.71 303.97,154.5 304.98,153.29 306,152.08 307.02,150.86 308.03,149.64 309.05,148.41 310.07,147.18 311.08,145.94 312.1,144.69 313.12,143.44 314.13,142.19 315.15,140.93 316.17,139.67 317.18,138.4 318.2,137.12 319.22,135.84 320.23,134.56 321.25,133.27 322.27,131.98 323.28,130.68 324.3,129.37 325.32,128.06 326.33,126.75 327.35,125.43 328.37,124.1 329.38,122.77 330.4,121.44 331.42,120.1 332.43,118.75 333.45,117.4 334.47,116.05 335.48,114.69 336.5,113.32 337.52,111.95 338.53,110.57 339.55,109.19 340.57,107.81 341.58,106.42 342.6,105.02 343.62,103.62 344.63,102.21 345.65,100.8 346.67,99.39 347.68,97.97 348.7,96.54 349.72,95.11 350.73,93.67 351.75,92.23 352.77,90.78 353.78,89.33 354.8,87.88 355.82,86.41 356.83,84.95 357.85,83.47 358.87,82 359.88,80.52 360.9,79.03 361.92,77.54 362.93,76.04 363.95,74.54 364.97,73.03 365.98,71.52 367,70\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"392\" y1=\"33\" x2=\"392\" y2=\"338\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"466\" y=\"50\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">v (m/s)</text><text x=\"466\" y=\"71\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">↓</text><text x=\"466\" y=\"94\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">aᵣ (m/s²)</text><line x1=\"138.25\" y1=\"298\" x2=\"138.25\" y2=\"283.75\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"283.75\" x2=\"138.25\" y2=\"283.75\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"138.25\" cy=\"283.75\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><circle cx=\"411\" cy=\"139\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><text x=\"468\" y=\"132\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><text x=\"468\" y=\"155\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">2</text><line x1=\"407\" y1=\"167\" x2=\"520\" y2=\"167\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"214.5\" y1=\"298\" x2=\"214.5\" y2=\"241\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"241\" x2=\"214.5\" y2=\"241\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"214.5\" cy=\"241\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"411\" cy=\"211\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"468\" y=\"204\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><text x=\"468\" y=\"227\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">8</text><line x1=\"407\" y1=\"239\" x2=\"520\" y2=\"239\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"290.75\" y1=\"298\" x2=\"290.75\" y2=\"169.75\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"169.75\" x2=\"290.75\" y2=\"169.75\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"290.75\" cy=\"169.75\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><circle cx=\"411\" cy=\"283\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><text x=\"468\" y=\"276\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">6</text><text x=\"468\" y=\"299\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#7141aa\" text-anchor=\"middle\">18</text><line x1=\"407\" y1=\"311\" x2=\"520\" y2=\"311\" stroke=\"#dbe6ed\" stroke-width=\"1\" /></svg>"
+    },
+    "th": {
+      "title": "การหมุนและวงกลม",
+      "subtitle": "จากทางโค้งถึงล้อกลิ้ง",
+      "hook": "ทำไมรถเลี้ยวด้วยอัตราเร็วคงที่ยังมีความเร่ง",
+      "outcomes": [
+        "เชื่อมมุมกับระยะ",
+        "แยกความเร่งสองแนว",
+        "คำนวณการหมุนรอบแกน"
+      ],
+      "prerequisites": [
+        {
+          "question": "หนึ่งรอบกี่เรเดียน",
+          "explanation": "2π rad"
+        },
+        {
+          "question": "จุดห่างแกนสองเท่าหมุนมุมเดียวกัน เดินทางกี่เท่า",
+          "explanation": "s = rθ ⇒ 2×"
+        }
+      ],
+      "intuition": [
+        "ลูกศรความเร็วเปลี่ยนทิศแม้ความยาวเท่าเดิม ผลต่างชี้เข้าด้านในเมื่อช่วงเวลาสั้นลง",
+        "แยกผลที่เปลี่ยนทิศออกจากผลที่เปลี่ยนอัตราเร็ว"
+      ],
+      "glossary": [
+        {
+          "term": "θ, ω, α",
+          "meaning": "มุม rad ความเร็วเชิงมุม rad/s ความเร่งเชิงมุม rad/s²"
+        },
+        {
+          "term": "r, v, aᵣ, aₜ",
+          "meaning": "รัศมี m อัตราเร็ว m/s ความเร่งเข้าศูนย์กลางและสัมผัส m/s²"
+        },
+        {
+          "term": "τ, I, L",
+          "meaning": "ทอร์ก N·m โมเมนต์ความเฉื่อย kg·m² โมเมนตัมเชิงมุมตามแกน kg·m²/s"
+        }
+      ],
+      "model": [
+        {
+          "heading": "เชื่อมมุมกับระยะ",
+          "body": [
+            "วัดมุมเป็นเรเดียน เมื่อ α คงที่ ใช้สมการแนวตรงโดยแทนระยะด้วยมุม",
+            "ω = ω₀+αt, Δθ = ω₀t+αt²/2"
+          ]
+        },
+        {
+          "heading": "แยกความเร่งสองแนว",
+          "body": [
+            "ทิศเปลี่ยนเพราะแรงลัพธ์แนวรัศมี ส่วนอัตราเร็วเปลี่ยนเพราะแรงสัมผัส กราฟใช้ r = 2 m",
+            "v = rω, aᵣ = v²/r, aₜ = rα",
+            "มองรถจากด้านบน แรงเสียดทานอาจทำหน้าที่เลี้ยวรถบนทางราบ พอพ้นโค้งแล้วไม่มีแรงด้านข้าง รถจะเคลื่อนต่อไปตามแนวสัมผัส"
+          ]
+        },
+        {
+          "heading": "คำนวณการหมุนรอบแกน",
+          "body": [
+            "แรงตั้งฉากแขนสร้างทอร์ก มวลไกลแกนเพิ่ม I ถ้าทอร์กภายนอกรวมศูนย์ L คงเดิม ล้อกลิ้งไม่ไถลมี v ศูนย์กลางเท่ากับ rω",
+            "τ = rF⊥, I = Σmr², Στ = Iα, L = Iω, Krot = Iω²/2",
+            "เมื่อกลิ้งให้รวมพลังงานเลื่อนที่ของศูนย์กลางเข้ากับพลังงานหมุนรอบศูนย์กลาง K = mv²/2 + Iω²/2"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกนนอน v (m/s) และแกนตั้ง aᵣ (m/s²)",
+        "controls": "เลื่อนค่า v โดยคงค่าอื่นตามสมการ aᵣ = v²/2",
+        "predict": "จาก v = 2 m/s ไป v = 4 m/s ค่า aᵣ เปลี่ยนอย่างไร",
+        "observe": "aᵣ = 2 m/s² → aᵣ = 8 m/s² · รัศมีคงที่ ความเร่งเข้าศูนย์กลางแปรตามกำลังสองของอัตราเร็ว",
+        "alt": "แกนนอน v (m/s) และแกนตั้ง aᵣ (m/s²) · aᵣ = v²/2 · 2 m/s → 2 m/s², 4 m/s → 8 m/s², 6 m/s → 18 m/s². รัศมีคงที่ ความเร่งเข้าศูนย์กลางแปรตามกำลังสองของอัตราเร็ว"
+      },
+      "workedExamples": [
+        {
+          "question": "มวล 3 kg เลี้ยวรัศมี 2 m ที่ 4 m/s หาแรงเข้าศูนย์กลาง",
+          "steps": [
+            "aᵣ = 16/2 = 8 m/s²",
+            "F = 3×8"
+          ],
+          "answer": "24 N",
+          "check": "ω = 2 rad/s ⇒ mrω² = 24 N"
+        },
+        {
+          "question": "ดึงขอบล้อสัมผัส 10 N รัศมี 0.2 m มี I = 0.5 kg·m² ไร้แรงต้าน หา α",
+          "steps": [
+            "τ = 10×0.2 = 2 N·m",
+            "α = 2/0.5"
+          ],
+          "answer": "4 rad/s²",
+          "check": "Iα/r = 0.5×4/0.2 = 10 N"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้เส้นผ่านศูนย์กลาง",
+          "correction": "วัดจากแกน"
+        },
+        {
+          "mistake": "ใช้แรงทั้งหมดหาทอร์ก",
+          "correction": "ใช้ส่วนตั้งฉากแขน"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "เพิ่มแรงสู่ศูนย์กลางอีกแรงไหม",
+          "hint": "ดูแรงจริง",
+          "solution": [
+            "แรงสู่ศูนย์กลางคือผลรวมแนวรัศมี"
+          ],
+          "answer": "ไม่เพิ่ม"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ใช้สมการกราฟหา aᵣ เมื่อ v = 4 m/s",
+          "hint": "aᵣ = v²/2",
+          "solution": [
+            "แทนค่าในหน่วยตามแกน v = 4 m/s",
+            "aᵣ = 4²/2 = 8 m/s²"
+          ],
+          "answer": "aᵣ = 8 m/s²"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ล้อกลิ้งไม่ไถล r = 0.3 m หมุน 10 rad/s หาอัตราเร็วของศูนย์กลาง",
+          "hint": "v = rω",
+          "solution": [
+            "0.3×10"
+          ],
+          "answer": "3 m/s"
+        }
+      ],
+      "recap": [
+        "แยกผลที่เปลี่ยนทิศออกจากผลที่เปลี่ยนอัตราเร็ว",
+        "v = rω, aᵣ = v²/r, aₜ = rα",
+        "รัศมีคงที่ ความเร่งเข้าศูนย์กลางแปรตามกำลังสองของอัตราเร็ว"
+      ],
+      "exitCheck": [
+        {
+          "question": "เริ่มนิ่ง α คงที่ 2 rad/s² ผ่าน 3 s ได้ ω เท่าไร",
+          "hint": "αt",
+          "solution": "6 rad/s",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "จากแบบจำลองในภาพ เมื่อ v = 6 m/s จะได้ aᵣ เท่าไร",
+          "hint": "aᵣ = v²/2",
+          "solution": "aᵣ = 6²/2 = 18 m/s²",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "I ลดครึ่งที่ L คงที่ ω เปลี่ยนอย่างไร",
+          "hint": "Iω",
+          "solution": "เพิ่มสองเท่า",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างที่ 1",
+          "method": "ω = 2 rad/s ⇒ mrω² = 24 N"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่ 2",
+          "method": "Iα/r = 0.5×4/0.2 = 10 N"
+        }
+      ]
+    },
+    "en": {
+      "title": "Rotation and circular motion",
+      "subtitle": "From turning to rolling",
+      "hook": "Why does a steady-speed turn require acceleration?",
+      "outcomes": [
+        "Connect angle to distance",
+        "Resolve acceleration",
+        "Solve fixed-axis rotation"
+      ],
+      "prerequisites": [
+        {
+          "question": "Radians per revolution?",
+          "explanation": "2π rad"
+        },
+        {
+          "question": "At double radius through the same angle, how far?",
+          "explanation": "s = rθ ⇒ 2×"
+        }
+      ],
+      "intuition": [
+        "The velocity arrow turns at constant length. Its change points inward in the short-time limit.",
+        "Separate turning from changing speed."
+      ],
+      "glossary": [
+        {
+          "term": "θ, ω, α",
+          "meaning": "Angle in rad, angular speed in rad/s and angular acceleration in rad/s²"
+        },
+        {
+          "term": "r, v, aᵣ, aₜ",
+          "meaning": "Radius in m, speed in m/s, inward and tangential acceleration in m/s²"
+        },
+        {
+          "term": "τ, I, L",
+          "meaning": "Torque in N·m, inertia in kg·m² and axial angular momentum in kg·m²/s"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Connect angle to distance",
+          "body": [
+            "Measure in radians. At constant α use the linear motion pattern with angle replacing distance.",
+            "ω = ω₀+αt, Δθ = ω₀t+αt²/2"
+          ]
+        },
+        {
+          "heading": "Resolve acceleration",
+          "body": [
+            "Radial net force turns velocity. Tangential force changes speed. The graph uses r = 2 m.",
+            "v = rω, aᵣ = v²/r, aₜ = rα",
+            "Viewed from above, friction can steer a car on a level road. If sideways force vanishes as it leaves the bend, it follows the tangent."
+          ]
+        },
+        {
+          "heading": "Solve fixed-axis rotation",
+          "body": [
+            "Perpendicular force creates torque. Distant mass increases I. Zero net external torque preserves L. Pure rolling gives centre speed rω.",
+            "τ = rF⊥, I = Σmr², Στ = Iα, L = Iω, Krot = Iω²/2",
+            "For rolling, add centre-of-mass translation and rotation about the centre, K = mv²/2 + Iω²/2."
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal v (m/s) and vertical aᵣ (m/s²)",
+        "controls": "Adjust v with the other parameters fixed by aᵣ = v²/2",
+        "predict": "From v = 2 m/s to v = 4 m/s how does aᵣ change?",
+        "observe": "aᵣ = 2 m/s² → aᵣ = 8 m/s² · At fixed radius inward acceleration scales with speed squared.",
+        "alt": "Horizontal v (m/s) and vertical aᵣ (m/s²) · aᵣ = v²/2 · 2 m/s → 2 m/s², 4 m/s → 8 m/s², 6 m/s → 18 m/s². At fixed radius inward acceleration scales with speed squared."
+      },
+      "workedExamples": [
+        {
+          "question": "A 3 kg mass turns at 4 m/s with radius 2 m. Inward force?",
+          "steps": [
+            "aᵣ = 16/2 = 8 m/s²",
+            "F = 3×8"
+          ],
+          "answer": "24 N",
+          "check": "ω = 2 rad/s ⇒ mrω² = 24 N"
+        },
+        {
+          "question": "Tangential pull 10 N on a 0.2 m wheel with I = 0.5 kg·m² and no drag. Find α.",
+          "steps": [
+            "τ = 10×0.2 = 2 N·m",
+            "α = 2/0.5"
+          ],
+          "answer": "4 rad/s²",
+          "check": "Iα/r = 0.5×4/0.2 = 10 N"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Using diameter",
+          "correction": "Measure from the axis."
+        },
+        {
+          "mistake": "Using full force for torque",
+          "correction": "Use the perpendicular component."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Add another centripetal force?",
+          "hint": "List real forces.",
+          "solution": [
+            "Centripetal force is the inward resultant."
+          ],
+          "answer": "No"
+        },
+        {
+          "level": "Calculate",
+          "question": "Use the plotted model to find aᵣ at v = 4 m/s",
+          "hint": "aᵣ = v²/2",
+          "solution": [
+            "Use the axis units and substitute v = 4 m/s",
+            "aᵣ = 4²/2 = 8 m/s²"
+          ],
+          "answer": "aᵣ = 8 m/s²"
+        },
+        {
+          "level": "Apply",
+          "question": "Pure rolling at r = 0.3 m and 10 rad/s. Centre speed?",
+          "hint": "v = rω",
+          "solution": [
+            "0.3×10"
+          ],
+          "answer": "3 m/s"
+        }
+      ],
+      "recap": [
+        "Separate turning from changing speed.",
+        "v = rω, aᵣ = v²/r, aₜ = rα",
+        "At fixed radius inward acceleration scales with speed squared."
+      ],
+      "exitCheck": [
+        {
+          "question": "From rest at constant 2 rad/s² for 3 s. Find ω.",
+          "hint": "αt",
+          "solution": "6 rad/s",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "In the plotted model, at v = 6 m/s what is aᵣ?",
+          "hint": "aᵣ = v²/2",
+          "solution": "aᵣ = 6²/2 = 18 m/s²",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Halve I at constant L. What happens to ω?",
+          "hint": "Iω",
+          "solution": "Doubles",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Check example 1",
+          "method": "ω = 2 rad/s ⇒ mrω² = 24 N"
+        },
+        {
+          "item": "Check example 2",
+          "method": "Iα/r = 0.5×4/0.2 = 10 N"
+        }
+      ]
+    }
+  }
+]

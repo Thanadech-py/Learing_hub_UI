@@ -1,0 +1,1472 @@
+[
+  {
+    "id": "functions",
+    "subjectId": "mathematics",
+    "group": "math-1",
+    "number": 3,
+    "level": "Beginner",
+    "sources": [
+      {
+        "title": "3.1 Functions and Function Notation - College Algebra 2e | OpenStax",
+        "url": "https://openstax.org/books/college-algebra-2e/pages/3-1-functions-and-function-notation",
+        "scope": "Domain, range and vertical line test"
+      },
+      {
+        "title": "Ch. 3 Key Concepts - College Algebra 2e | OpenStax",
+        "url": "https://openstax.org/books/college-algebra-2e/pages/3-key-concepts",
+        "scope": "Chapter 3, sections 3.2–3.5, graphs, composition and transformations"
+      },
+      {
+        "title": "3.7 Inverse Functions - College Algebra 2e | OpenStax",
+        "url": "https://openstax.org/books/college-algebra-2e/pages/3-7-inverse-functions",
+        "scope": "Inverse functions and restricted domains"
+      }
+    ],
+    "visualSpec": {
+      "type": "parabola",
+      "formula": "y = a[b(x − h)]² + k",
+      "x": [
+        -2,
+        6
+      ],
+      "y": [
+        0,
+        10
+      ],
+      "controls": [
+        {
+          "symbol": "a",
+          "min": -2,
+          "max": 2,
+          "step": 1,
+          "initial": 1
+        },
+        {
+          "symbol": "b",
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "initial": 1
+        },
+        {
+          "symbol": "h",
+          "min": -2,
+          "max": 2,
+          "step": 1,
+          "initial": 2
+        },
+        {
+          "symbol": "k",
+          "min": -2,
+          "max": 3,
+          "step": 1,
+          "initial": 1
+        },
+        {
+          "symbol": "x",
+          "min": -2,
+          "max": 6,
+          "step": 0.25,
+          "initial": 4
+        }
+      ],
+      "exclude": {
+        "a": [
+          0
+        ]
+      },
+      "points": [
+        [
+          0,
+          5
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"342\" y=\"25\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">y = (x − 2)² + 1</text><line x1=\"72\" y1=\"40\" x2=\"72\" y2=\"310\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"72\" y=\"334\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-2</text><line x1=\"127\" y1=\"40\" x2=\"127\" y2=\"310\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"127\" y=\"334\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-1</text><line x1=\"182\" y1=\"40\" x2=\"182\" y2=\"310\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"182\" y=\"334\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"237\" y1=\"40\" x2=\"237\" y2=\"310\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"237\" y=\"334\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"292\" y1=\"40\" x2=\"292\" y2=\"310\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"292\" y=\"334\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"347\" y1=\"40\" x2=\"347\" y2=\"310\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"347\" y=\"334\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"402\" y1=\"40\" x2=\"402\" y2=\"310\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"402\" y=\"334\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"457\" y1=\"40\" x2=\"457\" y2=\"310\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"457\" y=\"334\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">5</text><line x1=\"512\" y1=\"40\" x2=\"512\" y2=\"310\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"512\" y=\"334\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">6</text><line x1=\"72\" y1=\"310\" x2=\"512\" y2=\"310\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"57\" y=\"315\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0</text><line x1=\"72\" y1=\"256\" x2=\"512\" y2=\"256\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"57\" y=\"261\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"72\" y1=\"202\" x2=\"512\" y2=\"202\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"57\" y=\"207\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">4</text><line x1=\"72\" y1=\"148\" x2=\"512\" y2=\"148\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"57\" y=\"153\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">6</text><line x1=\"72\" y1=\"94\" x2=\"512\" y2=\"94\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"57\" y=\"99\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">8</text><line x1=\"72\" y1=\"40\" x2=\"512\" y2=\"40\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"57\" y=\"45\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">10</text><line x1=\"72\" y1=\"310\" x2=\"515\" y2=\"310\" stroke=\"#17334b\" stroke-width=\"2\" /><line x1=\"182\" y1=\"33\" x2=\"182\" y2=\"310\" stroke=\"#17334b\" stroke-width=\"2\" /><text x=\"525\" y=\"315\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x</text><text x=\"183\" y=\"22\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y</text><line x1=\"72\" y1=\"175\" x2=\"512\" y2=\"175\" stroke=\"#b44518\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"35\" y=\"180\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">5</text><line x1=\"292\" y1=\"39\" x2=\"292\" y2=\"310\" stroke=\"#007768\" stroke-width=\"1.7\" stroke-dasharray=\"3 5\"/><polyline points=\"292,283 289.25,282.93 286.5,282.73 283.75,282.39 281,281.92 278.25,281.31 275.5,280.57 272.75,279.69 270,278.68 267.25,277.53 264.5,276.25 261.75,274.83 259,273.28 256.25,271.59 253.5,269.77 250.75,267.81 248,265.72 245.25,263.49 242.5,261.13 239.75,258.63 237,256 234.25,253.23 231.5,250.33 228.75,247.29 226,244.12 223.25,240.81 220.5,237.37 217.75,233.79 215,230.08 212.25,226.23 209.5,222.25 206.75,218.13 204,213.88 201.25,209.49 198.5,204.97 195.75,200.31 193,195.52 190.25,190.59 187.5,185.53 184.75,180.33 182,175 179.25,169.53 176.5,163.93 173.75,158.19 171,152.32 168.25,146.31 165.5,140.17 162.75,133.89 160,127.48 157.25,120.93 154.5,114.25 151.75,107.43 149,100.48 146.25,93.39 143.5,86.17 140.75,78.81 138,71.32 135.25,63.69 132.5,55.93 129.75,48.03 127,40\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"292,283 294.75,282.93 297.5,282.73 300.25,282.39 303,281.92 305.75,281.31 308.5,280.57 311.25,279.69 314,278.68 316.75,277.53 319.5,276.25 322.25,274.83 325,273.28 327.75,271.59 330.5,269.77 333.25,267.81 336,265.72 338.75,263.49 341.5,261.13 344.25,258.63 347,256 349.75,253.23 352.5,250.33 355.25,247.29 358,244.12 360.75,240.81 363.5,237.37 366.25,233.79 369,230.08 371.75,226.23 374.5,222.25 377.25,218.13 380,213.88 382.75,209.49 385.5,204.97 388.25,200.31 391,195.52 393.75,190.59 396.5,185.53 399.25,180.33 402,175 404.75,169.53 407.5,163.93 410.25,158.19 413,152.32 415.75,146.31 418.5,140.17 421.25,133.89 424,127.48 426.75,120.93 429.5,114.25 432.25,107.43 435,100.48 437.75,93.39 440.5,86.17 443.25,78.81 446,71.32 448.75,63.69 451.5,55.93 454.25,48.03 457,40\" stroke=\"#007768\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"182\" cy=\"175\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"140\" y=\"163\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">(0, 5)</text><circle cx=\"402\" cy=\"175\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"446\" y=\"163\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">(4, 5)</text><circle cx=\"292\" cy=\"283\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><text x=\"368\" y=\"287\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">(2, 1)</text><text x=\"318\" y=\"53\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"start\">x = 2</text></svg>"
+    },
+    "th": {
+      "title": "ฟังก์ชัน กราฟ และฟังก์ชันผกผัน",
+      "subtitle": "อ่านค่าจากกราฟ เลื่อนและยืดกราฟ แล้วดูว่าเมื่อไรจึงย้อนจากผลกลับไปหาเหตุได้",
+      "hook": "เซนเซอร์ให้ค่า y = (x − 2)² + 1 เมื่ออ่านได้ 5 เรารู้ตำแหน่ง x แน่นอนหรือยัง ถ้ารางเลื่อนได้เฉพาะช่วง x ≥ 2 คำตอบจะเปลี่ยนไหม",
+      "outcomes": [
+        "แยกความสัมพันธ์ที่เป็นฟังก์ชันและระบุโดเมนกับเรนจ์",
+        "ติดตามจุดเมื่อกราฟเปลี่ยนรูปและคำนวณฟังก์ชันประกอบตามลำดับ",
+        "เลือกช่วงที่ย้อนกลับได้ หาอินเวอร์สและตรวจด้วยการแทนกลับ"
+      ],
+      "prerequisites": [
+        {
+          "question": "(−2)² กับ −2² มีค่าเท่าไร",
+          "explanation": "วงเล็บทำให้ยกกำลังทั้งจำนวน (−2)(−2) = 4 ส่วน −2² = −(2²) = −4 เมื่อแทนค่าลบให้ใส่วงเล็บเสมอ"
+        },
+        {
+          "question": "จุด (3, 2) อ่านอย่างไร แล้วถ้า z² = 4 ล่ะ",
+          "explanation": "จากจุดกำเนิดไปทางขวา 3 และขึ้น 2 ค่าพิกัดตัวแรกคือค่าบนแกนนอน ส่วน z เป็นจำนวนที่หาค่าได้ทั้ง 2 และ −2 แต่สัญลักษณ์ √4 หมายถึงรากที่ไม่ติดลบคือ 2"
+        }
+      ],
+      "intuition": [
+        "มองแต่ละแถวในตารางเป็นคู่ (ข้อมูลเข้า, ผลลัพธ์) เช่น (0, 5), (2, 1), (4, 5) สองตำแหน่งอ่านได้เท่ากันได้ แต่ถ้าเพิ่ม (2, 3) ตำแหน่ง 2 จะสั่งให้รายงานทั้ง 1 และ 3 กฎนี้จึงไม่เป็นฟังก์ชันของตำแหน่งเพียงอย่างเดียว",
+        "ลากเส้นตั้งที่ค่า x หนึ่งค่า ถ้าตัดกราฟสองจุด แสดงว่า x นั้นให้สองคำตอบ ถ้าไม่ตัดเลย ค่านั้นอยู่นอกโดเมนของกราฟ ถ้าเราประกาศไว้ว่าอยู่ในโดเมน กฎยังขาดคำตอบสำหรับค่านั้น"
+      ],
+      "glossary": [
+        {
+          "term": "f: X → Y",
+          "meaning": "ฟังก์ชัน f รับค่าทุกตัวในโดเมน X แล้วส่งไปยังค่าเดียวในเซตเป้าหมาย Y ส่วนเรนจ์ f(X) คือค่าที่เกิดขึ้นจริงซึ่งอาจไม่ครบ Y"
+        },
+        {
+          "term": "x, y = f(x)",
+          "meaning": "x คือค่าที่ป้อน y คือผลที่ได้ f(x) อ่านว่าเอฟของเอ็กซ์ ตัวเลขเซนเซอร์ในบทนี้เป็นค่าจำลองไร้หน่วย"
+        },
+        {
+          "term": "ℝ, [p, q], (p, q), ∞",
+          "meaning": "ℝ คือจำนวนจริง p และ q คือปลายช่วง วงเล็บเหลี่ยมรวมปลาย วงเล็บกลมไม่รวมปลาย ∞ หมายถึงไม่มีขอบเขตบนและใช้วงเล็บกลมเสมอ"
+        },
+        {
+          "term": "a, b, h, k, u",
+          "meaning": "a คูณความสูง b คูณค่าข้างใน h และ k เลื่อนแนวนอนและแนวตั้ง u เป็นค่าป้อนเดิมของกราฟต้นแบบ"
+        },
+        {
+          "term": "g ∘ f, f⁻¹",
+          "meaning": "g เป็นอีกฟังก์ชัน สัญลักษณ์ ∘ ให้ทำด้านขวาก่อน ส่วน f⁻¹ คือกฎที่ย้อนจากผลไปหาค่าป้อนเดิมเพียงค่าเดียว"
+        },
+        {
+          "term": "≥, ≤, >, ±",
+          "meaning": "มากกว่าหรือเท่ากับ น้อยกว่าหรือเท่ากับ มากกว่า และบวกหรือลบ ตามลำดับ"
+        }
+      ],
+      "model": [
+        {
+          "heading": "1 · หาค่าที่ใช้ได้",
+          "body": [
+            "เริ่มจากจำนวนจริงแล้วตัดค่าที่ทำให้กฎไม่มีความหมาย เช่น ตัวส่วนห้ามเป็นศูนย์ และในรากที่สองต้องไม่ติดลบ ถ้ามีเงื่อนไขทางกายภาพให้ใช้พร้อมกันด้วย",
+            "ตัวอย่าง 1/√(x − 1) ต้องมี x − 1 > 0 จึงได้ x > 1 ส่วน √(x − 1) เพียงอย่างเดียวรับ x = 1 ได้ด้วย"
+          ]
+        },
+        {
+          "heading": "2 · ตามจุดเดิมไปยังกราฟใหม่",
+          "body": [
+            "ให้ g(x) = a f(b(x − h)) + k เมื่อ a และ b ไม่เป็นศูนย์ อยากได้ค่าข้างในเท่าเดิมคือ u จึงแก้ b(x − h) = u ได้ x = h + u/b แล้วเปลี่ยนความสูงเป็น a f(u) + k",
+            "ดังนั้น b = 2 บีบระยะในแนวนอนเหลือครึ่งหนึ่ง a = −2 พลิกบนล่างและยืดความสูงสองเท่าก่อนเลื่อน ถ้า b ติดลบจะสลับซ้ายขวาก่อนเลื่อน ลองตามจุดที่ไม่ใช่จุดยอดเพื่อเห็นผลของ b"
+          ]
+        },
+        {
+          "heading": "3 · ป้อนผลต่อกัน",
+          "body": [
+            "(g ∘ f)(x) = g(f(x)) ต้องให้ x ใช้กับ f ได้ แล้วตรวจว่า f(x) ใช้กับ g ได้ด้วย ตัวอย่าง f(x) = x − 2 และ g(x) = √x ให้ g(f(x)) = √(x − 2) ต้องมี x ≥ 2",
+            "สลับเป็น f(g(x)) = √x − 2 ใช้ x ≥ 0 เมื่อ x = 6 แบบแรกได้ 2 ส่วนแบบหลังได้ประมาณ 0.449"
+          ]
+        },
+        {
+          "heading": "4 · กลับทิศของกฎ",
+          "body": [
+            "ลากเส้นนอนผ่านแต่ละค่าผลลัพธ์ ถ้าตัดกราฟไม่เกินครั้งเดียว กฎเป็นหนึ่งต่อหนึ่ง จึงสร้างฟังก์ชันผกผันบนเรนจ์ได้ หากต้องการให้ย้อนกลับได้บน Y ทั้งหมด ทุกค่าใน Y ต้องถูกใช้ด้วย",
+            "แก้สมการ y = f(x) หา x ภายใต้โดเมนเดิม แล้วเรียกคำตอบว่า f⁻¹(y) จุด (x, y) กลายเป็น (y, x) บนกราฟผกผัน จึงเป็นภาพสะท้อนข้ามเส้น y = x เมื่อสเกลสองแกนเท่ากัน"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แนวนอน x ตำแหน่ง แนวตั้ง y ค่าที่อ่าน ทั้งคู่ไร้หน่วย",
+        "controls": "ปรับ a, b, h, k และเลื่อนจุด x เปิดเส้นตั้งที่ x และเส้นนอน y = 5 แสดงค่าจริงเมื่อจุดอยู่นอกกรอบ ขยายขอบกราฟอัตโนมัติเมื่อกลับด้านหรือเลื่อนลง และข้าม a = 0",
+        "predict": "ที่ค่าเริ่มต้น ถ้าเพิ่ม b จาก 1 เป็น 2 จุดที่อ่านได้ 5 จะขยับไปไหน",
+        "observe": "ระยะจาก x = 2 ลดจาก 2 เหลือ 1 จุดตัดใหม่จึงอยู่ที่ x = 1 และ 3 จุดยอดยังอยู่ที่ (2, 1)",
+        "alt": "พาราโบลาหงาย จุดต่ำสุด (2, 1) เส้นประ y = 5 ตัดที่ (0, 5) และ (4, 5) เมื่อจำกัด x ≥ 2 จะเหลือจุดขวาเท่านั้น"
+      },
+      "workedExamples": [
+        {
+          "question": "ใช้รูปเดียวกันหาเรนจ์ของ f(x) = (x − 2)² + 1 บน ℝ แล้วหาตำแหน่งที่ให้ค่า 5",
+          "steps": [
+            "กำลังสองมีค่าน้อยสุด 0 ที่ x = 2 บวก 1 แล้วค่าต่ำสุดเป็น 1 และเพิ่มได้ไม่จำกัด",
+            "ตั้ง (x − 2)² = 5 − 1 = 4 จึงได้ x − 2 = 2 หรือ −2"
+          ],
+          "answer": "เรนจ์ [1, ∞) ตำแหน่ง 0 และ 4",
+          "check": "แทนทั้งคู่ได้ (−2)² + 1 = 2² + 1 = 5 จุดทั้งสองห่างจากแนวสมมาตรเท่ากัน"
+        },
+        {
+          "question": "จำกัดรางเดิมไว้ที่ 2 ≤ x ≤ 5 จงหากฎผกผันและตีความเมื่ออ่านได้ 5",
+          "steps": [
+            "ด้านขวากราฟเพิ่มขึ้นตลอด ปลายรางให้ f(2) = 1 และ f(5) = 10",
+            "จาก (x − 2)² = y − 1 เลือกรากบวกหรือศูนย์เพราะ x − 2 ≥ 0"
+          ],
+          "answer": "f⁻¹(y) = 2 + √(y − 1), 1 ≤ y ≤ 10 อ่านได้ 5 จึงอยู่ที่ 4",
+          "check": "แทนกลับ f(4) = 5 และ f⁻¹(f(x)) = 2 + √((x − 2)²) = x บนช่วงที่เลือก"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "คิดว่าผลซ้ำแปลว่าไม่เป็นฟังก์ชัน",
+          "correction": "ตรวจค่าป้อนซ้ำที่ให้ผลต่างกันก่อน ผลซ้ำทำให้ย้อนกลับกำกวมเท่านั้น"
+        },
+        {
+          "mistake": "อ่าน f⁻¹(x) เป็น 1/f(x)",
+          "correction": "ถ้า f(x) = 2x กฎย้อนคือ x/2 ส่วนส่วนกลับคือ 1/(2x) ซึ่งใช้ที่ศูนย์ไม่ได้"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "คู่ (1, 3), (2, 3), (1, 4) เป็นฟังก์ชันหรือไม่",
+          "hint": "จับกลุ่มตามตัวแรก",
+          "solution": [
+            "ที่ 1 มีทั้ง 3 และ 4",
+            "เส้นตั้ง x = 1 ตัดสองจุด"
+          ],
+          "answer": "ไม่เป็นฟังก์ชัน"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ถ้า f(4) = 3 จุดนี้ไปที่ใดบน g(x) = −2f(2(x − 1)) + 5",
+          "hint": "ให้ค่าข้างในเท่ากับ 4",
+          "solution": [
+            "2(x − 1) = 4 ⇒ x = 3",
+            "g(3) = −2(3) + 5 = −1"
+          ],
+          "answer": "(3, −1)"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "เซนเซอร์เดิมมีรางฝั่งซ้าย 0 ≤ x ≤ 2 เมื่ออ่านได้ 2 และ 6 ค่าใดเป็นไปได้ อยู่ที่ไหน",
+          "hint": "หาค่าที่ปลายทั้งสองและเลือกเครื่องหมายราก",
+          "solution": [
+            "กราฟลดจาก 5 ถึง 1 จึงรับค่า 6 ไม่ได้",
+            "x − 2 ≤ 0 จึงใช้ x = 2 − √(2 − 1) = 1"
+          ],
+          "answer": "อ่านได้ 2 ที่ x = 1 เท่านั้น ส่วน 6 อยู่นอกช่วง"
+        }
+      ],
+      "recap": [
+        "ตรวจแนวตั้งเพื่อดูว่าเป็นฟังก์ชัน ตรวจแนวนอนเพื่อดูว่าย้อนกลับได้หรือไม่",
+        "ตามจุดโดยแก้ค่าข้างในก่อน แล้วจึงเปลี่ยนความสูง",
+        "เซนเซอร์อ่านได้ 5 ยังบอกตำแหน่งเดียวไม่ได้ จนกว่าจะรู้ว่าใช้รางซ้ายหรือขวา"
+      ],
+      "exitCheck": [
+        {
+          "question": "√(3 − x) มีโดเมนและเรนจ์ใด",
+          "hint": "ตรวจใต้ราก",
+          "solution": "3 − x ≥ 0 จึงได้โดเมน (−∞, 3] และเรนจ์ [0, ∞) เพราะ x = 3 − y² ทำให้เกิดทุก y ≥ 0",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "ถ้า f(x) = x² และ g(x) = x + 1 แล้ว f(g(2)) เท่าไร กราฟเลื่อนไปทางใด",
+          "hint": "เริ่มที่ g",
+          "solution": "g(2) = 3 ดังนั้น f(3) = 9 จุดยอดของ (x + 1)² อยู่ที่ −1 เลื่อนไปซ้าย 1",
+          "review": 3,
+          "outcome": 2
+        },
+        {
+          "question": "หาอินเวอร์สของ x² เมื่อ x ≤ 0 ที่ผลลัพธ์ 9",
+          "hint": "ใช้ฝั่งซ้าย",
+          "solution": "x = −√y เมื่อ y ≥ 0 จึงได้ −3 ตรวจด้วย (−3)² = 9",
+          "review": 4,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตัวอย่าง 1–2",
+          "method": "ไล่ค่าที่ x = 0, 1, 2, 3, 4, 5 ได้ 5, 2, 1, 2, 5, 10 และตรวจการประกอบทั้งสองทิศบนรางขวา"
+        },
+        {
+          "item": "แบบฝึกและท้ายบท",
+          "method": "แทนจุดใหม่ย้อนกลับได้ (4, 3) ตรวจรางซ้ายด้วย f(1) = 2 และขอบสูงสุด 5 ตรวจคำตอบท้ายบทโดยยกกำลังสองและแทนค่าโดยตรง"
+        }
+      ]
+    },
+    "en": {
+      "title": "Functions, graphs and inverses",
+      "subtitle": "Read a graph, move and scale it, then decide when an output identifies its input.",
+      "hook": "A sensor reports y = (x − 2)² + 1. Does a reading of 5 locate the slider? What changes if the rail allows only x ≥ 2?",
+      "outcomes": [
+        "Decide whether a relation is a function and find its domain and range.",
+        "Track a point through a graph transformation and evaluate a composition in order.",
+        "Choose a reversible branch, find its inverse and check by substitution."
+      ],
+      "prerequisites": [
+        {
+          "question": "What are (−2)² and −2²?",
+          "explanation": "Parentheses square the whole number, so (−2)(−2) = 4. In −2² = −(2²) = −4 the minus sign acts last. Put substituted negatives in parentheses."
+        },
+        {
+          "question": "How do you read (3, 2)? What solves z² = 4?",
+          "explanation": "From the origin go 3 right and 2 up. The first coordinate is horizontal. The unknown z can be 2 or −2, while √4 specifically denotes the nonnegative root 2."
+        }
+      ],
+      "intuition": [
+        "Read each table row as (input, output), for example (0, 5), (2, 1), (4, 5). Two positions can share a reading. Adding (2, 3) assigns both 1 and 3 to position 2, so the reading is no longer a function of position alone.",
+        "Draw a vertical line at one x. Two intersections mean two answers. No intersection means that x lies outside the graph’s domain. If the declared domain included it, the rule is incomplete."
+      ],
+      "glossary": [
+        {
+          "term": "f: X → Y",
+          "meaning": "A function f takes every input in domain X to exactly one value in codomain Y. The range f(X) consists of the outputs actually reached and may be smaller than Y."
+        },
+        {
+          "term": "x, y = f(x)",
+          "meaning": "x is the input and y the output. Read f(x) as “f of x”. All sensor readings and positions here are dimensionless model values."
+        },
+        {
+          "term": "ℝ, [p, q], (p, q), ∞",
+          "meaning": "ℝ denotes real numbers. Endpoints p and q are included with square brackets and excluded with parentheses. Infinity ∞ marks an unbounded end and always takes a parenthesis."
+        },
+        {
+          "term": "a, b, h, k, u",
+          "meaning": "a scales heights, b scales the inner argument, h and k shift horizontally and vertically, and u is an input to the parent graph."
+        },
+        {
+          "term": "g ∘ f, f⁻¹",
+          "meaning": "g is another function. Composition ∘ evaluates the rule on the right first. The inverse f⁻¹ recovers the unique original input from an output."
+        },
+        {
+          "term": "≥, ≤, >, ±",
+          "meaning": "Greater than or equal to, less than or equal to, greater than, and plus or minus, respectively."
+        }
+      ],
+      "model": [
+        {
+          "heading": "1 · Find admissible inputs",
+          "body": [
+            "Start with real inputs. Exclude zero denominators and require nonnegative square-root arguments. Apply physical restrictions at the same time.",
+            "For 1/√(x − 1) require x − 1 > 0, so x > 1. The expression √(x − 1) alone also allows x = 1."
+          ]
+        },
+        {
+          "heading": "2 · Follow an old point to its new location",
+          "body": [
+            "Let g(x) = a f(b(x − h)) + k with a and b nonzero. To keep the inner input u, solve b(x − h) = u. The new horizontal coordinate is h + u/b and the height becomes a f(u) + k.",
+            "Thus b = 2 halves horizontal distances. With a = −2, flip vertically and double heights before shifting. A negative b reverses left and right before the shift. Track a point away from the vertex to see the effect of b."
+          ]
+        },
+        {
+          "heading": "3 · Feed an output into another rule",
+          "body": [
+            "For (g ∘ f)(x) = g(f(x)), x must be allowed by f and its result must be allowed by g. With f(x) = x − 2 and g(x) = √x, the composition g(f(x)) = √(x − 2) requires x ≥ 2.",
+            "Reversing the order gives f(g(x)) = √x − 2 for x ≥ 0. At x = 6 the first order gives 2 and the second gives about 0.449."
+          ]
+        },
+        {
+          "heading": "4 · Reverse the rule",
+          "body": [
+            "Sweep a horizontal line through the outputs. At most one intersection per line means the rule is one-to-one and has an inverse on its range. To invert on all of Y, every value of Y must also be reached.",
+            "Solve y = f(x) for x under the original restriction and call the result f⁻¹(y). Each point (x, y) becomes (y, x) on the inverse graph, a reflection across y = x on equally scaled axes."
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal x is position. Vertical y is the reading. Both axes are unitless.",
+        "controls": "Adjust a, b, h and k, then drag x. Show a vertical line at x and a horizontal line at y = 5. Display actual coordinates for off-screen points. Autoscale the axes for reflections and downward shifts. Skip a = 0.",
+        "predict": "At the defaults, if b rises from 1 to 2, where will the points at height 5 go?",
+        "observe": "The distance from x = 2 halves from 2 to 1. The new crossings are x = 1 and 3. The vertex stays at (2, 1).",
+        "alt": "An upward parabola has minimum (2, 1). The dashed line y = 5 crosses at (0, 5) and (4, 5). Only the right point remains for x ≥ 2."
+      },
+      "workedExamples": [
+        {
+          "question": "Use the graph to find the range of f(x) = (x − 2)² + 1 on ℝ and the positions giving 5.",
+          "steps": [
+            "The square reaches its minimum 0 at x = 2. Adding 1 makes the minimum 1 with no upper bound.",
+            "Set (x − 2)² = 5 − 1 = 4, so x − 2 equals 2 or −2."
+          ],
+          "answer": "Range [1, ∞). Positions 0 and 4.",
+          "check": "Both give (−2)² + 1 = 2² + 1 = 5. The points are equally far from the symmetry axis."
+        },
+        {
+          "question": "Restrict the same rail to 2 ≤ x ≤ 5. Find the inverse and interpret a reading of 5.",
+          "steps": [
+            "The right branch increases throughout. Its endpoints give f(2) = 1 and f(5) = 10.",
+            "From (x − 2)² = y − 1 take the nonnegative root because x − 2 ≥ 0."
+          ],
+          "answer": "f⁻¹(y) = 2 + √(y − 1), 1 ≤ y ≤ 10. A reading of 5 places the slider at 4.",
+          "check": "Substitution gives f(4) = 5 and f⁻¹(f(x)) = 2 + √((x − 2)²) = x on the selected interval."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Rejecting a repeated output",
+          "correction": "Look for one input giving different outputs. Repeated outputs only make reversal ambiguous."
+        },
+        {
+          "mistake": "Reading f⁻¹(x) as 1/f(x)",
+          "correction": "If f(x) = 2x the inverse is x/2. The reciprocal is 1/(2x), undefined at zero."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Do (1, 3), (2, 3), (1, 4) define a function?",
+          "hint": "Group by the first coordinate.",
+          "solution": [
+            "Input 1 gives both 3 and 4.",
+            "The line x = 1 hits two points."
+          ],
+          "answer": "No."
+        },
+        {
+          "level": "Calculate",
+          "question": "If f(4) = 3, where does this point go on g(x) = −2f(2(x − 1)) + 5?",
+          "hint": "Set the inner argument to 4.",
+          "solution": [
+            "2(x − 1) = 4 ⇒ x = 3",
+            "g(3) = −2(3) + 5 = −1"
+          ],
+          "answer": "(3, −1)"
+        },
+        {
+          "level": "Apply",
+          "question": "The same sensor now has a left rail 0 ≤ x ≤ 2. Which of 2 and 6 is a possible reading and where?",
+          "hint": "Evaluate both ends and choose the root sign.",
+          "solution": [
+            "The graph falls from 5 to 1, ruling out 6.",
+            "Since x − 2 ≤ 0, use x = 2 − √(2 − 1) = 1."
+          ],
+          "answer": "Only 2 is possible, at x = 1. The reading 6 is out of range."
+        }
+      ],
+      "recap": [
+        "Test vertically for a function and horizontally for reversibility.",
+        "Track points by solving for the inner input first and changing height second.",
+        "A reading of 5 identifies a single position only after the branch is known."
+      ],
+      "exitCheck": [
+        {
+          "question": "Find the domain and range of √(3 − x).",
+          "hint": "Check the radicand.",
+          "solution": "3 − x ≥ 0 gives domain (−∞, 3] and range [0, ∞) since x = 3 − y² produces every y ≥ 0.",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "For f(x) = x² and g(x) = x + 1 find f(g(2)) and the shift of f ∘ g.",
+          "hint": "Start with g.",
+          "solution": "g(2) = 3, so f(3) = 9. The vertex of (x + 1)² is at x = −1, a shift left by 1.",
+          "review": 3,
+          "outcome": 2
+        },
+        {
+          "question": "Invert x² on x ≤ 0 at output 9.",
+          "hint": "Use the left branch.",
+          "solution": "x = −√y for y ≥ 0, giving −3. Check (−3)² = 9.",
+          "review": 4,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Examples 1–2",
+          "method": "Tabulation at x = 0, 1, 2, 3, 4, 5 gives 5, 2, 1, 2, 5, 10. Both compositions recover their inputs on the right rail."
+        },
+        {
+          "item": "Practice and exit",
+          "method": "Reverse the mapped point to recover (4, 3). Check f(1) = 2 against the left maximum 5. Square the roots and directly substitute the composition to verify the exit answers."
+        }
+      ]
+    }
+  },
+  {
+    "id": "units-and-measurement",
+    "subjectId": "physics",
+    "group": "physics-1",
+    "number": 1,
+    "level": "Beginner",
+    "sources": [
+      {
+        "title": "SP 330 - Section 2 | NIST",
+        "url": "https://www.nist.gov/pml/special-publication-330/sp-330-section-2",
+        "scope": "SI base and derived units"
+      },
+      {
+        "title": "Metric (SI) Prefixes | NIST",
+        "url": "https://www.nist.gov/pml/owm/metric-si-prefixes",
+        "scope": "Decimal prefixes"
+      },
+      {
+        "title": "Ch. 1 Summary - University Physics Volume 1 | OpenStax",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/1-summary",
+        "scope": "Unit conversion and dimensional analysis"
+      },
+      {
+        "title": "1.6 Significant Figures - University Physics Volume 1 | OpenStax",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/1-6-significant-figures",
+        "scope": "Precision, accuracy and significant figures"
+      },
+      {
+        "title": "CUPOL: Vernier Caliper",
+        "url": "https://www.science.clemson.edu/physics/labs/labs/cupol/vernier/index.html",
+        "scope": "10 divisions over 9 mm and coincident marks"
+      }
+    ],
+    "visualSpec": {
+      "type": "vernier",
+      "x": [
+        11,
+        23
+      ],
+      "mainPitch": 1,
+      "sliderPitch": 0.9,
+      "unit": "mm",
+      "controls": [
+        {
+          "symbol": "B",
+          "min": 11,
+          "max": 13,
+          "step": 1,
+          "initial": 12
+        },
+        {
+          "symbol": "j",
+          "min": 0,
+          "max": 9,
+          "step": 1,
+          "initial": 4
+        },
+        {
+          "symbol": "z",
+          "min": -0.2,
+          "max": 0.2,
+          "step": 0.1,
+          "initial": 0.1
+        }
+      ],
+      "formula": "raw = B + j/10, D = raw − z",
+      "alignAt": 16,
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"248\" viewBox=\"0 0 540 248\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"36\" y=\"30\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"start\">mm</text><text x=\"505\" y=\"30\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"end\">r = 0.1 mm</text><line x1=\"36\" y1=\"62\" x2=\"504\" y2=\"62\" stroke=\"#17334b\" stroke-width=\"2\" /><rect x=\"222\" y=\"43\" width=\"18\" height=\"136\" rx=\"7\" fill=\"#ffdfbd\"/><line x1=\"36\" y1=\"62\" x2=\"36\" y2=\"101\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"36\" y=\"55\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">11</text><line x1=\"75\" y1=\"62\" x2=\"75\" y2=\"101\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"75\" y=\"55\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">12</text><line x1=\"114\" y1=\"62\" x2=\"114\" y2=\"101\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"114\" y=\"55\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">13</text><line x1=\"153\" y1=\"62\" x2=\"153\" y2=\"101\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"153\" y=\"55\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">14</text><line x1=\"192\" y1=\"62\" x2=\"192\" y2=\"101\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"192\" y=\"55\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">15</text><line x1=\"231\" y1=\"62\" x2=\"231\" y2=\"101\" stroke=\"#b44518\" stroke-width=\"3\" /><text x=\"231\" y=\"55\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">16</text><line x1=\"270\" y1=\"62\" x2=\"270\" y2=\"101\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"270\" y=\"55\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">17</text><line x1=\"309\" y1=\"62\" x2=\"309\" y2=\"101\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"309\" y=\"55\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">18</text><line x1=\"348\" y1=\"62\" x2=\"348\" y2=\"101\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"348\" y=\"55\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">19</text><line x1=\"387\" y1=\"62\" x2=\"387\" y2=\"101\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"387\" y=\"55\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">20</text><line x1=\"426\" y1=\"62\" x2=\"426\" y2=\"101\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"426\" y=\"55\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">21</text><line x1=\"465\" y1=\"62\" x2=\"465\" y2=\"101\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"465\" y=\"55\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">22</text><line x1=\"504\" y1=\"62\" x2=\"504\" y2=\"101\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"504\" y=\"55\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">23</text><line x1=\"90.60000000000002\" y1=\"145\" x2=\"441.6\" y2=\"145\" stroke=\"#1663ac\" stroke-width=\"2\" /><line x1=\"90.60000000000002\" y1=\"109\" x2=\"90.60000000000002\" y2=\"145\" stroke=\"#1663ac\" stroke-width=\"1.6\" /><text x=\"90.60000000000002\" y=\"168\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">0</text><line x1=\"125.70000000000002\" y1=\"109\" x2=\"125.70000000000002\" y2=\"145\" stroke=\"#1663ac\" stroke-width=\"1.6\" /><text x=\"125.70000000000002\" y=\"168\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">1</text><line x1=\"160.8\" y1=\"109\" x2=\"160.8\" y2=\"145\" stroke=\"#1663ac\" stroke-width=\"1.6\" /><text x=\"160.8\" y=\"168\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">2</text><line x1=\"195.90000000000003\" y1=\"109\" x2=\"195.90000000000003\" y2=\"145\" stroke=\"#1663ac\" stroke-width=\"1.6\" /><text x=\"195.90000000000003\" y=\"168\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">3</text><line x1=\"231.00000000000003\" y1=\"109\" x2=\"231.00000000000003\" y2=\"145\" stroke=\"#b44518\" stroke-width=\"3\" /><text x=\"231.00000000000003\" y=\"168\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">4</text><line x1=\"266.1\" y1=\"109\" x2=\"266.1\" y2=\"145\" stroke=\"#1663ac\" stroke-width=\"1.6\" /><text x=\"266.1\" y=\"168\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">5</text><line x1=\"301.20000000000005\" y1=\"109\" x2=\"301.20000000000005\" y2=\"145\" stroke=\"#1663ac\" stroke-width=\"1.6\" /><text x=\"301.20000000000005\" y=\"168\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">6</text><line x1=\"336.30000000000007\" y1=\"109\" x2=\"336.30000000000007\" y2=\"145\" stroke=\"#1663ac\" stroke-width=\"1.6\" /><text x=\"336.30000000000007\" y=\"168\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">7</text><line x1=\"371.40000000000003\" y1=\"109\" x2=\"371.40000000000003\" y2=\"145\" stroke=\"#1663ac\" stroke-width=\"1.6\" /><text x=\"371.40000000000003\" y=\"168\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">8</text><line x1=\"406.50000000000006\" y1=\"109\" x2=\"406.50000000000006\" y2=\"145\" stroke=\"#1663ac\" stroke-width=\"1.6\" /><text x=\"406.50000000000006\" y=\"168\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">9</text><line x1=\"441.6\" y1=\"109\" x2=\"441.6\" y2=\"145\" stroke=\"#1663ac\" stroke-width=\"1.6\" /><text x=\"441.6\" y=\"168\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">10</text><line x1=\"231\" y1=\"101\" x2=\"231\" y2=\"110\" stroke=\"#b44518\" stroke-width=\"3\" /><line x1=\"90.60000000000002\" y1=\"72\" x2=\"90.60000000000002\" y2=\"110\" stroke=\"#007768\" stroke-width=\"2\" stroke-dasharray=\"3 3\"/><circle cx=\"90.60000000000002\" cy=\"105\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><text x=\"270\" y=\"204\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"18\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">12 mm + 4 × 0.1 mm = 12.4 mm</text><text x=\"270\" y=\"231\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">12.4 mm − (+0.1 mm) = 12.3 mm</text></svg>"
+    },
+    "th": {
+      "title": "หน่วยและการวัด",
+      "subtitle": "อ่านเครื่องมือ แปลงหน่วย และบอกได้ว่าตัวเลขเชื่อถือได้แค่ไหน",
+      "hook": "วัดเพลาได้ 12.4 mm ซ้ำสามครั้ง แต่เมื่อปิดปากเวอร์เนียร์กลับอ่านได้ +0.1 mm ควรรายงานเส้นผ่านศูนย์กลางเท่าไร การวัดซ้ำช่วยแก้ปัญหานี้ไหม",
+      "outcomes": [
+        "แปลงหน่วยความยาว พื้นที่ และอัตราเร็วด้วยการตัดหน่วย",
+        "แยกหน่วยออกจากมิติและตรวจความสมเหตุสมผลของสมการ",
+        "อ่านเวอร์เนียร์ แก้ค่าศูนย์ และแยกความเที่ยงออกจากความถูกต้อง"
+      ],
+      "prerequisites": [
+        {
+          "question": "10⁻³ กับ (10⁻³)² เท่ากันไหม",
+          "explanation": "10⁻³ = 1/1,000 ส่วนการยกกำลังสองทำให้คูณตัวเดิมสองครั้ง จึงได้ 10⁻⁶ = 1/1,000,000"
+        },
+        {
+          "question": "ทำไมคูณด้วย 1 m / 100 cm แล้วความยาวเท่าเดิม",
+          "explanation": "เศษกับส่วนเป็นระยะทางเดียวกัน อัตราส่วนจึงเท่ากับหนึ่ง เขียนหน่วยเก่าไว้คนละฝั่งเพื่อให้ตัดกันได้"
+        }
+      ],
+      "intuition": [
+        "ลองวัดโต๊ะเดิมด้วยไม้เมตรและไม้บรรทัดเซนติเมตร โต๊ะยาว 1.20 m หรือ 120 cm ได้พร้อมกัน หน่วยเล็กลงร้อยเท่า ตัวเลขจึงใหญ่ขึ้นร้อยเท่า แต่สิ่งที่วัดยังเป็นความยาวเหมือนเดิม",
+        "มิติระบุชนิดของปริมาณ ส่วนหน่วยบอกว่าใช้มาตรฐานขนาดใดเทียบ การวัดจริงยังต้องบอกความละเอียดและแหล่งความไม่แน่นอน เช่น ตำแหน่งวางชิ้นงาน"
+      ],
+      "glossary": [
+        {
+          "term": "SI",
+          "meaning": "ระบบหน่วยสากลมีหน่วยฐาน 7 ตัว ได้แก่ เมตร m กิโลกรัม kg วินาที s แอมแปร์ A เคลวิน K โมล mol และแคนเดลา cd ใช้วัดความยาว มวล เวลา กระแสไฟฟ้า อุณหภูมิ ปริมาณสาร และความเข้มการส่องสว่างตามลำดับ"
+        },
+        {
+          "term": "k, c, m, μ, M",
+          "meaning": "คำอุปสรรคกิโล เซนติ มิลลิ ไมโคร และเมกะ มีตัวคูณ 10³, 10⁻², 10⁻³, 10⁻⁶ และ 10⁶ ตามลำดับ m เดี่ยวคือเมตร ใน mm ตัวแรกคือมิลลิ ส่วน h ใน km/h คือชั่วโมง 1 h = 3,600 s"
+        },
+        {
+          "term": "[Q], M, L, T",
+          "meaning": "[Q] แทนมิติของปริมาณ Q ตัว M, L, T ในสมการมิติหมายถึงมวล ความยาว เวลา"
+        },
+        {
+          "term": "d, v, t, a, m, F",
+          "meaning": "ระยะทาง d หน่วย m อัตราเร็ว v หน่วย m/s เวลา t หน่วย s ความเร่ง a หน่วย m/s² มวล m หน่วย kg และแรงลัพธ์ F หน่วยนิวตัน N โดย 1 N = 1 kg·m/s²"
+        },
+        {
+          "term": "B, j, r, z, D",
+          "meaning": "B คือค่าขีดหลักก่อนหรือที่ศูนย์เลื่อน j คือลำดับขีดตรงกันนับจาก 0 ไม่มีหน่วย r คือค่าต่อขั้นที่อ่านได้ z คือค่าที่อ่านเมื่อปิดปาก D คือขนาดหลังแก้ศูนย์ ทั้งหมดนอกจาก j ใช้ mm"
+        },
+        {
+          "term": "x, xᵣ, %",
+          "meaning": "x คือค่าที่วัด xᵣ คือค่าอ้างอิงในหน่วยเดียวกัน % คือส่วนในร้อย"
+        }
+      ],
+      "model": [
+        {
+          "heading": "1 · แปลงหน่วยพร้อมเลขชี้กำลัง",
+          "body": [
+            "เขียนค่าตั้งต้นพร้อมหน่วย คูณด้วยอัตราส่วนที่เท่ากับ 1 แล้วตัดหน่วย ตรวจว่าตัวเลขควรโตหรือเล็ก เช่น 36.0 km/h × (1,000 m / 1 km) × (1 h / 3,600 s) = 10.0 m/s",
+            "สี่เหลี่ยมจัตุรัสด้าน 1 cm มีด้านละ 10 mm จึงบรรจุช่องขนาด 1 mm² ได้ 10 แถว แถวละ 10 ช่อง ดังนั้น 1 cm² = 100 mm² ถ้าเป็นปริมาตรจะมีชั้นที่สามเพิ่มขึ้น"
+          ]
+        },
+        {
+          "heading": "2 · ตรวจมิติก่อนแทนค่า",
+          "body": [
+            "อัตราเร็วคือระยะต่อเวลา [v] = L/T ความเร่งคือการเปลี่ยนความเร็วต่อเวลา [a] = L/T² จาก F = ma จึงได้ [F] = ML/T² หน่วยประกอบเกิดจากการคูณหรือหารหน่วยฐานตามกฎเดียวกัน",
+            "บวกได้เฉพาะพจน์ที่มิติตรงกันและต้องปรับหน่วยก่อนรวม เช่น vt + a ใช้เป็นระยะทางไม่ได้ เพราะ L กับ L/T² ต่างกัน แม้ 2vt จะมีมิติเป็นระยะทาง แต่การตรวจนี้ตัดสินตัวคูณ 2 ไม่ได้"
+          ]
+        },
+        {
+          "heading": "3 · อ่านเวอร์เนียร์จากผลต่างระหว่างขีด",
+          "body": [
+            "ในรูปนี้ขีดหลักห่าง 1 mm และ 10 ช่องเลื่อนยาว 9 mm จึงห่างช่องละ 0.9 mm ทุกครั้งที่ขยับไปขีดถัดไป ระยะเหลื่อมก่อนขีดตรงกันลดลง 1 − 0.9 = 0.1 mm ดังนั้น r = 0.1 mm รุ่นอื่นต้องดูสเกลของรุ่นนั้น",
+            "อ่าน B ที่ศูนย์เลื่อน หาขีดตรงกัน j แล้วคำนวณ D = B + jr − z เพราะค่าที่อ่านดิบรวมออฟเซตไว้แล้ว ถ้า z ติดลบ การลบจะเพิ่มค่ากลับ เมื่อขีด 0 และ 10 ตรงกันทั้งคู่ ให้อ่าน j = 0"
+          ]
+        },
+        {
+          "heading": "4 · ประเมินคุณภาพของตัวเลข",
+          "body": [
+            "ค่าซ้ำเกาะกลุ่มกันแสดงความเที่ยง ค่าใกล้ค่าอ้างอิงแสดงความถูกต้อง ถ้า xᵣ ไม่เป็นศูนย์ ให้หารขนาดผลต่างด้วยขนาดค่าอ้างอิงแล้วคูณ 100 เพื่อหาความคลาดเคลื่อนสัมบูรณ์เป็นร้อยละ",
+            "ค่าอ้างอิง 10.0 mm วัดได้ 10.2 mm ต่าง 0.2 mm หรือ 2% ความคลาดเคลื่อนเทียบค่าอ้างอิงกับความไม่แน่นอนในการวัดเป็นคนละเรื่อง ความละเอียดเพียงอย่างเดียวยังบอกความไม่แน่นอนทั้งหมดไม่ได้"
+          ]
+        },
+        {
+          "heading": "5 · รายงานเลขนัยสำคัญ",
+          "body": [
+            "0.0120 m มีเลขนัยสำคัญ 3 ตัว ศูนย์หน้า 1 ใช้บอกตำแหน่งทศนิยม ส่วนศูนย์ท้ายสื่อความละเอียด ในแบบฝึกพื้นฐาน คูณหรือหารให้ยึดจำนวนเลขนัยสำคัญที่น้อยที่สุดของค่าที่วัด บวกหรือลบให้ยึดหลักสุดท้ายที่หยาบที่สุด",
+            "เช่น 2.4 m + 0.13 m = 2.53 m รายงาน 2.5 m เก็บเลขเผื่อไว้ระหว่างทำแล้วปัดตอนท้าย ตัวคูณแปลงหน่วยที่นิยามแน่นอนไม่จำกัดเลขนัยสำคัญ"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แนวนอนเป็นตำแหน่งหน่วย mm แถวบนคือสเกลหลัก แถวล่างเป็นขีดเลื่อน 0–10 แนวตั้งแยกแถวเท่านั้น",
+        "controls": "ปรับ B, j และ z เลื่อนศูนย์ล่างไปที่ B + 0.1j และเน้นขีดตรงกันที่ B + j เมื่อ j = 0 ขีด 10 ก็ตรงด้วย ให้อ่านจากขีด 0",
+        "predict": "ถ้าเปลี่ยนเฉพาะ z จาก +0.1 เป็น −0.1 mm ขีดตรงกันจะย้ายไหม",
+        "observe": "ตำแหน่งขีดยังเท่าเดิม ค่าที่แก้แล้วเพิ่มจาก 12.3 เป็น 12.5 mm",
+        "alt": "ศูนย์ล่างอยู่ระหว่าง 12 และ 13 mm ขีดล่างที่ 4 ตรงกับขีดบน 16 mm จึงอ่านดิบได้ 12.4 mm"
+      },
+      "workedExamples": [
+        {
+          "question": "แผ่นกว้าง 2.50 cm ยาว 40.0 mm มีพื้นที่กี่ m²",
+          "steps": [
+            "แปลงทั้งสองด้านเป็นเมตร ได้ 0.0250 m และ 0.0400 m",
+            "คูณด้านทั้งสอง หน่วย m × m = m² เก็บเลขนัยสำคัญ 3 ตัว"
+          ],
+          "answer": "1.00 × 10⁻³ m²",
+          "check": "คิดเป็นเซนติเมตรได้ 2.50 × 4.00 = 10.0 cm² คูณ 10⁻⁴ m² ต่อ cm² ได้ค่าเดิม"
+        },
+        {
+          "question": "ใช้รูปเวอร์เนียร์หาค่าดิบและขนาดเมื่อ z = +0.1 mm ถ้าอ้างอิง 12.3 mm การวัดซ้ำช่วยอะไร",
+          "steps": [
+            "ศูนย์เลื่อนผ่าน 12 mm ขีดตรงกันคือ 4 จึงได้ 12 + 4 × 0.1 = 12.4 mm",
+            "ลบค่าศูนย์ 12.4 − 0.1 = 12.3 mm ค่าดิบต่างจากค่าอ้างอิง (0.1/12.3) × 100 ≈ 0.81%"
+          ],
+          "answer": "ผลหลังแก้คือ 12.3 mm การวัดซ้ำทำให้เห็นการกระจาย แต่ค่าเฉลี่ยยังมีออฟเซตเดิม",
+          "check": "ตรวจจากตำแหน่งจริงของขีด 16 − 4 × 0.9 = 12.4 mm จากนั้นแก้ศูนย์ได้ตรงกับค่าอ้างอิงที่ความละเอียดนี้"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "แปลง mm² เป็น m² ด้วยตัวคูณ 10⁻³",
+          "correction": "ยกกำลังสองทั้งตัวคูณและหน่วย จึงใช้ 10⁻⁶"
+        },
+        {
+          "mistake": "ใช้ขีดหลัก 16 เป็นขนาดชิ้นงาน",
+          "correction": "อ่านจำนวนเต็มจากศูนย์เลื่อน ขีด 16 ใช้หาว่าขีดล่างที่เท่าไรตรงกัน"
+        },
+        {
+          "mistake": "เห็นค่าซ้ำกันแล้วสรุปว่าถูกต้อง",
+          "correction": "ตรวจศูนย์และเทียบมาตรฐาน ข้อมูลซ้ำอาจมีความเอนเอียงเดียวกันทุกครั้ง"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "สมการ d = vt + at ถูกมิติไหม",
+          "hint": "แทน v และ a ด้วยมิติ",
+          "solution": [
+            "[vt] = (L/T)T = L",
+            "[at] = (L/T²)T = L/T"
+          ],
+          "answer": "ไม่ผ่าน เพราะรวมระยะทางกับความเร็ว"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "72.0 km/h เท่ากับกี่ m/s",
+          "hint": "แปลงระยะและเวลาแยกกัน",
+          "solution": [
+            "72.0 km = 7.20 × 10⁴ m",
+            "7.20 × 10⁴ m / 3,600 s = 20.0 m/s"
+          ],
+          "answer": "20.0 m/s"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ใช้สเกลเดิมที่ B = 13 mm, j = 7, z = −0.2 mm ขนาดจริงตามการแก้ศูนย์เป็นเท่าไร ถ้าอ้างอิง 14.0 mm จะคลาดกี่เปอร์เซ็นต์",
+          "hint": "ลบค่าศูนย์พร้อมเครื่องหมาย",
+          "solution": [
+            "D = 13 + 0.7 − (−0.2) = 13.9 mm",
+            "(14.0 − 13.9) / 14.0 × 100 ≈ 0.71%"
+          ],
+          "answer": "13.9 mm, ≈ 0.71%"
+        }
+      ],
+      "recap": [
+        "แปลงทุกแกนของพื้นที่และปริมาตร แล้วตรวจหน่วยสุดท้าย",
+        "สมการที่มิติผิดใช้ไม่ได้ สมการที่มิติผ่านยังต้องตรวจหลักฟิสิกส์",
+        "เพลาอ่านดิบ 12.4 mm หลังแก้ศูนย์ได้ 12.3 mm การอ่านซ้ำเพียงอย่างเดียวลบออฟเซตไม่ได้"
+      ],
+      "exitCheck": [
+        {
+          "question": "เปลี่ยน 3.20 mm² เป็น m²",
+          "hint": "แปลงสองด้าน",
+          "solution": "3.20 × (10⁻³)² m² = 3.20 × 10⁻⁶ m²",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "at² เป็นระยะทางได้ในเชิงมิติไหม",
+          "hint": "ตัด T²",
+          "solution": "ได้ เพราะ (L/T²)T² = L แต่ยังสรุปตัวคูณไม่ได้",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "เครื่องเดิมให้ B = 11 mm, j = 3 ซ้ำทุกครั้ง เมื่อ z = +0.2 mm ควรรายงานอะไร",
+          "hint": "ดูค่าดิบก่อน",
+          "solution": "11.3 − 0.2 = 11.1 mm ค่าซ้ำแสดงความเที่ยง การประเมินความถูกต้องยังต้องใช้ค่าอ้างอิง",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "พื้นที่และอัตราเร็ว",
+          "method": "อีกวิธีได้ 25.0 × 40.0 = 1,000 mm² = 0.00100 m² และ 20.0 m/s × 3,600 s = 72,000 m"
+        },
+        {
+          "item": "ขีดตรงกัน",
+          "method": "ตรวจตำแหน่งขีดจากระยะช่องล่าง 12.4 + 4(0.9) = 16, 13.7 + 7(0.9) = 20 และ 11.3 + 3(0.9) = 14 mm"
+        }
+      ]
+    },
+    "en": {
+      "title": "Units and measurement",
+      "subtitle": "Read a scale, convert units and judge what the digits support.",
+      "hook": "Three shaft readings are all 12.4 mm, but the closed caliper reads +0.1 mm. What diameter should you report? Can repeating the measurement fix this?",
+      "outcomes": [
+        "Convert lengths, areas and speeds by cancelling units.",
+        "Distinguish units from dimensions and test an equation for consistency.",
+        "Read a vernier, correct its zero offset and distinguish precision from accuracy."
+      ],
+      "prerequisites": [
+        {
+          "question": "Are 10⁻³ and (10⁻³)² equal?",
+          "explanation": "10⁻³ = 1/1,000. Squaring multiplies this factor by itself, giving 10⁻⁶ = 1/1,000,000."
+        },
+        {
+          "question": "Why does multiplication by 1 m / 100 cm preserve length?",
+          "explanation": "The numerator and denominator describe the same length. Their ratio is one. Put the old units on opposite sides so they cancel."
+        }
+      ],
+      "intuition": [
+        "Measure the same desk with a metre stick and a centimetre ruler. Its length can be written as 1.20 m or 120 cm. A unit one hundredth as large needs a number one hundred times as big. The quantity remains a length.",
+        "A dimension identifies the kind of quantity. A unit supplies the comparison standard. A real measurement also needs context about resolution and uncertainty, such as how the object was positioned."
+      ],
+      "glossary": [
+        {
+          "term": "SI",
+          "meaning": "The International System has 7 base units. Metre m, kilogram kg, second s, ampere A, kelvin K, mole mol and candela cd measure length, mass, time, electric current, thermodynamic temperature, amount of substance and luminous intensity, respectively."
+        },
+        {
+          "term": "k, c, m, μ, M",
+          "meaning": "The prefixes kilo, centi, milli, micro and mega multiply by 10³, 10⁻², 10⁻³, 10⁻⁶ and 10⁶, respectively. A standalone m means metre. In mm the first m means milli. The h in km/h means hour, with 1 h = 3,600 s."
+        },
+        {
+          "term": "[Q], M, L, T",
+          "meaning": "[Q] denotes the dimension of quantity Q. M, L and T in dimensional expressions denote mass, length and time."
+        },
+        {
+          "term": "d, v, t, a, m, F",
+          "meaning": "Distance d in m, speed v in m/s, time t in s, acceleration a in m/s², mass m in kg and net force F in newtons N, with 1 N = 1 kg·m/s²."
+        },
+        {
+          "term": "B, j, r, z, D",
+          "meaning": "B is the main mark at or just below the sliding zero. j is the unitless matching mark index starting at 0. r is the reading increment, z the closed reading and D the corrected size. All except j use mm."
+        },
+        {
+          "term": "x, xᵣ, %",
+          "meaning": "x is a measured value, xᵣ a reference in the same unit, and % means per hundred."
+        }
+      ],
+      "model": [
+        {
+          "heading": "1 · Convert the entire unit",
+          "body": [
+            "Write the value with its unit. Multiply by ratios equal to 1 and cancel. Check the direction of change. For instance, 36.0 km/h × (1,000 m / 1 km) × (1 h / 3,600 s) = 10.0 m/s.",
+            "A square of side 1 cm has 10 mm along each edge. It holds 10 rows of 10 squares of area 1 mm² each. Thus 1 cm² = 100 mm². Volume adds a third factor."
+          ]
+        },
+        {
+          "heading": "2 · Test dimensions before substituting",
+          "body": [
+            "Speed is distance per time, so [v] = L/T. Acceleration is velocity change per time, so [a] = L/T². From F = ma we get [F] = ML/T². Derived units combine base units in the same way.",
+            "Only like dimensions can be added. Convert to common units first. The sum vt + a cannot be a distance because L and L/T² differ. Although 2vt has the dimension of length, dimensions cannot validate its factor 2."
+          ]
+        },
+        {
+          "heading": "3 · Read the difference between scales",
+          "body": [
+            "In this diagram the main marks are 1 mm apart. 10 sliding intervals span 9 mm, giving 0.9 mm each. The gap closes by 1 − 0.9 = 0.1 mm per step, so r = 0.1 mm. Other calipers may have different scales.",
+            "Read B at the moving zero and find matching mark j. Compute D = B + jr − z because the raw reading already includes the offset. Subtracting a negative z increases the result. If marks 0 and 10 both line up, use j = 0."
+          ]
+        },
+        {
+          "heading": "4 · Evaluate the digits",
+          "body": [
+            "Close agreement between repeats indicates precision. Agreement with a reference indicates accuracy. For nonzero xᵣ, divide the absolute difference by the magnitude of the reference and multiply by 100 for absolute percentage error.",
+            "A reading of 10.2 mm against 10.0 mm differs by 0.2 mm or 2%. Error relative to a reference and measurement uncertainty answer different questions. Resolution alone cannot establish total uncertainty."
+          ]
+        },
+        {
+          "heading": "5 · Report significant figures",
+          "body": [
+            "0.0120 m has 3 significant figures. Zeros before the 1 locate the decimal point and the final zero communicates precision. For introductory exercises, round products or ratios to the fewest measured significant figures. For sums or differences use the coarsest last place.",
+            "For example, 2.4 m + 0.13 m = 2.53 m, reported as 2.5 m. Keep guard digits and round at the end. Exact conversion factors do not limit significant figures."
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal position is in mm. The upper row is fixed. The lower row carries sliding marks 0–10. Vertical spacing only separates rows.",
+        "controls": "Adjust B, j and z. Place the sliding zero at B + 0.1j and highlight the match at B + j. When j = 0, mark 10 also aligns. Read mark 0.",
+        "predict": "If only z changes from +0.1 to −0.1 mm, will the aligned mark move?",
+        "observe": "Marks stay in place. The corrected value rises from 12.3 to 12.5 mm.",
+        "alt": "The moving zero lies between 12 and 13 mm. Sliding mark 4 aligns with the 16 mm main mark, giving a raw reading of 12.4 mm."
+      },
+      "workedExamples": [
+        {
+          "question": "A plate is 2.50 cm wide and 40.0 mm long. Find its area in m².",
+          "steps": [
+            "Convert both sides to metres, giving 0.0250 m and 0.0400 m.",
+            "Multiply the sides. The units give m × m = m². Keep 3 significant figures."
+          ],
+          "answer": "1.00 × 10⁻³ m²",
+          "check": "In centimetres, 2.50 × 4.00 = 10.0 cm². Multiplying by 10⁻⁴ m² per cm² gives the same result."
+        },
+        {
+          "question": "Read the diagram and correct for z = +0.1 mm. With a reference of 12.3 mm, what does repeating the measurement tell us?",
+          "steps": [
+            "The slider zero passes 12 mm and mark 4 aligns, giving 12 + 4 × 0.1 = 12.4 mm.",
+            "Subtract the zero offset to get 12.4 − 0.1 = 12.3 mm. The raw discrepancy is (0.1/12.3) × 100 ≈ 0.81%."
+          ],
+          "answer": "The corrected result is 12.3 mm. Repeats reveal scatter, but averaging retains a fixed offset.",
+          "check": "Use the geometry of the marks. 16 − 4 × 0.9 = 12.4 mm. After correction it agrees with the reference at this resolution."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Converting mm² to m² with 10⁻³",
+          "correction": "Square the conversion factor along with the unit to obtain 10⁻⁶."
+        },
+        {
+          "mistake": "Reporting the aligned main mark 16 as the size",
+          "correction": "Read the whole millimetres at the moving zero. The 16 mark only identifies the matching slider index."
+        },
+        {
+          "mistake": "Inferring accuracy from identical repeats",
+          "correction": "Check the zero and compare with a standard. All repeats may share one bias."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Is d = vt + at dimensionally valid?",
+          "hint": "Replace v and a by their dimensions.",
+          "solution": [
+            "[vt] = (L/T)T = L",
+            "[at] = (L/T²)T = L/T"
+          ],
+          "answer": "No. It adds a length to a velocity."
+        },
+        {
+          "level": "Calculate",
+          "question": "Convert 72.0 km/h to m/s.",
+          "hint": "Convert distance and time separately.",
+          "solution": [
+            "72.0 km = 7.20 × 10⁴ m",
+            "7.20 × 10⁴ m / 3,600 s = 20.0 m/s"
+          ],
+          "answer": "20.0 m/s"
+        },
+        {
+          "level": "Apply",
+          "question": "With the same scale, B = 13 mm, j = 7 and z = −0.2 mm. Find the corrected size and absolute percentage error against 14.0 mm.",
+          "hint": "Subtract the signed zero reading.",
+          "solution": [
+            "D = 13 + 0.7 − (−0.2) = 13.9 mm",
+            "(14.0 − 13.9) / 14.0 × 100 ≈ 0.71%"
+          ],
+          "answer": "13.9 mm, ≈ 0.71%"
+        }
+      ],
+      "recap": [
+        "Convert every dimension of an area or volume and check the final units.",
+        "A mismatch rules an equation out. A match still needs physical justification.",
+        "The shaft reads 12.4 mm raw and 12.3 mm corrected. Repetition alone cannot remove an offset."
+      ],
+      "exitCheck": [
+        {
+          "question": "Convert 3.20 mm² to m².",
+          "hint": "Convert both dimensions.",
+          "solution": "3.20 × (10⁻³)² m² = 3.20 × 10⁻⁶ m²",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Could at² represent a distance dimensionally?",
+          "hint": "Cancel T².",
+          "solution": "Yes. (L/T²)T² = L, but the numerical factor is still unknown.",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "The same instrument repeatedly shows B = 11 mm and j = 3 with z = +0.2 mm. What should be reported?",
+          "hint": "Find the raw value first.",
+          "solution": "11.3 − 0.2 = 11.1 mm. Repetition indicates precision. Accuracy still requires a reference.",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Area and speed",
+          "method": "An alternate route gives 25.0 × 40.0 = 1,000 mm² = 0.00100 m² and 20.0 m/s × 3,600 s = 72,000 m."
+        },
+        {
+          "item": "Coincident marks",
+          "method": "Verify mark positions from the lower spacing. 12.4 + 4(0.9) = 16, 13.7 + 7(0.9) = 20 and 11.3 + 3(0.9) = 14 mm."
+        }
+      ]
+    }
+  },
+  {
+    "id": "mechanical-properties",
+    "subjectId": "mechanics-of-materials",
+    "group": null,
+    "number": 1,
+    "level": "Beginner",
+    "sources": [
+      {
+        "title": "1.4: Stress-Strain Curves - Engineering LibreTexts",
+        "url": "https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Mechanics_of_Materials_%28Roylance%29/01%253A_Tensile_Response_of_Materials/1.04%253A_Stress-Strain_Curves",
+        "scope": "Stress, strain, proof strength, UTS, necking, toughness"
+      },
+      {
+        "title": "Plastic deformation: strength and ductility",
+        "url": "https://www.doitpoms.ac.uk/tlplib/mechanical_properties/plastic.php",
+        "scope": "Plasticity and proof stress"
+      },
+      {
+        "title": "Mechanical Testing of Metals (all content)",
+        "url": "https://www.doitpoms.ac.uk/tlplib/mechanical_testing_metals/printall.php",
+        "scope": "Tensile testing and hardness"
+      },
+      {
+        "title": "Poisson's ratio",
+        "url": "https://www.doitpoms.ac.uk/tlplib/mechanical_properties/HTML5/poisson.html",
+        "scope": "Poisson ratio"
+      },
+      {
+        "title": "2.3: Shear and Torsion - Engineering LibreTexts",
+        "url": "https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Mechanics_of_Materials_%28Roylance%29/02%253A_Simple_Tensile_and_Shear_Structures/2.03%253A_Shear_and_Torsion",
+        "scope": "Shear and torsion"
+      }
+    ],
+    "visualSpec": {
+      "type": "engineering-stress-strain",
+      "x": [
+        0,
+        20
+      ],
+      "y": [
+        0,
+        400
+      ],
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.2,
+          200
+        ],
+        [
+          2,
+          245
+        ],
+        [
+          6,
+          300
+        ],
+        [
+          12,
+          350
+        ],
+        [
+          16,
+          330
+        ],
+        [
+          20,
+          280
+        ]
+      ],
+      "labels": {
+        "Y": 1,
+        "U": 4,
+        "B": 6
+      },
+      "interpolation": "linear",
+      "insetX": [
+        0,
+        0.2
+      ],
+      "insetY": [
+        0,
+        200
+      ],
+      "controls": [
+        {
+          "symbol": "strainPercent",
+          "min": 0,
+          "max": 20,
+          "step": 0.01,
+          "initial": 0.1
+        },
+        {
+          "symbol": "A₀",
+          "min": 10,
+          "max": 40,
+          "step": 5,
+          "initial": 10
+        },
+        {
+          "symbol": "L₀",
+          "min": 100,
+          "max": 400,
+          "step": 50,
+          "initial": 200
+        }
+      ],
+      "formula": "F = σA₀, ΔL = L₀ × strainPercent / 100",
+      "hypothetical": true,
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><line x1=\"65\" y1=\"308\" x2=\"505\" y2=\"308\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"54\" y=\"313\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0</text><line x1=\"65\" y1=\"243\" x2=\"505\" y2=\"243\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"54\" y=\"248\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">100</text><line x1=\"65\" y1=\"178\" x2=\"505\" y2=\"178\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"54\" y=\"183\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">200</text><line x1=\"65\" y1=\"113\" x2=\"505\" y2=\"113\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"54\" y=\"118\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">300</text><line x1=\"65\" y1=\"48\" x2=\"505\" y2=\"48\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"54\" y=\"53\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">400</text><line x1=\"65\" y1=\"48\" x2=\"65\" y2=\"308\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"65\" y=\"332\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"153\" y1=\"48\" x2=\"153\" y2=\"308\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"153\" y=\"332\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"241\" y1=\"48\" x2=\"241\" y2=\"308\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"241\" y=\"332\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">8</text><line x1=\"329\" y1=\"48\" x2=\"329\" y2=\"308\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"329\" y=\"332\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">12</text><line x1=\"417\" y1=\"48\" x2=\"417\" y2=\"308\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"417\" y=\"332\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">16</text><line x1=\"505\" y1=\"48\" x2=\"505\" y2=\"308\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"505\" y=\"332\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">20</text><line x1=\"65\" y1=\"308\" x2=\"505\" y2=\"308\" stroke=\"#17334b\" stroke-width=\"2\" /><line x1=\"65\" y1=\"48\" x2=\"65\" y2=\"308\" stroke=\"#17334b\" stroke-width=\"2\" /><text x=\"25\" y=\"28\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"start\">σ (MPa)</text><text x=\"475\" y=\"356\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">ε (%)</text><polyline points=\"65,308 69.4,178 109,148.75 197,113 329,80.5 417,93.5 505,126\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"69.4\" cy=\"178\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"114.4\" y=\"202\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">Y · 200</text><circle cx=\"329\" cy=\"80.5\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"329\" y=\"65.5\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">U · 350</text><circle cx=\"505\" cy=\"126\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"483\" y=\"150\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">B · 280</text><rect x=\"248\" y=\"159\" width=\"239\" height=\"135\" rx=\"10\" fill=\"white\" stroke=\"#acc9d2\" stroke-width=\"1.5\"/><line x1=\"300\" y1=\"261\" x2=\"454\" y2=\"261\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"300\" y1=\"261\" x2=\"300\" y2=\"189\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"300\" y=\"281\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><text x=\"290\" y=\"265\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0</text><line x1=\"300\" y1=\"225\" x2=\"454\" y2=\"225\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"377\" y1=\"261\" x2=\"377\" y2=\"189\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"377\" y=\"281\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0.1</text><text x=\"290\" y=\"229\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">100</text><line x1=\"300\" y1=\"189\" x2=\"454\" y2=\"189\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"454\" y1=\"261\" x2=\"454\" y2=\"189\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"454\" y=\"281\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0.2</text><text x=\"290\" y=\"193\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">200</text><text x=\"262\" y=\"177\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"start\">MPa</text><text x=\"477\" y=\"282\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">%</text><line x1=\"300\" y1=\"261\" x2=\"454\" y2=\"261\" stroke=\"#17334b\" stroke-width=\"1.5\" /><line x1=\"300\" y1=\"189\" x2=\"300\" y2=\"261\" stroke=\"#17334b\" stroke-width=\"1.5\" /><polyline points=\"300,261 454,189\" stroke=\"#007768\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"377\" cy=\"225\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><circle cx=\"454\" cy=\"189\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"451\" y=\"178\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">Y</text></svg>"
+    },
+    "th": {
+      "title": "สมบัติเชิงกลของวัสดุ",
+      "subtitle": "จากแรงดึงกับระยะยืด สู่กราฟความเค้น–ความเครียด",
+      "hook": "แท่งสองแท่งทำจากวัสดุเดียวกัน ยาวเท่ากัน รับแรงดึงเท่ากัน ถ้าแท่งหนึ่งมีพื้นที่หน้าตัดครึ่งหนึ่ง ทำไมมันจึงยืดมากกว่า ทั้งที่วัสดุเหมือนกัน",
+      "outcomes": [
+        "เปลี่ยนแรงและระยะยืดเป็นความเค้นและความเครียดพร้อมหน่วย",
+        "หาความชันช่วงยืดหยุ่นและทำนายผลของรูปทรงต่อระยะยืด",
+        "อ่านจุดคราก จุดรับความเค้นสูงสุด และจุดขาด พร้อมเลือกสมบัติที่ตอบโจทย์"
+      ],
+      "prerequisites": [
+        {
+          "question": "พื้นที่หน้าตัดคือส่วนไหนของแท่งสี่เหลี่ยมกว้าง 5 mm หนา 2 mm ยาว 200 mm",
+          "explanation": "นึกว่าตัดขวางตั้งฉากกับแนวดึง หน้าตัดกว้างคูณหนาจึงเป็น 5 × 2 = 10 mm² ความยาว 200 mm อยู่ตามแนวดึง"
+        },
+        {
+          "question": "0.2% เขียนเป็นสัดส่วนอย่างไร",
+          "explanation": "หารด้วย 100 ได้ 0.002 เช่น ระยะยืด 0.2 mm ต่อความยาว 100 mm ให้สัดส่วน 0.002"
+        }
+      ],
+      "intuition": [
+        "ขีดเส้นสองเส้นบนแท่งแล้ววัดระยะระหว่างเส้นก่อนดึงและขณะดึง เครื่องทดสอบให้แรงและระยะยืด แต่แท่งยาวย่อมมีช่วงให้ยืดมากกว่า และแท่งหนาย่อมมีพื้นที่ช่วยรับแรงมากกว่า",
+        "เพื่อเทียบวัสดุ ให้คิดแรงต่อพื้นที่เดิม และคิดระยะที่เพิ่มต่อความยาวเดิม ตัวแรกบอกว่าเนื้อวัสดุรับแรงหนาแน่นเพียงใด ตัวหลังบอกว่ายืดไปกี่ส่วนของขนาดตั้งต้น"
+      ],
+      "glossary": [
+        {
+          "term": "F, A₀, A",
+          "meaning": "F คือแรงดึงตามแกน หน่วยนิวตัน N ส่วน A₀ และ A คือพื้นที่หน้าตัดเดิมและขณะรับแรง หน่วย mm²"
+        },
+        {
+          "term": "L₀, L, ΔL",
+          "meaning": "ระยะระหว่างขีดวัดเดิม ระยะขณะรับแรง และผลต่าง L − L₀ ตามลำดับ วัดเป็นมิลลิเมตร mm"
+        },
+        {
+          "term": "σ, ε",
+          "meaning": "ซิกมา σ คือความเค้นปกติทางวิศวกรรม เอปไซลอน ε คือความเครียดตามแกนทางวิศวกรรม อัตราส่วน mm/mm ไม่มีมิติ แปลงเป็น % โดยคูณ 100"
+        },
+        {
+          "term": "Pa, MPa, GPa",
+          "meaning": "พาสคัล Pa = N/m² เมกะพาสคัล MPa = 10⁶ Pa = N/mm² เพราะ 1 mm² = 10⁻⁶ m² และกิกะพาสคัล GPa = 1,000 MPa โดย m คือเมตร"
+        },
+        {
+          "term": "E, k",
+          "meaning": "มอดุลัสของยัง E คือความชันความเค้นต่อความเครียดช่วงยืดหยุ่นเชิงเส้น หน่วย MPa หรือ GPa ส่วน k คือค่าความแข็งตึงตามแกนของชิ้นงาน หน่วย N/mm"
+        },
+        {
+          "term": "Y, U, B, σᵧ, UTS",
+          "meaning": "Y คือจุดครากที่กำหนดในแบบจำลอง มีความเค้น σᵧ ส่วน U คือจุดที่ความเค้นวิศวกรรมสูงสุดหรือ UTS และ B คือจุดขาด"
+        },
+        {
+          "term": "ν, εₜ, ln",
+          "meaning": "นิว ν คืออัตราส่วนปัวซองไร้หน่วย εₜ คือความเครียดด้านข้าง และ ln คือลอการิทึมธรรมชาติ"
+        },
+        {
+          "term": "P, Q",
+          "meaning": "ชื่อแท่งตัวอย่างสมมติในแบบฝึกเปรียบเทียบวัสดุ"
+        }
+      ],
+      "model": [
+        {
+          "heading": "1 · ทำให้เปรียบเทียบกันได้",
+          "body": [
+            "ความเค้นเฉลี่ย σ = F/A₀ ใช้หน้าตัดเดิมตั้งฉากกับแรง ความเครียด ε = ΔL/L₀ ใช้ระยะระหว่างขีดเดิม เมื่อดึงให้ถือบวก เมื่ออัดให้ถือลบตามข้อตกลงนี้",
+            "การเปรียบเทียบนี้สมมติว่าดึงผ่านแนวแกน บริเวณที่วัดมีหน้าตัดสม่ำเสมอ และเปรียบเทียบที่อุณหภูมิและอัตราการดึงใกล้เคียงกัน ใกล้รูหรือรอยบากความเค้นเฉพาะที่อาจสูงกว่าค่าเฉลี่ย"
+          ]
+        },
+        {
+          "heading": "2 · จากความชันไปสู่ระยะยืด",
+          "body": [
+            "ช่วงเส้นตรงที่ผ่านจุดกำเนิดมี σ = Eε เลือกสองจุดในช่วงนี้แล้วหารผลต่างความเค้นด้วยผลต่างความเครียดในรูปสัดส่วน เช่น 100 MPa / 0.001 = 100,000 MPa = 100 GPa",
+            "แทนนิยามได้ F/A₀ = EΔL/L₀ คูณด้วย L₀ แล้วหารด้วย E จึงได้ ΔL = FL₀/(A₀E) ดังนั้น k = F/ΔL = A₀E/L₀ กราฟแรงกับระยะยืดมีความชัน k ส่วนกราฟความเค้นกับความเครียดมีความชัน E"
+          ]
+        },
+        {
+          "heading": "3 · ตามเส้นตั้งแต่เริ่มดึงจนขาด",
+          "body": [
+            "ก่อน Y แบบจำลองนี้คืนรูปเมื่อปลดแรง หลัง Y เกิดการยืดถาวร ส่วนที่ยืดหยุ่นยังคืนกลับได้ ถ้าปลดแรงตามเส้นขนานช่วงแรก ค่าความเครียดที่เหลือเมื่อความเค้นกลับเป็นศูนย์คือส่วนถาวร",
+            "เมื่อไม่มีจุดครากชัดเจน อาจกำหนดความเค้นพิสูจน์โดยลากเส้นขนานช่วงแรกจาก ε = 0.002 อ่านความเค้นตรงจุดตัดกับกราฟ วิธีออฟเซต 0.2% นี้ต่างจากการอ่านความสูงกราฟที่ 0.2% โดยตรง",
+            "ในตัวอย่างโลหะเหนียวนี้ หลังครากต้องเพิ่มแรงเพื่อให้เสียรูปต่อไปจนถึง U จากนั้นเกิดคอคอดชัดขึ้น แรงลดลงก่อนขาดที่ B ความเค้นวิศวกรรมจึงลดลงแม้ความเค้นจริงบริเวณคอคอดอาจเพิ่ม"
+          ]
+        },
+        {
+          "heading": "4 · เลือกสมบัติให้ตรงคำถาม",
+          "body": [
+            "ถ้าถามว่ายืดน้อยแค่ไหนในช่วงต้น ให้ดู E และรูปทรง ถ้าถามว่าเริ่มเสียรูปถาวรเมื่อไร ดูความเค้นคราก ถ้าถามว่าดึงยืดถาวรได้มากเพียงใดก่อนขาด ดูความเหนียวเชิงยืดตัว เช่น เปอร์เซ็นต์การยืดหลังขาดเมื่อประกบชิ้นกลับ",
+            "พื้นที่ใต้กราฟจนขาดแทนพลังงานต่อปริมาตรเดิมที่ดูดซับได้ในการทดสอบแรงดึง เรียกว่าความเหนียวเชิงพลังงาน ส่วนพื้นที่ช่วงยืดหยุ่นคือพลังงานที่คืนได้ ใช้ความเครียดเป็นสัดส่วน พื้นที่หน่วย 1 MPa เท่ากับ 1 เมกะจูลต่อลูกบาศก์เมตร",
+            "ความแข็งผิววัดการต้านการกดเป็นรอย ต้องระบุวิธีและสเกลทดสอบเสมอ การบิดก่อให้เกิดความเค้นเฉือนที่กระทำขนานกับหน้าตัด จึงใช้สูตรดึงตามแกนแทนโดยตรงไม่ได้"
+          ]
+        },
+        {
+          "heading": "5 · เมื่อขนาดเปลี่ยนระหว่างทดสอบ",
+          "body": [
+            "ขณะดึงแบบยืดหยุ่นแกนเดียว ν = −εₜ/ε เมื่อ ε ไม่เป็นศูนย์ แท่งที่หดด้านข้างขณะยืดจะมี ν เป็นบวก บางวัสดุคืนตัวช้าแม้ในที่สุดคืนครบ เรียกพฤติกรรมนี้ว่าแอนอิลาสติก",
+            "ความเค้นจริงเฉลี่ยใช้ F/A ของขณะนั้น เมื่อยืดสม่ำเสมอ ความเครียดจริง ln(L/L₀) เกิดจากการรวมการยืดทีละน้อยเทียบกับความยาวล่าสุด หลังเกิดคอคอดต้องใช้ข้อมูลเฉพาะที่เพื่ออธิบายบริเวณนั้น"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกนนอน ε เป็น % แกนตั้ง σ เป็น MPa กรอบขยายแสดงช่วง 0–0.2% เท่านั้น ข้อมูลสมมติสำหรับเรียนรู้",
+        "controls": "เลื่อนความเครียดเพื่ออ่านความเค้นบนเส้นตรงระหว่างจุด ปรับ A₀ และ L₀ แล้วคำนวณแรงกับระยะยืดที่สอดคล้องกัน ให้แสดงเส้นตั้งฉากฉายลงแกน",
+        "predict": "ที่ ε = 0.1% และ L₀ = 200 mm ถ้าเพิ่ม A₀ จาก 10 เป็น 20 mm² ต้องใช้แรงเท่าเดิมไหม",
+        "observe": "เมื่อคงความเครียดไว้ ความเค้นยังเป็น 100 MPa แรงเพิ่มจาก 1,000 เป็น 2,000 N ระยะยืดยังเป็น 0.2 mm ลองเทียบกับตัวอย่างที่คงแรงแทน",
+        "alt": "กราฟจำลองเริ่มที่ศูนย์ เส้นตรงถึง Y (0.2%, 200 MPa) เพิ่มถึง U (12%, 350 MPa) และลงมาขาดที่ B (20%, 280 MPa) กรอบขยายแสดงจุด (0.1%, 100 MPa)"
+      },
+      "workedExamples": [
+        {
+          "question": "ใช้รูปกราฟเดียวกัน แท่งยาวเริ่มต้น 200 mm พื้นที่ 10 และ 20 mm² รับแรงดึงแท่งละ 1,000 N จงหาระยะยืด",
+          "steps": [
+            "อ่านจุด (0.1%, 100 MPa) แปลง 0.1% เป็น 0.001 จึงได้ E = 100/0.001 = 100,000 MPa",
+            "ความเค้นเท่ากับ 1,000/10 = 100 MPa และ 1,000/20 = 50 MPa ทั้งคู่ต่ำกว่า 200 MPa และอยู่ในช่วงเส้นตรงของรูป",
+            "หารด้วย E ได้ ε = 0.001 และ 0.0005 คูณความยาวเดิม 200 mm เพื่อหาระยะยืด"
+          ],
+          "answer": "แท่งบางยืด 0.20 mm แท่งหนายืด 0.10 mm",
+          "check": "ใช้ k = A₀E/L₀ ได้ 5,000 และ 10,000 N/mm คูณระยะยืดกลับได้ 1,000 N ทั้งสองแท่ง"
+        },
+        {
+          "question": "แท่งพื้นที่เดิม 10 mm² ในรูปเดียวกัน รับแรงสูงสุดเท่าไร และถ้าปลดแรงจากจุด (2%, 245 MPa) จะเหลือความเครียดเท่าไร สมมติความชันขณะปลดเท่ากับ E",
+          "steps": [
+            "อ่าน U ที่ 350 MPa แรงสูงสุดจึงเป็น 350 × 10 = 3,500 N ส่วน B ให้เพียง 280 × 10 = 2,800 N",
+            "พิจารณาการปลดจาก 2% แยกจากการดึงจนขาด ส่วนที่คืนได้คือ 245/100,000 = 0.00245 หรือ 0.245%",
+            "นำส่วนที่คืนได้ออกจากทั้งหมด 2.000% − 0.245% = 1.755%"
+          ],
+          "answer": "แรงสูงสุด 3,500 N อีกกรณีเหลือความเครียดถาวร 1.755%",
+          "check": "ระยะเดิม 200 mm ยืดรวม 4 mm คืน 0.49 mm เหลือ 3.51 mm หารด้วย 200 mm ได้ 0.01755"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้ 0.1 แทน 0.1% ในสูตร",
+          "correction": "หารด้วย 100 ก่อน มิฉะนั้น E จะต่ำกว่าที่ควร 100 เท่า"
+        },
+        {
+          "mistake": "ใช้ความชันจากจุดกำเนิดไปถึง U เป็น E",
+          "correction": "เลือกสองจุดในช่วงยืดหยุ่นเชิงเส้นเท่านั้น จุด U รวมการเสียรูปถาวรแล้ว"
+        },
+        {
+          "mistake": "คิดว่า E สูงแปลว่าครากยากกว่าเสมอ",
+          "correction": "E บอกความชันเริ่มต้น ต้องอ่านความเค้นครากแยกต่างหาก"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "ถ้าเพิ่ม L₀ สองเท่าที่แรง พื้นที่และวัสดุเดิมในช่วงเส้นตรง อะไรเปลี่ยนบ้าง",
+          "hint": "ติดตาม σ แล้วจึงหา ε",
+          "solution": [
+            "F/A₀ คงที่ ดังนั้น σ และ ε = σ/E คงที่",
+            "ΔL = εL₀ เพิ่มสองเท่า ส่วน k = A₀E/L₀ ลดครึ่งหนึ่ง"
+          ],
+          "answer": "ยืดเป็นสองเท่า ความแข็งตึงของแท่งเหลือครึ่งหนึ่ง E เท่าเดิม"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "แท่งในรูป A₀ = 15 mm², L₀ = 100 mm, F = 1,200 N จงหา σ, ε และ ΔL",
+          "hint": "ใช้ E ในหน่วย MPa",
+          "solution": [
+            "σ = 1,200/15 = 80 MPa อยู่ในช่วงเส้นตรง",
+            "ε = 80/100,000 = 0.0008",
+            "ΔL = 0.0008 × 100 mm = 0.08 mm"
+          ],
+          "answer": "80 MPa, 0.08%, 0.08 mm"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ตัวอย่างสมมติ P และ Q มีรูปทรงเท่ากัน P มี E = 100 GPa, σᵧ = 200 MPa ส่วน Q มี E = 150 GPa, σᵧ = 180 MPa ที่ 90 MPa ทั้งคู่อยู่ช่วงเส้นตรง ตัวใดยืดน้อยกว่า ตัวใดครากที่ความเค้นสูงกว่า",
+          "hint": "แยกคำถามเรื่องความชันจากจุดคราก",
+          "solution": [
+            "P ให้ 90/100,000 = 0.0009 ส่วน Q ให้ 90/150,000 = 0.0006",
+            "เปรียบเทียบค่าครากโดยตรง 200 > 180 MPa"
+          ],
+          "answer": "Q ยืดน้อยกว่า ส่วน P มีความเค้นครากสูงกว่า"
+        }
+      ],
+      "recap": [
+        "แท่งบางยืดมากเป็นสองเท่าเมื่อพื้นที่เหลือครึ่งและคงแรงเดิมในช่วงยืดหยุ่นเชิงเส้น",
+        "ความชันช่วงต้น จุดคราก ยอดกราฟ และพื้นที่ใต้กราฟตอบคำถามต่างกัน",
+        "กราฟนี้เป็นข้อมูลสมมติ การประเมินชิ้นงานจริงต้องใช้ผลทดสอบที่เหมาะกับวัสดุ รูปทรง สภาพการใช้งาน และความแปรปรวนของข้อมูล"
+      ],
+      "exitCheck": [
+        {
+          "question": "แรง 600 N กระทำบน 12 mm² ถ้าแท่งยาวจาก 100 เป็น 100.05 mm จงหา σ กับ ε",
+          "hint": "ใช้พื้นที่และความยาวเดิม",
+          "solution": "σ = 600/12 = 50 MPa, ε = 0.05/100 = 0.0005 = 0.05%",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "จากจุดกำเนิดถึง (0.05%, 50 MPa) ได้ E เท่าไร ถ้าเพิ่มพื้นที่เป็นสามเท่าที่แรงและความยาวเดิมจะยืดอย่างไร",
+          "hint": "แปลงเปอร์เซ็นต์ก่อน",
+          "solution": "50/0.0005 = 100,000 MPa = 100 GPa ระยะยืดเหลือหนึ่งในสามเพราะ A₀ อยู่ในตัวส่วน",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ในรูป ถ้าต้องการรู้ว่าเริ่มเสียรูปถาวรเมื่อไร ควรอ่านจุดใด เหตุใดจึงไม่อ่านยอด",
+          "hint": "ตามกราฟจากซ้ายไปขวา",
+          "solution": "ใช้ Y ที่ 200 MPa ตามแบบจำลอง ส่วน U ที่ 350 MPa คือความเค้นวิศวกรรมสูงสุด และ B ที่ 280 MPa คือจุดขาด",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตัวอย่าง 1–2",
+          "method": "ตรวจจากความแข็งตึงของแท่งและระยะยืดคืนตัว แรงสูงสุดหารพื้นที่เดิมได้ 350 MPa และความเครียดคงค้างบวกส่วนคืนตัวกลับเป็น 2%"
+        },
+        {
+          "item": "แบบฝึกและท้ายบท",
+          "method": "แทนแรงย้อนกลับจาก kΔL ได้ 15,000 × 0.08 = 1,200 N ตรวจอัตราส่วนการยืด P/Q = 1.5 และ 100,000 × 0.0005 × 12 = 600 N"
+        }
+      ]
+    },
+    "en": {
+      "title": "Mechanical properties of materials",
+      "subtitle": "From load and extension to the stress–strain curve",
+      "hook": "Two bars of the same material and length carry the same pull. Why does the one with half the cross-sectional area stretch more, even though the material is identical?",
+      "outcomes": [
+        "Convert force and extension into stress and strain with consistent units.",
+        "Find the elastic slope and predict how geometry changes extension.",
+        "Locate yield, peak stress and fracture, then choose the property relevant to a question."
+      ],
+      "prerequisites": [
+        {
+          "question": "What is the cross-section of a rectangular bar 5 mm wide, 2 mm thick and 200 mm long?",
+          "explanation": "Imagine a cut perpendicular to the pull. Its area is width times thickness, 5 × 2 = 10 mm². The 200 mm length runs along the pull."
+        },
+        {
+          "question": "How do you write 0.2% as a fraction of one?",
+          "explanation": "Divide by 100 to obtain 0.002. An extension of 0.2 mm over 100 mm gives a ratio of 0.002."
+        }
+      ],
+      "intuition": [
+        "Mark two lines on the bar. Measure the distance between them before and during loading. A test reports force and extension, but a longer bar has more length to stretch and a thicker bar has more area sharing the load.",
+        "To compare materials, divide the load by the original area and the extension by the original length. One describes load per area. The other describes the fraction by which the gauge length changes."
+      ],
+      "glossary": [
+        {
+          "term": "F, A₀, A",
+          "meaning": "F is axial tension in newtons N. A₀ and A are the original and current cross-sectional areas in mm²."
+        },
+        {
+          "term": "L₀, L, ΔL",
+          "meaning": "Original gauge length, loaded length and extension L − L₀, respectively, in millimetres mm."
+        },
+        {
+          "term": "σ, ε",
+          "meaning": "Sigma σ is engineering normal stress. Epsilon ε is engineering axial strain. The ratio mm/mm is dimensionless. Multiply by 100 for percent."
+        },
+        {
+          "term": "Pa, MPa, GPa",
+          "meaning": "Pascal Pa = N/m². Megapascal MPa = 10⁶ Pa = N/mm² because 1 mm² = 10⁻⁶ m². Gigapascal GPa = 1,000 MPa. Here m means metre."
+        },
+        {
+          "term": "E, k",
+          "meaning": "Young’s modulus E is the initial linear elastic stress–strain slope in MPa or GPa. The axial stiffness k of the specimen is in N/mm."
+        },
+        {
+          "term": "Y, U, B, σᵧ, UTS",
+          "meaning": "Y denotes the model yield point at stress σᵧ. U marks the ultimate tensile strength or UTS, the peak engineering stress. B denotes fracture."
+        },
+        {
+          "term": "ν, εₜ, ln",
+          "meaning": "Nu ν is the dimensionless Poisson ratio. εₜ is transverse strain and ln is the natural logarithm."
+        },
+        {
+          "term": "P, Q",
+          "meaning": "Labels for the two hypothetical bars in the comparison exercise."
+        }
+      ],
+      "model": [
+        {
+          "heading": "1 · Make the measurements comparable",
+          "body": [
+            "Average engineering stress σ = F/A₀ uses the initial section perpendicular to the force. Engineering strain ε = ΔL/L₀ uses the original gauge length. Here tension is positive and compression negative.",
+            "Assume a centred axial load and uniform gauge section. Compare tests at similar temperatures and loading rates. Local stress near a hole or notch may exceed the average."
+          ]
+        },
+        {
+          "heading": "2 · From slope to extension",
+          "body": [
+            "On a straight elastic segment through the origin, σ = Eε. Divide the stress difference between two points on this segment by the strain difference as a fraction. For instance, 100 MPa / 0.001 = 100,000 MPa = 100 GPa.",
+            "Substitution gives F/A₀ = EΔL/L₀. Multiply by L₀ and divide by E to get ΔL = FL₀/(A₀E). Therefore k = F/ΔL = A₀E/L₀. The load–extension slope is k, while the stress–strain slope is E."
+          ]
+        },
+        {
+          "heading": "3 · Trace the curve to fracture",
+          "body": [
+            "Before Y this model recovers upon unloading. Beyond Y some extension is permanent while the elastic part still recovers. If unloading follows a line parallel to the initial slope, the strain left at zero stress is permanent.",
+            "For a gradual transition, draw a line parallel to the initial slope starting at ε = 0.002. The intersection with the curve defines the 0.2% proof stress. Reading the original curve directly at 0.2% gives a different quantity.",
+            "For this ductile example, continued plastic deformation requires increasing load up to U. Necking then localizes and force drops before fracture at B. Engineering stress falls even though local true stress may increase."
+          ]
+        },
+        {
+          "heading": "4 · Match the property to the question",
+          "body": [
+            "For small elastic deflections, look at E and geometry. For the onset of permanent deformation, examine yield strength. Ductility describes plastic extension before breaking, often measured by percentage elongation after fitting fractured pieces together.",
+            "Area under the curve to fracture gives tensile toughness, the energy absorbed per original volume. The elastic part gives recoverable energy density. Use fractional strain. An area of 1 MPa corresponds to 1 megajoule per cubic metre.",
+            "Indentation hardness measures resistance to local indentation. Specify the method and scale. Twisting produces shear stresses parallel to the cross-section, so axial tension formulas cannot simply replace a torsion analysis."
+          ]
+        },
+        {
+          "heading": "5 · When dimensions change",
+          "body": [
+            "For nonzero uniaxial elastic strain, ν = −εₜ/ε. A specimen narrowing as it stretches has positive ν. Delayed but complete elastic recovery is called anelasticity.",
+            "Average true stress uses the current F/A. For uniform elongation, true strain ln(L/L₀) accumulates small extensions relative to the changing length. After necking, local measurements are needed to describe the neck."
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal ε in % and vertical σ in MPa. The inset magnifies only 0–0.2%. All points are hypothetical teaching data.",
+        "controls": "Move the strain cursor to read the linearly interpolated stress. Vary A₀ and L₀ to obtain the corresponding force and extension. Show projection lines to the axes.",
+        "predict": "At ε = 0.1% and L₀ = 200 mm, does doubling A₀ from 10 to 20 mm² require the same force?",
+        "observe": "At fixed strain, stress stays at 100 MPa. Load rises from 1,000 to 2,000 N and extension stays at 0.2 mm. Compare with the fixed-load example.",
+        "alt": "The idealized curve rises linearly to Y (0.2%, 200 MPa), peaks at U (12%, 350 MPa) and falls to fracture at B (20%, 280 MPa). The inset shows (0.1%, 100 MPa)."
+      },
+      "workedExamples": [
+        {
+          "question": "Using the plotted material, compare two 200 mm bars with areas 10 and 20 mm², each carrying 1,000 N. Find their extensions.",
+          "steps": [
+            "Read (0.1%, 100 MPa). Convert 0.1% to 0.001, giving E = 100/0.001 = 100,000 MPa.",
+            "The stresses are 1,000/10 = 100 MPa and 1,000/20 = 50 MPa. Both lie below 200 MPa on the initial line.",
+            "Divide by E for ε = 0.001 and 0.0005. Multiply by the original 200 mm to obtain extensions."
+          ],
+          "answer": "The thin bar extends 0.20 mm and the thick bar 0.10 mm.",
+          "check": "From k = A₀E/L₀ obtain 5,000 and 10,000 N/mm. Multiplication by the respective extensions recovers 1,000 N in both cases."
+        },
+        {
+          "question": "For the 10 mm² specimen on the same graph, find the peak force and the residual strain if unloaded from (2%, 245 MPa) with slope E.",
+          "steps": [
+            "At U, 350 MPa gives a peak force of 350 × 10 = 3,500 N. At B the force is only 280 × 10 = 2,800 N.",
+            "Consider unloading from 2% as a separate test path from loading to fracture. The recovered strain is 245/100,000 = 0.00245 or 0.245%.",
+            "Subtract the recovered part from the total. 2.000% − 0.245% = 1.755%."
+          ],
+          "answer": "Peak force 3,500 N. The separate unloading case leaves 1.755% permanent strain.",
+          "check": "Over 200 mm the total extension is 4 mm. Recovery of 0.49 mm leaves 3.51 mm. Dividing by 200 mm gives 0.01755."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Using 0.1 for 0.1%",
+          "correction": "Divide by 100 first. Otherwise E comes out 100 times too small."
+        },
+        {
+          "mistake": "Taking the slope from the origin to U as E",
+          "correction": "Use two points in the linear elastic region. U already includes plastic deformation."
+        },
+        {
+          "mistake": "Assuming a higher E guarantees higher yield strength",
+          "correction": "E describes the initial slope. Read the yield strength separately."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Double L₀ at fixed force, area and material in the linear range. What changes?",
+          "hint": "Track σ and then ε.",
+          "solution": [
+            "F/A₀ is unchanged, so σ and ε = σ/E stay constant.",
+            "ΔL = εL₀ doubles and k = A₀E/L₀ halves."
+          ],
+          "answer": "Extension doubles, bar stiffness halves and E stays constant."
+        },
+        {
+          "level": "Calculate",
+          "question": "For the plotted material with A₀ = 15 mm², L₀ = 100 mm and F = 1,200 N, find σ, ε and ΔL.",
+          "hint": "Use E in MPa.",
+          "solution": [
+            "σ = 1,200/15 = 80 MPa lies on the initial line.",
+            "ε = 80/100,000 = 0.0008",
+            "ΔL = 0.0008 × 100 mm = 0.08 mm"
+          ],
+          "answer": "80 MPa, 0.08%, 0.08 mm"
+        },
+        {
+          "level": "Apply",
+          "question": "Hypothetical bars P and Q have identical geometry. P has E = 100 GPa and σᵧ = 200 MPa. Q has E = 150 GPa and σᵧ = 180 MPa. Both are linear at 90 MPa. Which stretches less and which yields at higher stress?",
+          "hint": "Separate the slope question from the yield question.",
+          "solution": [
+            "P gives 90/100,000 = 0.0009 and Q gives 90/150,000 = 0.0006.",
+            "Compare yield strengths directly. 200 > 180 MPa."
+          ],
+          "answer": "Q extends less. P has higher yield strength."
+        }
+      ],
+      "recap": [
+        "Halving the area doubles the extension at fixed load in the linear elastic range.",
+        "Initial slope, yield, peak and area under the curve answer different questions.",
+        "This curve is hypothetical. Real component assessment requires test data appropriate to material, geometry, service conditions and variability."
+      ],
+      "exitCheck": [
+        {
+          "question": "A 600 N load acts on 12 mm². Length increases from 100 to 100.05 mm. Find σ and ε.",
+          "hint": "Use initial area and length.",
+          "solution": "σ = 600/12 = 50 MPa, ε = 0.05/100 = 0.0005 = 0.05%",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Find E from the origin to (0.05%, 50 MPa). What if area triples at fixed force and length?",
+          "hint": "Convert percent first.",
+          "solution": "50/0.0005 = 100,000 MPa = 100 GPa. Extension falls to one third since A₀ is in the denominator.",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Which plotted point identifies the onset of permanent deformation? Why not the peak?",
+          "hint": "Trace the graph from left to right.",
+          "solution": "Use model point Y at 200 MPa. U at 350 MPa is peak engineering stress and B at 280 MPa is fracture.",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Examples 1–2",
+          "method": "Use bar stiffness and recovered extension. Peak load divided by initial area recovers 350 MPa. Residual and recovered strains sum to 2%."
+        },
+        {
+          "item": "Practice and exit",
+          "method": "Recover the load from kΔL as 15,000 × 0.08 = 1,200 N. Verify P/Q extension ratio 1.5 and 100,000 × 0.0005 × 12 = 600 N."
+        }
+      ]
+    }
+  }
+]

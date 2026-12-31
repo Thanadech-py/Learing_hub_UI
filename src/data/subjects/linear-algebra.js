@@ -58,9 +58,21 @@ const linearAlgebra = {
       level: 'Intermediate',
     },
     {
+      id: 'eigenvalues-and-eigenvectors',
+      title: 'Eigenvalues & Eigenvectors',
+      description: 'Directions that only stretch under a transformation.',
+      level: 'Advanced',
+    },
+    {
       id: 'diagonalization',
       title: 'Diagonalization & Powers',
       description: 'Decomposing A = XΛX⁻¹, fast matrix powers Aᵏ, Fibonacci, and dynamic systems.',
+      level: 'Advanced',
+    },
+    {
+      id: 'orthogonal',
+      title: 'Projection & least Square',
+      description: 'Show how to solve the system, when Ax=b has no solution.',
       level: 'Advanced',
     },
     {
@@ -76,21 +88,9 @@ const linearAlgebra = {
       level: 'Advanced',
     },
     {
-      id: 'orthogonal',
-      title: 'Projection & least Square',
-      description: 'Show how to solve the system, when Ax=b has no solution.',
-      level: 'Advanced',
-    },
-    {
       id: 'svd',
       title: 'Singular Value Decomposition (SVD)',
       description: 'Universal factorization A = UΣVᵀ, singular values, pseudoinverse, and data compression.',
-      level: 'Advanced',
-    },
-    {
-      id: 'eigenvalues-and-eigenvectors',
-      title: 'Eigenvalues & Eigenvectors',
-      description: 'Directions that only stretch under a transformation.',
       level: 'Advanced',
     },
   ],

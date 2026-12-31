@@ -1,8 +1,8 @@
 ---
 id: mechanical-properties
-title: "Mechanical Properties (Draft)"
+title: "Mechanical Properties of Materials"
 subtitle: "Why does a thin tie stretch more than a thick one under the same pull?"
-tag: "Week 1 · Draft"
+tag: "Week 1"
 level: Beginner
 estimatedTime: "25 min read + interactive 2D lab & SVG"
 interactiveLab:

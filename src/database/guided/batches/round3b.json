@@ -1,0 +1,2059 @@
+[
+  {
+    "id": "vector-spaces",
+    "subjectId": "linear-algebra",
+    "group": null,
+    "number": 6,
+    "level": "Advanced",
+    "sources": [
+      {
+        "title": "Interactive Linear Algebra · Subspaces",
+        "url": "https://textbooks.math.gatech.edu/ila/subspaces.html",
+        "scope": "Subspaces"
+      },
+      {
+        "title": "Interactive Linear Algebra · Basis and Dimension",
+        "url": "https://textbooks.math.gatech.edu/ila/dimension.html",
+        "scope": "Basis and Dimension"
+      },
+      {
+        "title": "Interactive Linear Algebra · Bases as Coordinate Systems",
+        "url": "https://textbooks.math.gatech.edu/ila/bases-as-coord-systems.html",
+        "scope": "Bases as Coordinate Systems"
+      },
+      {
+        "title": "Interactive Linear Algebra · The Rank Theorem",
+        "url": "https://textbooks.math.gatech.edu/ila/rank-thm.html",
+        "scope": "The Rank Theorem"
+      }
+    ],
+    "visualSpec": {
+      "type": "basis",
+      "formula": "v = su + tw",
+      "x": [
+        -2,
+        4
+      ],
+      "y": [
+        -1,
+        5
+      ],
+      "controls": [
+        {
+          "symbol": "s",
+          "min": -2,
+          "max": 3,
+          "step": 1,
+          "initial": 2
+        },
+        {
+          "symbol": "t",
+          "min": -2,
+          "max": 3,
+          "step": 1,
+          "initial": 1
+        }
+      ],
+      "points": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"270\" y=\"32\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">v = 2u + w</text><line x1=\"39\" y1=\"327\" x2=\"39\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"39\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-2</text><line x1=\"84\" y1=\"327\" x2=\"84\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"84\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-1</text><line x1=\"129\" y1=\"327\" x2=\"129\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"174\" y1=\"327\" x2=\"174\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"174\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"219\" y1=\"327\" x2=\"219\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"219\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"264\" y1=\"327\" x2=\"264\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"264\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"309\" y1=\"327\" x2=\"309\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"309\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"39\" y1=\"327\" x2=\"309\" y2=\"327\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"331\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-1</text><line x1=\"39\" y1=\"282\" x2=\"309\" y2=\"282\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"39\" y1=\"237\" x2=\"309\" y2=\"237\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"241\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"39\" y1=\"192\" x2=\"309\" y2=\"192\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"196\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"39\" y1=\"147\" x2=\"309\" y2=\"147\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"151\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"39\" y1=\"102\" x2=\"309\" y2=\"102\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"106\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">4</text><line x1=\"39\" y1=\"57\" x2=\"309\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"61\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">5</text><line x1=\"39\" y1=\"282\" x2=\"309\" y2=\"282\" stroke=\"#738898\" stroke-width=\"1.6\" /><line x1=\"129\" y1=\"327\" x2=\"129\" y2=\"57\" stroke=\"#738898\" stroke-width=\"1.6\" /><text x=\"321\" y=\"287\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x</text><text x=\"129\" y=\"48\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y</text><rect x=\"339\" y=\"62\" width=\"192\" height=\"262\" rx=\"12\" fill=\"#edf3f8\"/><line x1=\"84\" y1=\"327\" x2=\"309\" y2=\"102\" stroke=\"#1663ac\" stroke-width=\"1.4\" stroke-dasharray=\"4 5\"/><line x1=\"39\" y1=\"192\" x2=\"174\" y2=\"327\" stroke=\"#007768\" stroke-width=\"1.4\" stroke-dasharray=\"4 5\"/><line x1=\"129\" y1=\"282\" x2=\"219\" y2=\"192\" stroke=\"#1663ac\" stroke-width=\"3.3\" /><path fill=\"#1663ac\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(219 192) rotate(-45)\"/><line x1=\"219\" y1=\"192\" x2=\"264\" y2=\"237\" stroke=\"#007768\" stroke-width=\"3.3\" /><path fill=\"#007768\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(264 237) rotate(45)\"/><line x1=\"129\" y1=\"282\" x2=\"264\" y2=\"237\" stroke=\"#b44518\" stroke-width=\"3.3\" /><path fill=\"#b44518\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(264 237) rotate(-18.43494882292201)\"/><line x1=\"356\" y1=\"91\" x2=\"382\" y2=\"91\" stroke=\"#1663ac\" stroke-width=\"4\" /><text x=\"356\" y=\"112\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"start\">2u = (2, 2)</text><line x1=\"356\" y1=\"152\" x2=\"382\" y2=\"152\" stroke=\"#007768\" stroke-width=\"4\" /><text x=\"356\" y=\"173\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"start\">w = (1, −1)</text><line x1=\"356\" y1=\"213\" x2=\"382\" y2=\"213\" stroke=\"#b44518\" stroke-width=\"4\" /><text x=\"356\" y=\"234\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"start\">v = (3, 1)</text><text x=\"435\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">[v]ᴮ = (2, 1)</text></svg>"
+    },
+    "th": {
+      "title": "ปริภูมิเวกเตอร์ ฐาน และมิติ",
+      "subtitle": "วัดจำนวนทิศอิสระและเปลี่ยนระบบพิกัด",
+      "hook": "ทำไมจุด (3,1) จึงเขียนด้วยพิกัด (2,1) ได้โดยจุดไม่ขยับ",
+      "intuition": [
+        "พิกัดบอกว่าต้องเดินกี่หน่วยตามลูกศรฐานแต่ละตัว ถ้าเปลี่ยนชุดลูกศร ตัวเลขที่ใช้บอกจุดเดิมก็เปลี่ยนตาม"
+      ],
+      "prerequisites": [
+        {
+          "question": "สองเวกเตอร์ขนานสร้างทั้งระนาบได้ไหม",
+          "explanation": "ไม่ได้ ผลรวมยังอยู่บนแนวเดียว"
+        },
+        {
+          "question": "อะไรคือตัวแปรอิสระ",
+          "explanation": "ตัวแปรที่คอลัมน์ไม่มีตัวนำหลังลดรูป จึงเลือกค่าได้เมื่อระบบสอดคล้อง"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "ℝⁿ, B, [v]ᴮ",
+          "meaning": "เวกเตอร์จริง n พิกัด ฐานเรียงลำดับ B และรายการน้ำหนักของ v ในฐานนั้น"
+        },
+        {
+          "term": "Col(A), N(A)",
+          "meaning": "สแปนของคอลัมน์ A และเซตของ x ที่ทำให้ Ax = 0"
+        },
+        {
+          "term": "rank, nullity",
+          "meaning": "มิติของ Col(A) และ N(A) ตามลำดับ"
+        }
+      ],
+      "model": [
+        {
+          "heading": "ตรวจว่าผลยังอยู่ในเซต",
+          "body": [
+            "ปริภูมิเวกเตอร์มีการบวกและคูณสเกลาร์ที่เป็นไปตามกฎ เช่น มีศูนย์ มีตัวตรงข้าม และแจกแจงได้ สำหรับเซตย่อยของ ℝⁿ ใช้ทางลัด ตรวจว่ามีศูนย์ ปิดภายใต้การบวก และปิดภายใต้การคูณด้วยจำนวนจริงทุกตัว",
+            "เส้น y = 2x ผ่านเกณฑ์เพราะทุกจุดเป็นผลคูณของ (1,2) ส่วน y = 2x + 1 ไม่ผ่านศูนย์"
+          ]
+        },
+        {
+          "heading": "ครอบคลุมโดยไม่ซ้ำซ้อน",
+          "body": [
+            "ฐานคือชุดอิสระที่สร้างทั้งปริภูมิได้ จำนวนสมาชิกคือมิติ ความเป็นอิสระรับประกันพิกัดเดียว เพราะถ้ามีสองชุดน้ำหนักให้ผลเดียวกัน ผลต่างจะสร้างศูนย์ด้วยน้ำหนักไม่ศูนย์",
+            "วางฐานเป็นคอลัมน์ของ P แล้วแก้ P[v]ᴮ = v เพื่อตามหาน้ำหนักจากพิกัดมาตรฐาน"
+          ]
+        },
+        {
+          "heading": "แยกสิ่งที่สร้างได้กับสิ่งที่หายไป",
+          "body": [
+            "ลดแถวเพื่อหาตำแหน่งตัวนำ แล้วเลือกคอลัมน์ตำแหน่งนั้นจาก A เดิมเป็นฐาน Col(A) ส่วน N(A) หาโดยแก้ Ax = 0 ตั้งตัวแปรอิสระทีละตัวเป็น 1 ตัวอื่นเป็น 0",
+            "คอลัมน์ n ตัวแบ่งเป็นคอลัมน์ตัวนำกับตัวแปรอิสระ จึงได้ rank + nullity = n",
+            "ตัวอย่างที่ต้องเลือกคอลัมน์เดิมคือ [1 2 / 1 2] ซึ่งลดรูปเป็น [1 2 / 0 0] ตัวนำอยู่คอลัมน์แรกทั้งคู่ แต่ปริภูมิคอลัมน์เดิมเป็นแนว (1,1) ไม่ใช่แกนนอน"
+          ]
+        }
+      ],
+      "outcomes": [
+        "ทดสอบปริภูมิย่อย",
+        "หาพิกัดในฐานใหม่",
+        "หาฐานคอลัมน์และฐานนัล"
+      ],
+      "workedExamples": [
+        {
+          "question": "ในรูป u = (1,1), w = (1,−1) หา [v]ᴮ เมื่อ v = (3,1), B = (u,w)",
+          "steps": [
+            "s + t = 3, s − t = 1",
+            "2s = 4 ⇒ s = 2, t = 1"
+          ],
+          "answer": "(2,1)",
+          "check": "2u + w = (2,2) + (1,−1) = (3,1)"
+        },
+        {
+          "question": "หา Col และ N ของ A = [1 2 0 / 0 0 1] โดย / แบ่งแถว",
+          "steps": [
+            "ตัวนำอยู่คอลัมน์ 1 และ 3 ให้ฐาน (1,0),(0,1)",
+            "x + 2y = 0, z = 0 ⇒ (x,y,z) = y(−2,1,0)"
+          ],
+          "answer": "Col(A) = ℝ², N(A) = span{(−2,1,0)}",
+          "check": "A(−2,1,0) = (0,0), 2 + 1 = 3"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ตรวจแค่ว่ามีศูนย์",
+          "correction": "ต้องตรวจการปิดด้วย เช่น แกนสองแกนรวมกันไม่ปิดภายใต้การบวก"
+        },
+        {
+          "mistake": "ใช้คอลัมน์หลังลดรูปแทนของเดิม",
+          "correction": "การลดแถวอาจเปลี่ยนปริภูมิคอลัมน์"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "ครึ่งระนาบ y ≥ 0 เป็นปริภูมิย่อยไหม",
+          "hint": "ลองตัวคูณลบ",
+          "solution": [
+            "(0,1) อยู่ในเซต",
+            "−1(0,1) = (0,−1) อยู่นอกเซต"
+          ],
+          "answer": "ไม่"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ฐานเดิมในรูปสร้าง (4,0) ด้วยอะไร",
+          "hint": "บวกสมการ",
+          "solution": [
+            "s + t = 4, s − t = 0",
+            "2s = 4 ⇒ s = t = 2"
+          ],
+          "answer": "(2,2)"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ข้อมูลเข้า 5 ช่อง มีอันดับ 3 มิติที่หายไปเท่าไร",
+          "hint": "นับช่องอิสระ",
+          "solution": [
+            "rank + nullity = 5",
+            "nullity = 5 − 3 = 2"
+          ],
+          "answer": "2"
+        }
+      ],
+      "recap": [
+        "พิกัด (2,1) ในฐานเอียงแทนจุดมาตรฐาน (3,1)",
+        "อันดับนับทิศผลลัพธ์อิสระ นัลลิตีนับทิศที่ถูกส่งไปศูนย์"
+      ],
+      "exitCheck": [
+        {
+          "question": "x + y = 1 ผ่านการทดสอบศูนย์ไหม",
+          "hint": "แทนจุดกำเนิด",
+          "solution": "ไม่ 0 + 0 ≠ 1",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "ฐานของเส้นผ่านศูนย์มีเวกเตอร์กี่ตัว",
+          "hint": "ดูมิติ",
+          "solution": "1 ตัวที่ไม่เป็นศูนย์บนเส้น",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "A มี 4 คอลัมน์และ nullity 1 อันดับเท่าไร",
+          "hint": "ใช้จำนวนคอลัมน์",
+          "solution": "4 − 1 = 3",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "2u + w = (2,2) + (1,−1) = (3,1)"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "A(−2,1,0) = (0,0), 2 + 1 = 3"
+        },
+        {
+          "item": "ตรวจแบบฝึกอีกทาง",
+          "method": "2(1,1) + 2(1,−1) = (4,0)"
+        }
+      ],
+      "visual": {
+        "axes": "พิกัดมาตรฐาน x,y ไร้หน่วย",
+        "controls": "ปรับน้ำหนัก s,t ของฐานเอียง",
+        "predict": "ถ้า s = t จะเกิดอะไร",
+        "observe": "พิกัด y = s − t เป็นศูนย์",
+        "alt": "จากศูนย์เดิน 2u ไป (2,2) แล้วบวก w ถึง (3,1)"
+      }
+    },
+    "en": {
+      "title": "Vector spaces, bases and dimension",
+      "subtitle": "Count independent directions and change coordinates.",
+      "hook": "How can the point (3,1) have coordinates (2,1) without moving?",
+      "intuition": [
+        "Coordinates tell how many steps to take along each basis arrow. A new set of arrows can describe the same point with different numbers."
+      ],
+      "prerequisites": [
+        {
+          "question": "Can two parallel vectors span a plane?",
+          "explanation": "No. Their combinations stay along one line."
+        },
+        {
+          "question": "What is a free variable?",
+          "explanation": "A variable in a nonpivot column, assignable in a consistent system."
+        }
+      ],
+      "glossary": [
+        {
+          "term": "ℝⁿ, B, [v]ᴮ",
+          "meaning": "Real n-component vectors, ordered basis B and the weights of v in that basis."
+        },
+        {
+          "term": "Col(A), N(A)",
+          "meaning": "Span of the columns of A and set of x satisfying Ax = 0."
+        },
+        {
+          "term": "rank, nullity",
+          "meaning": "Dimensions of Col(A) and N(A) respectively."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Check closure",
+          "body": [
+            "A vector space has addition and scaling with laws including a zero, additive inverses and distributivity. For a subset of ℝⁿ check that it contains zero and stays closed under addition and every real scaling.",
+            "The line y = 2x works because every point is a multiple of (1,2). The line y = 2x + 1 misses zero."
+          ]
+        },
+        {
+          "heading": "Span without redundancy",
+          "body": [
+            "A basis is an independent spanning set. Its size is the dimension. Independence ensures unique coordinates, since two different weight lists giving the same result would yield a nontrivial combination for zero.",
+            "Place the basis in the columns of P and solve P[v]ᴮ = v for weights given standard coordinates."
+          ]
+        },
+        {
+          "heading": "Separate reachable outputs from lost inputs",
+          "body": [
+            "Reduce rows to locate pivots and take the corresponding columns of the original A for a basis of Col(A). For N(A), solve Ax = 0. Set each free variable in turn to 1 with the others 0.",
+            "The n columns split into pivot and free columns, giving rank + nullity = n.",
+            "For instance [1 2 / 1 2] reduces to [1 2 / 0 0], using a slash between rows. Both have the first pivot in column one. The original column space follows (1,1), while the reduced column lies on the horizontal axis."
+          ]
+        }
+      ],
+      "outcomes": [
+        "Test a subspace.",
+        "Find new coordinates.",
+        "Find column and null bases."
+      ],
+      "workedExamples": [
+        {
+          "question": "In the diagram u = (1,1), w = (1,−1). Find [v]ᴮ for v = (3,1), B = (u,w).",
+          "steps": [
+            "s + t = 3, s − t = 1",
+            "2s = 4 ⇒ s = 2, t = 1"
+          ],
+          "answer": "(2,1)",
+          "check": "2u + w = (2,2) + (1,−1) = (3,1)"
+        },
+        {
+          "question": "Find Col and N of A = [1 2 0 / 0 0 1] with slash separating rows.",
+          "steps": [
+            "Pivot columns 1 and 3 give basis (1,0),(0,1).",
+            "x + 2y = 0, z = 0 ⇒ (x,y,z) = y(−2,1,0)"
+          ],
+          "answer": "Col(A) = ℝ², N(A) = span{(−2,1,0)}",
+          "check": "A(−2,1,0) = (0,0), 2 + 1 = 3"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Checking only zero membership",
+          "correction": "Also check closure. The union of the two axes fails addition."
+        },
+        {
+          "mistake": "Selecting reduced columns",
+          "correction": "Row operations can alter the column space."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Is y ≥ 0 a subspace?",
+          "hint": "Try negative scaling.",
+          "solution": [
+            "The set contains (0,1).",
+            "−1(0,1) = (0,−1) lies outside."
+          ],
+          "answer": "No."
+        },
+        {
+          "level": "Calculate",
+          "question": "Which original basis weights produce (4,0)?",
+          "hint": "Add the equations.",
+          "solution": [
+            "s + t = 4, s − t = 0",
+            "2s = 4 ⇒ s = t = 2"
+          ],
+          "answer": "(2,2)"
+        },
+        {
+          "level": "Apply",
+          "question": "An input has 5 channels and rank 3. How many dimensions are lost?",
+          "hint": "Count free inputs.",
+          "solution": [
+            "rank + nullity = 5",
+            "nullity = 5 − 3 = 2"
+          ],
+          "answer": "2"
+        }
+      ],
+      "recap": [
+        "Coordinates (2,1) in the tilted basis represent standard point (3,1).",
+        "Rank counts independent outputs. Nullity counts input directions sent to zero."
+      ],
+      "exitCheck": [
+        {
+          "question": "Does x + y = 1 pass the zero test?",
+          "hint": "Test the origin.",
+          "solution": "No, 0 + 0 ≠ 1.",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "How many basis vectors span a line through zero?",
+          "hint": "Use dimension.",
+          "solution": "1 nonzero vector on that line.",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "A has 4 columns and nullity 1. Find its rank.",
+          "hint": "Use the column count.",
+          "solution": "4 − 1 = 3",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "2u + w = (2,2) + (1,−1) = (3,1)"
+        },
+        {
+          "item": "Second example check",
+          "method": "A(−2,1,0) = (0,0), 2 + 1 = 3"
+        },
+        {
+          "item": "Independent practice check",
+          "method": "2(1,1) + 2(1,−1) = (4,0)"
+        }
+      ],
+      "visual": {
+        "axes": "Unitless standard x,y.",
+        "controls": "Vary tilted basis weights s,t.",
+        "predict": "What if s = t?",
+        "observe": "The coordinate y = s − t vanishes.",
+        "alt": "From zero follow 2u to (2,2), then w to (3,1)."
+      }
+    }
+  },
+  {
+    "id": "determinants",
+    "subjectId": "linear-algebra",
+    "group": null,
+    "number": 7,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Interactive Linear Algebra · Determinants: Definition",
+        "url": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+        "scope": "Determinants: Definition"
+      },
+      {
+        "title": "Interactive Linear Algebra · Cofactor Expansions",
+        "url": "https://textbooks.math.gatech.edu/ila/determinants-cofactors.html",
+        "scope": "Cofactor Expansions"
+      },
+      {
+        "title": "Interactive Linear Algebra · Determinants and Volumes",
+        "url": "https://textbooks.math.gatech.edu/ila/determinants-volumes.html",
+        "scope": "Determinants and Volumes"
+      }
+    ],
+    "visualSpec": {
+      "type": "det",
+      "formula": "det A = 2t − 1",
+      "x": [
+        -1,
+        4
+      ],
+      "y": [
+        -1,
+        4
+      ],
+      "controls": [
+        {
+          "symbol": "t",
+          "min": -1,
+          "max": 3,
+          "step": 0.5,
+          "initial": 2
+        }
+      ],
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"270\" y=\"32\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">det A = 2 × 2 − 1 × 1</text><line x1=\"39\" y1=\"327\" x2=\"39\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"39\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-1</text><line x1=\"93\" y1=\"327\" x2=\"93\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"147\" y1=\"327\" x2=\"147\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"147\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"201\" y1=\"327\" x2=\"201\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"201\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"255\" y1=\"327\" x2=\"255\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"255\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"309\" y1=\"327\" x2=\"309\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"309\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"39\" y1=\"327\" x2=\"309\" y2=\"327\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"331\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-1</text><line x1=\"39\" y1=\"273\" x2=\"309\" y2=\"273\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"39\" y1=\"219\" x2=\"309\" y2=\"219\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"223\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"39\" y1=\"165\" x2=\"309\" y2=\"165\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"169\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"39\" y1=\"111\" x2=\"309\" y2=\"111\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"115\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"39\" y1=\"57\" x2=\"309\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"61\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">4</text><line x1=\"39\" y1=\"273\" x2=\"309\" y2=\"273\" stroke=\"#738898\" stroke-width=\"1.6\" /><line x1=\"93\" y1=\"327\" x2=\"93\" y2=\"57\" stroke=\"#738898\" stroke-width=\"1.6\" /><text x=\"321\" y=\"278\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x</text><text x=\"93\" y=\"48\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y</text><text x=\"83\" y=\"287\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><rect x=\"339\" y=\"62\" width=\"192\" height=\"262\" rx=\"12\" fill=\"#edf3f8\"/><line x1=\"93\" y1=\"111\" x2=\"255\" y2=\"111\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"255\" y1=\"273\" x2=\"255\" y2=\"111\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><polygon points=\"93,273 201,219 255,111 147,165\" fill=\"#c7ede7\" stroke=\"#007768\" stroke-width=\"2.5\"/><line x1=\"93\" y1=\"273\" x2=\"201\" y2=\"219\" stroke=\"#1663ac\" stroke-width=\"3.3\" /><path fill=\"#1663ac\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(201 219) rotate(-26.56505117707799)\"/><line x1=\"93\" y1=\"273\" x2=\"147\" y2=\"165\" stroke=\"#007768\" stroke-width=\"3.3\" /><path fill=\"#007768\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(147 165) rotate(-63.43494882292201)\"/><circle cx=\"255\" cy=\"111\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><line x1=\"356\" y1=\"91\" x2=\"382\" y2=\"91\" stroke=\"#1663ac\" stroke-width=\"4\" /><text x=\"356\" y=\"112\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"start\">u = (2, 1)</text><line x1=\"356\" y1=\"152\" x2=\"382\" y2=\"152\" stroke=\"#007768\" stroke-width=\"4\" /><text x=\"356\" y=\"173\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"start\">v = (1, 2)</text><line x1=\"356\" y1=\"213\" x2=\"382\" y2=\"213\" stroke=\"#b44518\" stroke-width=\"4\" /><text x=\"356\" y=\"234\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"start\">u + v = (3, 3)</text><text x=\"435\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">∣det A∣ = 3</text></svg>"
+    },
+    "th": {
+      "title": "ดีเทอร์มิแนนต์",
+      "subtitle": "อ่านตัวคูณพื้นที่ ปริมาตร และการกลับแนว",
+      "hook": "ถ้าสี่เหลี่ยมจัตุรัสหนึ่งหน่วยถูกเปลี่ยนให้มีด้าน (2,1) กับ (1,2) พื้นที่ใหม่เท่าไร",
+      "intuition": [
+        "ตามดูด้านสองด้านที่เคยตั้งฉาก เมื่อด้านใหม่เกือบขนานกัน พื้นที่อาจเล็กลงแม้แต่ละด้านยาวขึ้น"
+      ],
+      "prerequisites": [
+        {
+          "question": "พื้นที่สี่เหลี่ยมด้านขนานคิดอย่างไร",
+          "explanation": "ฐานคูณความสูงตั้งฉาก"
+        },
+        {
+          "question": "ถ้าด้านหนึ่งเป็นสองเท่าของอีกด้านล่ะ",
+          "explanation": "สองด้านขนาน ความสูงเป็นศูนย์"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "det A",
+          "meaning": "จำนวนมีเครื่องหมายสำหรับเมทริกซ์จัตุรัส ค่าสัมบูรณ์คือตัวคูณปริมาตรตามมิติ"
+        },
+        {
+          "term": "[a b / c d]",
+          "meaning": "เครื่องหมาย / แบ่งแถว ด้านของรูปคือคอลัมน์ (a,c) และ (b,d)"
+        },
+        {
+          "term": "Mᵢⱼ",
+          "meaning": "ไมเนอร์ คือดีเทอร์มิแนนต์หลังตัดแถว i คอลัมน์ j ออก"
+        }
+      ],
+      "model": [
+        {
+          "heading": "ฐานกับความสูง",
+          "body": [
+            "หมุนด้าน (a,c) ทวนเข็ม 90° ได้แนวตั้งฉาก (−c,a) ความยาวเท่าฐาน ดอตกับด้าน (b,d) จึงได้ฐานคูณความสูงมีเครื่องหมาย คือ ad − bc = det A",
+            "ตรวจภาพทางเรขาคณิตได้อีกทาง ด้าน (1,2) มีความยาวกำลังสอง 5 และเงาตามฐาน (2,1) ยาว (2×1 + 1×2)/√5 = 4/√5 ตัดส่วนเงาด้วยพีทาโกรัสเพื่อหาความสูง"
+          ]
+        },
+        {
+          "heading": "ติดตามการกลับแนว",
+          "body": [
+            "ค่าบวกรักษาแนว ค่าลบกลับแนว สลับคอลัมน์จะกลับเครื่องหมาย เมื่อ det A = 0 คอลัมน์พึ่งพากัน ทำให้มิติหายและไม่มีผกผัน",
+            "การทำสองขั้นคูณตัวประกอบกัน det(AB) = det(A)det(B) สำหรับเมทริกซ์จัตุรัสขนาดเดียวกัน จึงได้ det(A⁻¹) = 1/det(A) เมื่อผกผันได้"
+          ]
+        },
+        {
+          "heading": "ลดขนาดทีละแถว",
+          "body": [
+            "ถ้าแถวแรกคือ (p,q,r) ให้ขยาย pM₁₁ − qM₁₂ + rM₁₃ ค่าไร้เครื่องหมายคือปริมาตรทรงสี่เหลี่ยมด้านขนาน ถ้าด้านเป็นเมตร ปริมาตรเป็นลูกบาศก์เมตร",
+            "อีกวิธี บวกหลายเท่าของแถวอื่นโดยค่าไม่เปลี่ยนจนได้เมทริกซ์สามเหลี่ยม แล้วคูณทแยง หากสลับแถวให้กลับเครื่องหมาย หากคูณแถวด้วยตัวคูณให้ชดเชยตัวคูณนั้น"
+          ]
+        }
+      ],
+      "outcomes": [
+        "คำนวณพื้นที่พร้อมเครื่องหมาย",
+        "เชื่อมเครื่องหมายกับการผกผัน",
+        "ขยายเป็นสามมิติ"
+      ],
+      "workedExamples": [
+        {
+          "question": "หาพื้นที่ในรูป",
+          "steps": [
+            "วางคอลัมน์ได้ [2 1 / 1 2]",
+            "2×2 − 1×1 = 3"
+          ],
+          "answer": "3 ตารางหน่วย",
+          "check": "ฐานยาว √5 ความสูงตั้งฉาก √(5 − 16/5) = 3/√5 คูณกันได้ 3"
+        },
+        {
+          "question": "หา det [1 2 0 / 0 3 1 / 2 0 1]",
+          "steps": [
+            "M₁₁ = 3, M₁₂ = −2",
+            "1×3 − 2(−2) + 0 = 7"
+          ],
+          "answer": "7",
+          "check": "กำจัดจนแถวล่างเป็น (0,0,7/3) ได้ 1 × 3 × 7/3 = 7"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ตอบพื้นที่ติดลบ",
+          "correction": "ใช้ค่าสัมบูรณ์หลังคำนวณ"
+        },
+        {
+          "mistake": "คูณแนวทแยงทันที",
+          "correction": "ใช้ทางลัดนี้เมื่อเป็นเมทริกซ์สามเหลี่ยม"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "สลับด้านในรูป พื้นที่เปลี่ยนไหม",
+          "hint": "แยกเครื่องหมายจากขนาด",
+          "solution": [
+            "det = −3",
+            "∣−3∣ = 3"
+          ],
+          "answer": "ไม่"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "หา det [3 2 / 1 4]",
+          "hint": "คูณไขว้",
+          "solution": [
+            "3×4 = 12",
+            "12 − 2×1 = 10"
+          ],
+          "answer": "10"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "พื้นที่เดิม 5 ผ่านแผนที่ที่ det เป็น −2 แล้ว 3 ได้เท่าไร",
+          "hint": "คูณขนาด",
+          "solution": [
+            "−2 × 3 = −6",
+            "5 × 6 = 30"
+          ],
+          "answer": "30 ตารางหน่วย"
+        }
+      ],
+      "recap": [
+        "รูปใหม่มีพื้นที่ 3 เท่าของรูปเดิม",
+        "ดีเทอร์มิแนนต์ศูนย์บอกการสูญเสียมิติ"
+      ],
+      "exitCheck": [
+        {
+          "question": "det [1 2 / 3 4] คืออะไร",
+          "hint": "ลบผลคูณไขว้",
+          "solution": "4 − 6 = −2",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "det A = 5 แล้ว det(A⁻¹) เท่าไร",
+          "hint": "ผลคูณเป็น 1",
+          "solution": "1/5",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ทแยงของเมทริกซ์สามเหลี่ยมคือ 2,−1,3 ปริมาตรเท่าไร",
+          "hint": "ใช้ขนาด",
+          "solution": "∣2(−1)3∣ = 6",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "ฐานยาว √5 ความสูงตั้งฉาก √(5 − 16/5) = 3/√5 คูณกันได้ 3"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "กำจัดจนแถวล่างเป็น (0,0,7/3) ได้ 1 × 3 × 7/3 = 7"
+        },
+        {
+          "item": "ตรวจแบบฝึกอีกทาง",
+          "method": "กำจัดแถวได้ทแยง 3 และ 10/3 ผลคูณ 10"
+        }
+      ],
+      "visual": {
+        "axes": "แกน x,y หน่วยความยาวเดียวกัน",
+        "controls": "ปรับ t ในด้าน (1,t)",
+        "predict": "รูปแบนเมื่อใด",
+        "observe": "2t − 1 = 0 ⇒ t = 0.5",
+        "alt": "สี่เหลี่ยมด้านขนานมีมุม (0,0), (2,1), (3,3), (1,2) พื้นที่ 3"
+      }
+    },
+    "en": {
+      "title": "Determinants",
+      "subtitle": "Read area and volume scale factors and orientation.",
+      "hook": "A unit square acquires sides (2,1) and (1,2). How large is its image?",
+      "intuition": [
+        "Track two formerly perpendicular sides. Nearly parallel images can enclose less area even when both sides grow longer."
+      ],
+      "prerequisites": [
+        {
+          "question": "How do you measure a parallelogram?",
+          "explanation": "Base times perpendicular height."
+        },
+        {
+          "question": "What if one edge vector is twice the other?",
+          "explanation": "The edges are parallel and height vanishes."
+        }
+      ],
+      "glossary": [
+        {
+          "term": "det A",
+          "meaning": "Signed scalar for a square matrix. Its absolute value is the volume scale in the relevant dimension."
+        },
+        {
+          "term": "[a b / c d]",
+          "meaning": "A slash separates rows. Edge vectors are columns (a,c) and (b,d)."
+        },
+        {
+          "term": "Mᵢⱼ",
+          "meaning": "Minor obtained by deleting row i and column j and taking the determinant."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Base and height",
+          "body": [
+            "Rotate (a,c) counterclockwise by 90° to (−c,a). This normal has the base length. Dot with (b,d) to obtain base times signed height, ad − bc = det A.",
+            "A separate geometric check uses the side (1,2) with squared length 5. Its projection along base (2,1) has length (2×1 + 1×2)/√5 = 4/√5. Use Pythagoras to remove that component and recover the height."
+          ]
+        },
+        {
+          "heading": "Track orientation",
+          "body": [
+            "A positive sign preserves orientation and a negative sign reverses it. Swapping columns flips sign. When det A = 0 dependent columns lose dimension and no inverse exists.",
+            "Two successive scales multiply, so det(AB) = det(A)det(B) for equal square sizes. Thus det(A⁻¹) = 1/det(A) for invertible A."
+          ]
+        },
+        {
+          "heading": "Reduce the size by expansion",
+          "body": [
+            "For first row (p,q,r), expand pM₁₁ − qM₁₂ + rM₁₃. The magnitude is the parallelepiped volume. Edges in metres give cubic metres.",
+            "Alternatively add multiples of other rows without changing the determinant until triangular, then multiply the diagonal. Track sign flips for swaps and correct any row scaling."
+          ]
+        }
+      ],
+      "outcomes": [
+        "Compute signed area.",
+        "Connect sign to invertibility.",
+        "Extend to three dimensions."
+      ],
+      "workedExamples": [
+        {
+          "question": "Find the area shown.",
+          "steps": [
+            "Place columns to get [2 1 / 1 2].",
+            "2×2 − 1×1 = 3"
+          ],
+          "answer": "3 square units.",
+          "check": "The base is √5 and perpendicular height √(5 − 16/5) = 3/√5. Their product is 3."
+        },
+        {
+          "question": "Find det [1 2 0 / 0 3 1 / 2 0 1].",
+          "steps": [
+            "M₁₁ = 3, M₁₂ = −2",
+            "1×3 − 2(−2) + 0 = 7"
+          ],
+          "answer": "7",
+          "check": "Eliminate to bottom row (0,0,7/3), giving 1 × 3 × 7/3 = 7."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Reporting negative area",
+          "correction": "Take the magnitude after calculation."
+        },
+        {
+          "mistake": "Multiplying the diagonal immediately",
+          "correction": "Use this shortcut on triangular matrices."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Does swapping the plotted sides change area?",
+          "hint": "Separate sign and magnitude.",
+          "solution": [
+            "det = −3",
+            "∣−3∣ = 3"
+          ],
+          "answer": "No."
+        },
+        {
+          "level": "Calculate",
+          "question": "Find det [3 2 / 1 4].",
+          "hint": "Use diagonal products.",
+          "solution": [
+            "3×4 = 12",
+            "12 − 2×1 = 10"
+          ],
+          "answer": "10"
+        },
+        {
+          "level": "Apply",
+          "question": "Area 5 passes through maps with determinants −2 then 3. Find the final area.",
+          "hint": "Multiply magnitudes.",
+          "solution": [
+            "−2 × 3 = −6",
+            "5 × 6 = 30"
+          ],
+          "answer": "30 square units."
+        }
+      ],
+      "recap": [
+        "The image has 3 times the original area.",
+        "A zero determinant signals lost dimension."
+      ],
+      "exitCheck": [
+        {
+          "question": "Find det [1 2 / 3 4].",
+          "hint": "Subtract diagonal products.",
+          "solution": "4 − 6 = −2",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "If det A = 5 find det(A⁻¹).",
+          "hint": "The product is 1.",
+          "solution": "1/5",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Triangular diagonal entries are 2,−1,3. Find volume.",
+          "hint": "Use magnitude.",
+          "solution": "∣2(−1)3∣ = 6",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "The base is √5 and perpendicular height √(5 − 16/5) = 3/√5. Their product is 3."
+        },
+        {
+          "item": "Second example check",
+          "method": "Eliminate to bottom row (0,0,7/3), giving 1 × 3 × 7/3 = 7."
+        },
+        {
+          "item": "Independent practice check",
+          "method": "Elimination yields diagonal 3 and 10/3, giving 10."
+        }
+      ],
+      "visual": {
+        "axes": "Axes x,y use equal length units.",
+        "controls": "Vary t in edge (1,t).",
+        "predict": "When does the shape flatten?",
+        "observe": "2t − 1 = 0 ⇒ t = 0.5",
+        "alt": "Parallelogram corners (0,0), (2,1), (3,3), (1,2) enclose area 3."
+      }
+    }
+  },
+  {
+    "id": "linear-transformations",
+    "subjectId": "linear-algebra",
+    "group": null,
+    "number": 8,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Interactive Linear Algebra · Matrix Transformations",
+        "url": "https://textbooks.math.gatech.edu/ila/matrix-transformations.html",
+        "scope": "Matrix Transformations"
+      },
+      {
+        "title": "Interactive Linear Algebra · Linear Transformations",
+        "url": "https://textbooks.math.gatech.edu/ila/linear-transformations.html",
+        "scope": "Linear Transformations"
+      },
+      {
+        "title": "Interactive Linear Algebra · Matrix Multiplication",
+        "url": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+        "scope": "Matrix Multiplication"
+      }
+    ],
+    "visualSpec": {
+      "type": "shear",
+      "formula": "T(x,y) = (x + ky,y)",
+      "x": [
+        -1,
+        4
+      ],
+      "y": [
+        -1,
+        3
+      ],
+      "controls": [
+        {
+          "symbol": "k",
+          "min": -2,
+          "max": 2,
+          "step": 0.5,
+          "initial": 1
+        }
+      ],
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"270\" y=\"32\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">T(x, y) = (x + y, y)</text><line x1=\"28\" y1=\"308.8\" x2=\"28\" y2=\"75.2\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"28\" y=\"326.8\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-1</text><line x1=\"86.4\" y1=\"308.8\" x2=\"86.4\" y2=\"75.2\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"144.8\" y1=\"308.8\" x2=\"144.8\" y2=\"75.2\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"144.8\" y=\"326.8\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"203.2\" y1=\"308.8\" x2=\"203.2\" y2=\"75.2\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"203.2\" y=\"326.8\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"261.6\" y1=\"308.8\" x2=\"261.6\" y2=\"75.2\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"261.6\" y=\"326.8\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"320\" y1=\"308.8\" x2=\"320\" y2=\"75.2\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"320\" y=\"326.8\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"28\" y1=\"308.8\" x2=\"320\" y2=\"308.8\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"19\" y=\"312.8\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-1</text><line x1=\"28\" y1=\"250.4\" x2=\"320\" y2=\"250.4\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"28\" y1=\"192\" x2=\"320\" y2=\"192\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"19\" y=\"196\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"28\" y1=\"133.6\" x2=\"320\" y2=\"133.6\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"19\" y=\"137.6\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"28\" y1=\"75.2\" x2=\"320\" y2=\"75.2\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"19\" y=\"79.2\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"28\" y1=\"250.4\" x2=\"320\" y2=\"250.4\" stroke=\"#738898\" stroke-width=\"1.6\" /><line x1=\"86.4\" y1=\"308.8\" x2=\"86.4\" y2=\"75.2\" stroke=\"#738898\" stroke-width=\"1.6\" /><text x=\"332\" y=\"255.4\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x</text><text x=\"86.4\" y=\"66.2\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y</text><text x=\"76.4\" y=\"264.4\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><rect x=\"339\" y=\"62\" width=\"192\" height=\"262\" rx=\"12\" fill=\"#edf3f8\"/><polygon points=\"86.4,250.4 144.8,250.4 203.2,192 144.8,192\" fill=\"#c7ede7\" stroke=\"#007768\" stroke-width=\"2.5\"/><line x1=\"86.4\" y1=\"250.4\" x2=\"86.4\" y2=\"192\" stroke=\"#1663ac\" stroke-width=\"2.5\" stroke-dasharray=\"4 3\"/><line x1=\"86.4\" y1=\"192\" x2=\"144.8\" y2=\"192\" stroke=\"#1663ac\" stroke-width=\"2.5\" stroke-dasharray=\"4 3\"/><line x1=\"144.8\" y1=\"192\" x2=\"144.8\" y2=\"250.4\" stroke=\"#1663ac\" stroke-width=\"2.5\" stroke-dasharray=\"4 3\"/><line x1=\"144.8\" y1=\"192\" x2=\"203.2\" y2=\"192\" stroke=\"#b44518\" stroke-width=\"3.3\" /><path fill=\"#b44518\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(203.2 192) rotate(0)\"/><line x1=\"356\" y1=\"91\" x2=\"382\" y2=\"91\" stroke=\"#1663ac\" stroke-width=\"4\" /><text x=\"356\" y=\"112\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"start\">0 ≤ x, y ≤ 1</text><line x1=\"356\" y1=\"152\" x2=\"382\" y2=\"152\" stroke=\"#007768\" stroke-width=\"4\" /><text x=\"356\" y=\"173\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"start\">T(e₂) = (1, 1)</text><line x1=\"356\" y1=\"213\" x2=\"382\" y2=\"213\" stroke=\"#b44518\" stroke-width=\"4\" /><text x=\"356\" y=\"234\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"start\">(1, 1) → (2, 1)</text><text x=\"435\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">det T = 1</text></svg>"
+    },
+    "th": {
+      "title": "การแปลงเชิงเส้น",
+      "subtitle": "สร้างเมทริกซ์จากภาพของลูกศรฐาน",
+      "hook": "ถ้ารู้ว่าลูกศรขวาและลูกศรขึ้นถูกส่งไปไหน เราจะทำนายตำแหน่งใหม่ของทุกจุดได้ไหม",
+      "intuition": [
+        "วาดตารางแล้วเลื่อนแนวนอนของแต่ละชั้นตามความสูง ภาพเอียงแต่เส้นตรงยังตรง จุดกำเนิดยังอยู่ที่เดิม เราต้องตรวจเพิ่มว่าการบวกและการขยายยังทำงานเหมือนเดิม"
+      ],
+      "prerequisites": [
+        {
+          "question": "(3,2) แยกตามแกนอย่างไร",
+          "explanation": "3(1,0) + 2(0,1)"
+        },
+        {
+          "question": "ดอต (1,2) กับ (3,4) เท่าไร",
+          "explanation": "1×3 + 2×4 = 11"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "T, A",
+          "meaning": "กฎการแปลงและเมทริกซ์ที่แทนกฎนั้นในฐานที่เลือก"
+        },
+        {
+          "term": "e₁, e₂",
+          "meaning": "ลูกศรฐานมาตรฐาน (1,0) และ (0,1)"
+        },
+        {
+          "term": "k, θ",
+          "meaning": "อัตราเฉือนไร้หน่วยและมุมหมุนทวนเข็มบวก"
+        }
+      ],
+      "model": [
+        {
+          "heading": "ตรวจสองเงื่อนไข",
+          "body": [
+            "สำหรับทุกเวกเตอร์ u,v และจำนวนจริง c ต้องได้ T(u + v) = T(u) + T(v) และ T(cu) = cT(u) เลือก c = 0 จะได้ T(0) = 0 เป็นเงื่อนไขจำเป็น",
+            "การเลื่อนทุกจุดด้วยเวกเตอร์คงตัวที่ไม่เป็นศูนย์ทำให้ศูนย์ย้าย จึงเป็นการแปลงแอฟไฟน์ ส่วนการตรึงศูนย์อย่างเดียวยังไม่พอ เช่น x²"
+          ]
+        },
+        {
+          "heading": "เก็บภาพเป็นคอลัมน์",
+          "body": [
+            "เพราะ (x,y) = xe₁ + ye₂ ถ้า T เชิงเส้น ผลคือ xT(e₁) + yT(e₂) ดังนั้นคอลัมน์แรกของ A คือ T(e₁) และคอลัมน์ถัดมาคือ T(e₂) สัญลักษณ์ / แบ่งแถว"
+          ]
+        },
+        {
+          "heading": "ติดตามตาราง",
+          "body": [
+            "การเฉือน [1 k / 0 1] ให้ (x + ky,y) รักษาพื้นที่เพราะ det = 1 แต่ความยาวอาจเปลี่ยน การขยาย [a 0 / 0 b] เปลี่ยนความยาวตามแกนด้วยขนาดตัวคูณ a และ b",
+            "หมุน e₁ และ e₂ ด้วย θ ได้คอลัมน์ (cos θ,sin θ) และ (−sin θ,cos θ) ทั้งคู่ยังยาวหนึ่งและตั้งฉากกัน จึงรักษาความยาวกับมุม"
+          ]
+        }
+      ],
+      "outcomes": [
+        "ทดสอบความเป็นเชิงเส้น",
+        "สร้างเมทริกซ์จากฐาน",
+        "แยกการเฉือน การย่อขยาย และการหมุน"
+      ],
+      "workedExamples": [
+        {
+          "question": "เฉือนด้วย k = 1 ตามรูป จุด (1,1) ไปไหน",
+          "steps": [
+            "T(e₁) = (1,0), T(e₂) = (1,1)",
+            "T(1,1) = (1,0) + (1,1)"
+          ],
+          "answer": "(2,1)",
+          "check": "ย้อนด้วย k = −1 ได้ (2 − 1,1) = (1,1)"
+        },
+        {
+          "question": "หมุน (2,1) ทวนเข็ม 90°",
+          "steps": [
+            "cos 90° = 0, sin 90° = 1",
+            "[0 −1 / 1 0](2,1) = (−1,2)"
+          ],
+          "answer": "(−1,2)",
+          "check": "ตรวจขนาด √5 ก่อนและหลัง ดอตกับเวกเตอร์เดิม −2 + 2 = 0"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "วางภาพฐานเป็นแถว",
+          "correction": "คูณด้วย e₁ ต้องได้คอลัมน์แรก"
+        },
+        {
+          "mistake": "คิดว่ารักษาพื้นที่ต้องรักษาระยะ",
+          "correction": "เฉือน e₂ ในรูปแล้วยาว √2"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "T(x,y) = (x + 1,y) เชิงเส้นไหม",
+          "hint": "ทดสอบศูนย์",
+          "solution": [
+            "T(0,0) = (1,0)",
+            "(1,0) ≠ (0,0)"
+          ],
+          "answer": "ไม่"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ถ้าภาพฐานเป็น (2,1),(0,3) หา T(1,2)",
+          "hint": "ใช้พิกัดเป็นน้ำหนัก",
+          "solution": [
+            "1(2,1) + 2(0,3)",
+            "(2,1) + (0,6) = (2,7)"
+          ],
+          "answer": "(2,7)"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "เฉือน k = 2 ให้ผล (7,3) หาอินพุต",
+          "hint": "แกนตั้งคงเดิม",
+          "solution": [
+            "y = 3",
+            "x = 7 − 2×3 = 1"
+          ],
+          "answer": "(1,3)"
+        }
+      ],
+      "recap": [
+        "กฎเชิงเส้นถูกกำหนดครบด้วยภาพของฐาน",
+        "เฉือนรักษาพื้นที่ หมุนรักษาทั้งพื้นที่และระยะ"
+      ],
+      "exitCheck": [
+        {
+          "question": "T(x) = x² ผ่านกฎขยายไหม",
+          "hint": "ลอง x = 1",
+          "solution": "T(2) = 4 ≠ 2T(1) = 2",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "T(e₂) อยู่คอลัมน์ไหน",
+          "hint": "e₂ = (0,1)",
+          "solution": "คอลัมน์ 2 เพราะน้ำหนักคือ 0,1",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "หมุน (1,2) ครึ่งรอบได้อะไร",
+          "hint": "กลับทั้งสองแกน",
+          "solution": "(−1,−2)",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "ย้อนด้วย k = −1 ได้ (2 − 1,1) = (1,1)"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "ตรวจขนาด √5 ก่อนและหลัง ดอตกับเวกเตอร์เดิม −2 + 2 = 0"
+        },
+        {
+          "item": "ตรวจแบบฝึกอีกทาง",
+          "method": "แทนกลับ (1 + 2×3,3) = (7,3)"
+        }
+      ],
+      "visual": {
+        "axes": "แกน x,y ไร้หน่วย",
+        "controls": "เลื่อน k เพื่อเฉือนตาราง",
+        "predict": "จุดใดไม่ขยับเลยเมื่อ k เปลี่ยน",
+        "observe": "ทุกจุดที่ y = 0 เพราะ ky = 0",
+        "alt": "สี่เหลี่ยมหนึ่งหน่วยเลื่อนขอบบนไปขวา 1 หน่วย ฐานอยู่ที่เดิม"
+      }
+    },
+    "en": {
+      "title": "Linear transformations",
+      "subtitle": "Build a matrix from the images of basis arrows.",
+      "hook": "If we know where the right and upward unit arrows land, can we predict every transformed point?",
+      "intuition": [
+        "Shift each horizontal grid line according to height. Lines remain straight and the origin stays fixed. We still need to check addition and scaling."
+      ],
+      "prerequisites": [
+        {
+          "question": "How do you split (3,2) along the axes?",
+          "explanation": "3(1,0) + 2(0,1)"
+        },
+        {
+          "question": "Dot (1,2) with (3,4).",
+          "explanation": "1×3 + 2×4 = 11"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "T, A",
+          "meaning": "A transformation and its matrix in the selected bases."
+        },
+        {
+          "term": "e₁, e₂",
+          "meaning": "Standard basis arrows (1,0) and (0,1)."
+        },
+        {
+          "term": "k, θ",
+          "meaning": "Dimensionless shear factor and positive counterclockwise angle."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Check two conditions",
+          "body": [
+            "For all vectors u,v and real c require T(u + v) = T(u) + T(v) and T(cu) = cT(u). Setting c = 0 shows T(0) = 0 is necessary.",
+            "Translation by a fixed nonzero vector moves zero and is affine. Fixing zero alone is insufficient, as x² illustrates."
+          ]
+        },
+        {
+          "heading": "Store images as columns",
+          "body": [
+            "Since (x,y) = xe₁ + ye₂, linearity gives xT(e₁) + yT(e₂). The first column of A is T(e₁) and the next is T(e₂). A slash separates rows."
+          ]
+        },
+        {
+          "heading": "Track the grid",
+          "body": [
+            "Shear [1 k / 0 1] gives (x + ky,y) and preserves area since det = 1, but lengths may change. Scaling [a 0 / 0 b] scales axial lengths by the magnitudes of a and b.",
+            "Rotating e₁ and e₂ by θ gives columns (cos θ,sin θ) and (−sin θ,cos θ). They remain unit and perpendicular, preserving lengths and angles."
+          ]
+        }
+      ],
+      "outcomes": [
+        "Test linearity.",
+        "Construct a matrix from a basis.",
+        "Distinguish shear, scaling and rotation."
+      ],
+      "workedExamples": [
+        {
+          "question": "For the illustrated shear k = 1, where does (1,1) go?",
+          "steps": [
+            "T(e₁) = (1,0), T(e₂) = (1,1)",
+            "T(1,1) = (1,0) + (1,1)"
+          ],
+          "answer": "(2,1)",
+          "check": "Reverse with k = −1 to get (2 − 1,1) = (1,1)."
+        },
+        {
+          "question": "Rotate (2,1) counterclockwise by 90°.",
+          "steps": [
+            "cos 90° = 0, sin 90° = 1",
+            "[0 −1 / 1 0](2,1) = (−1,2)"
+          ],
+          "answer": "(−1,2)",
+          "check": "Both lengths are √5 and the dot with the input is −2 + 2 = 0."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Placing basis images in rows",
+          "correction": "Multiplying by e₁ selects the first column."
+        },
+        {
+          "mistake": "Assuming area preservation keeps lengths",
+          "correction": "The plotted shear sends e₂ to length √2."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Is T(x,y) = (x + 1,y) linear?",
+          "hint": "Test zero.",
+          "solution": [
+            "T(0,0) = (1,0)",
+            "(1,0) ≠ (0,0)"
+          ],
+          "answer": "No."
+        },
+        {
+          "level": "Calculate",
+          "question": "For basis images (2,1),(0,3) find T(1,2).",
+          "hint": "Use coordinates as weights.",
+          "solution": [
+            "1(2,1) + 2(0,3)",
+            "(2,1) + (0,6) = (2,7)"
+          ],
+          "answer": "(2,7)"
+        },
+        {
+          "level": "Apply",
+          "question": "A shear with k = 2 produces (7,3). Recover the input.",
+          "hint": "Height stays fixed.",
+          "solution": [
+            "y = 3",
+            "x = 7 − 2×3 = 1"
+          ],
+          "answer": "(1,3)"
+        }
+      ],
+      "recap": [
+        "Basis images completely determine a linear map.",
+        "A shear preserves area. A rotation preserves both area and length."
+      ],
+      "exitCheck": [
+        {
+          "question": "Does T(x) = x² respect scaling?",
+          "hint": "Try x = 1.",
+          "solution": "T(2) = 4 ≠ 2T(1) = 2",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Which column holds T(e₂)?",
+          "hint": "e₂ = (0,1)",
+          "solution": "Column 2 because the weights are 0,1.",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Rotate (1,2) half a turn.",
+          "hint": "Reverse both axes.",
+          "solution": "(−1,−2)",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "Reverse with k = −1 to get (2 − 1,1) = (1,1)."
+        },
+        {
+          "item": "Second example check",
+          "method": "Both lengths are √5 and the dot with the input is −2 + 2 = 0."
+        },
+        {
+          "item": "Independent practice check",
+          "method": "Substitution gives (1 + 2×3,3) = (7,3)."
+        }
+      ],
+      "visual": {
+        "axes": "Unitless x,y.",
+        "controls": "Slide k to shear the grid.",
+        "predict": "Which points remain fixed as k varies?",
+        "observe": "All points with y = 0 since ky = 0.",
+        "alt": "The unit square’s top moves 1 unit right while the base stays fixed."
+      }
+    }
+  },
+  {
+    "id": "eigenvalues-and-eigenvectors",
+    "subjectId": "linear-algebra",
+    "group": null,
+    "number": 9,
+    "level": "Advanced",
+    "sources": [
+      {
+        "title": "Interactive Linear Algebra · Eigenvalues and Eigenvectors",
+        "url": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+        "scope": "Eigenvalues and Eigenvectors"
+      },
+      {
+        "title": "Interactive Linear Algebra · The Characteristic Polynomial",
+        "url": "https://textbooks.math.gatech.edu/ila/characteristic-polynomial.html",
+        "scope": "The Characteristic Polynomial"
+      },
+      {
+        "title": "Interactive Linear Algebra · Similarity",
+        "url": "https://textbooks.math.gatech.edu/ila/similarity.html",
+        "scope": "Similarity"
+      }
+    ],
+    "visualSpec": {
+      "type": "eigen",
+      "formula": "A = [2 1 / 1 2]",
+      "x": [
+        -2,
+        4
+      ],
+      "y": [
+        -2,
+        4
+      ],
+      "controls": [
+        {
+          "symbol": "x",
+          "min": -1,
+          "max": 1,
+          "step": 0.5,
+          "initial": 1
+        },
+        {
+          "symbol": "y",
+          "min": -1,
+          "max": 1,
+          "step": 0.5,
+          "initial": 1
+        }
+      ],
+      "points": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"270\" y=\"32\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">Av = λv</text><line x1=\"39\" y1=\"327\" x2=\"39\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"39\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-2</text><line x1=\"84\" y1=\"327\" x2=\"84\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"84\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-1</text><line x1=\"129\" y1=\"327\" x2=\"129\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"174\" y1=\"327\" x2=\"174\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"174\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"219\" y1=\"327\" x2=\"219\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"219\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"264\" y1=\"327\" x2=\"264\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"264\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"309\" y1=\"327\" x2=\"309\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"309\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"39\" y1=\"327\" x2=\"309\" y2=\"327\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"331\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-2</text><line x1=\"39\" y1=\"282\" x2=\"309\" y2=\"282\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"286\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-1</text><line x1=\"39\" y1=\"237\" x2=\"309\" y2=\"237\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"39\" y1=\"192\" x2=\"309\" y2=\"192\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"196\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"39\" y1=\"147\" x2=\"309\" y2=\"147\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"151\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"39\" y1=\"102\" x2=\"309\" y2=\"102\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"106\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"39\" y1=\"57\" x2=\"309\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"61\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">4</text><line x1=\"39\" y1=\"237\" x2=\"309\" y2=\"237\" stroke=\"#738898\" stroke-width=\"1.6\" /><line x1=\"129\" y1=\"327\" x2=\"129\" y2=\"57\" stroke=\"#738898\" stroke-width=\"1.6\" /><text x=\"321\" y=\"242\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x</text><text x=\"129\" y=\"48\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y</text><rect x=\"339\" y=\"62\" width=\"192\" height=\"262\" rx=\"12\" fill=\"#edf3f8\"/><line x1=\"39\" y1=\"327\" x2=\"309\" y2=\"57\" stroke=\"#1663ac\" stroke-width=\"1.6\" stroke-dasharray=\"4 4\"/><line x1=\"39\" y1=\"147\" x2=\"219\" y2=\"327\" stroke=\"#007768\" stroke-width=\"1.6\" stroke-dasharray=\"4 4\"/><line x1=\"129\" y1=\"237\" x2=\"264\" y2=\"102\" stroke=\"#b44518\" stroke-width=\"3.3\" /><path fill=\"#b44518\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(264 102) rotate(-45)\"/><line x1=\"129\" y1=\"237\" x2=\"174\" y2=\"192\" stroke=\"#1663ac\" stroke-width=\"4\" /><path fill=\"#1663ac\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(174 192) rotate(-45)\"/><line x1=\"129\" y1=\"237\" x2=\"174\" y2=\"282\" stroke=\"#007768\" stroke-width=\"4\" /><path fill=\"#007768\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(174 282) rotate(45)\"/><line x1=\"356\" y1=\"91\" x2=\"382\" y2=\"91\" stroke=\"#1663ac\" stroke-width=\"4\" /><text x=\"356\" y=\"112\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"start\">v = (1, 1)</text><line x1=\"356\" y1=\"152\" x2=\"382\" y2=\"152\" stroke=\"#007768\" stroke-width=\"4\" /><text x=\"356\" y=\"173\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"start\">w = (1, −1)</text><line x1=\"356\" y1=\"213\" x2=\"382\" y2=\"213\" stroke=\"#b44518\" stroke-width=\"4\" /><text x=\"356\" y=\"234\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"start\">Av = (3, 3)</text><text x=\"435\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">Aw = w</text></svg>"
+    },
+    "th": {
+      "title": "ค่าเฉพาะและเวกเตอร์เฉพาะ",
+      "subtitle": "ค้นหาแนวที่เมทริกซ์เพียงย่อ ขยาย หรือกลับทิศ",
+      "hook": "ทำไม A = [2 1 / 1 2] ทำให้ลูกศร (1,1) ยาวสามเท่า แต่ (1,−1) ไม่ขยับ",
+      "intuition": [
+        "ลูกศรทั่วไปเปลี่ยนทั้งขนาดและแนว แต่บางแนวมีภาพอยู่บนเส้นเดิมรวมถึงกรณีที่ภาพเป็นศูนย์ เราใช้แนวเหล่านี้แยกการทำงานที่ซับซ้อน"
+      ],
+      "prerequisites": [
+        {
+          "question": "det [a b / c d] คืออะไร",
+          "explanation": "ad − bc โดย / แบ่งแถว"
+        },
+        {
+          "question": "ระบบจัตุรัส Mv = 0 มีคำตอบไม่ศูนย์เมื่อไร",
+          "explanation": "เมื่อ det M = 0 เพราะคอลัมน์พึ่งพากัน"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "λ, v",
+          "meaning": "แลมบ์ดาคือตัวคูณหรือค่าเฉพาะ ส่วน v คือเวกเตอร์เฉพาะที่ไม่เป็นศูนย์"
+        },
+        {
+          "term": "I, tr A",
+          "meaning": "เมทริกซ์เอกลักษณ์และผลรวมทแยงหลักของ A"
+        },
+        {
+          "term": "AM, GM",
+          "meaning": "จำนวนครั้งที่เป็นราก และมิติของปริภูมิเฉพาะของรากนั้น"
+        }
+      ],
+      "model": [
+        {
+          "heading": "ทดสอบ Av = λv",
+          "body": [
+            "คูณ A กับ v แล้วดูว่ามีตัวคูณเดียวที่ตรงทุกพิกัดหรือไม่ ถ้า λ ติดลบลูกศรกลับทิศ ถ้า λ = 0 ภาพยุบที่จุดกำเนิด ส่วน v = 0 ต้องตัดทิ้งเพราะใช้ได้กับทุก λ"
+          ]
+        },
+        {
+          "heading": "สร้างระบบเอกพันธ์",
+          "body": [
+            "ย้ายข้างเป็น (A − λI)v = 0 ต้องมีคำตอบไม่ศูนย์ จึงแก้ det(A − λI) = 0 ก่อน แล้วแทนทีละรากเพื่อหานัลสเปซ เวกเตอร์ไม่ศูนย์ทุกตัวในนั้นใช้ได้",
+            "ในกรณี 2 × 2 ได้ λ² − tr(A)λ + det A = 0 ใช้ m = tr(A)/2 จะได้ λ = m ± √(m² − det A) ถ้าใต้รากติดลบไม่มีค่าเฉพาะจริง เมื่อแถวไม่ศูนย์คือ (p,q) ลอง v = (−q,p) แล้วตรวจทุกแถว"
+          ]
+        },
+        {
+          "heading": "นับมิติของคำตอบ",
+          "body": [
+            "เมทริกซ์สามเหลี่ยมมีค่าเฉพาะบนทแยงเพราะดีเทอร์มิแนนต์เป็นผลคูณทแยง สำหรับแต่ละราก 1 ≤ GM ≤ AM หาก GM น้อยกว่า AM จะได้เวกเตอร์อิสระไม่ครบฐาน",
+            "การเปลี่ยนฐาน B = P⁻¹AP เมื่อ P ผกผันได้รักษาค่าเฉพาะไว้ เพราะถ้า Av = λv แล้ว B(P⁻¹v) = λ(P⁻¹v) พิกัดเปลี่ยนแต่ตัวคูณเดิม",
+            "ต่อยอดสำหรับระบบต่อเนื่อง x′ = Ax เมื่อ A จริงขนาด 2 × 2 และ x′ คืออนุพันธ์ตามเวลา จุดกำเนิดเสถียรแบบลู่เข้าเมื่อและเฉพาะเมื่อ tr A < 0 และ det A > 0 ซึ่งทำให้ส่วนจริงของค่าเฉพาะทั้งสองติดลบ เกณฑ์นี้ต่างจากระบบเวลาไม่ต่อเนื่องในบทถัดไป"
+          ]
+        }
+      ],
+      "outcomes": [
+        "ตรวจคู่เฉพาะ",
+        "หาค่าและทิศจากสมการ",
+        "แยกรากซ้ำจากจำนวนแนวอิสระ"
+      ],
+      "workedExamples": [
+        {
+          "question": "หาคู่เฉพาะของ A ในรูป",
+          "steps": [
+            "(2 − λ)² − 1 = (λ − 3)(λ − 1) = 0",
+            "ที่ 3 ได้ −x + y = 0 ที่ 1 ได้ x + y = 0 เลือก x = 1 ทั้งคู่"
+          ],
+          "answer": "λ = 3, v = (1,1) และ λ = 1, v = (1,−1)",
+          "check": "3 + 1 = tr A = 4, 3×1 = det A = 3"
+        },
+        {
+          "question": "ตรวจ J = [2 1 / 0 2] มีเวกเตอร์เฉพาะอิสระกี่ตัว",
+          "steps": [
+            "(2 − λ)² = 0 ⇒ λ = 2",
+            "(J − 2I)(x,y) = (y,0) จึงบังคับ y = 0 เหลือเพียงแนวนอน"
+          ],
+          "answer": "AM = 2, GM = 1",
+          "check": "J(1,0) = (2,0) แต่ J(0,1) = (1,2) ออกจากแนวเดิม"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ตัดค่าเฉพาะศูนย์ทิ้ง",
+          "correction": "ห้ามศูนย์เฉพาะเวกเตอร์ตั้งต้น"
+        },
+        {
+          "mistake": "คาดว่าทุกเมทริกซ์มีฐานเฉพาะจริง",
+          "correction": "การหมุน 90° ในระนาบไม่มีแนวจริงคงเดิม"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "(2,2) เป็นเวกเตอร์เฉพาะของ A ในรูปไหม",
+          "hint": "ลองคูณ",
+          "solution": [
+            "A(2,2) = (6,6)",
+            "(6,6) = 3(2,2)"
+          ],
+          "answer": "ใช่ λ = 3"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "หา λ ของ [4 2 / 0 −1]",
+          "hint": "เมทริกซ์สามเหลี่ยม",
+          "solution": [
+            "(4 − λ)(−1 − λ) = 0",
+            "λ = 4 หรือ λ = −1"
+          ],
+          "answer": "4, −1"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ถ้าทำ A ซ้ำสองครั้งกับ (1,1) จะได้อะไร",
+          "hint": "ใช้ตัวคูณเดิม",
+          "solution": [
+            "A(1,1) = (3,3)",
+            "3(3,3) = (9,9)"
+          ],
+          "answer": "(9,9)"
+        }
+      ],
+      "recap": [
+        "แนวทแยงสองแนวของรูปมีตัวคูณ 3 และ 1",
+        "รากซ้ำต้องตรวจมิติของนัลสเปซเสมอ"
+      ],
+      "exitCheck": [
+        {
+          "question": "Av = −2v เมื่อ v ≠ 0 แปลว่าอะไร",
+          "hint": "ดูเครื่องหมายและขนาด",
+          "solution": "กลับทิศและยาว 2 เท่า",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "(0,1) เป็นเวกเตอร์เฉพาะของ A ในรูปไหม",
+          "hint": "อ่านคอลัมน์หลัง",
+          "solution": "ไม่ (1,2) ไม่ใช่ผลคูณสเกลาร์ของ (0,1)",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "I ขนาด 2 × 2 มี GM ของ 1 เท่าไร",
+          "hint": "ทุกแนวคงเดิม",
+          "solution": "2 เพราะนัลสเปซของ I − I เป็นทั้งระนาบ",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "3 + 1 = tr A = 4, 3×1 = det A = 3"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "J(1,0) = (2,0) แต่ J(0,1) = (1,2) ออกจากแนวเดิม"
+        },
+        {
+          "item": "ตรวจแบบฝึกอีกทาง",
+          "method": "คูณ A กับ (3,3) ทีละแถวได้ 6 + 3 และ 3 + 6 เท่ากับ 9 ทั้งคู่"
+        }
+      ],
+      "visual": {
+        "axes": "แกนจริง x,y ไร้หน่วย",
+        "controls": "ปรับ v = (x,y) แล้ววาด Av",
+        "predict": "ถ้าเปลี่ยนเครื่องหมายพิกัดหลังของ (1,1) จะเกิดอะไร",
+        "observe": "ตัวคูณเปลี่ยนจาก 3 เป็น 1",
+        "alt": "แนว (1,1) ยาวไปถึง (3,3) ส่วน (1,−1) อยู่ที่เดิม"
+      }
+    },
+    "en": {
+      "title": "Eigenvalues and eigenvectors",
+      "subtitle": "Find directions a matrix scales, reverses or collapses.",
+      "hook": "Why does A = [2 1 / 1 2] triple the arrow (1,1) yet leave (1,−1) unchanged?",
+      "intuition": [
+        "Most arrows change length and direction. Some map onto their original line, possibly to zero. These directions separate a complicated action into simpler pieces."
+      ],
+      "prerequisites": [
+        {
+          "question": "Find det [a b / c d].",
+          "explanation": "ad − bc with slash separating rows."
+        },
+        {
+          "question": "When does square Mv = 0 admit a nonzero solution?",
+          "explanation": "When det M = 0 because its columns are dependent."
+        }
+      ],
+      "glossary": [
+        {
+          "term": "λ, v",
+          "meaning": "Lambda is the scale or eigenvalue. Its eigenvector v must be nonzero."
+        },
+        {
+          "term": "I, tr A",
+          "meaning": "Identity matrix and sum of diagonal entries of A."
+        },
+        {
+          "term": "AM, GM",
+          "meaning": "Root multiplicity and dimension of the corresponding eigenspace."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Test Av = λv",
+          "body": [
+            "Compute Av and test one multiplier across every component. Negative λ reverses direction and λ = 0 collapses it. Exclude v = 0 because it would work for every λ."
+          ]
+        },
+        {
+          "heading": "Build a homogeneous system",
+          "body": [
+            "Rearrange to (A − λI)v = 0. A nonzero solution requires det(A − λI) = 0. Solve for roots first, then find the null space at each root. Every nonzero member works.",
+            "For 2 × 2 matrices, λ² − tr(A)λ + det A = 0. Put m = tr(A)/2 to obtain λ = m ± √(m² − det A). A negative radicand gives no real eigenvalue. For a nonzero row (p,q) try v = (−q,p) and check all rows."
+          ]
+        },
+        {
+          "heading": "Count solution dimensions",
+          "body": [
+            "Triangular matrices have diagonal eigenvalues because the determinant multiplies diagonal entries. Each root satisfies 1 ≤ GM ≤ AM. A deficit in GM prevents a full eigenbasis.",
+            "Changing basis to B = P⁻¹AP for invertible P preserves eigenvalues. If Av = λv then B(P⁻¹v) = λ(P⁻¹v). Coordinates change while the scale remains.",
+            "For a continuous system x′ = Ax with real 2 × 2 A and time derivative x′, the origin is asymptotically stable exactly when tr A < 0 and det A > 0. Both eigenvalues then have negative real parts. Discrete updates use a different test in the next lesson."
+          ]
+        }
+      ],
+      "outcomes": [
+        "Check an eigenpair.",
+        "Solve for values and directions.",
+        "Distinguish repeated roots from independent directions."
+      ],
+      "workedExamples": [
+        {
+          "question": "Find the eigenpairs for the illustrated A.",
+          "steps": [
+            "(2 − λ)² − 1 = (λ − 3)(λ − 1) = 0",
+            "At 3 solve −x + y = 0. At 1 solve x + y = 0. Choose x = 1 for both."
+          ],
+          "answer": "λ = 3, v = (1,1) and λ = 1, v = (1,−1)",
+          "check": "3 + 1 = tr A = 4, 3×1 = det A = 3"
+        },
+        {
+          "question": "How many independent eigenvectors does J = [2 1 / 0 2] have?",
+          "steps": [
+            "(2 − λ)² = 0 ⇒ λ = 2",
+            "(J − 2I)(x,y) = (y,0) forces y = 0, leaving only the horizontal line."
+          ],
+          "answer": "AM = 2, GM = 1",
+          "check": "J(1,0) = (2,0) but J(0,1) = (1,2) changes its line."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Discarding zero eigenvalues",
+          "correction": "Only the input eigenvector must be nonzero."
+        },
+        {
+          "mistake": "Expecting a real eigenbasis for every matrix",
+          "correction": "A planar 90° rotation preserves no real line."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Is (2,2) an eigenvector of the plotted A?",
+          "hint": "Multiply directly.",
+          "solution": [
+            "A(2,2) = (6,6)",
+            "(6,6) = 3(2,2)"
+          ],
+          "answer": "Yes, λ = 3."
+        },
+        {
+          "level": "Calculate",
+          "question": "Find λ for [4 2 / 0 −1].",
+          "hint": "Use triangular form.",
+          "solution": [
+            "(4 − λ)(−1 − λ) = 0",
+            "λ = 4 or λ = −1."
+          ],
+          "answer": "4, −1"
+        },
+        {
+          "level": "Apply",
+          "question": "Apply A twice to (1,1). What results?",
+          "hint": "Repeat the multiplier.",
+          "solution": [
+            "A(1,1) = (3,3)",
+            "3(3,3) = (9,9)"
+          ],
+          "answer": "(9,9)"
+        }
+      ],
+      "recap": [
+        "The plotted diagonals have multipliers 3 and 1.",
+        "For a repeated root check its null-space dimension."
+      ],
+      "exitCheck": [
+        {
+          "question": "Interpret Av = −2v with v ≠ 0.",
+          "hint": "Inspect sign and magnitude.",
+          "solution": "Reverse and scale length by 2.",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Is (0,1) an eigenvector of the plotted A?",
+          "hint": "Read the last column.",
+          "solution": "No. (1,2) is not a multiple of (0,1).",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "For the 2 × 2 identity what is GM at 1?",
+          "hint": "Every direction stays fixed.",
+          "solution": "2 because the null space of I − I is the plane.",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "3 + 1 = tr A = 4, 3×1 = det A = 3"
+        },
+        {
+          "item": "Second example check",
+          "method": "J(1,0) = (2,0) but J(0,1) = (1,2) changes its line."
+        },
+        {
+          "item": "Independent practice check",
+          "method": "Direct rows on (3,3) give 6 + 3 and 3 + 6, both 9."
+        }
+      ],
+      "visual": {
+        "axes": "Unitless real x,y.",
+        "controls": "Adjust v = (x,y) and plot Av.",
+        "predict": "What if the last coordinate of (1,1) changes sign?",
+        "observe": "The multiplier changes from 3 to 1.",
+        "alt": "The (1,1) arrow extends to (3,3) and (1,−1) stays put."
+      }
+    }
+  },
+  {
+    "id": "diagonalization",
+    "subjectId": "linear-algebra",
+    "group": null,
+    "number": 10,
+    "level": "Advanced",
+    "sources": [
+      {
+        "title": "Interactive Linear Algebra · Diagonalization",
+        "url": "https://textbooks.math.gatech.edu/ila/diagonalization.html",
+        "scope": "Diagonalization"
+      },
+      {
+        "title": "Interactive Linear Algebra · Stochastic Matrices",
+        "url": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+        "scope": "Stochastic Matrices"
+      },
+      {
+        "title": "MIT OCW · Diagonalization and powers",
+        "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/d05795355f5cbe35356a4a1b39658336_MIT18_06SCF11_Ses2.9sum.pdf#page=3",
+        "scope": "MIT OCW · Diagonalization and powers"
+      }
+    ],
+    "visualSpec": {
+      "type": "powers",
+      "formula": "A = [2 1 / 1 2], Aᵏ(1,0)",
+      "x": [
+        0,
+        5
+      ],
+      "y": [
+        0,
+        130
+      ],
+      "controls": [
+        {
+          "symbol": "k",
+          "min": 0,
+          "max": 5,
+          "step": 1,
+          "initial": 3
+        }
+      ],
+      "points": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          5,
+          4
+        ],
+        [
+          3,
+          14,
+          13
+        ],
+        [
+          4,
+          41,
+          40
+        ],
+        [
+          5,
+          122,
+          121
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"270\" y=\"32\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">Aᵏ (1, 0)</text><text x=\"76\" y=\"65\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">k</text><text x=\"182\" y=\"65\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">xₖ</text><text x=\"264\" y=\"65\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">yₖ</text><text x=\"412\" y=\"65\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">xₖ + yₖ</text><rect x=\"24\" y=\"77\" width=\"492\" height=\"39\" rx=\"7\" fill=\"#eaf1f6\"/><text x=\"76\" y=\"103\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><text x=\"182\" y=\"103\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">1</text><text x=\"264\" y=\"103\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">0</text><rect x=\"320\" y=\"89\" width=\"0.74\" height=\"15\" rx=\"2\" fill=\"#b44518\"/><rect x=\"24\" y=\"121\" width=\"492\" height=\"39\" rx=\"7\" fill=\"#eaf1f6\"/><text x=\"76\" y=\"147\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><text x=\"182\" y=\"147\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">2</text><text x=\"264\" y=\"147\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">1</text><rect x=\"320\" y=\"133\" width=\"2.2199999999999998\" height=\"15\" rx=\"2\" fill=\"#b44518\"/><rect x=\"24\" y=\"165\" width=\"492\" height=\"39\" rx=\"7\" fill=\"#eaf1f6\"/><text x=\"76\" y=\"191\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><text x=\"182\" y=\"191\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">5</text><text x=\"264\" y=\"191\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">4</text><rect x=\"320\" y=\"177\" width=\"6.66\" height=\"15\" rx=\"2\" fill=\"#b44518\"/><rect x=\"24\" y=\"209\" width=\"492\" height=\"39\" rx=\"7\" fill=\"#d1f3ea\"/><text x=\"76\" y=\"235\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><text x=\"182\" y=\"235\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">14</text><text x=\"264\" y=\"235\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">13</text><rect x=\"320\" y=\"221\" width=\"19.98\" height=\"15\" rx=\"2\" fill=\"#b44518\"/><rect x=\"24\" y=\"253\" width=\"492\" height=\"39\" rx=\"7\" fill=\"#eaf1f6\"/><text x=\"76\" y=\"279\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><text x=\"182\" y=\"279\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">41</text><text x=\"264\" y=\"279\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">40</text><rect x=\"320\" y=\"265\" width=\"59.94\" height=\"15\" rx=\"2\" fill=\"#b44518\"/><rect x=\"24\" y=\"297\" width=\"492\" height=\"39\" rx=\"7\" fill=\"#eaf1f6\"/><text x=\"76\" y=\"323\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">5</text><text x=\"182\" y=\"323\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">122</text><text x=\"264\" y=\"323\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">121</text><rect x=\"320\" y=\"309\" width=\"179.82\" height=\"15\" rx=\"2\" fill=\"#b44518\"/></svg>"
+    },
+    "th": {
+      "title": "การทำให้เป็นเมทริกซ์ทแยงและการยกกำลัง",
+      "subtitle": "แยกสถานะออกเป็นแนวอิสระก่อนทำซ้ำ",
+      "hook": "ถ้าทำ A = [2 1 / 1 2] ซ้ำ 3 ครั้งกับ (1,0) มีวิธีทำนายผลโดยไม่คูณเต็มทุกครั้งไหม",
+      "intuition": [
+        "ใช้เวกเตอร์เฉพาะเป็นแกนใหม่ แต่ละแกนจะขยายด้วยตัวเลขเดียว งานยกกำลังเมทริกซ์จึงกลายเป็นยกกำลังตัวเลขแล้วนำส่วนประกอบมารวม"
+      ],
+      "prerequisites": [
+        {
+          "question": "ถ้า Av = 3v แล้ว A²v เท่าไร",
+          "explanation": "A(3v) = 3Av = 9v"
+        },
+        {
+          "question": "ทำไมฐานต้องอิสระ",
+          "explanation": "เพื่อให้พิกัดไม่กำกวมและเมทริกซ์ฐานจัตุรัสผกผันได้"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "X, Λ",
+          "meaning": "คอลัมน์ X เป็นเวกเตอร์เฉพาะอิสระ Λ เป็นทแยงของค่าเฉพาะในลำดับเดียวกัน"
+        },
+        {
+          "term": "X⁻¹, I",
+          "meaning": "ผกผันเปลี่ยนพิกัดมาตรฐานไปฐานเฉพาะ I คงทุกเวกเตอร์ไว้"
+        },
+        {
+          "term": "k, uₖ",
+          "meaning": "จำนวนรอบเต็มไม่ติดลบและเวกเตอร์สถานะหลังรอบ k"
+        }
+      ],
+      "model": [
+        {
+          "heading": "จัดคู่ให้ตรง",
+          "body": [
+            "นำสมการ Avᵢ = λᵢvᵢ มาวางเรียงกันได้ AX = XΛ ถ้าเมทริกซ์ขนาด n × n มีเวกเตอร์เฉพาะอิสระ n ตัว จึงคูณขวาด้วย X⁻¹ ได้ A = XΛX⁻¹",
+            "ค่าเฉพาะต่างกันครบ n ค่ารับประกันฐาน แต่รากซ้ำก็ทำได้ถ้ามีเวกเตอร์อิสระพอ เช่น I ส่วน [1 1 / 0 1] มีแนวเดียวจึงทำไม่ได้ เครื่องหมาย / แบ่งแถว"
+          ]
+        },
+        {
+          "heading": "เปลี่ยนฐานเพียงสองครั้ง",
+          "body": [
+            "คูณ A กับตัวเอง X⁻¹X ที่อยู่ตรงกลางหักล้างเป็น I จึงได้ Aᵏ = XΛᵏX⁻¹ สำหรับ k ≥ 1 ส่วน A⁰ = I ขั้นตอนคือหา X⁻¹u₀ คูณแต่ละค่าด้วย λᵢᵏ แล้วคูณ X กลับ"
+          ]
+        },
+        {
+          "heading": "ดูขนาดตัวคูณ",
+          "body": [
+            "สำหรับ uₖ₊₁ = Auₖ ในฐานเฉพาะ ส่วนที่มี ∣λ∣ < 1 ลดสู่ศูนย์ ถ้า ∣λ∣ > 1 ส่วนเริ่มไม่ศูนย์จะโต เมื่อ λ = −1 จะสลับเครื่องหมาย โหมดที่ไม่มีในสถานะเริ่มจะไม่เกิดเอง",
+            "ระบบต่อเนื่อง du/dt = Au ใช้ e^(λt) แทน λᵏ เพราะอนุพันธ์ของ e^(λt) เท่ากับ λe^(λt) เมื่อ t เป็นเวลา ต้องใช้ λ หน่วยผกผันเวลา",
+            "ในตัวอย่างระบบผสม คอลัมน์แต่ละคอลัมน์บอกสัดส่วนที่ย้ายจากสถานะเดิมไปแต่ละปลายทาง จึงไม่ติดลบและรวมได้ 1 เมื่อคูณกับคอลัมน์สัดส่วนจะรักษายอดรวม จุดคงตัวต้องมี Mu = u จึงมองหาแนว λ = 1 แล้วปรับผลรวมเป็น 1"
+          ]
+        },
+        {
+          "heading": "กรณีไม่มีฐานเฉพาะครบ",
+          "body": [
+            "ทฤษฎีเคย์ลีย์–แฮมิลตันให้ A² = tr(A)A − det(A)I สำหรับ 2 × 2 โดย tr คือผลรวมทแยงและ det คือดีเทอร์มิแนนต์ จึงลดกำลังได้แม้เมทริกซ์มีแนวเฉพาะไม่ครบ ตัวอย่าง J = I + N ที่ N² = 0 ให้ Jᵏ = I + kN เพราะพจน์กำลังสูงกว่าหายไป"
+          ]
+        }
+      ],
+      "outcomes": [
+        "ประกอบ X และ Λ",
+        "คำนวณกำลังผ่านฐานเฉพาะ",
+        "วิเคราะห์ระบบที่ทำซ้ำ"
+      ],
+      "workedExamples": [
+        {
+          "question": "หาสถานะรอบ 3 ในรูป",
+          "steps": [
+            "แนว (1,1) มี λ = 3 แนว (1,−1) มี λ = 1 เริ่มด้วยน้ำหนัก 1/2 ทั้งคู่",
+            "3³ = 27 จึงได้ (27/2)(1,1) + (1/2)(1,−1)"
+          ],
+          "answer": "(14,13)",
+          "check": "ทำซ้ำจริง (1,0) → (2,1) → (5,4) → (14,13)"
+        },
+        {
+          "question": "ให้ M = [0.75 0.25 / 0.25 0.75] แบ่งสัดส่วนเริ่ม (1,0) หลัง 2 รอบเหลือเท่าไร",
+          "steps": [
+            "ใช้แนวเดิม ตัวคูณได้ 1 และ 0.5 โดยคูณ M กับแต่ละแนว",
+            "(1/2)(1,1) + (0.5²/2)(1,−1)"
+          ],
+          "answer": "(0.625,0.375)",
+          "check": "M(0.75,0.25) = (0.625,0.375) ผลรวมยังเป็น 1"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ยกกำลังทีละช่องของ A",
+          "correction": "ยกกำลังเฉพาะค่าบนทแยงของ Λ และคงศูนย์นอกทแยง"
+        },
+        {
+          "mistake": "สลับคอลัมน์ X อย่างเดียว",
+          "correction": "สลับค่าเฉพาะตามด้วย"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "diag(4,4) มีฐานเฉพาะไหม",
+          "hint": "ลองแกนหลัก",
+          "solution": [
+            "(1,0) → (4,0)",
+            "(0,1) → (0,4)"
+          ],
+          "answer": "มี"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "หา A²(1,−1) ในรูป",
+          "hint": "ตรวจตัวคูณ",
+          "solution": [
+            "A(1,−1) = (1,−1)",
+            "1² = 1"
+          ],
+          "answer": "(1,−1)"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ใช้ F = [1 1 / 1 0] อัปเดตฟีโบนัชชีจาก (1,0) สองรอบ",
+          "hint": "คู่องค์ประกอบใหม่คือผลบวกกับค่าหน้าเดิม",
+          "solution": [
+            "F(1,0) = (1,1)",
+            "F(1,1) = (2,1)"
+          ],
+          "answer": "(2,1)"
+        }
+      ],
+      "recap": [
+        "รอบที่ 3 ได้ (14,13) เพราะมีทั้งโหมดขยายและโหมดคงตัว",
+        "ต้องตรวจว่าเวกเตอร์เฉพาะสร้างฐานก่อนใช้สูตร"
+      ],
+      "exitCheck": [
+        {
+          "question": "ถ้า AX = XΛ และ X ผกผันได้ หา A",
+          "hint": "คูณทางขวา",
+          "solution": "A = XΛX⁻¹",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "ถ้า Av = −2v หา A³v",
+          "hint": "ยกกำลังตัวคูณ",
+          "solution": "(−2)³v = −8v",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ระบบผสม M เข้าใกล้อะไรจาก (1,0)",
+          "hint": "ดู 0.5ᵏ",
+          "solution": "0.5ᵏ → 0 เหลือ (0.5,0.5)",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "ทำซ้ำจริง (1,0) → (2,1) → (5,4) → (14,13)"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "M(0.75,0.25) = (0.625,0.375) ผลรวมยังเป็น 1"
+        },
+        {
+          "item": "ตรวจแบบฝึกอีกทาง",
+          "method": "F² = [2 1 / 1 1] คอลัมน์แรกคือ (2,1)"
+        }
+      ],
+      "visual": {
+        "axes": "แกนนอนรอบ k แกนตั้งค่าสองพิกัดไร้หน่วย",
+        "controls": "เลือกจำนวนรอบเต็ม",
+        "predict": "ส่วนต่างสองพิกัดเพิ่มขึ้นไหม",
+        "observe": "ผลต่างคงที่ 1 เพราะแนวผลต่างมีตัวคูณ 1",
+        "alt": "ผลคู่อันดับรอบ 0 ถึง 5 คือ (1,0), (2,1), (5,4), (14,13), (41,40), (122,121)"
+      }
+    },
+    "en": {
+      "title": "Diagonalization and powers",
+      "subtitle": "Resolve a state into independent directions before iterating.",
+      "hook": "Can we apply A = [2 1 / 1 2] to (1,0) for 3 steps without repeated full multiplication?",
+      "intuition": [
+        "Use eigenvectors as new axes. Each axis scales by one number. Raise the scales to powers, then recombine the parts."
+      ],
+      "prerequisites": [
+        {
+          "question": "If Av = 3v, find A²v.",
+          "explanation": "A(3v) = 3Av = 9v"
+        },
+        {
+          "question": "Why must a basis be independent?",
+          "explanation": "This ensures unique coordinates and an invertible square basis matrix."
+        }
+      ],
+      "glossary": [
+        {
+          "term": "X, Λ",
+          "meaning": "Columns of X are independent eigenvectors. Λ lists their eigenvalues diagonally in matching order."
+        },
+        {
+          "term": "X⁻¹, I",
+          "meaning": "The inverse converts standard to eigenbasis coordinates. I preserves every vector."
+        },
+        {
+          "term": "k, uₖ",
+          "meaning": "Nonnegative integer step count and state at step k."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Match each pair",
+          "body": [
+            "Stack the equations Avᵢ = λᵢvᵢ to obtain AX = XΛ. With n independent eigenvectors for an n × n matrix, multiply on the right by X⁻¹ to get A = XΛX⁻¹.",
+            "Having n distinct eigenvalues guarantees a basis. Repetition also works with enough independent vectors, as for I. The shear [1 1 / 0 1] has only one eigenline and fails. A slash separates rows."
+          ]
+        },
+        {
+          "heading": "Change basis only twice",
+          "body": [
+            "Multiplying copies of A cancels internal X⁻¹X pairs to I. Thus Aᵏ = XΛᵏX⁻¹ for k ≥ 1 and A⁰ = I. Compute X⁻¹u₀, scale each entry by λᵢᵏ and map back with X."
+          ]
+        },
+        {
+          "heading": "Inspect multiplier magnitudes",
+          "body": [
+            "For uₖ₊₁ = Auₖ in an eigenbasis, components with ∣λ∣ < 1 decay. For ∣λ∣ > 1 a nonzero initial component grows. A multiplier −1 alternates signs. An absent initial mode stays absent.",
+            "For continuous du/dt = Au use e^(λt) instead of λᵏ because its derivative is λe^(λt). When t represents time, λ has inverse-time units.",
+            "In the mixing example each column contains nonnegative fractions moving from one source state to each destination and sums to 1. Multiplication preserves the total. A steady share vector satisfies Mu = u, so look for λ = 1 and normalize the entries to sum to 1."
+          ]
+        },
+        {
+          "heading": "When an eigenbasis is missing",
+          "body": [
+            "Cayley–Hamilton gives A² = tr(A)A − det(A)I for 2 × 2 matrices, using trace and determinant. This reduces powers even without a full eigenbasis. For example the Jordan block J = I + N with N² = 0 gives Jᵏ = I + kN because higher terms vanish."
+          ]
+        }
+      ],
+      "outcomes": [
+        "Assemble X and Λ.",
+        "Compute powers in eigen-coordinates.",
+        "Interpret repeated systems."
+      ],
+      "workedExamples": [
+        {
+          "question": "Find step 3 in the graph.",
+          "steps": [
+            "Direction (1,1) has λ = 3 and (1,−1) has λ = 1. Both initial weights are 1/2.",
+            "Since 3³ = 27, combine (27/2)(1,1) + (1/2)(1,−1)."
+          ],
+          "answer": "(14,13)",
+          "check": "Direct iteration (1,0) → (2,1) → (5,4) → (14,13)."
+        },
+        {
+          "question": "A mixing matrix M = [0.75 0.25 / 0.25 0.75] starts at (1,0). Find the shares after 2 steps.",
+          "steps": [
+            "Applying M to the same directions gives multipliers 1 and 0.5.",
+            "(1/2)(1,1) + (0.5²/2)(1,−1)"
+          ],
+          "answer": "(0.625,0.375)",
+          "check": "M(0.75,0.25) = (0.625,0.375). The sum stays 1."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Powering each entry of A",
+          "correction": "Power the diagonal of Λ and keep off-diagonal zeros."
+        },
+        {
+          "mistake": "Reordering only X",
+          "correction": "Reorder the eigenvalues to match."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Does diag(4,4) have an eigenbasis?",
+          "hint": "Test the coordinate axes.",
+          "solution": [
+            "(1,0) → (4,0)",
+            "(0,1) → (0,4)"
+          ],
+          "answer": "Yes."
+        },
+        {
+          "level": "Calculate",
+          "question": "Find A²(1,−1) for the illustrated A.",
+          "hint": "Check its scale.",
+          "solution": [
+            "A(1,−1) = (1,−1)",
+            "1² = 1"
+          ],
+          "answer": "(1,−1)"
+        },
+        {
+          "level": "Apply",
+          "question": "Update the Fibonacci state (1,0) twice with F = [1 1 / 1 0].",
+          "hint": "Take the sum and the old first value.",
+          "solution": [
+            "F(1,0) = (1,1)",
+            "F(1,1) = (2,1)"
+          ],
+          "answer": "(2,1)"
+        }
+      ],
+      "recap": [
+        "Step 3 gives (14,13) from a growing and a constant mode.",
+        "Verify an eigenbasis before using the formula."
+      ],
+      "exitCheck": [
+        {
+          "question": "Given AX = XΛ with invertible X, recover A.",
+          "hint": "Multiply on the right.",
+          "solution": "A = XΛX⁻¹",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "If Av = −2v find A³v.",
+          "hint": "Power the scale.",
+          "solution": "(−2)³v = −8v",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Where does M take (1,0) in the limit?",
+          "hint": "Track 0.5ᵏ.",
+          "solution": "As 0.5ᵏ → 0 the result is (0.5,0.5).",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "Direct iteration (1,0) → (2,1) → (5,4) → (14,13)."
+        },
+        {
+          "item": "Second example check",
+          "method": "M(0.75,0.25) = (0.625,0.375). The sum stays 1."
+        },
+        {
+          "item": "Independent practice check",
+          "method": "F² = [2 1 / 1 1] has first column (2,1)."
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal step k and vertical unitless state components.",
+        "controls": "Choose an integer step.",
+        "predict": "Does the coordinate difference grow?",
+        "observe": "The difference stays 1 since the difference mode has scale 1.",
+        "alt": "States from steps 0 to 5 are (1,0), (2,1), (5,4), (14,13), (41,40), (122,121)."
+      }
+    }
+  }
+]

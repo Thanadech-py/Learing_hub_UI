@@ -1,0 +1,1562 @@
+[
+  {
+    "id": "ndt-and-corrosion",
+    "subjectId": "mechanics-of-materials",
+    "group": "materials-manufacturing",
+    "number": 6,
+    "scheduleNote": "Case study summary; no additional week.",
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Materials and Manufacturing Technology — course handouts (TH/EN)",
+        "url": "",
+        "scope": "การตรวจสอบไม่ทำลายและการกัดกร่อน; introductory model and worked calculation."
+      }
+    ],
+    "visualSpec": {
+      "type": "materials-process-model",
+      "controls": [
+        {
+          "symbol": "x",
+          "label": "input value (g·m⁻²·day⁻¹)",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "initial": 5
+        },
+        {
+          "symbol": "factor",
+          "label": "change factor",
+          "min": 0.5,
+          "max": 1.5,
+          "step": 0.1,
+          "initial": 1.0
+        },
+        {
+          "symbol": "t",
+          "label": "time (s)",
+          "min": 1,
+          "max": 120,
+          "step": 1,
+          "initial": 30
+        },
+        {
+          "symbol": "A",
+          "label": "area / amount",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "initial": 20
+        }
+      ],
+      "controlsMode": "specification-only",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"260\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"การตรวจสอบไม่ทำลายและการกัดกร่อน schematic\"><rect width=\"640\" height=\"260\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"24\" y=\"30\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">การตรวจสอบไม่ทำลายและการกัดกร่อน</text><line x1=\"70\" y1=\"210\" x2=\"580\" y2=\"210\" stroke=\"#94a3b8\"/><line x1=\"90\" y1=\"220\" x2=\"90\" y2=\"62\" stroke=\"#94a3b8\"/><text x=\"566\" y=\"229\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">x / process</text><text x=\"45\" y=\"70\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">y / value</text><circle cx=\"156\" cy=\"138\" r=\"13\" fill=\"#ea580c\"/><line x1=\"156\" y1=\"138\" x2=\"231\" y2=\"138\" stroke=\"#ea580c\" stroke-width=\"3\" marker-end=\"url(#a)\"/><line x1=\"156\" y1=\"138\" x2=\"156\" y2=\"80\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"236\" y=\"142\" font-family=\"monospace\" font-size=\"12\" fill=\"#ea580c\">Fx / load</text><text x=\"164\" y=\"85\" font-family=\"monospace\" font-size=\"12\" fill=\"#b91c1c\">Fy</text><rect x=\"365\" y=\"96\" width=\"155\" height=\"92\" rx=\"9\" fill=\"#fff\" stroke=\"#ea580c\" stroke-width=\"2\"/><text x=\"377\" y=\"119\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Model / check</text><text x=\"377\" y=\"143\" font-family=\"monospace\" font-size=\"10\" fill=\"#334155\">CR = Δm/(A t)</text><text x=\"377\" y=\"166\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">0.05 g·m⁻²·day⁻¹</text><rect x=\"24\" y=\"232\" width=\"592\" height=\"18\" rx=\"5\" fill=\"#eff6ff\"/><text x=\"35\" y=\"245\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#1e3a8a\">สูญเสียมวล 0.12 g จากพื้นที่ 0.08 m² ใน 30 day</text><defs><marker id=\"a\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0 0L7 3.5L0 7Z\" fill=\"#ea580c\"/></marker></defs></svg>"
+    },
+    "th": {
+      "title": "การตรวจสอบไม่ทำลายและการกัดกร่อน",
+      "subtitle": "Materials and Manufacturing Technology · บท 06",
+      "hook": "เลือก NDT ให้เหมาะกับชนิดตำหนิและวัสดุ; corrosion เป็นปฏิกิริยาไฟฟ้าเคมีที่ต้องจัดการตามสภาพแวดล้อม ตัวอย่าง: สูญเสียมวล 0.12 g จากพื้นที่ 0.08 m² ใน 30 day จงหาค่าและอธิบายว่าค่านี้ช่วยตัดสินใจอย่างไร.",
+      "outcomes": [
+        "อธิบายความเชื่อมโยงระหว่างโครงสร้าง สมบัติ และกระบวนการผลิตได้",
+        "เลือกสมการ/ข้อมูลให้ตรงกับโจทย์และคำนวณพร้อมหน่วยได้",
+        "ระบุข้อจำกัดและตรวจคำตอบก่อนนำไปใช้ตัดสินใจได้"
+      ],
+      "prerequisites": [
+        {
+          "question": "การแปลงหน่วยหรือสัดส่วนในตัวอย่างนี้ต้องรักษาปริมาณใดให้สอดคล้องกัน?",
+          "explanation": "เขียนหน่วยกำกับทุกตัวแปรและแปลงให้อยู่ในระบบเดียวก่อนแทนค่า; ร้อยละต้องระบุว่าเป็น wt% หรือ vol%."
+        },
+        {
+          "question": "ค่าคำนวณหนึ่งค่าเพียงพอรับรองชิ้นงานจริงหรือไม่?",
+          "explanation": "ไม่พอ ต้องพิจารณาสมมติฐาน ความแปรปรวน กระบวนการ มาตรฐาน และการทดสอบของชิ้นงานจริงด้วย."
+        }
+      ],
+      "intuition": [
+        "เลือก NDT ให้เหมาะกับชนิดตำหนิและวัสดุ; corrosion เป็นปฏิกิริยาไฟฟ้าเคมีที่ต้องจัดการตามสภาพแวดล้อม",
+        "สมการช่วยจัดข้อมูล แต่การเลือกกระบวนการยังต้องดูรูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และความเสี่ยงร่วมกัน."
+      ],
+      "glossary": [
+        {
+          "term": "ตัวแปรและหน่วย",
+          "meaning": "CR: อัตรากัดกร่อนเชิงมวล; Δm: มวลที่หาย; A: พื้นที่; t: เวลา; หน่วยผลลัพธ์ที่คาดหมาย: g·m⁻²·day⁻¹."
+        },
+        {
+          "term": "สมมติฐาน",
+          "meaning": "เงื่อนไขที่ทำให้แบบจำลองใช้ได้; ต้องบอกเมื่อคำตอบนำไปใช้ตัดสินใจจริง"
+        },
+        {
+          "term": "verification",
+          "meaning": "ตรวจคำตอบด้วยการแทนกลับ หน่วย ขอบเขต และข้อมูลต้นทาง"
+        }
+      ],
+      "model": [
+        {
+          "heading": "แบบจำลองและสมมติฐาน",
+          "body": "อ่านนิยามตัวแปรและหน่วยก่อนแทนค่า; สมการ CR = Δm/(A t) ใช้ได้ภายใต้สมมติฐานของบท เช่น องค์ประกอบสม่ำเสมอและข้อมูลเป็นค่าตัวแทนที่กำหนด ไม่ใช่ค่ารับรองวัสดุจริง."
+        },
+        {
+          "heading": "ขั้นเลือกและตรวจ",
+          "body": "เชื่อมโครงสร้าง–สมบัติ–กระบวนการ–สมรรถนะ; เปรียบเทียบตัวเลือกภายใต้ข้อกำหนดเดียวกัน และตรวจหน่วย/ขอบเขต/ความเสี่ยงก่อนสรุป."
+        }
+      ],
+      "visual": {
+        "axes": "แผนภาพบทเฉพาะแสดงข้อมูลเข้า → กระบวนการ/แบบจำลอง → ผลลัพธ์ พร้อมแกน/หน่วยที่ระบุในกรอบ.",
+        "controls": "ปรับค่าตัวแปรที่ระบุใน visualSpec.controls และดูผลคำนวณแบบสัดส่วน; เป็น specification-only.",
+        "predict": "ก่อนคำนวณ ระบุหน่วยผลลัพธ์และสมมติฐานสำคัญหนึ่งข้อ.",
+        "observe": "แทนข้อมูล สูญเสียมวล 0.12 g จากพื้นที่ 0.08 m² ใน 30 day ใน CR = Δm/(A t) ได้ 0.05 g·m⁻²·day⁻¹; ตรวจหน่วยเป็น g·m⁻²·day⁻¹.",
+        "alt": "แผนภาพสำรองแสดง การตรวจสอบไม่ทำลายและการกัดกร่อน: CR = Δm/(A t) → 0.05 g·m⁻²·day⁻¹ (g·m⁻²·day⁻¹) พร้อมป้ายตัวแปรและหน่วย."
+      },
+      "workedExamples": [
+        {
+          "question": "สูญเสียมวล 0.12 g จากพื้นที่ 0.08 m² ใน 30 day",
+          "steps": [
+            "กำหนดข้อมูลและหน่วย: สูญเสียมวล 0.12 g จากพื้นที่ 0.08 m² ใน 30 day.",
+            "เลือกความสัมพันธ์ CR = Δm/(A t); ระบุความหมายตัวแปรจาก glossary.",
+            "แปลงหน่วยให้อยู่ในระบบเดียวและแทนค่าทีละขั้น.",
+            "คำนวณได้ 0.05 g·m⁻²·day⁻¹.",
+            "ตรวจย้อนกลับโดยแทนคำตอบในสมการ ตรวจหน่วยและขนาด; ใช้เป็นผลแบบจำลอง ไม่ใช่การรับรองชิ้นงาน."
+          ],
+          "answer": "0.05 g·m⁻²·day⁻¹",
+          "check": "ผลลัพธ์ควรมีหน่วย g·m⁻²·day⁻¹; แทนกลับและตรวจความสมเหตุสมผล."
+        },
+        {
+          "question": "เปรียบเทียบผลลัพธ์เดียวกันเมื่อเปลี่ยนตัวแปรหลัก 10% (โดยคงสมมติฐานเดิม)",
+          "steps": [
+            "ระบุว่าตัวแปรใดอยู่ในตัวเศษ/ตัวส่วนหรือมีความสัมพันธ์ไม่เชิงเส้น.",
+            "คำนวณค่าฐานจากตัวอย่างก่อน.",
+            "ปรับตัวแปรที่กำหนดเป็น 1.10 เท่า แล้วคำนวณใหม่โดยไม่เปลี่ยนตัวแปรอื่น.",
+            "เทียบผลต่างสัมพัทธ์และอธิบายข้อจำกัดของการเปลี่ยนทีละตัว."
+          ],
+          "answer": "ค่าที่เปลี่ยนตามสัดส่วนตรงจะเพิ่ม 10%; ความสัมพันธ์อื่นให้คำนวณจากสมการจริง.",
+          "check": "ตรวจว่าได้เปลี่ยนเพียงตัวแปรเดียวและใช้หน่วยเดียวกัน."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้หน่วยปนกันหรือสับสน wt% กับ vol%",
+          "correction": "แปลงหน่วยให้สอดคล้อง และเขียนชนิดร้อยละกำกับเสมอ."
+        },
+        {
+          "mistake": "ถือว่าคำตอบสมการรับรองวัสดุ/กระบวนการได้ทันที",
+          "correction": "แยกแบบจำลองเบื้องต้นจากการทดสอบและมาตรฐานจริง."
+        },
+        {
+          "mistake": "เลือกกระบวนการจากต้นทุนอย่างเดียว",
+          "correction": "พิจารณาคุณภาพ ความปลอดภัย รูปทรง ปริมาณผลิต และความเสี่ยงด้วย."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "เพราะเหตุใดต้องระบุหน่วยและสมมติฐานก่อนแทนค่า?",
+          "hint": "ดูว่าความหมายตัวแปรและผลลัพธ์ขึ้นกับสิ่งใด",
+          "solution": [
+            "หน่วยผิดทำให้ผลคำนวณผิดสเกล",
+            "สมมติฐานกำหนดขอบเขตที่แบบจำลองใช้ได้"
+          ],
+          "answer": "เพื่อให้การคำนวณสอดคล้องและไม่ขยายผลเกินขอบเขตแบบจำลอง"
+        },
+        {
+          "level": "Calculate",
+          "question": "คำนวณตัวอย่าง สูญเสียมวล 0.12 g จากพื้นที่ 0.08 m² ใน 30 day โดยใช้ CR = Δm/(A t).",
+          "hint": "แปลงหน่วยให้อยู่ระบบเดียวก่อน",
+          "solution": [
+            "จัดสมการ CR = Δm/(A t)",
+            "แทนค่าและได้ 0.05 g·m⁻²·day⁻¹",
+            "ตรวจหน่วย g·m⁻²·day⁻¹"
+          ],
+          "answer": "0.05 g·m⁻²·day⁻¹"
+        },
+        {
+          "level": "Apply",
+          "question": "ต้องเลือกวัสดุหรือกระบวนการให้ชิ้นงานจริง ควรเก็บข้อมูลเพิ่มอะไรบ้าง?",
+          "hint": "คิดถึงโหลด สภาพแวดล้อม รูปทรง ปริมาณ และการตรวจสอบ",
+          "solution": [
+            "กำหนดแรง/อุณหภูมิ/สภาพแวดล้อมและอายุใช้งาน",
+            "ระบุรูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และข้อกำหนดมาตรฐาน",
+            "ทำชิ้นทดสอบหรือยืนยันกระบวนการก่อนใช้จริง"
+          ],
+          "answer": "ต้องมีข้อกำหนดโหลด/สภาพแวดล้อม รูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และแผนตรวจสอบ"
+        }
+      ],
+      "recap": [
+        "โยงโครงสร้าง สมบัติ กระบวนการ และสมรรถนะ",
+        "ใช้สมการพร้อมหน่วยและสมมติฐาน",
+        "ตรวจผลแบบจำลองและรวบรวมหลักฐานก่อนตัดสินใจจริง"
+      ],
+      "exitCheck": [
+        {
+          "question": "อะไรคือขั้นก่อนแทนค่าในสมการ?",
+          "hint": "ชื่อตัวแปรและหน่วย",
+          "solution": "นิยามข้อมูล หน่วย และสมมติฐาน",
+          "review": "จัดระบบข้อมูลก่อนคำนวณ",
+          "outcome": "กำหนดตัวแปรและหน่วยได้"
+        },
+        {
+          "question": "ผลคำนวณเพียงพอเป็นหลักฐานรับรองหรือไม่?",
+          "hint": "แยกแบบจำลองกับการทดสอบจริง",
+          "solution": "ไม่พอ ต้องตรวจข้อกำหนด มาตรฐาน และผลทดสอบ",
+          "review": "ระบุข้อจำกัดการใช้แบบจำลอง",
+          "outcome": "บอกข้อจำกัดได้"
+        },
+        {
+          "question": "ตรวจคำตอบอย่างไร?",
+          "hint": "ลองแทนกลับ",
+          "solution": "แทนกลับ ตรวจหน่วย ขนาด และสมมติฐาน",
+          "review": "ใช้ substitution และ unit check",
+          "outcome": "ตรวจผลลัพธ์ได้"
+        }
+      ],
+      "verification": [
+        {
+          "item": "ทำเลขซ้ำด้วยการแทนกลับและตรวจหน่วย/สมมติฐาน",
+          "method": "คำนวณอิสระจากข้อมูลตัวอย่าง; ตรวจผลตอบและขอบเขตการใช้แบบจำลอง"
+        }
+      ]
+    },
+    "en": {
+      "title": "การตรวจสอบไม่ทำลายและการกัดกร่อน",
+      "subtitle": "Materials and Manufacturing Technology · Chapter 06",
+      "hook": "Choose NDT for defect type and material; corrosion is an electrochemical reaction managed for its environment. Example: สูญเสียมวล 0.12 g จากพื้นที่ 0.08 m² ใน 30 day. Find the result and explain how it informs a decision.",
+      "outcomes": [
+        "Explain links among structure, properties, and manufacturing process",
+        "Choose a suitable relation and data, then calculate with units",
+        "State limitations and verify a result before using it for a decision"
+      ],
+      "prerequisites": [
+        {
+          "question": "What must remain consistent when converting units or fractions in this example?",
+          "explanation": "Label each variable with units and convert to one system before substitution; distinguish wt% from vol%."
+        },
+        {
+          "question": "Does one computed value certify a real part?",
+          "explanation": "No. Real use also requires assumptions, variation, process controls, standards, and part testing."
+        }
+      ],
+      "intuition": [
+        "Choose NDT for defect type and material; corrosion is an electrochemical reaction managed for its environment.",
+        "Equations organize data, but process selection also considers geometry, volume, quality, cost, and risk."
+      ],
+      "glossary": [
+        {
+          "term": "Variables and units",
+          "meaning": "CR: อัตรากัดกร่อนเชิงมวล; Δm: มวลที่หาย; A: พื้นที่; t: เวลา; expected output unit: g·m⁻²·day⁻¹."
+        },
+        {
+          "term": "Assumption",
+          "meaning": "A condition under which a model applies; state it when using results for decisions."
+        },
+        {
+          "term": "Verification",
+          "meaning": "Check by substitution, units, bounds, and source data"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Model and assumptions",
+          "body": "Read variable definitions and units before substitution; CR = Δm/(A t) applies under the chapter assumptions, such as uniform composition and representative inputs, not as a certified property of a real part."
+        },
+        {
+          "heading": "Selection and checks",
+          "body": "Connect structure, properties, process, and performance; compare candidates against the same requirements and check units, bounds, and risk before concluding."
+        }
+      ],
+      "visual": {
+        "axes": "A chapter-specific diagram shows input → process/model → output, with axes and units identified in callouts.",
+        "controls": "Adjust the variables listed in visualSpec.controls and inspect proportional effects; specification only.",
+        "predict": "Before calculating, name the output unit and one important assumption.",
+        "observe": "Substitute สูญเสียมวล 0.12 g จากพื้นที่ 0.08 m² ใน 30 day into CR = Δm/(A t) to get 0.05 g·m⁻²·day⁻¹; check units of g·m⁻²·day⁻¹.",
+        "alt": "Fallback diagram for การตรวจสอบไม่ทำลายและการกัดกร่อน: CR = Δm/(A t) → 0.05 g·m⁻²·day⁻¹ (g·m⁻²·day⁻¹), with labeled variables and units."
+      },
+      "workedExamples": [
+        {
+          "question": "สูญเสียมวล 0.12 g จากพื้นที่ 0.08 m² ใน 30 day",
+          "steps": [
+            "List the data and units: สูญเสียมวล 0.12 g จากพื้นที่ 0.08 m² ใน 30 day.",
+            "Choose CR = Δm/(A t) and identify each variable from the glossary.",
+            "Convert to consistent units and substitute step by step.",
+            "Calculate 0.05 g·m⁻²·day⁻¹.",
+            "Back-substitute, check units and magnitude; treat this as a model result, not part certification."
+          ],
+          "answer": "0.05 g·m⁻²·day⁻¹",
+          "check": "Expected output unit is g·m⁻²·day⁻¹; back-substitute and check plausibility."
+        },
+        {
+          "question": "Compare the result when the main variable changes by 10%, holding other assumptions fixed.",
+          "steps": [
+            "Identify whether the variable is in the numerator, denominator, or a nonlinear relation.",
+            "Calculate the baseline from the example.",
+            "Change only the selected variable to 1.10 times its value and recalculate.",
+            "Compare relative change and state the limits of a one-factor comparison."
+          ],
+          "answer": "A directly proportional output rises by 10%; otherwise calculate from the actual relation.",
+          "check": "Change only one variable and keep units consistent."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Mixing units or confusing wt% and vol%",
+          "correction": "Convert consistently and label the kind of percentage."
+        },
+        {
+          "mistake": "Treating an equation result as immediate certification",
+          "correction": "Separate a preliminary model from real testing and standards."
+        },
+        {
+          "mistake": "Selecting a process by cost alone",
+          "correction": "Also consider quality, safety, geometry, volume, and risk."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Why state units and assumptions before substitution?",
+          "hint": "Consider variable meaning and output validity.",
+          "solution": [
+            "Wrong units distort the result.",
+            "Assumptions define where the model applies."
+          ],
+          "answer": "To keep calculations consistent and within the model’s scope."
+        },
+        {
+          "level": "Calculate",
+          "question": "Calculate สูญเสียมวล 0.12 g จากพื้นที่ 0.08 m² ใน 30 day with CR = Δm/(A t).",
+          "hint": "Convert to a consistent unit system first.",
+          "solution": [
+            "Set up CR = Δm/(A t)",
+            "Substitute and obtain 0.05 g·m⁻²·day⁻¹",
+            "Check units: g·m⁻²·day⁻¹"
+          ],
+          "answer": "0.05 g·m⁻²·day⁻¹"
+        },
+        {
+          "level": "Apply",
+          "question": "What additional information is needed to select a real material or process?",
+          "hint": "Consider load, environment, geometry, volume, and verification.",
+          "solution": [
+            "Specify loads, temperature/environment, and service life.",
+            "State geometry, production volume, quality, cost, and standards.",
+            "Test samples or validate the process before deployment."
+          ],
+          "answer": "Requirements for loading/environment, geometry, volume, quality, cost, and verification"
+        }
+      ],
+      "recap": [
+        "Connect structure, properties, process, and performance",
+        "Use equations with units and assumptions",
+        "Verify model results and gather evidence before real decisions"
+      ],
+      "exitCheck": [
+        {
+          "question": "What comes before substituting into an equation?",
+          "hint": "Variable names and units.",
+          "solution": "Define data, units, and assumptions.",
+          "review": "Organize the inputs before calculation.",
+          "outcome": "Define variables and units"
+        },
+        {
+          "question": "Does a computed result certify a part?",
+          "hint": "Separate a model from a real test.",
+          "solution": "No; check requirements, standards, and test evidence.",
+          "review": "State model limitations.",
+          "outcome": "Describe limitations"
+        },
+        {
+          "question": "How do you check the result?",
+          "hint": "Try substitution back.",
+          "solution": "Back-substitute and check units, magnitude, and assumptions.",
+          "review": "Use substitution and unit checks.",
+          "outcome": "Verify a result"
+        }
+      ],
+      "verification": [
+        {
+          "item": "Recompute by substitution and check units/assumptions.",
+          "method": "Independently calculate from the example data; check output and model bounds."
+        }
+      ]
+    },
+    "sourceReview": {
+      "syllabusChecked": false,
+      "weeklyMaterialChecked": false,
+      "officialDocsReferenced": false,
+      "officialDocsVerified": false,
+      "keepDraft": true,
+      "webReviewPending": false,
+      "verifiedSources": [
+        "Local Materials and Manufacturing Technology course handouts (TH/EN), supplied in Shared/Transfers/generated; syllabus/week-by-week alignment remains to be confirmed."
+      ],
+      "notes": "Keep Draft until Henry verifies import/render and chapter-specific source alignment. General course PDFs are locally available; numeric examples are illustrative and must not be used as certified material/process data. Controls are specification-only."
+    }
+  },
+  {
+    "id": "composites-ceramics-polymers",
+    "subjectId": "mechanics-of-materials",
+    "group": "materials-manufacturing",
+    "number": 7,
+    "scheduleNote": "Case study summary; no additional week.",
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Materials and Manufacturing Technology — course handouts (TH/EN)",
+        "url": "",
+        "scope": "วัสดุผสม เซรามิก และพอลิเมอร์; introductory model and worked calculation."
+      }
+    ],
+    "visualSpec": {
+      "type": "materials-process-model",
+      "controls": [
+        {
+          "symbol": "y",
+          "label": "second value (kg/m³)",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "initial": 8
+        },
+        {
+          "symbol": "factor",
+          "label": "change factor",
+          "min": 0.5,
+          "max": 1.5,
+          "step": 0.1,
+          "initial": 1.0
+        },
+        {
+          "symbol": "t",
+          "label": "time (s)",
+          "min": 1,
+          "max": 120,
+          "step": 1,
+          "initial": 30
+        },
+        {
+          "symbol": "A",
+          "label": "area / amount",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "initial": 20
+        }
+      ],
+      "controlsMode": "specification-only",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"260\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"วัสดุผสม เซรามิก และพอลิเมอร์ schematic\"><rect width=\"640\" height=\"260\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"24\" y=\"30\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">วัสดุผสม เซรามิก และพอลิเมอร์</text><line x1=\"70\" y1=\"210\" x2=\"580\" y2=\"210\" stroke=\"#94a3b8\"/><line x1=\"90\" y1=\"220\" x2=\"90\" y2=\"62\" stroke=\"#94a3b8\"/><text x=\"566\" y=\"229\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">x / process</text><text x=\"45\" y=\"70\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">y / value</text><circle cx=\"120\" cy=\"142\" r=\"13\" fill=\"#0891b2\"/><line x1=\"120\" y1=\"142\" x2=\"195\" y2=\"142\" stroke=\"#0891b2\" stroke-width=\"3\" marker-end=\"url(#a)\"/><line x1=\"120\" y1=\"142\" x2=\"120\" y2=\"84\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"200\" y=\"146\" font-family=\"monospace\" font-size=\"12\" fill=\"#0891b2\">Fx / load</text><text x=\"128\" y=\"89\" font-family=\"monospace\" font-size=\"12\" fill=\"#b91c1c\">Fy</text><rect x=\"355\" y=\"96\" width=\"155\" height=\"92\" rx=\"9\" fill=\"#fff\" stroke=\"#0891b2\" stroke-width=\"2\"/><text x=\"367\" y=\"119\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Model / check</text><text x=\"367\" y=\"143\" font-family=\"monospace\" font-size=\"10\" fill=\"#334155\">ρ_c = V_fρ_f + V_mρ_m</text><text x=\"367\" y=\"166\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">ρc=1440 kg/m³</text><rect x=\"24\" y=\"232\" width=\"592\" height=\"18\" rx=\"5\" fill=\"#eff6ff\"/><text x=\"35\" y=\"245\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#1e3a8a\">Vf=0.40, ρf=1800, Vm=0.60, ρm=1200 kg/m³</text><defs><marker id=\"a\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0 0L7 3.5L0 7Z\" fill=\"#0891b2\"/></marker></defs></svg>"
+    },
+    "th": {
+      "title": "วัสดุผสม เซรามิก และพอลิเมอร์",
+      "subtitle": "Materials and Manufacturing Technology · บท 07",
+      "hook": "แยกสมบัติของเมทริกซ์กับเสริมแรง; เลือกวัสดุจากความแข็งแรง มวล อุณหภูมิ และโหมดเสียหาย ตัวอย่าง: Vf=0.40, ρf=1800, Vm=0.60, ρm=1200 kg/m³ จงหาค่าและอธิบายว่าค่านี้ช่วยตัดสินใจอย่างไร.",
+      "outcomes": [
+        "อธิบายความเชื่อมโยงระหว่างโครงสร้าง สมบัติ และกระบวนการผลิตได้",
+        "เลือกสมการ/ข้อมูลให้ตรงกับโจทย์และคำนวณพร้อมหน่วยได้",
+        "ระบุข้อจำกัดและตรวจคำตอบก่อนนำไปใช้ตัดสินใจได้"
+      ],
+      "prerequisites": [
+        {
+          "question": "การแปลงหน่วยหรือสัดส่วนในตัวอย่างนี้ต้องรักษาปริมาณใดให้สอดคล้องกัน?",
+          "explanation": "เขียนหน่วยกำกับทุกตัวแปรและแปลงให้อยู่ในระบบเดียวก่อนแทนค่า; ร้อยละต้องระบุว่าเป็น wt% หรือ vol%."
+        },
+        {
+          "question": "ค่าคำนวณหนึ่งค่าเพียงพอรับรองชิ้นงานจริงหรือไม่?",
+          "explanation": "ไม่พอ ต้องพิจารณาสมมติฐาน ความแปรปรวน กระบวนการ มาตรฐาน และการทดสอบของชิ้นงานจริงด้วย."
+        }
+      ],
+      "intuition": [
+        "แยกสมบัติของเมทริกซ์กับเสริมแรง; เลือกวัสดุจากความแข็งแรง มวล อุณหภูมิ และโหมดเสียหาย",
+        "สมการช่วยจัดข้อมูล แต่การเลือกกระบวนการยังต้องดูรูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และความเสี่ยงร่วมกัน."
+      ],
+      "glossary": [
+        {
+          "term": "ตัวแปรและหน่วย",
+          "meaning": "V_f,V_m: สัดส่วนปริมาตร; ρ_f,ρ_m: ความหนาแน่นเฟส; หน่วยผลลัพธ์ที่คาดหมาย: kg/m³."
+        },
+        {
+          "term": "สมมติฐาน",
+          "meaning": "เงื่อนไขที่ทำให้แบบจำลองใช้ได้; ต้องบอกเมื่อคำตอบนำไปใช้ตัดสินใจจริง"
+        },
+        {
+          "term": "verification",
+          "meaning": "ตรวจคำตอบด้วยการแทนกลับ หน่วย ขอบเขต และข้อมูลต้นทาง"
+        }
+      ],
+      "model": [
+        {
+          "heading": "แบบจำลองและสมมติฐาน",
+          "body": "อ่านนิยามตัวแปรและหน่วยก่อนแทนค่า; สมการ ρ_c = V_fρ_f + V_mρ_m ใช้ได้ภายใต้สมมติฐานของบท เช่น องค์ประกอบสม่ำเสมอและข้อมูลเป็นค่าตัวแทนที่กำหนด ไม่ใช่ค่ารับรองวัสดุจริง."
+        },
+        {
+          "heading": "ขั้นเลือกและตรวจ",
+          "body": "เชื่อมโครงสร้าง–สมบัติ–กระบวนการ–สมรรถนะ; เปรียบเทียบตัวเลือกภายใต้ข้อกำหนดเดียวกัน และตรวจหน่วย/ขอบเขต/ความเสี่ยงก่อนสรุป."
+        }
+      ],
+      "visual": {
+        "axes": "แผนภาพบทเฉพาะแสดงข้อมูลเข้า → กระบวนการ/แบบจำลอง → ผลลัพธ์ พร้อมแกน/หน่วยที่ระบุในกรอบ.",
+        "controls": "ปรับค่าตัวแปรที่ระบุใน visualSpec.controls และดูผลคำนวณแบบสัดส่วน; เป็น specification-only.",
+        "predict": "ก่อนคำนวณ ระบุหน่วยผลลัพธ์และสมมติฐานสำคัญหนึ่งข้อ.",
+        "observe": "แทนข้อมูล Vf=0.40, ρf=1800, Vm=0.60, ρm=1200 kg/m³ ใน ρ_c = V_fρ_f + V_mρ_m ได้ ρc=1440 kg/m³; ตรวจหน่วยเป็น kg/m³.",
+        "alt": "แผนภาพสำรองแสดง วัสดุผสม เซรามิก และพอลิเมอร์: ρ_c = V_fρ_f + V_mρ_m → ρc=1440 kg/m³ (kg/m³) พร้อมป้ายตัวแปรและหน่วย."
+      },
+      "workedExamples": [
+        {
+          "question": "Vf=0.40, ρf=1800, Vm=0.60, ρm=1200 kg/m³",
+          "steps": [
+            "กำหนดข้อมูลและหน่วย: Vf=0.40, ρf=1800, Vm=0.60, ρm=1200 kg/m³.",
+            "เลือกความสัมพันธ์ ρ_c = V_fρ_f + V_mρ_m; ระบุความหมายตัวแปรจาก glossary.",
+            "แปลงหน่วยให้อยู่ในระบบเดียวและแทนค่าทีละขั้น.",
+            "คำนวณได้ ρc=1440 kg/m³.",
+            "ตรวจย้อนกลับโดยแทนคำตอบในสมการ ตรวจหน่วยและขนาด; ใช้เป็นผลแบบจำลอง ไม่ใช่การรับรองชิ้นงาน."
+          ],
+          "answer": "ρc=1440 kg/m³",
+          "check": "ผลลัพธ์ควรมีหน่วย kg/m³; แทนกลับและตรวจความสมเหตุสมผล."
+        },
+        {
+          "question": "เปรียบเทียบผลลัพธ์เดียวกันเมื่อเปลี่ยนตัวแปรหลัก 10% (โดยคงสมมติฐานเดิม)",
+          "steps": [
+            "ระบุว่าตัวแปรใดอยู่ในตัวเศษ/ตัวส่วนหรือมีความสัมพันธ์ไม่เชิงเส้น.",
+            "คำนวณค่าฐานจากตัวอย่างก่อน.",
+            "ปรับตัวแปรที่กำหนดเป็น 1.10 เท่า แล้วคำนวณใหม่โดยไม่เปลี่ยนตัวแปรอื่น.",
+            "เทียบผลต่างสัมพัทธ์และอธิบายข้อจำกัดของการเปลี่ยนทีละตัว."
+          ],
+          "answer": "ค่าที่เปลี่ยนตามสัดส่วนตรงจะเพิ่ม 10%; ความสัมพันธ์อื่นให้คำนวณจากสมการจริง.",
+          "check": "ตรวจว่าได้เปลี่ยนเพียงตัวแปรเดียวและใช้หน่วยเดียวกัน."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้หน่วยปนกันหรือสับสน wt% กับ vol%",
+          "correction": "แปลงหน่วยให้สอดคล้อง และเขียนชนิดร้อยละกำกับเสมอ."
+        },
+        {
+          "mistake": "ถือว่าคำตอบสมการรับรองวัสดุ/กระบวนการได้ทันที",
+          "correction": "แยกแบบจำลองเบื้องต้นจากการทดสอบและมาตรฐานจริง."
+        },
+        {
+          "mistake": "เลือกกระบวนการจากต้นทุนอย่างเดียว",
+          "correction": "พิจารณาคุณภาพ ความปลอดภัย รูปทรง ปริมาณผลิต และความเสี่ยงด้วย."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "เพราะเหตุใดต้องระบุหน่วยและสมมติฐานก่อนแทนค่า?",
+          "hint": "ดูว่าความหมายตัวแปรและผลลัพธ์ขึ้นกับสิ่งใด",
+          "solution": [
+            "หน่วยผิดทำให้ผลคำนวณผิดสเกล",
+            "สมมติฐานกำหนดขอบเขตที่แบบจำลองใช้ได้"
+          ],
+          "answer": "เพื่อให้การคำนวณสอดคล้องและไม่ขยายผลเกินขอบเขตแบบจำลอง"
+        },
+        {
+          "level": "Calculate",
+          "question": "คำนวณตัวอย่าง Vf=0.40, ρf=1800, Vm=0.60, ρm=1200 kg/m³ โดยใช้ ρ_c = V_fρ_f + V_mρ_m.",
+          "hint": "แปลงหน่วยให้อยู่ระบบเดียวก่อน",
+          "solution": [
+            "จัดสมการ ρ_c = V_fρ_f + V_mρ_m",
+            "แทนค่าและได้ ρc=1440 kg/m³",
+            "ตรวจหน่วย kg/m³"
+          ],
+          "answer": "ρc=1440 kg/m³"
+        },
+        {
+          "level": "Apply",
+          "question": "ต้องเลือกวัสดุหรือกระบวนการให้ชิ้นงานจริง ควรเก็บข้อมูลเพิ่มอะไรบ้าง?",
+          "hint": "คิดถึงโหลด สภาพแวดล้อม รูปทรง ปริมาณ และการตรวจสอบ",
+          "solution": [
+            "กำหนดแรง/อุณหภูมิ/สภาพแวดล้อมและอายุใช้งาน",
+            "ระบุรูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และข้อกำหนดมาตรฐาน",
+            "ทำชิ้นทดสอบหรือยืนยันกระบวนการก่อนใช้จริง"
+          ],
+          "answer": "ต้องมีข้อกำหนดโหลด/สภาพแวดล้อม รูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และแผนตรวจสอบ"
+        }
+      ],
+      "recap": [
+        "โยงโครงสร้าง สมบัติ กระบวนการ และสมรรถนะ",
+        "ใช้สมการพร้อมหน่วยและสมมติฐาน",
+        "ตรวจผลแบบจำลองและรวบรวมหลักฐานก่อนตัดสินใจจริง"
+      ],
+      "exitCheck": [
+        {
+          "question": "อะไรคือขั้นก่อนแทนค่าในสมการ?",
+          "hint": "ชื่อตัวแปรและหน่วย",
+          "solution": "นิยามข้อมูล หน่วย และสมมติฐาน",
+          "review": "จัดระบบข้อมูลก่อนคำนวณ",
+          "outcome": "กำหนดตัวแปรและหน่วยได้"
+        },
+        {
+          "question": "ผลคำนวณเพียงพอเป็นหลักฐานรับรองหรือไม่?",
+          "hint": "แยกแบบจำลองกับการทดสอบจริง",
+          "solution": "ไม่พอ ต้องตรวจข้อกำหนด มาตรฐาน และผลทดสอบ",
+          "review": "ระบุข้อจำกัดการใช้แบบจำลอง",
+          "outcome": "บอกข้อจำกัดได้"
+        },
+        {
+          "question": "ตรวจคำตอบอย่างไร?",
+          "hint": "ลองแทนกลับ",
+          "solution": "แทนกลับ ตรวจหน่วย ขนาด และสมมติฐาน",
+          "review": "ใช้ substitution และ unit check",
+          "outcome": "ตรวจผลลัพธ์ได้"
+        }
+      ],
+      "verification": [
+        {
+          "item": "ทำเลขซ้ำด้วยการแทนกลับและตรวจหน่วย/สมมติฐาน",
+          "method": "คำนวณอิสระจากข้อมูลตัวอย่าง; ตรวจผลตอบและขอบเขตการใช้แบบจำลอง"
+        }
+      ]
+    },
+    "en": {
+      "title": "วัสดุผสม เซรามิก และพอลิเมอร์",
+      "subtitle": "Materials and Manufacturing Technology · Chapter 07",
+      "hook": "Separate matrix and reinforcement roles; select by strength, mass, temperature, and failure mode. Example: Vf=0.40, ρf=1800, Vm=0.60, ρm=1200 kg/m³. Find the result and explain how it informs a decision.",
+      "outcomes": [
+        "Explain links among structure, properties, and manufacturing process",
+        "Choose a suitable relation and data, then calculate with units",
+        "State limitations and verify a result before using it for a decision"
+      ],
+      "prerequisites": [
+        {
+          "question": "What must remain consistent when converting units or fractions in this example?",
+          "explanation": "Label each variable with units and convert to one system before substitution; distinguish wt% from vol%."
+        },
+        {
+          "question": "Does one computed value certify a real part?",
+          "explanation": "No. Real use also requires assumptions, variation, process controls, standards, and part testing."
+        }
+      ],
+      "intuition": [
+        "Separate matrix and reinforcement roles; select by strength, mass, temperature, and failure mode.",
+        "Equations organize data, but process selection also considers geometry, volume, quality, cost, and risk."
+      ],
+      "glossary": [
+        {
+          "term": "Variables and units",
+          "meaning": "V_f,V_m: สัดส่วนปริมาตร; ρ_f,ρ_m: ความหนาแน่นเฟส; expected output unit: kg/m³."
+        },
+        {
+          "term": "Assumption",
+          "meaning": "A condition under which a model applies; state it when using results for decisions."
+        },
+        {
+          "term": "Verification",
+          "meaning": "Check by substitution, units, bounds, and source data"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Model and assumptions",
+          "body": "Read variable definitions and units before substitution; ρ_c = V_fρ_f + V_mρ_m applies under the chapter assumptions, such as uniform composition and representative inputs, not as a certified property of a real part."
+        },
+        {
+          "heading": "Selection and checks",
+          "body": "Connect structure, properties, process, and performance; compare candidates against the same requirements and check units, bounds, and risk before concluding."
+        }
+      ],
+      "visual": {
+        "axes": "A chapter-specific diagram shows input → process/model → output, with axes and units identified in callouts.",
+        "controls": "Adjust the variables listed in visualSpec.controls and inspect proportional effects; specification only.",
+        "predict": "Before calculating, name the output unit and one important assumption.",
+        "observe": "Substitute Vf=0.40, ρf=1800, Vm=0.60, ρm=1200 kg/m³ into ρ_c = V_fρ_f + V_mρ_m to get ρc=1440 kg/m³; check units of kg/m³.",
+        "alt": "Fallback diagram for วัสดุผสม เซรามิก และพอลิเมอร์: ρ_c = V_fρ_f + V_mρ_m → ρc=1440 kg/m³ (kg/m³), with labeled variables and units."
+      },
+      "workedExamples": [
+        {
+          "question": "Vf=0.40, ρf=1800, Vm=0.60, ρm=1200 kg/m³",
+          "steps": [
+            "List the data and units: Vf=0.40, ρf=1800, Vm=0.60, ρm=1200 kg/m³.",
+            "Choose ρ_c = V_fρ_f + V_mρ_m and identify each variable from the glossary.",
+            "Convert to consistent units and substitute step by step.",
+            "Calculate ρc=1440 kg/m³.",
+            "Back-substitute, check units and magnitude; treat this as a model result, not part certification."
+          ],
+          "answer": "ρc=1440 kg/m³",
+          "check": "Expected output unit is kg/m³; back-substitute and check plausibility."
+        },
+        {
+          "question": "Compare the result when the main variable changes by 10%, holding other assumptions fixed.",
+          "steps": [
+            "Identify whether the variable is in the numerator, denominator, or a nonlinear relation.",
+            "Calculate the baseline from the example.",
+            "Change only the selected variable to 1.10 times its value and recalculate.",
+            "Compare relative change and state the limits of a one-factor comparison."
+          ],
+          "answer": "A directly proportional output rises by 10%; otherwise calculate from the actual relation.",
+          "check": "Change only one variable and keep units consistent."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Mixing units or confusing wt% and vol%",
+          "correction": "Convert consistently and label the kind of percentage."
+        },
+        {
+          "mistake": "Treating an equation result as immediate certification",
+          "correction": "Separate a preliminary model from real testing and standards."
+        },
+        {
+          "mistake": "Selecting a process by cost alone",
+          "correction": "Also consider quality, safety, geometry, volume, and risk."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Why state units and assumptions before substitution?",
+          "hint": "Consider variable meaning and output validity.",
+          "solution": [
+            "Wrong units distort the result.",
+            "Assumptions define where the model applies."
+          ],
+          "answer": "To keep calculations consistent and within the model’s scope."
+        },
+        {
+          "level": "Calculate",
+          "question": "Calculate Vf=0.40, ρf=1800, Vm=0.60, ρm=1200 kg/m³ with ρ_c = V_fρ_f + V_mρ_m.",
+          "hint": "Convert to a consistent unit system first.",
+          "solution": [
+            "Set up ρ_c = V_fρ_f + V_mρ_m",
+            "Substitute and obtain ρc=1440 kg/m³",
+            "Check units: kg/m³"
+          ],
+          "answer": "ρc=1440 kg/m³"
+        },
+        {
+          "level": "Apply",
+          "question": "What additional information is needed to select a real material or process?",
+          "hint": "Consider load, environment, geometry, volume, and verification.",
+          "solution": [
+            "Specify loads, temperature/environment, and service life.",
+            "State geometry, production volume, quality, cost, and standards.",
+            "Test samples or validate the process before deployment."
+          ],
+          "answer": "Requirements for loading/environment, geometry, volume, quality, cost, and verification"
+        }
+      ],
+      "recap": [
+        "Connect structure, properties, process, and performance",
+        "Use equations with units and assumptions",
+        "Verify model results and gather evidence before real decisions"
+      ],
+      "exitCheck": [
+        {
+          "question": "What comes before substituting into an equation?",
+          "hint": "Variable names and units.",
+          "solution": "Define data, units, and assumptions.",
+          "review": "Organize the inputs before calculation.",
+          "outcome": "Define variables and units"
+        },
+        {
+          "question": "Does a computed result certify a part?",
+          "hint": "Separate a model from a real test.",
+          "solution": "No; check requirements, standards, and test evidence.",
+          "review": "State model limitations.",
+          "outcome": "Describe limitations"
+        },
+        {
+          "question": "How do you check the result?",
+          "hint": "Try substitution back.",
+          "solution": "Back-substitute and check units, magnitude, and assumptions.",
+          "review": "Use substitution and unit checks.",
+          "outcome": "Verify a result"
+        }
+      ],
+      "verification": [
+        {
+          "item": "Recompute by substitution and check units/assumptions.",
+          "method": "Independently calculate from the example data; check output and model bounds."
+        }
+      ]
+    },
+    "sourceReview": {
+      "syllabusChecked": false,
+      "weeklyMaterialChecked": false,
+      "officialDocsReferenced": false,
+      "officialDocsVerified": false,
+      "keepDraft": true,
+      "webReviewPending": false,
+      "verifiedSources": [
+        "Local Materials and Manufacturing Technology course handouts (TH/EN), supplied in Shared/Transfers/generated; syllabus/week-by-week alignment remains to be confirmed."
+      ],
+      "notes": "Keep Draft until Henry verifies import/render and chapter-specific source alignment. General course PDFs are locally available; numeric examples are illustrative and must not be used as certified material/process data. Controls are specification-only."
+    }
+  },
+  {
+    "id": "manufacturing-systems",
+    "subjectId": "mechanics-of-materials",
+    "group": "materials-manufacturing",
+    "number": 8,
+    "scheduleNote": "Week 8 is the exam; numbered lesson 08 is taught in Week 9.",
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Materials and Manufacturing Technology — course handouts (TH/EN)",
+        "url": "",
+        "scope": "ระบบการผลิต; introductory model and worked calculation."
+      }
+    ],
+    "visualSpec": {
+      "type": "materials-process-model",
+      "controls": [
+        {
+          "symbol": "t",
+          "label": "time / length (s, piece/h)",
+          "min": 1,
+          "max": 60,
+          "step": 1,
+          "initial": 10
+        },
+        {
+          "symbol": "factor",
+          "label": "change factor",
+          "min": 0.5,
+          "max": 1.5,
+          "step": 0.1,
+          "initial": 1.0
+        },
+        {
+          "symbol": "t",
+          "label": "time (s)",
+          "min": 1,
+          "max": 120,
+          "step": 1,
+          "initial": 30
+        },
+        {
+          "symbol": "A",
+          "label": "area / amount",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "initial": 20
+        }
+      ],
+      "controlsMode": "specification-only",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"260\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"ระบบการผลิต schematic\"><rect width=\"640\" height=\"260\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"24\" y=\"30\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">ระบบการผลิต</text><line x1=\"70\" y1=\"210\" x2=\"580\" y2=\"210\" stroke=\"#94a3b8\"/><line x1=\"90\" y1=\"220\" x2=\"90\" y2=\"62\" stroke=\"#94a3b8\"/><text x=\"566\" y=\"229\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">x / process</text><text x=\"45\" y=\"70\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">y / value</text><circle cx=\"132\" cy=\"146\" r=\"13\" fill=\"#be123c\"/><line x1=\"132\" y1=\"146\" x2=\"207\" y2=\"146\" stroke=\"#be123c\" stroke-width=\"3\" marker-end=\"url(#a)\"/><line x1=\"132\" y1=\"146\" x2=\"132\" y2=\"88\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"212\" y=\"150\" font-family=\"monospace\" font-size=\"12\" fill=\"#be123c\">Fx / load</text><text x=\"140\" y=\"93\" font-family=\"monospace\" font-size=\"12\" fill=\"#b91c1c\">Fy</text><rect x=\"345\" y=\"96\" width=\"155\" height=\"92\" rx=\"9\" fill=\"#fff\" stroke=\"#be123c\" stroke-width=\"2\"/><text x=\"357\" y=\"119\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Model / check</text><text x=\"357\" y=\"143\" font-family=\"monospace\" font-size=\"10\" fill=\"#334155\">Q = 1/t_cycle</text><text x=\"357\" y=\"166\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">80 ชิ้น/h</text><rect x=\"24\" y=\"232\" width=\"592\" height=\"18\" rx=\"5\" fill=\"#eff6ff\"/><text x=\"35\" y=\"245\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#1e3a8a\">เวลารอบคอขวด 45 s ต่อชิ้น</text><defs><marker id=\"a\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0 0L7 3.5L0 7Z\" fill=\"#be123c\"/></marker></defs></svg>"
+    },
+    "th": {
+      "title": "ระบบการผลิต",
+      "subtitle": "Materials and Manufacturing Technology · บท 08",
+      "hook": "มองการผลิตเป็นการไหลของวัสดุ ข้อมูล และเวลารอบ; คอขวดจำกัดอัตราผลิต ตัวอย่าง: เวลารอบคอขวด 45 s ต่อชิ้น จงหาค่าและอธิบายว่าค่านี้ช่วยตัดสินใจอย่างไร.",
+      "outcomes": [
+        "อธิบายความเชื่อมโยงระหว่างโครงสร้าง สมบัติ และกระบวนการผลิตได้",
+        "เลือกสมการ/ข้อมูลให้ตรงกับโจทย์และคำนวณพร้อมหน่วยได้",
+        "ระบุข้อจำกัดและตรวจคำตอบก่อนนำไปใช้ตัดสินใจได้"
+      ],
+      "prerequisites": [
+        {
+          "question": "การแปลงหน่วยหรือสัดส่วนในตัวอย่างนี้ต้องรักษาปริมาณใดให้สอดคล้องกัน?",
+          "explanation": "เขียนหน่วยกำกับทุกตัวแปรและแปลงให้อยู่ในระบบเดียวก่อนแทนค่า; ร้อยละต้องระบุว่าเป็น wt% หรือ vol%."
+        },
+        {
+          "question": "ค่าคำนวณหนึ่งค่าเพียงพอรับรองชิ้นงานจริงหรือไม่?",
+          "explanation": "ไม่พอ ต้องพิจารณาสมมติฐาน ความแปรปรวน กระบวนการ มาตรฐาน และการทดสอบของชิ้นงานจริงด้วย."
+        }
+      ],
+      "intuition": [
+        "มองการผลิตเป็นการไหลของวัสดุ ข้อมูล และเวลารอบ; คอขวดจำกัดอัตราผลิต",
+        "สมการช่วยจัดข้อมูล แต่การเลือกกระบวนการยังต้องดูรูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และความเสี่ยงร่วมกัน."
+      ],
+      "glossary": [
+        {
+          "term": "ตัวแปรและหน่วย",
+          "meaning": "Q: อัตราผลิต; t_cycle: เวลารอบ; หน่วยผลลัพธ์ที่คาดหมาย: s, piece/h."
+        },
+        {
+          "term": "สมมติฐาน",
+          "meaning": "เงื่อนไขที่ทำให้แบบจำลองใช้ได้; ต้องบอกเมื่อคำตอบนำไปใช้ตัดสินใจจริง"
+        },
+        {
+          "term": "verification",
+          "meaning": "ตรวจคำตอบด้วยการแทนกลับ หน่วย ขอบเขต และข้อมูลต้นทาง"
+        }
+      ],
+      "model": [
+        {
+          "heading": "แบบจำลองและสมมติฐาน",
+          "body": "อ่านนิยามตัวแปรและหน่วยก่อนแทนค่า; สมการ Q = 1/t_cycle ใช้ได้ภายใต้สมมติฐานของบท เช่น องค์ประกอบสม่ำเสมอและข้อมูลเป็นค่าตัวแทนที่กำหนด ไม่ใช่ค่ารับรองวัสดุจริง."
+        },
+        {
+          "heading": "ขั้นเลือกและตรวจ",
+          "body": "เชื่อมโครงสร้าง–สมบัติ–กระบวนการ–สมรรถนะ; เปรียบเทียบตัวเลือกภายใต้ข้อกำหนดเดียวกัน และตรวจหน่วย/ขอบเขต/ความเสี่ยงก่อนสรุป."
+        }
+      ],
+      "visual": {
+        "axes": "แผนภาพบทเฉพาะแสดงข้อมูลเข้า → กระบวนการ/แบบจำลอง → ผลลัพธ์ พร้อมแกน/หน่วยที่ระบุในกรอบ.",
+        "controls": "ปรับค่าตัวแปรที่ระบุใน visualSpec.controls และดูผลคำนวณแบบสัดส่วน; เป็น specification-only.",
+        "predict": "ก่อนคำนวณ ระบุหน่วยผลลัพธ์และสมมติฐานสำคัญหนึ่งข้อ.",
+        "observe": "แทนข้อมูล เวลารอบคอขวด 45 s ต่อชิ้น ใน Q = 1/t_cycle ได้ 80 ชิ้น/h; ตรวจหน่วยเป็น s, piece/h.",
+        "alt": "แผนภาพสำรองแสดง ระบบการผลิต: Q = 1/t_cycle → 80 ชิ้น/h (s, piece/h) พร้อมป้ายตัวแปรและหน่วย."
+      },
+      "workedExamples": [
+        {
+          "question": "เวลารอบคอขวด 45 s ต่อชิ้น",
+          "steps": [
+            "กำหนดข้อมูลและหน่วย: เวลารอบคอขวด 45 s ต่อชิ้น.",
+            "เลือกความสัมพันธ์ Q = 1/t_cycle; ระบุความหมายตัวแปรจาก glossary.",
+            "แปลงหน่วยให้อยู่ในระบบเดียวและแทนค่าทีละขั้น.",
+            "คำนวณได้ 80 ชิ้น/h.",
+            "ตรวจย้อนกลับโดยแทนคำตอบในสมการ ตรวจหน่วยและขนาด; ใช้เป็นผลแบบจำลอง ไม่ใช่การรับรองชิ้นงาน."
+          ],
+          "answer": "80 ชิ้น/h",
+          "check": "ผลลัพธ์ควรมีหน่วย s, piece/h; แทนกลับและตรวจความสมเหตุสมผล."
+        },
+        {
+          "question": "เปรียบเทียบผลลัพธ์เดียวกันเมื่อเปลี่ยนตัวแปรหลัก 10% (โดยคงสมมติฐานเดิม)",
+          "steps": [
+            "ระบุว่าตัวแปรใดอยู่ในตัวเศษ/ตัวส่วนหรือมีความสัมพันธ์ไม่เชิงเส้น.",
+            "คำนวณค่าฐานจากตัวอย่างก่อน.",
+            "ปรับตัวแปรที่กำหนดเป็น 1.10 เท่า แล้วคำนวณใหม่โดยไม่เปลี่ยนตัวแปรอื่น.",
+            "เทียบผลต่างสัมพัทธ์และอธิบายข้อจำกัดของการเปลี่ยนทีละตัว."
+          ],
+          "answer": "ค่าที่เปลี่ยนตามสัดส่วนตรงจะเพิ่ม 10%; ความสัมพันธ์อื่นให้คำนวณจากสมการจริง.",
+          "check": "ตรวจว่าได้เปลี่ยนเพียงตัวแปรเดียวและใช้หน่วยเดียวกัน."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้หน่วยปนกันหรือสับสน wt% กับ vol%",
+          "correction": "แปลงหน่วยให้สอดคล้อง และเขียนชนิดร้อยละกำกับเสมอ."
+        },
+        {
+          "mistake": "ถือว่าคำตอบสมการรับรองวัสดุ/กระบวนการได้ทันที",
+          "correction": "แยกแบบจำลองเบื้องต้นจากการทดสอบและมาตรฐานจริง."
+        },
+        {
+          "mistake": "เลือกกระบวนการจากต้นทุนอย่างเดียว",
+          "correction": "พิจารณาคุณภาพ ความปลอดภัย รูปทรง ปริมาณผลิต และความเสี่ยงด้วย."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "เพราะเหตุใดต้องระบุหน่วยและสมมติฐานก่อนแทนค่า?",
+          "hint": "ดูว่าความหมายตัวแปรและผลลัพธ์ขึ้นกับสิ่งใด",
+          "solution": [
+            "หน่วยผิดทำให้ผลคำนวณผิดสเกล",
+            "สมมติฐานกำหนดขอบเขตที่แบบจำลองใช้ได้"
+          ],
+          "answer": "เพื่อให้การคำนวณสอดคล้องและไม่ขยายผลเกินขอบเขตแบบจำลอง"
+        },
+        {
+          "level": "Calculate",
+          "question": "คำนวณตัวอย่าง เวลารอบคอขวด 45 s ต่อชิ้น โดยใช้ Q = 1/t_cycle.",
+          "hint": "แปลงหน่วยให้อยู่ระบบเดียวก่อน",
+          "solution": [
+            "จัดสมการ Q = 1/t_cycle",
+            "แทนค่าและได้ 80 ชิ้น/h",
+            "ตรวจหน่วย s, piece/h"
+          ],
+          "answer": "80 ชิ้น/h"
+        },
+        {
+          "level": "Apply",
+          "question": "ต้องเลือกวัสดุหรือกระบวนการให้ชิ้นงานจริง ควรเก็บข้อมูลเพิ่มอะไรบ้าง?",
+          "hint": "คิดถึงโหลด สภาพแวดล้อม รูปทรง ปริมาณ และการตรวจสอบ",
+          "solution": [
+            "กำหนดแรง/อุณหภูมิ/สภาพแวดล้อมและอายุใช้งาน",
+            "ระบุรูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และข้อกำหนดมาตรฐาน",
+            "ทำชิ้นทดสอบหรือยืนยันกระบวนการก่อนใช้จริง"
+          ],
+          "answer": "ต้องมีข้อกำหนดโหลด/สภาพแวดล้อม รูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และแผนตรวจสอบ"
+        }
+      ],
+      "recap": [
+        "โยงโครงสร้าง สมบัติ กระบวนการ และสมรรถนะ",
+        "ใช้สมการพร้อมหน่วยและสมมติฐาน",
+        "ตรวจผลแบบจำลองและรวบรวมหลักฐานก่อนตัดสินใจจริง"
+      ],
+      "exitCheck": [
+        {
+          "question": "อะไรคือขั้นก่อนแทนค่าในสมการ?",
+          "hint": "ชื่อตัวแปรและหน่วย",
+          "solution": "นิยามข้อมูล หน่วย และสมมติฐาน",
+          "review": "จัดระบบข้อมูลก่อนคำนวณ",
+          "outcome": "กำหนดตัวแปรและหน่วยได้"
+        },
+        {
+          "question": "ผลคำนวณเพียงพอเป็นหลักฐานรับรองหรือไม่?",
+          "hint": "แยกแบบจำลองกับการทดสอบจริง",
+          "solution": "ไม่พอ ต้องตรวจข้อกำหนด มาตรฐาน และผลทดสอบ",
+          "review": "ระบุข้อจำกัดการใช้แบบจำลอง",
+          "outcome": "บอกข้อจำกัดได้"
+        },
+        {
+          "question": "ตรวจคำตอบอย่างไร?",
+          "hint": "ลองแทนกลับ",
+          "solution": "แทนกลับ ตรวจหน่วย ขนาด และสมมติฐาน",
+          "review": "ใช้ substitution และ unit check",
+          "outcome": "ตรวจผลลัพธ์ได้"
+        }
+      ],
+      "verification": [
+        {
+          "item": "ทำเลขซ้ำด้วยการแทนกลับและตรวจหน่วย/สมมติฐาน",
+          "method": "คำนวณอิสระจากข้อมูลตัวอย่าง; ตรวจผลตอบและขอบเขตการใช้แบบจำลอง"
+        }
+      ]
+    },
+    "en": {
+      "title": "ระบบการผลิต",
+      "subtitle": "Materials and Manufacturing Technology · Chapter 08",
+      "hook": "View manufacturing as flows of material, information, and cycle time; the bottleneck limits throughput. Example: เวลารอบคอขวด 45 s ต่อชิ้น. Find the result and explain how it informs a decision.",
+      "outcomes": [
+        "Explain links among structure, properties, and manufacturing process",
+        "Choose a suitable relation and data, then calculate with units",
+        "State limitations and verify a result before using it for a decision"
+      ],
+      "prerequisites": [
+        {
+          "question": "What must remain consistent when converting units or fractions in this example?",
+          "explanation": "Label each variable with units and convert to one system before substitution; distinguish wt% from vol%."
+        },
+        {
+          "question": "Does one computed value certify a real part?",
+          "explanation": "No. Real use also requires assumptions, variation, process controls, standards, and part testing."
+        }
+      ],
+      "intuition": [
+        "View manufacturing as flows of material, information, and cycle time; the bottleneck limits throughput.",
+        "Equations organize data, but process selection also considers geometry, volume, quality, cost, and risk."
+      ],
+      "glossary": [
+        {
+          "term": "Variables and units",
+          "meaning": "Q: อัตราผลิต; t_cycle: เวลารอบ; expected output unit: s, piece/h."
+        },
+        {
+          "term": "Assumption",
+          "meaning": "A condition under which a model applies; state it when using results for decisions."
+        },
+        {
+          "term": "Verification",
+          "meaning": "Check by substitution, units, bounds, and source data"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Model and assumptions",
+          "body": "Read variable definitions and units before substitution; Q = 1/t_cycle applies under the chapter assumptions, such as uniform composition and representative inputs, not as a certified property of a real part."
+        },
+        {
+          "heading": "Selection and checks",
+          "body": "Connect structure, properties, process, and performance; compare candidates against the same requirements and check units, bounds, and risk before concluding."
+        }
+      ],
+      "visual": {
+        "axes": "A chapter-specific diagram shows input → process/model → output, with axes and units identified in callouts.",
+        "controls": "Adjust the variables listed in visualSpec.controls and inspect proportional effects; specification only.",
+        "predict": "Before calculating, name the output unit and one important assumption.",
+        "observe": "Substitute เวลารอบคอขวด 45 s ต่อชิ้น into Q = 1/t_cycle to get 80 ชิ้น/h; check units of s, piece/h.",
+        "alt": "Fallback diagram for ระบบการผลิต: Q = 1/t_cycle → 80 ชิ้น/h (s, piece/h), with labeled variables and units."
+      },
+      "workedExamples": [
+        {
+          "question": "เวลารอบคอขวด 45 s ต่อชิ้น",
+          "steps": [
+            "List the data and units: เวลารอบคอขวด 45 s ต่อชิ้น.",
+            "Choose Q = 1/t_cycle and identify each variable from the glossary.",
+            "Convert to consistent units and substitute step by step.",
+            "Calculate 80 ชิ้น/h.",
+            "Back-substitute, check units and magnitude; treat this as a model result, not part certification."
+          ],
+          "answer": "80 ชิ้น/h",
+          "check": "Expected output unit is s, piece/h; back-substitute and check plausibility."
+        },
+        {
+          "question": "Compare the result when the main variable changes by 10%, holding other assumptions fixed.",
+          "steps": [
+            "Identify whether the variable is in the numerator, denominator, or a nonlinear relation.",
+            "Calculate the baseline from the example.",
+            "Change only the selected variable to 1.10 times its value and recalculate.",
+            "Compare relative change and state the limits of a one-factor comparison."
+          ],
+          "answer": "A directly proportional output rises by 10%; otherwise calculate from the actual relation.",
+          "check": "Change only one variable and keep units consistent."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Mixing units or confusing wt% and vol%",
+          "correction": "Convert consistently and label the kind of percentage."
+        },
+        {
+          "mistake": "Treating an equation result as immediate certification",
+          "correction": "Separate a preliminary model from real testing and standards."
+        },
+        {
+          "mistake": "Selecting a process by cost alone",
+          "correction": "Also consider quality, safety, geometry, volume, and risk."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Why state units and assumptions before substitution?",
+          "hint": "Consider variable meaning and output validity.",
+          "solution": [
+            "Wrong units distort the result.",
+            "Assumptions define where the model applies."
+          ],
+          "answer": "To keep calculations consistent and within the model’s scope."
+        },
+        {
+          "level": "Calculate",
+          "question": "Calculate เวลารอบคอขวด 45 s ต่อชิ้น with Q = 1/t_cycle.",
+          "hint": "Convert to a consistent unit system first.",
+          "solution": [
+            "Set up Q = 1/t_cycle",
+            "Substitute and obtain 80 ชิ้น/h",
+            "Check units: s, piece/h"
+          ],
+          "answer": "80 ชิ้น/h"
+        },
+        {
+          "level": "Apply",
+          "question": "What additional information is needed to select a real material or process?",
+          "hint": "Consider load, environment, geometry, volume, and verification.",
+          "solution": [
+            "Specify loads, temperature/environment, and service life.",
+            "State geometry, production volume, quality, cost, and standards.",
+            "Test samples or validate the process before deployment."
+          ],
+          "answer": "Requirements for loading/environment, geometry, volume, quality, cost, and verification"
+        }
+      ],
+      "recap": [
+        "Connect structure, properties, process, and performance",
+        "Use equations with units and assumptions",
+        "Verify model results and gather evidence before real decisions"
+      ],
+      "exitCheck": [
+        {
+          "question": "What comes before substituting into an equation?",
+          "hint": "Variable names and units.",
+          "solution": "Define data, units, and assumptions.",
+          "review": "Organize the inputs before calculation.",
+          "outcome": "Define variables and units"
+        },
+        {
+          "question": "Does a computed result certify a part?",
+          "hint": "Separate a model from a real test.",
+          "solution": "No; check requirements, standards, and test evidence.",
+          "review": "State model limitations.",
+          "outcome": "Describe limitations"
+        },
+        {
+          "question": "How do you check the result?",
+          "hint": "Try substitution back.",
+          "solution": "Back-substitute and check units, magnitude, and assumptions.",
+          "review": "Use substitution and unit checks.",
+          "outcome": "Verify a result"
+        }
+      ],
+      "verification": [
+        {
+          "item": "Recompute by substitution and check units/assumptions.",
+          "method": "Independently calculate from the example data; check output and model bounds."
+        }
+      ]
+    },
+    "sourceReview": {
+      "syllabusChecked": false,
+      "weeklyMaterialChecked": false,
+      "officialDocsReferenced": false,
+      "officialDocsVerified": false,
+      "keepDraft": true,
+      "webReviewPending": false,
+      "verifiedSources": [
+        "Local Materials and Manufacturing Technology course handouts (TH/EN), supplied in Shared/Transfers/generated; syllabus/week-by-week alignment remains to be confirmed."
+      ],
+      "notes": "Keep Draft until Henry verifies import/render and chapter-specific source alignment. General course PDFs are locally available; numeric examples are illustrative and must not be used as certified material/process data. Controls are specification-only."
+    }
+  },
+  {
+    "id": "process-selection-and-fmea",
+    "subjectId": "mechanics-of-materials",
+    "group": "materials-manufacturing",
+    "number": 9,
+    "scheduleNote": "Week 10; numbered lesson 09.",
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Materials and Manufacturing Technology — course handouts (TH/EN)",
+        "url": "",
+        "scope": "การเลือกกระบวนการและ FMEA; introductory model and worked calculation."
+      }
+    ],
+    "visualSpec": {
+      "type": "materials-process-model",
+      "controls": [
+        {
+          "symbol": "r",
+          "label": "ratio / radius (คะแนน)",
+          "min": 0.1,
+          "max": 2,
+          "step": 0.1,
+          "initial": 0.5
+        },
+        {
+          "symbol": "factor",
+          "label": "change factor",
+          "min": 0.5,
+          "max": 1.5,
+          "step": 0.1,
+          "initial": 1.0
+        },
+        {
+          "symbol": "t",
+          "label": "time (s)",
+          "min": 1,
+          "max": 120,
+          "step": 1,
+          "initial": 30
+        },
+        {
+          "symbol": "A",
+          "label": "area / amount",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "initial": 20
+        }
+      ],
+      "controlsMode": "specification-only",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"260\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"การเลือกกระบวนการและ FMEA schematic\"><rect width=\"640\" height=\"260\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"24\" y=\"30\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">การเลือกกระบวนการและ FMEA</text><line x1=\"70\" y1=\"210\" x2=\"580\" y2=\"210\" stroke=\"#94a3b8\"/><line x1=\"90\" y1=\"220\" x2=\"90\" y2=\"62\" stroke=\"#94a3b8\"/><text x=\"566\" y=\"229\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">x / process</text><text x=\"45\" y=\"70\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">y / value</text><circle cx=\"144\" cy=\"138\" r=\"13\" fill=\"#2563eb\"/><line x1=\"144\" y1=\"138\" x2=\"219\" y2=\"138\" stroke=\"#2563eb\" stroke-width=\"3\" marker-end=\"url(#a)\"/><line x1=\"144\" y1=\"138\" x2=\"144\" y2=\"80\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"224\" y=\"142\" font-family=\"monospace\" font-size=\"12\" fill=\"#2563eb\">Fx / load</text><text x=\"152\" y=\"85\" font-family=\"monospace\" font-size=\"12\" fill=\"#b91c1c\">Fy</text><rect x=\"365\" y=\"96\" width=\"155\" height=\"92\" rx=\"9\" fill=\"#fff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"377\" y=\"119\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Model / check</text><text x=\"377\" y=\"143\" font-family=\"monospace\" font-size=\"10\" fill=\"#334155\">RPN=S×O×D</text><text x=\"377\" y=\"166\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">RPN=96</text><rect x=\"24\" y=\"232\" width=\"592\" height=\"18\" rx=\"5\" fill=\"#eff6ff\"/><text x=\"35\" y=\"245\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#1e3a8a\">S=8, O=3, D=4</text><defs><marker id=\"a\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0 0L7 3.5L0 7Z\" fill=\"#2563eb\"/></marker></defs></svg>"
+    },
+    "th": {
+      "title": "การเลือกกระบวนการและ FMEA",
+      "subtitle": "Materials and Manufacturing Technology · บท 09",
+      "hook": "จับคู่ข้อกำหนดชิ้นงานกับกระบวนการ แล้วจัดลำดับความเสี่ยงด้วย S×O×D ตัวอย่าง: S=8, O=3, D=4 จงหาค่าและอธิบายว่าค่านี้ช่วยตัดสินใจอย่างไร.",
+      "outcomes": [
+        "อธิบายความเชื่อมโยงระหว่างโครงสร้าง สมบัติ และกระบวนการผลิตได้",
+        "เลือกสมการ/ข้อมูลให้ตรงกับโจทย์และคำนวณพร้อมหน่วยได้",
+        "ระบุข้อจำกัดและตรวจคำตอบก่อนนำไปใช้ตัดสินใจได้"
+      ],
+      "prerequisites": [
+        {
+          "question": "การแปลงหน่วยหรือสัดส่วนในตัวอย่างนี้ต้องรักษาปริมาณใดให้สอดคล้องกัน?",
+          "explanation": "เขียนหน่วยกำกับทุกตัวแปรและแปลงให้อยู่ในระบบเดียวก่อนแทนค่า; ร้อยละต้องระบุว่าเป็น wt% หรือ vol%."
+        },
+        {
+          "question": "ค่าคำนวณหนึ่งค่าเพียงพอรับรองชิ้นงานจริงหรือไม่?",
+          "explanation": "ไม่พอ ต้องพิจารณาสมมติฐาน ความแปรปรวน กระบวนการ มาตรฐาน และการทดสอบของชิ้นงานจริงด้วย."
+        }
+      ],
+      "intuition": [
+        "จับคู่ข้อกำหนดชิ้นงานกับกระบวนการ แล้วจัดลำดับความเสี่ยงด้วย S×O×D",
+        "สมการช่วยจัดข้อมูล แต่การเลือกกระบวนการยังต้องดูรูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และความเสี่ยงร่วมกัน."
+      ],
+      "glossary": [
+        {
+          "term": "ตัวแปรและหน่วย",
+          "meaning": "S: ความรุนแรง; O: โอกาสเกิด; D: ตรวจพบยาก; หน่วยผลลัพธ์ที่คาดหมาย: คะแนน."
+        },
+        {
+          "term": "สมมติฐาน",
+          "meaning": "เงื่อนไขที่ทำให้แบบจำลองใช้ได้; ต้องบอกเมื่อคำตอบนำไปใช้ตัดสินใจจริง"
+        },
+        {
+          "term": "verification",
+          "meaning": "ตรวจคำตอบด้วยการแทนกลับ หน่วย ขอบเขต และข้อมูลต้นทาง"
+        }
+      ],
+      "model": [
+        {
+          "heading": "แบบจำลองและสมมติฐาน",
+          "body": "อ่านนิยามตัวแปรและหน่วยก่อนแทนค่า; สมการ RPN=S×O×D ใช้ได้ภายใต้สมมติฐานของบท เช่น องค์ประกอบสม่ำเสมอและข้อมูลเป็นค่าตัวแทนที่กำหนด ไม่ใช่ค่ารับรองวัสดุจริง."
+        },
+        {
+          "heading": "ขั้นเลือกและตรวจ",
+          "body": "เชื่อมโครงสร้าง–สมบัติ–กระบวนการ–สมรรถนะ; เปรียบเทียบตัวเลือกภายใต้ข้อกำหนดเดียวกัน และตรวจหน่วย/ขอบเขต/ความเสี่ยงก่อนสรุป."
+        }
+      ],
+      "visual": {
+        "axes": "แผนภาพบทเฉพาะแสดงข้อมูลเข้า → กระบวนการ/แบบจำลอง → ผลลัพธ์ พร้อมแกน/หน่วยที่ระบุในกรอบ.",
+        "controls": "ปรับค่าตัวแปรที่ระบุใน visualSpec.controls และดูผลคำนวณแบบสัดส่วน; เป็น specification-only.",
+        "predict": "ก่อนคำนวณ ระบุหน่วยผลลัพธ์และสมมติฐานสำคัญหนึ่งข้อ.",
+        "observe": "แทนข้อมูล S=8, O=3, D=4 ใน RPN=S×O×D ได้ RPN=96; ตรวจหน่วยเป็น คะแนน.",
+        "alt": "แผนภาพสำรองแสดง การเลือกกระบวนการและ FMEA: RPN=S×O×D → RPN=96 (คะแนน) พร้อมป้ายตัวแปรและหน่วย."
+      },
+      "workedExamples": [
+        {
+          "question": "S=8, O=3, D=4",
+          "steps": [
+            "กำหนดข้อมูลและหน่วย: S=8, O=3, D=4.",
+            "เลือกความสัมพันธ์ RPN=S×O×D; ระบุความหมายตัวแปรจาก glossary.",
+            "แปลงหน่วยให้อยู่ในระบบเดียวและแทนค่าทีละขั้น.",
+            "คำนวณได้ RPN=96.",
+            "ตรวจย้อนกลับโดยแทนคำตอบในสมการ ตรวจหน่วยและขนาด; ใช้เป็นผลแบบจำลอง ไม่ใช่การรับรองชิ้นงาน."
+          ],
+          "answer": "RPN=96",
+          "check": "ผลลัพธ์ควรมีหน่วย คะแนน; แทนกลับและตรวจความสมเหตุสมผล."
+        },
+        {
+          "question": "เปรียบเทียบผลลัพธ์เดียวกันเมื่อเปลี่ยนตัวแปรหลัก 10% (โดยคงสมมติฐานเดิม)",
+          "steps": [
+            "ระบุว่าตัวแปรใดอยู่ในตัวเศษ/ตัวส่วนหรือมีความสัมพันธ์ไม่เชิงเส้น.",
+            "คำนวณค่าฐานจากตัวอย่างก่อน.",
+            "ปรับตัวแปรที่กำหนดเป็น 1.10 เท่า แล้วคำนวณใหม่โดยไม่เปลี่ยนตัวแปรอื่น.",
+            "เทียบผลต่างสัมพัทธ์และอธิบายข้อจำกัดของการเปลี่ยนทีละตัว."
+          ],
+          "answer": "ค่าที่เปลี่ยนตามสัดส่วนตรงจะเพิ่ม 10%; ความสัมพันธ์อื่นให้คำนวณจากสมการจริง.",
+          "check": "ตรวจว่าได้เปลี่ยนเพียงตัวแปรเดียวและใช้หน่วยเดียวกัน."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้หน่วยปนกันหรือสับสน wt% กับ vol%",
+          "correction": "แปลงหน่วยให้สอดคล้อง และเขียนชนิดร้อยละกำกับเสมอ."
+        },
+        {
+          "mistake": "ถือว่าคำตอบสมการรับรองวัสดุ/กระบวนการได้ทันที",
+          "correction": "แยกแบบจำลองเบื้องต้นจากการทดสอบและมาตรฐานจริง."
+        },
+        {
+          "mistake": "เลือกกระบวนการจากต้นทุนอย่างเดียว",
+          "correction": "พิจารณาคุณภาพ ความปลอดภัย รูปทรง ปริมาณผลิต และความเสี่ยงด้วย."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "เพราะเหตุใดต้องระบุหน่วยและสมมติฐานก่อนแทนค่า?",
+          "hint": "ดูว่าความหมายตัวแปรและผลลัพธ์ขึ้นกับสิ่งใด",
+          "solution": [
+            "หน่วยผิดทำให้ผลคำนวณผิดสเกล",
+            "สมมติฐานกำหนดขอบเขตที่แบบจำลองใช้ได้"
+          ],
+          "answer": "เพื่อให้การคำนวณสอดคล้องและไม่ขยายผลเกินขอบเขตแบบจำลอง"
+        },
+        {
+          "level": "Calculate",
+          "question": "คำนวณตัวอย่าง S=8, O=3, D=4 โดยใช้ RPN=S×O×D.",
+          "hint": "แปลงหน่วยให้อยู่ระบบเดียวก่อน",
+          "solution": [
+            "จัดสมการ RPN=S×O×D",
+            "แทนค่าและได้ RPN=96",
+            "ตรวจหน่วย คะแนน"
+          ],
+          "answer": "RPN=96"
+        },
+        {
+          "level": "Apply",
+          "question": "ต้องเลือกวัสดุหรือกระบวนการให้ชิ้นงานจริง ควรเก็บข้อมูลเพิ่มอะไรบ้าง?",
+          "hint": "คิดถึงโหลด สภาพแวดล้อม รูปทรง ปริมาณ และการตรวจสอบ",
+          "solution": [
+            "กำหนดแรง/อุณหภูมิ/สภาพแวดล้อมและอายุใช้งาน",
+            "ระบุรูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และข้อกำหนดมาตรฐาน",
+            "ทำชิ้นทดสอบหรือยืนยันกระบวนการก่อนใช้จริง"
+          ],
+          "answer": "ต้องมีข้อกำหนดโหลด/สภาพแวดล้อม รูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และแผนตรวจสอบ"
+        }
+      ],
+      "recap": [
+        "โยงโครงสร้าง สมบัติ กระบวนการ และสมรรถนะ",
+        "ใช้สมการพร้อมหน่วยและสมมติฐาน",
+        "ตรวจผลแบบจำลองและรวบรวมหลักฐานก่อนตัดสินใจจริง"
+      ],
+      "exitCheck": [
+        {
+          "question": "อะไรคือขั้นก่อนแทนค่าในสมการ?",
+          "hint": "ชื่อตัวแปรและหน่วย",
+          "solution": "นิยามข้อมูล หน่วย และสมมติฐาน",
+          "review": "จัดระบบข้อมูลก่อนคำนวณ",
+          "outcome": "กำหนดตัวแปรและหน่วยได้"
+        },
+        {
+          "question": "ผลคำนวณเพียงพอเป็นหลักฐานรับรองหรือไม่?",
+          "hint": "แยกแบบจำลองกับการทดสอบจริง",
+          "solution": "ไม่พอ ต้องตรวจข้อกำหนด มาตรฐาน และผลทดสอบ",
+          "review": "ระบุข้อจำกัดการใช้แบบจำลอง",
+          "outcome": "บอกข้อจำกัดได้"
+        },
+        {
+          "question": "ตรวจคำตอบอย่างไร?",
+          "hint": "ลองแทนกลับ",
+          "solution": "แทนกลับ ตรวจหน่วย ขนาด และสมมติฐาน",
+          "review": "ใช้ substitution และ unit check",
+          "outcome": "ตรวจผลลัพธ์ได้"
+        }
+      ],
+      "verification": [
+        {
+          "item": "ทำเลขซ้ำด้วยการแทนกลับและตรวจหน่วย/สมมติฐาน",
+          "method": "คำนวณอิสระจากข้อมูลตัวอย่าง; ตรวจผลตอบและขอบเขตการใช้แบบจำลอง"
+        }
+      ]
+    },
+    "en": {
+      "title": "การเลือกกระบวนการและ FMEA",
+      "subtitle": "Materials and Manufacturing Technology · Chapter 09",
+      "hook": "Match part requirements to a process, then rank risk with severity × occurrence × detection. Example: S=8, O=3, D=4. Find the result and explain how it informs a decision.",
+      "outcomes": [
+        "Explain links among structure, properties, and manufacturing process",
+        "Choose a suitable relation and data, then calculate with units",
+        "State limitations and verify a result before using it for a decision"
+      ],
+      "prerequisites": [
+        {
+          "question": "What must remain consistent when converting units or fractions in this example?",
+          "explanation": "Label each variable with units and convert to one system before substitution; distinguish wt% from vol%."
+        },
+        {
+          "question": "Does one computed value certify a real part?",
+          "explanation": "No. Real use also requires assumptions, variation, process controls, standards, and part testing."
+        }
+      ],
+      "intuition": [
+        "Match part requirements to a process, then rank risk with severity × occurrence × detection.",
+        "Equations organize data, but process selection also considers geometry, volume, quality, cost, and risk."
+      ],
+      "glossary": [
+        {
+          "term": "Variables and units",
+          "meaning": "S: ความรุนแรง; O: โอกาสเกิด; D: ตรวจพบยาก; expected output unit: คะแนน."
+        },
+        {
+          "term": "Assumption",
+          "meaning": "A condition under which a model applies; state it when using results for decisions."
+        },
+        {
+          "term": "Verification",
+          "meaning": "Check by substitution, units, bounds, and source data"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Model and assumptions",
+          "body": "Read variable definitions and units before substitution; RPN=S×O×D applies under the chapter assumptions, such as uniform composition and representative inputs, not as a certified property of a real part."
+        },
+        {
+          "heading": "Selection and checks",
+          "body": "Connect structure, properties, process, and performance; compare candidates against the same requirements and check units, bounds, and risk before concluding."
+        }
+      ],
+      "visual": {
+        "axes": "A chapter-specific diagram shows input → process/model → output, with axes and units identified in callouts.",
+        "controls": "Adjust the variables listed in visualSpec.controls and inspect proportional effects; specification only.",
+        "predict": "Before calculating, name the output unit and one important assumption.",
+        "observe": "Substitute S=8, O=3, D=4 into RPN=S×O×D to get RPN=96; check units of คะแนน.",
+        "alt": "Fallback diagram for การเลือกกระบวนการและ FMEA: RPN=S×O×D → RPN=96 (คะแนน), with labeled variables and units."
+      },
+      "workedExamples": [
+        {
+          "question": "S=8, O=3, D=4",
+          "steps": [
+            "List the data and units: S=8, O=3, D=4.",
+            "Choose RPN=S×O×D and identify each variable from the glossary.",
+            "Convert to consistent units and substitute step by step.",
+            "Calculate RPN=96.",
+            "Back-substitute, check units and magnitude; treat this as a model result, not part certification."
+          ],
+          "answer": "RPN=96",
+          "check": "Expected output unit is คะแนน; back-substitute and check plausibility."
+        },
+        {
+          "question": "Compare the result when the main variable changes by 10%, holding other assumptions fixed.",
+          "steps": [
+            "Identify whether the variable is in the numerator, denominator, or a nonlinear relation.",
+            "Calculate the baseline from the example.",
+            "Change only the selected variable to 1.10 times its value and recalculate.",
+            "Compare relative change and state the limits of a one-factor comparison."
+          ],
+          "answer": "A directly proportional output rises by 10%; otherwise calculate from the actual relation.",
+          "check": "Change only one variable and keep units consistent."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Mixing units or confusing wt% and vol%",
+          "correction": "Convert consistently and label the kind of percentage."
+        },
+        {
+          "mistake": "Treating an equation result as immediate certification",
+          "correction": "Separate a preliminary model from real testing and standards."
+        },
+        {
+          "mistake": "Selecting a process by cost alone",
+          "correction": "Also consider quality, safety, geometry, volume, and risk."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Why state units and assumptions before substitution?",
+          "hint": "Consider variable meaning and output validity.",
+          "solution": [
+            "Wrong units distort the result.",
+            "Assumptions define where the model applies."
+          ],
+          "answer": "To keep calculations consistent and within the model’s scope."
+        },
+        {
+          "level": "Calculate",
+          "question": "Calculate S=8, O=3, D=4 with RPN=S×O×D.",
+          "hint": "Convert to a consistent unit system first.",
+          "solution": [
+            "Set up RPN=S×O×D",
+            "Substitute and obtain RPN=96",
+            "Check units: คะแนน"
+          ],
+          "answer": "RPN=96"
+        },
+        {
+          "level": "Apply",
+          "question": "What additional information is needed to select a real material or process?",
+          "hint": "Consider load, environment, geometry, volume, and verification.",
+          "solution": [
+            "Specify loads, temperature/environment, and service life.",
+            "State geometry, production volume, quality, cost, and standards.",
+            "Test samples or validate the process before deployment."
+          ],
+          "answer": "Requirements for loading/environment, geometry, volume, quality, cost, and verification"
+        }
+      ],
+      "recap": [
+        "Connect structure, properties, process, and performance",
+        "Use equations with units and assumptions",
+        "Verify model results and gather evidence before real decisions"
+      ],
+      "exitCheck": [
+        {
+          "question": "What comes before substituting into an equation?",
+          "hint": "Variable names and units.",
+          "solution": "Define data, units, and assumptions.",
+          "review": "Organize the inputs before calculation.",
+          "outcome": "Define variables and units"
+        },
+        {
+          "question": "Does a computed result certify a part?",
+          "hint": "Separate a model from a real test.",
+          "solution": "No; check requirements, standards, and test evidence.",
+          "review": "State model limitations.",
+          "outcome": "Describe limitations"
+        },
+        {
+          "question": "How do you check the result?",
+          "hint": "Try substitution back.",
+          "solution": "Back-substitute and check units, magnitude, and assumptions.",
+          "review": "Use substitution and unit checks.",
+          "outcome": "Verify a result"
+        }
+      ],
+      "verification": [
+        {
+          "item": "Recompute by substitution and check units/assumptions.",
+          "method": "Independently calculate from the example data; check output and model bounds."
+        }
+      ]
+    },
+    "sourceReview": {
+      "syllabusChecked": false,
+      "weeklyMaterialChecked": false,
+      "officialDocsReferenced": false,
+      "officialDocsVerified": false,
+      "keepDraft": true,
+      "webReviewPending": false,
+      "verifiedSources": [
+        "Local Materials and Manufacturing Technology course handouts (TH/EN), supplied in Shared/Transfers/generated; syllabus/week-by-week alignment remains to be confirmed."
+      ],
+      "notes": "Keep Draft until Henry verifies import/render and chapter-specific source alignment. General course PDFs are locally available; numeric examples are illustrative and must not be used as certified material/process data. Controls are specification-only."
+    }
+  }
+]

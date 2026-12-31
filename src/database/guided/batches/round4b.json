@@ -1,0 +1,2157 @@
+[
+  {
+    "id": "optimization-constraints",
+    "subjectId": "mathematics",
+    "group": "math-2-midterm",
+    "number": 13,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "040283112 · Engineering Mathematics II · Syllabus 2/2569",
+        "url": "https://drive.google.com/file/d/1bTzEoDgSD4XxnyyGMinoJlm_y5f2cPsy/view",
+        "scope": "Teaching outline, week 6 · page 3"
+      },
+      {
+        "title": "OpenStax Calculus 3",
+        "url": "https://drive.google.com/file/d/17qksTC2n8jkPwpwabWDa2tKt1iW2XHwX/view",
+        "scope": "§4.7–4.8"
+      },
+      {
+        "title": "Ch. 4 Key Concepts - Calculus Volume 3 ∣ OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-3/pages/4-key-concepts",
+        "scope": "OpenStax Calculus Vol. 3 §4.7–4.8"
+      }
+    ],
+    "visualSpec": {
+      "type": "constraint",
+      "formula": "x + y ≤ 4",
+      "x": [
+        0,
+        5
+      ],
+      "y": [
+        0,
+        5
+      ],
+      "controls": [
+        {
+          "symbol": "c",
+          "min": 2,
+          "max": 5,
+          "step": 0.5,
+          "initial": 4
+        }
+      ],
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2.5,
+          1.5
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><polygon points=\"44,316 261.6,316 44,98.4\" fill=\"#007768\" opacity=\".21\"/><line x1=\"44\" y1=\"316\" x2=\"44\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"44\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"98.4\" y1=\"316\" x2=\"98.4\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"98.4\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"152.8\" y1=\"316\" x2=\"152.8\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"152.8\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"207.2\" y1=\"316\" x2=\"207.2\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"207.2\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"261.6\" y1=\"316\" x2=\"261.6\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"261.6\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"316\" y1=\"316\" x2=\"316\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"316\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">5</text><line x1=\"44\" y1=\"261.6\" x2=\"316\" y2=\"261.6\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"266.6\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"44\" y1=\"207.2\" x2=\"316\" y2=\"207.2\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"212.2\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"44\" y1=\"152.8\" x2=\"316\" y2=\"152.8\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"157.8\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"44\" y1=\"98.4\" x2=\"316\" y2=\"98.4\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"103.4\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">4</text><line x1=\"44\" y1=\"44\" x2=\"316\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"49\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">5</text><line x1=\"44\" y1=\"316\" x2=\"316\" y2=\"316\" stroke=\"#17334b\" stroke-width=\"2\" /><line x1=\"44\" y1=\"316\" x2=\"44\" y2=\"44\" stroke=\"#17334b\" stroke-width=\"2\" /><text x=\"331\" y=\"321\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x</text><text x=\"44\" y=\"31\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y</text><line x1=\"44\" y1=\"98.4\" x2=\"261.6\" y2=\"316\" stroke=\"#007768\" stroke-width=\"4\" /><line x1=\"180\" y1=\"234.4\" x2=\"207.2\" y2=\"207.2\" stroke=\"#17334b\" stroke-width=\"3\" stroke-dasharray=\"5 5\"/><circle cx=\"207.2\" cy=\"207.2\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"180\" cy=\"234.4\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#1663ac\"/><line x1=\"350\" y1=\"29\" x2=\"350\" y2=\"339\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"69\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x + y ≤ 4</text><line x1=\"366\" y1=\"88\" x2=\"524\" y2=\"88\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"125\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">x, y ≥ 0</text><text x=\"445\" y=\"167\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">(3, 2)</text><text x=\"445\" y=\"209\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">(2.5, 1.5)</text><text x=\"445\" y=\"251\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">E = 0.5</text></svg>"
+    },
+    "week": 6,
+    "sourceReview": {
+      "syllabusChecked": true,
+      "weeklyMaterialChecked": false,
+      "keepDraft": true,
+      "webReviewPending": true
+    },
+    "th": {
+      "title": "การหาค่าที่เหมาะสมภายใต้ข้อจำกัด",
+      "subtitle": "แปลงข้อจำกัดเป็นขอบเขตที่ตรวจได้ครบ",
+      "hook": "ถ้าค่าที่มอเตอร์ทำงานดีที่สุดต้องใช้กระแสเกินงบ เราควรเลือกจุดไหน",
+      "outcomes": [
+        "ระบุบริเวณที่ยอมรับ",
+        "ตรวจขอบและจุดภายใน",
+        "ใช้ตัวคูณลากรานจ์"
+      ],
+      "prerequisites": [
+        {
+          "question": "(3,2) ผ่าน x+y ≤ 4 ไหม",
+          "explanation": "ไม่ เพราะ 5 > 4"
+        },
+        {
+          "question": "จุดบนเส้น x+y = 4 มี y เท่าไร",
+          "explanation": "y = 4−x"
+        }
+      ],
+      "intuition": [
+        "เขียนปริมาณที่ต้องการปรับให้ดีขึ้นเป็นฟังก์ชันเป้าหมาย แล้ววาดบริเวณที่เป็นไปได้ ค่าที่อยู่นอกบริเวณย่อมนำมาใช้ไม่ได้แม้คะแนนดี",
+        "ฟังก์ชันต่อเนื่องบนบริเวณปิดและมีขอบเขตจะมีทั้งค่าสูงสุดและต่ำสุด ให้หาจุดวิกฤตภายใน แล้วแก้โจทย์บนขอบทีละด้านและรวมมุมด้วย"
+      ],
+      "glossary": [
+        {
+          "term": "f, E",
+          "meaning": "ฟังก์ชันเป้าหมายและค่าคลาดเคลื่อนกำลังสอง"
+        },
+        {
+          "term": "g = c",
+          "meaning": "ฟังก์ชันข้อจำกัดและระดับที่กำหนด"
+        },
+        {
+          "term": "∇, λ",
+          "meaning": "เกรเดียนต์รวมอนุพันธ์ย่อยและตัวคูณสเกลาร์"
+        },
+        {
+          "term": "x, y, c",
+          "meaning": "ค่าตั้งไร้หน่วยสองค่าและงบรวมที่อนุญาต"
+        }
+      ],
+      "model": [
+        {
+          "heading": "ระบุบริเวณที่ยอมรับ",
+          "body": [
+            "เมื่อ x,y ≥ 0 และงบ x+y ≤ 4 เส้นขอบผ่าน (4,0),(0,4) เลือกฝั่งที่มีจุดกำเนิด",
+            "ฟังก์ชันต่อเนื่องบนสามเหลี่ยมปิดย่อมมีค่าสูงสุดและต่ำสุด จุดภายในที่หาอนุพันธ์ได้ต้องมี ∇f = 0 หากเป็นค่าสุดขีด ส่วนขอบต้องตรวจแยก"
+          ]
+        },
+        {
+          "heading": "ตรวจขอบและจุดภายใน",
+          "body": [
+            "บนแต่ละขอบแทนตัวแปรหนึ่งด้วยอีกตัว ระบุช่วงที่อนุญาต จากนั้นหาจุดที่อนุพันธ์ศูนย์และรวมปลายช่วงด้วย",
+            "ระยะทางไม่ติดลบ การยกกำลังสองจึงรักษาลำดับไว้ เราหาจุดที่ทำให้ระยะกำลังสองต่ำสุดได้เลยเพื่อเลี่ยงราก"
+          ]
+        },
+        {
+          "heading": "ใช้ตัวคูณลากรานจ์",
+          "body": [
+            "ที่จุดเหมาะสมบนเส้นเรียบ อนุพันธ์ตามแนวสัมผัสเป็นศูนย์ จึงตั้ง ∇f = λ∇g กับ g = c แล้วตรวจทุกคำตอบกับเงื่อนไขเดิม",
+            "∇f = λ ∇g     •     g = c     •     ∇g ≠ 0",
+            "วิธีตัวคูณลากรานจ์สำหรับศึกษาเพิ่ม ให้แก้สมการเกรเดียนต์พร้อมข้อจำกัด ตรวจปลายเส้นและจุดที่เกรเดียนต์ข้อจำกัดเป็นศูนย์แยกด้วย"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "พิกัดค่าตั้ง x,y",
+        "controls": "เลื่อนงบ c ใน x+y ≤ c",
+        "predict": "เมื่อ c = 5 จุดเป้าหมายเข้าเขตไหม",
+        "observe": "เข้าเขตพอดีและ E = 0",
+        "alt": "จุดในสามเหลี่ยมที่ใกล้ (3,2) ที่สุดอยู่บนขอบ x+y = 4"
+      },
+      "workedExamples": [
+        {
+          "question": "ลด E = (x−3)²+(y−2)² ให้ต่ำที่สุด เมื่อ x,y ≥ 0 และ x+y ≤ 4",
+          "steps": [
+            "จุดนิ่ง (3,2) ใช้งบ 5 หน่วยจึงเกิน บนขอบเอียงแทน y = 4−x โดย 0 ≤ x ≤ 4",
+            "ได้ E = (x−3)²+(2−x)² อนุพันธ์คือ 4x−10 จึงต่ำสุดที่ x = 2.5, y = 1.5 ให้ E = 0.5",
+            "ขอบ x = 0 ให้ค่าต่ำสุด 9 ขอบ y = 0 ให้ 4 ส่วนมุมทั้งสามให้ 13, 5 และ 13 จึงเลือกจุดบนขอบเอียง"
+          ],
+          "answer": "E ต่ำสุด 0.5 ที่ (2.5,1.5)",
+          "check": "ระยะตั้งฉากจาก (3,2) ถึงเส้นคือ (5−4)/√2 ยกกำลังสองได้ 1/2 จุดฉายอยู่ในขอบ"
+        },
+        {
+          "question": "ใช้ลากรานจ์หาค่าต่ำสุดของ x²+y² เมื่อ x+y = 2",
+          "steps": [
+            "f = x²+y², g = x+y",
+            "∇f = (2x,2y), ∇g = (1,1)"
+          ],
+          "answer": "2x = 2y = λ จึงได้ x = y = 1 บนเส้นนี้เป้าหมายคือ 2(x−1)²+2 ยืนยันว่าต่ำสุด 2",
+          "check": "x²+y² ≥ (x+y)²/2 = 2"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ตรวจแค่จุดภายใน",
+          "correction": "เพิ่มขอบและมุม"
+        },
+        {
+          "mistake": "ใช้ลากรานจ์โดยไม่ตรวจ ∇g",
+          "correction": "ตรวจจุดที่ ∇g เป็นศูนย์แยก"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "ทำไมที่ค่าต่ำสุดบนขอบ เกรเดียนต์อาจไม่เป็นศูนย์",
+          "hint": "นึกถึงทิศที่ถูกห้าม",
+          "solution": [
+            "เมื่ออยู่บนขอบ ขยับได้เพียงบางทิศ",
+            "ทิศที่จะลดค่าได้อาจชี้ออกนอกบริเวณที่อนุญาต"
+          ],
+          "answer": "ทิศที่จะลดค่าอาจพาเราออกนอกบริเวณที่อนุญาต"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "หาค่าสูงสุดของ xy เมื่อ x+y = 6 และ x,y ≥ 0",
+          "hint": "แทน y ด้วย 6−x",
+          "solution": [
+            "0 ≤ x ≤ 6, f = 6x−x²",
+            "x(6−x) = 9−(x−3)² สูงสุดที่ (3,3) ได้ 9 ปลายทั้งสองให้ศูนย์"
+          ],
+          "answer": "9 ที่ (3,3)"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "หาค่าสุดขีดของ x+2y บน [0,1]²",
+          "hint": "ตรวจค่าที่มุม",
+          "solution": [
+            "ค่าที่มุมคือ 0,1,2,3",
+            "สัมประสิทธิ์บวกทั้งคู่ จึงต่ำสุด 0 ที่ (0,0) และสูงสุด 3 ที่ (1,1)"
+          ],
+          "answer": "ต่ำสุด 0 สูงสุด 3"
+        }
+      ],
+      "recap": [
+        "จุดที่ใช้งบพอดีอาจดีที่สุด ให้เทียบทุกจุดที่ทำได้ด้วยฟังก์ชันเป้าหมายเดิม ถ้ามอเตอร์ทำงานที่จุดนั้นไม่ได้ ค่าความคลาดเคลื่อนที่ต่ำก็ไม่มีประโยชน์",
+        "เข้าเขตพอดีและ E = 0"
+      ],
+      "exitCheck": [
+        {
+          "question": "(1,3) อยู่บนขอบงบ 4 ไหม",
+          "hint": "บวกพิกัด",
+          "solution": "ใช่ 1+3 = 4",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "เมื่อ x = 0 ค่า E ต่ำสุดเท่าไร",
+          "hint": "เลือก y ใกล้ 2",
+          "solution": "9 + (2−2)² = 9",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "∇g ของ g = x+y คืออะไร",
+          "hint": "หาอนุพันธ์ทีละตัว",
+          "solution": "(1,1)",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "ระยะตั้งฉากจาก (3,2) ถึงเส้นคือ (5−4)/√2 ยกกำลังสองได้ 1/2 จุดฉายอยู่ในขอบ"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "x²+y² ≥ (x+y)²/2 = 2"
+        },
+        {
+          "item": "เอกสารประจำสัปดาห์",
+          "method": "คงสถานะ Draft สำหรับสัปดาห์ 6 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้"
+        }
+      ],
+      "note": "คงสถานะ Draft สำหรับสัปดาห์ 6 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้"
+    },
+    "en": {
+      "title": "Optimization under constraints",
+      "subtitle": "Turn constraints into a region you can check systematically.",
+      "hook": "What if the best motor setting requires more current than we have?",
+      "outcomes": [
+        "Define the feasible region",
+        "Compare boundaries and interior",
+        "Apply Lagrange multipliers"
+      ],
+      "prerequisites": [
+        {
+          "question": "Does (3,2) satisfy x+y ≤ 4?",
+          "explanation": "No, since 5 > 4."
+        },
+        {
+          "question": "Express y on x+y = 4.",
+          "explanation": "y = 4−x"
+        }
+      ],
+      "intuition": [
+        "Write the quantity to improve as an objective and draw all feasible inputs. A setting outside the region is unusable however good its score.",
+        "On a closed bounded region, a continuous objective attains both extremes. List interior critical points, then treat each edge as a smaller problem and include corners."
+      ],
+      "glossary": [
+        {
+          "term": "f, E",
+          "meaning": "Objective and squared error"
+        },
+        {
+          "term": "g = c",
+          "meaning": "Constraint function and fixed level"
+        },
+        {
+          "term": "∇, λ",
+          "meaning": "Gradient collecting partials and a scalar multiplier"
+        },
+        {
+          "term": "x, y, c",
+          "meaning": "Two dimensionless settings and their shared budget"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Define the feasible region",
+          "body": [
+            "For x,y ≥ 0 and budget x+y ≤ 4 the boundary passes through (4,0),(0,4). Choose the side containing the origin.",
+            "A continuous function on a closed triangular region attains both extremes. A differentiable interior extremum requires ∇f = 0. Check the boundary separately."
+          ]
+        },
+        {
+          "heading": "Compare boundaries and interior",
+          "body": [
+            "On each edge eliminate one variable, state the allowed interval, then include both stationary points and endpoints.",
+            "Squared distance has the same minimizer as distance because squaring preserves the order of nonnegative numbers. It removes the square root."
+          ]
+        },
+        {
+          "heading": "Apply Lagrange multipliers",
+          "body": [
+            "At a smooth constrained optimum the tangent derivative vanishes. Solve ∇f = λ∇g and g = c, then check all candidates in the original constraints.",
+            "∇f = λ ∇g     •     g = c     •     ∇g ≠ 0",
+            "For the optional multiplier method, solve the gradient equations with the constraint. Check endpoints and singular points separately."
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Setting coordinates x,y",
+        "controls": "Move budget c in x+y ≤ c.",
+        "predict": "Is the target feasible for c = 5?",
+        "observe": "It lies on the edge and E = 0.",
+        "alt": "The nearest point to (3,2) in the triangle lies on x+y = 4."
+      },
+      "workedExamples": [
+        {
+          "question": "Minimize E = (x−3)²+(y−2)² for x,y ≥ 0 and x+y ≤ 4.",
+          "steps": [
+            "The unconstrained point (3,2) needs 5 units. On the sloping edge set y = 4−x with 0 ≤ x ≤ 4.",
+            "E = (x−3)²+(2−x)² has derivative 4x−10. Its minimum occurs at x = 2.5, y = 1.5, with E = 0.5.",
+            "On x = 0 the best E is 9. On y = 0 it is 4. The corners give 13, 5 and 13. The sloping edge wins."
+          ],
+          "answer": "Minimum E of 0.5 at (2.5,1.5)",
+          "check": "Distance from (3,2) to the line is (5−4)/√2. Its square is 1/2 and the foot lies on the edge."
+        },
+        {
+          "question": "Minimize x²+y² on x+y = 2 by multipliers.",
+          "steps": [
+            "f = x²+y², g = x+y",
+            "∇f = (2x,2y), ∇g = (1,1)"
+          ],
+          "answer": "2x = 2y = λ, so x = y = 1. On the line the objective equals 2(x−1)²+2, confirming minimum 2.",
+          "check": "x²+y² ≥ (x+y)²/2 = 2"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Testing only the interior",
+          "correction": "Include edges and corners."
+        },
+        {
+          "mistake": "Ignoring ∇g in Lagrange’s rule",
+          "correction": "Check points with zero ∇g separately."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Why can the gradient be nonzero at a boundary minimum?",
+          "hint": "Consider a forbidden direction.",
+          "solution": [
+            "At a boundary only some moves are feasible.",
+            "The direction of decrease can point outside the feasible set."
+          ],
+          "answer": "A descent direction may leave the region."
+        },
+        {
+          "level": "Calculate",
+          "question": "Maximize xy for x+y = 6, x,y ≥ 0.",
+          "hint": "Replace y by 6−x.",
+          "solution": [
+            "0 ≤ x ≤ 6, f = 6x−x²",
+            "x(6−x) = 9−(x−3)² peaks at (3,3), giving 9. Endpoints give zero."
+          ],
+          "answer": "9 at (3,3)"
+        },
+        {
+          "level": "Apply",
+          "question": "Find the extremes of x+2y on the unit square [0,1]².",
+          "hint": "Check corners.",
+          "solution": [
+            "Corner values are 0,1,2,3.",
+            "Both coefficients are positive. Minimum 0 at (0,0), maximum 3 at (1,1)."
+          ],
+          "answer": "Minimum 0 and maximum 3"
+        }
+      ],
+      "recap": [
+        "An allowed choice can sit on the budget boundary. Compare every feasible candidate using the original objective. A lower error on paper means little if the motor cannot run there.",
+        "It lies on the edge and E = 0."
+      ],
+      "exitCheck": [
+        {
+          "question": "Is (1,3) on the budget edge 4?",
+          "hint": "Sum coordinates.",
+          "solution": "Yes, 1+3 = 4.",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "For x = 0 find minimum E.",
+          "hint": "Choose y near 2.",
+          "solution": "9 + (2−2)² = 9",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Find ∇g for g = x+y.",
+          "hint": "Take each partial.",
+          "solution": "(1,1)",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "Distance from (3,2) to the line is (5−4)/√2. Its square is 1/2 and the foot lies on the edge."
+        },
+        {
+          "item": "Second example check",
+          "method": "x²+y² ≥ (x+y)²/2 = 2"
+        },
+        {
+          "item": "Weekly instructor material",
+          "method": "Keep Week 6 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located."
+        }
+      ],
+      "note": "Keep Week 6 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located."
+    }
+  },
+  {
+    "id": "double-integrals",
+    "subjectId": "mathematics",
+    "group": "math-2-midterm",
+    "number": 14,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "040283112 · Engineering Mathematics II · Syllabus 2/2569",
+        "url": "https://drive.google.com/file/d/1bTzEoDgSD4XxnyyGMinoJlm_y5f2cPsy/view",
+        "scope": "Teaching outline, week 7 · page 3"
+      },
+      {
+        "title": "OpenStax Calculus 3",
+        "url": "https://drive.google.com/file/d/17qksTC2n8jkPwpwabWDa2tKt1iW2XHwX/view",
+        "scope": "§5.1–5.2"
+      },
+      {
+        "title": "Ch. 5 Key Concepts - Calculus Volume 3 ∣ OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-3/pages/5-key-concepts",
+        "scope": "OpenStax Calculus Vol. 3 §5.1–5.2"
+      }
+    ],
+    "visualSpec": {
+      "type": "strip",
+      "formula": "0 ≤ y ≤ 2−x",
+      "x": [
+        0,
+        2
+      ],
+      "y": [
+        0,
+        2
+      ],
+      "controls": [
+        {
+          "symbol": "x",
+          "min": 0,
+          "max": 2,
+          "step": 0.05,
+          "initial": 0.75
+        }
+      ],
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><polygon points=\"44,316 44,44 316,316\" fill=\"#007768\" opacity=\".21\"/><line x1=\"44\" y1=\"316\" x2=\"44\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"44\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"112\" y1=\"316\" x2=\"112\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"112\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0.5</text><line x1=\"180\" y1=\"316\" x2=\"180\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"180\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"248\" y1=\"316\" x2=\"248\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"248\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1.5</text><line x1=\"316\" y1=\"316\" x2=\"316\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"316\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"44\" y1=\"248\" x2=\"316\" y2=\"248\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"253\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0.5</text><line x1=\"44\" y1=\"180\" x2=\"316\" y2=\"180\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"185\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"44\" y1=\"112\" x2=\"316\" y2=\"112\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"117\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1.5</text><line x1=\"44\" y1=\"44\" x2=\"316\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"49\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"44\" y1=\"316\" x2=\"316\" y2=\"316\" stroke=\"#17334b\" stroke-width=\"2\" /><line x1=\"44\" y1=\"316\" x2=\"44\" y2=\"44\" stroke=\"#17334b\" stroke-width=\"2\" /><text x=\"331\" y=\"321\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x</text><text x=\"44\" y=\"31\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y</text><line x1=\"44\" y1=\"44\" x2=\"316\" y2=\"316\" stroke=\"#007768\" stroke-width=\"4\" /><line x1=\"146\" y1=\"316\" x2=\"146\" y2=\"146\" stroke=\"#1663ac\" stroke-width=\"9\" /><circle cx=\"146\" cy=\"146\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><line x1=\"350\" y1=\"29\" x2=\"350\" y2=\"339\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"69\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x, y  (m)</text><line x1=\"366\" y1=\"88\" x2=\"524\" y2=\"88\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"125\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">y = 2 − x</text><text x=\"445\" y=\"167\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">x = 0.75</text><text x=\"445\" y=\"209\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">y = 1.25</text><text x=\"445\" y=\"251\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">ρ = 1 + x</text></svg>"
+    },
+    "week": 7,
+    "sourceReview": {
+      "syllabusChecked": true,
+      "weeklyMaterialChecked": false,
+      "keepDraft": true,
+      "webReviewPending": true
+    },
+    "th": {
+      "title": "อินทิกรัลสองชั้น",
+      "subtitle": "จากแถบย่อยสู่พื้นที่ ปริมาตร และมวล",
+      "hook": "ถ้าแผ่นบางหนักทางขวามากกว่า ทำไมรู้พื้นที่อย่างเดียวจึงหามวลไม่ได้",
+      "outcomes": [
+        "วาดบริเวณและระบุขอบ",
+        "เลือกฟังก์ชันที่จะรวม",
+        "สลับลำดับและตรวจหน่วย"
+      ],
+      "prerequisites": [
+        {
+          "question": "∫₀² x dx เท่าไร",
+          "explanation": "[x²/2]₀² = 2"
+        },
+        {
+          "question": "เส้น x+y = 2 ตัดแกนใดบ้าง",
+          "explanation": "แทนอีกตัวเป็นศูนย์ได้ (2,0) และ (0,2)"
+        }
+      ],
+      "intuition": [
+        "แบ่งแผ่นออกเป็นชิ้นเล็ก ๆ ในแต่ละชิ้นความหนาแน่นเกือบคงที่ มวลของชิ้นนั้นจึงประมาณได้ด้วยความหนาแน่นคูณพื้นที่ชิ้น",
+        "รวมมวลทุกชิ้นแล้วแบ่งให้ละเอียดขึ้นเรื่อย ๆ ลิมิตของผลรวมคืออินทิกรัลสองชั้น ถ้ารวม 1 จะได้พื้นที่ ถ้ารวมความสูงที่ไม่ติดลบจะได้ปริมาตร"
+      ],
+      "glossary": [
+        {
+          "term": "x,y, dA",
+          "meaning": "พิกัดเมตรและพื้นที่ย่อยตารางเมตร"
+        },
+        {
+          "term": "ρ, M",
+          "meaning": "ความหนาแน่นต่อพื้นที่ kg/m² และมวล kg"
+        },
+        {
+          "term": "dy dx, dx dy",
+          "meaning": "รวมตาม y ก่อนหรือ x ก่อนตามลำดับ"
+        },
+        {
+          "term": "∬, ΔA",
+          "meaning": "การรวมทั่วพื้นที่และพื้นที่ชิ้นเล็กที่ยังมีขนาดจำกัด"
+        }
+      ],
+      "model": [
+        {
+          "heading": "วาดบริเวณและระบุขอบ",
+          "body": [
+            "เส้นขอบ x+y = 2 กับแกนสองแกนล้อมสามเหลี่ยม เลือก x จาก 0 ถึง 2 แล้วค่อยหาความสูงของแถบ",
+            "อ่าน dy dx จากข้างใน ตรึง x แล้วไล่แนวดิ่งจากขอบล่างถึงขอบบน จากนั้นเลื่อนแถบไปจนครบช่วง x",
+            "ขอบเขตชั้นนอกมาจากเงาของบริเวณบนแกนนอก ขอบเขตชั้นในขึ้นกับตัวแปรนอกได้ ถ้าเส้นขอบเปลี่ยนระหว่างทางอาจต้องแบ่งบริเวณ"
+          ]
+        },
+        {
+          "heading": "เลือกฟังก์ชันที่จะรวม",
+          "body": [
+            "เมื่ออินทิเกรตตาม y ก่อน ให้ x เป็นค่าคงที่ ผลรวมตามแถบจึงมีหน่วย kg/m ก่อนคูณ dx",
+            "M = ∬ ρ dA     •     0 ≤ x ≤ 2,  0 ≤ y ≤ 2−x     •     dA = dy dx",
+            "แต่ละชิ้นให้มวลประมาณ ρ(x,y)ΔA รวมทุกชิ้นแล้วลดขนาดชิ้นจนเข้าใกล้ศูนย์ จึงได้อินทิกรัลสองชั้นสำหรับความหนาแน่นต่อเนื่อง"
+          ]
+        },
+        {
+          "heading": "สลับลำดับและตรวจหน่วย",
+          "body": [
+            "สำหรับฟังก์ชันต่อเนื่องบนสามเหลี่ยมนี้ ใช้แถบนอนแทนได้โดยยังรวมทุกจุดในบริเวณเดิมเพียงครั้งเดียว",
+            "ตรวจหน่วยก่อนอินทิเกรต ความหนาแน่น kg/m² คูณ dA หน่วย m² ให้ kg ถ้าหารมวลด้วยพื้นที่จะได้ความหนาแน่นเฉลี่ย"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกน x,y เป็นเมตร",
+        "controls": "เลื่อนแถบแนวตั้ง",
+        "predict": "เมื่อ x เพิ่ม แถบสูงขึ้นไหม",
+        "observe": "ความสูงลดตาม 2−x แม้ความหนาแน่นเพิ่ม",
+        "alt": "แถบแนวตั้งเริ่มจาก y = 0 ถึง y = 2−x ยิ่ง x เพิ่มแถบยิ่งสั้น"
+      },
+      "workedExamples": [
+        {
+          "question": "หามวลบน x,y ≥ 0, x+y ≤ 2 เมื่อ ρ = 1+x หน่วย kg/m² ใช้พิกัดเป็นเมตร",
+          "steps": [
+            "เมื่อตรึง x ความหนาแน่นคงที่ตลอดแถบแนวตั้ง อินทิเกรตตาม y จึงได้ (1+x)(2−x)",
+            "กระจายได้ 2+x−x² ปริพันธ์คือ 2x+x²/2−x³/3 แทนขอบ 0 ถึง 2 ได้ 4+2−8/3 = 10/3 kg",
+            "พื้นที่เท่ากับ 2 m² ความหนาแน่นเฉลี่ยจึงเป็น 5/3 kg/m² อยู่ระหว่างค่าต่ำสุด 1 และสูงสุด 3"
+          ],
+          "answer": "M = 10/3 kg",
+          "check": "สลับลำดับได้ 2−y + (2−y)²/2 แล้วรวมตาม y ได้ 2 + 4/3"
+        },
+        {
+          "question": "หาพื้นที่ระหว่าง y = x² กับ y = x เมื่อ 0 ≤ x ≤ 1",
+          "steps": [
+            "x² = x ⇒ x = 0,1",
+            "บนช่วงนี้ x ≥ x² จึงใช้บนลบล่าง"
+          ],
+          "answer": "เส้นบนคือ x รวมความสูง x−x² จะได้ 1/2−1/3 = 1/6",
+          "check": "สลับเป็นแถบนอนได้ ∫₀¹(√y−y)dy = 2/3 − 1/2 = 1/6"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "สลับเฉพาะ dx กับ dy",
+          "correction": "วาดแถบใหม่แล้วเขียนขอบใหม่"
+        },
+        {
+          "mistake": "ใช้พื้นที่แทนมวล",
+          "correction": "คูณความหนาแน่นก่อนรวม"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "หาพื้นที่สามเหลี่ยมด้วยอินทิกรัล",
+          "hint": "ให้ความสูง 1",
+          "solution": [
+            "∫₀²∫₀^(2−x) 1 dy dx",
+            "อินทิเกรต 2−x จาก 0 ถึง 2 ได้ 4−2 = 2"
+          ],
+          "answer": "2 m²"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "สลับลำดับอินทิกรัลของตัวอย่าง",
+          "hint": "ลากแถบนอน",
+          "solution": [
+            "ขอบซ้าย x = 0 ขอบขวา x = 2−y",
+            "ใช้แถบแนวนอน สำหรับ 0 ≤ y ≤ 2 อินทิเกรต 1+x ตาม x จาก 0 ถึง 2−y แล้วจึงรวมตาม y"
+          ],
+          "answer": "∫₀²∫₀^(2−y)(1+x) dx dy"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "หาอินทิกรัลของ x บน [0,2] × [0,3]",
+          "hint": "ตรวจด้านของสี่เหลี่ยม",
+          "solution": [
+            "ช่วง y ยาว 3",
+            "รวมตาม y ได้ 3x แล้วรวมจาก x = 0 ถึง 2 ได้ 6"
+          ],
+          "answer": "6"
+        }
+      ],
+      "recap": [
+        "แผ่นย่อยขนาด 0.1 m² เท่ากัน ที่ความหนาแน่น 1 และ 3 kg/m² มีมวล 0.1 และ 0.3 kg ตามลำดับ พื้นที่บอกขนาดชิ้น ส่วนความหนาแน่นบอกว่าชิ้นนั้นมีส่วนในมวลรวมเท่าใด",
+        "ความสูงลดตาม 2−x แม้ความหนาแน่นเพิ่ม"
+      ],
+      "exitCheck": [
+        {
+          "question": "เมื่อ x = 1.5 แถบสูงเท่าไร",
+          "hint": "ใช้เพดาน",
+          "solution": "2−1.5 = 0.5 m",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "ถ้า ρ = 4 kg/m² คงที่ มวลเท่าไร",
+          "hint": "คูณพื้นที่",
+          "solution": "4 × 2 = 8 kg",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "เมื่อ y = 1 ขอบ x คืออะไร",
+          "hint": "ใช้ x+y ≤ 2",
+          "solution": "0 ≤ x ≤ 1",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "สลับลำดับได้ 2−y + (2−y)²/2 แล้วรวมตาม y ได้ 2 + 4/3"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "สลับเป็นแถบนอนได้ ∫₀¹(√y−y)dy = 2/3 − 1/2 = 1/6"
+        },
+        {
+          "item": "เอกสารประจำสัปดาห์",
+          "method": "คงสถานะ Draft สำหรับสัปดาห์ 7 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้"
+        }
+      ],
+      "note": "คงสถานะ Draft สำหรับสัปดาห์ 7 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้"
+    },
+    "en": {
+      "title": "Double integrals",
+      "subtitle": "From narrow strips to area, volume and mass",
+      "hook": "A thin plate is heavier on the right. Why does area alone fail to tell us its mass?",
+      "outcomes": [
+        "Sketch and bound the region",
+        "Choose the integrand",
+        "Reverse order and check units"
+      ],
+      "prerequisites": [
+        {
+          "question": "Find ∫₀² x dx.",
+          "explanation": "[x²/2]₀² = 2"
+        },
+        {
+          "question": "Where does x+y = 2 meet the axes?",
+          "explanation": "Setting one coordinate to zero gives (2,0) and (0,2)."
+        }
+      ],
+      "intuition": [
+        "Cut the plate into small patches. On one patch, density is nearly constant, so mass is approximately density times patch area.",
+        "Add the contributions and refine the patches. The double integral is the limiting sum. Integrating 1 counts area, while a nonnegative height gives volume."
+      ],
+      "glossary": [
+        {
+          "term": "x,y, dA",
+          "meaning": "Coordinates in metres and patch area in square metres"
+        },
+        {
+          "term": "ρ, M",
+          "meaning": "Areal density in kg/m² and mass in kg"
+        },
+        {
+          "term": "dy dx, dx dy",
+          "meaning": "Integrate y first or x first respectively"
+        },
+        {
+          "term": "∬, ΔA",
+          "meaning": "Integral over an area and a finite patch area"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Sketch and bound the region",
+          "body": [
+            "The line x+y = 2 and axes enclose a triangle. Choose x from 0 to 2, then find the strip height.",
+            "Read dy dx from the inside. Fix x and sweep vertically from the lower edge to the upper one. Then move the strip across the full x range.",
+            "The outer limits span the projection on the outer axis. Inner limits can depend on that outer variable. A change of boundary may require splitting the region."
+          ]
+        },
+        {
+          "heading": "Choose the integrand",
+          "body": [
+            "Treat x as constant during the inner y integral. This gives kg/m before multiplying by dx.",
+            "M = ∬ ρ dA     •     0 ≤ x ≤ 2,  0 ≤ y ≤ 2−x     •     dA = dy dx",
+            "Each patch contributes about ρ(x,y)ΔA. Sum the patches and shrink the mesh to zero to get the double integral for a continuous density."
+          ]
+        },
+        {
+          "heading": "Reverse order and check units",
+          "body": [
+            "For continuous functions on this triangle, horizontal strips work if they cover the same region once.",
+            "Check units before integrating. A density in kg/m² multiplied by dA in m² gives kg. Divide the mass by the area to obtain mean density."
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Axes x,y in metres",
+        "controls": "Slide a vertical strip.",
+        "predict": "Does the strip grow taller with x?",
+        "observe": "Height falls as 2−x even while density rises.",
+        "alt": "A vertical strip runs from y = 0 to y = 2−x. It shrinks as x increases."
+      },
+      "workedExamples": [
+        {
+          "question": "Find the mass over x,y ≥ 0, x+y ≤ 2 for ρ = 1+x in kg/m² with coordinates in metres.",
+          "steps": [
+            "At a fixed x the density stays constant along the vertical strip. Integrating in y gives (1+x)(2−x).",
+            "Expand to 2+x−x². Its antiderivative is 2x+x²/2−x³/3. Evaluate from 0 to 2 to get 4+2−8/3 = 10/3 kg.",
+            "The area is 2 m², so average density is 5/3 kg/m². It lies between the minimum 1 and maximum 3."
+          ],
+          "answer": "M = 10/3 kg",
+          "check": "Reversing order gives 2−y + (2−y)²/2 and integration in y yields 2 + 4/3."
+        },
+        {
+          "question": "Find the area between y = x² and y = x for 0 ≤ x ≤ 1.",
+          "steps": [
+            "x² = x ⇒ x = 0,1",
+            "Here x ≥ x², so subtract the lower curve."
+          ],
+          "answer": "The upper curve is x. Integrating x−x² gives 1/2−1/3 = 1/6.",
+          "check": "Horizontal strips give ∫₀¹(√y−y)dy = 2/3 − 1/2 = 1/6."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Swapping only the differentials",
+          "correction": "Redraw the strips and limits."
+        },
+        {
+          "mistake": "Equating area and mass",
+          "correction": "Weight by density first."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Find the area of the triangle by integration.",
+          "hint": "Use height 1.",
+          "solution": [
+            "∫₀²∫₀^(2−x) 1 dy dx",
+            "Integrate 2−x from 0 to 2 to get 4−2 = 2."
+          ],
+          "answer": "2 m²"
+        },
+        {
+          "level": "Calculate",
+          "question": "Reverse the order of the example.",
+          "hint": "Draw a horizontal strip.",
+          "solution": [
+            "Left x = 0 and right x = 2−y.",
+            "Use horizontal strips. For 0 ≤ y ≤ 2, integrate 1+x in x from 0 to 2−y, then integrate in y."
+          ],
+          "answer": "∫₀²∫₀^(2−y)(1+x) dx dy"
+        },
+        {
+          "level": "Apply",
+          "question": "Find the integral of x on [0,2] × [0,3].",
+          "hint": "Read the rectangle sides.",
+          "solution": [
+            "The y span is 3.",
+            "Integrating in y gives 3x. Integrating that from 0 to 2 gives 6."
+          ],
+          "answer": "6"
+        }
+      ],
+      "recap": [
+        "Two equal patches of 0.1 m² at densities 1 and 3 kg/m² have masses 0.1 and 0.3 kg. Area tells us how much surface there is. Density tells us how much each patch contributes.",
+        "Height falls as 2−x even while density rises."
+      ],
+      "exitCheck": [
+        {
+          "question": "Find strip height at x = 1.5.",
+          "hint": "Use the ceiling.",
+          "solution": "2−1.5 = 0.5 m",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "For constant ρ = 4 kg/m² find mass.",
+          "hint": "Multiply by area.",
+          "solution": "4 × 2 = 8 kg",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "At y = 1 find the x limits.",
+          "hint": "Use x+y ≤ 2.",
+          "solution": "0 ≤ x ≤ 1",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "Reversing order gives 2−y + (2−y)²/2 and integration in y yields 2 + 4/3."
+        },
+        {
+          "item": "Second example check",
+          "method": "Horizontal strips give ∫₀¹(√y−y)dy = 2/3 − 1/2 = 1/6."
+        },
+        {
+          "item": "Weekly instructor material",
+          "method": "Keep Week 7 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located."
+        }
+      ],
+      "note": "Keep Week 7 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located."
+    }
+  },
+  {
+    "id": "polar-change-of-variables",
+    "subjectId": "mathematics",
+    "group": "math-2-post",
+    "number": 15,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "040283112 · Engineering Mathematics II · Syllabus 2/2569",
+        "url": "https://drive.google.com/file/d/1bTzEoDgSD4XxnyyGMinoJlm_y5f2cPsy/view",
+        "scope": "Teaching outline, week 8 · page 3"
+      },
+      {
+        "title": "OpenStax Calculus 3",
+        "url": "https://drive.google.com/file/d/17qksTC2n8jkPwpwabWDa2tKt1iW2XHwX/view",
+        "scope": "§5.3 and 5.7"
+      },
+      {
+        "title": "Ch. 5 Key Concepts - Calculus Volume 3 ∣ OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-3/pages/5-key-concepts",
+        "scope": "OpenStax Calculus Vol. 3 §5.3 and 5.7"
+      }
+    ],
+    "visualSpec": {
+      "type": "polar",
+      "formula": "dA = r dr dθ",
+      "x": [
+        0,
+        4
+      ],
+      "y": [
+        0,
+        4
+      ],
+      "controls": [
+        {
+          "symbol": "r",
+          "min": 0.5,
+          "max": 3,
+          "step": 0.1,
+          "initial": 1
+        },
+        {
+          "symbol": "θ",
+          "min": 0.1,
+          "max": 1,
+          "step": 0.1,
+          "initial": 0.5
+        }
+      ],
+      "points": [
+        [
+          1,
+          0.5
+        ],
+        [
+          3,
+          0.5
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><line x1=\"44\" y1=\"316\" x2=\"44\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"44\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"112\" y1=\"316\" x2=\"112\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"112\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"180\" y1=\"316\" x2=\"180\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"180\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"248\" y1=\"316\" x2=\"248\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"248\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"316\" y1=\"316\" x2=\"316\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"316\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"44\" y1=\"248\" x2=\"316\" y2=\"248\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"253\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"44\" y1=\"180\" x2=\"316\" y2=\"180\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"185\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"44\" y1=\"112\" x2=\"316\" y2=\"112\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"117\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"44\" y1=\"44\" x2=\"316\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"49\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">4</text><line x1=\"44\" y1=\"316\" x2=\"316\" y2=\"316\" stroke=\"#17334b\" stroke-width=\"2\" /><line x1=\"44\" y1=\"316\" x2=\"44\" y2=\"44\" stroke=\"#17334b\" stroke-width=\"2\" /><text x=\"331\" y=\"321\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x</text><text x=\"44\" y=\"31\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y</text><line x1=\"44\" y1=\"316\" x2=\"316\" y2=\"167.40572276248898\" stroke=\"#17334b\" stroke-width=\"2\" stroke-dasharray=\"5 5\"/><polygon points=\"112,316 111.99,314.64 111.95,313.28 111.88,311.92 111.78,310.57 111.66,309.21 111.51,307.86 111.33,306.51 111.13,305.17 110.9,303.83 110.64,302.49 110.36,301.16 110.05,299.84 109.71,298.52 109.35,297.21 108.96,295.9 108.55,294.61 108.11,293.32 107.64,292.05 107.15,290.78 106.63,289.52 106.09,288.27 105.52,287.04 104.93,285.81 104.32,284.6 103.68,283.4 127.55,270.36 128.44,272.04 129.3,273.74 130.13,275.45 130.93,277.18 131.69,278.93 132.41,280.69 133.1,282.46 133.75,284.25 134.37,286.05 134.95,287.87 135.49,289.69 136,291.53 136.47,293.37 136.91,295.22 137.3,297.09 137.66,298.96 137.98,300.83 138.27,302.72 138.52,304.6 138.72,306.5 138.9,308.39 139.03,310.29 139.12,312.19 139.18,314.1 139.2,316 112,316\" fill=\"#1663ac\" opacity=\".21\"/><polyline points=\"112,316 111.99,314.64 111.95,313.28 111.88,311.92 111.78,310.57 111.66,309.21 111.51,307.86 111.33,306.51 111.13,305.17 110.9,303.83 110.64,302.49 110.36,301.16 110.05,299.84 109.71,298.52 109.35,297.21 108.96,295.9 108.55,294.61 108.11,293.32 107.64,292.05 107.15,290.78 106.63,289.52 106.09,288.27 105.52,287.04 104.93,285.81 104.32,284.6 103.68,283.4 127.55,270.36 128.44,272.04 129.3,273.74 130.13,275.45 130.93,277.18 131.69,278.93 132.41,280.69 133.1,282.46 133.75,284.25 134.37,286.05 134.95,287.87 135.49,289.69 136,291.53 136.47,293.37 136.91,295.22 137.3,297.09 137.66,298.96 137.98,300.83 138.27,302.72 138.52,304.6 138.72,306.5 138.9,308.39 139.03,310.29 139.12,312.19 139.18,314.1 139.2,316 112,316\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"248,316 247.96,311.92 247.84,307.84 247.63,303.77 247.35,299.7 246.98,295.63 246.53,291.58 246,287.53 245.39,283.5 244.7,279.48 243.93,275.47 243.08,271.48 242.15,267.51 241.14,263.56 240.06,259.62 238.89,255.71 237.64,251.83 236.32,247.97 234.92,244.14 233.45,240.33 231.9,236.56 230.27,232.82 228.57,229.11 226.79,225.43 224.95,221.8 223.03,218.2 246.9,205.16 249.07,209.24 251.17,213.36 253.18,217.52 255.11,221.73 256.95,225.97 258.71,230.24 260.38,234.55 261.96,238.9 263.46,243.27 264.87,247.68 266.2,252.11 267.43,256.56 268.57,261.04 269.63,265.55 270.59,270.07 271.46,274.61 272.25,279.17 272.94,283.74 273.54,288.32 274.04,292.92 274.46,297.52 274.78,302.14 275.02,306.75 275.15,311.38 275.2,316 248,316\" fill=\"#007768\" opacity=\".21\"/><polyline points=\"248,316 247.96,311.92 247.84,307.84 247.63,303.77 247.35,299.7 246.98,295.63 246.53,291.58 246,287.53 245.39,283.5 244.7,279.48 243.93,275.47 243.08,271.48 242.15,267.51 241.14,263.56 240.06,259.62 238.89,255.71 237.64,251.83 236.32,247.97 234.92,244.14 233.45,240.33 231.9,236.56 230.27,232.82 228.57,229.11 226.79,225.43 224.95,221.8 223.03,218.2 246.9,205.16 249.07,209.24 251.17,213.36 253.18,217.52 255.11,221.73 256.95,225.97 258.71,230.24 260.38,234.55 261.96,238.9 263.46,243.27 264.87,247.68 266.2,252.11 267.43,256.56 268.57,261.04 269.63,265.55 270.59,270.07 271.46,274.61 272.25,279.17 272.94,283.74 273.54,288.32 274.04,292.92 274.46,297.52 274.78,302.14 275.02,306.75 275.15,311.38 275.2,316 248,316\" stroke=\"#007768\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"350\" y1=\"29\" x2=\"350\" y2=\"339\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"69\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">dA = r dr dθ</text><line x1=\"366\" y1=\"88\" x2=\"524\" y2=\"88\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"125\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">Δr = 0.4</text><text x=\"445\" y=\"167\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">Δθ = 0.5 rad</text><text x=\"445\" y=\"209\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">1 ≤ r ≤ 1.4</text><text x=\"445\" y=\"251\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">3 ≤ r ≤ 3.4</text><text x=\"445\" y=\"293\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">s = r Δθ</text></svg>"
+    },
+    "week": 8,
+    "sourceReview": {
+      "syllabusChecked": true,
+      "weeklyMaterialChecked": false,
+      "keepDraft": true,
+      "webReviewPending": true
+    },
+    "th": {
+      "title": "พิกัดเชิงขั้วและการเปลี่ยนตัวแปร",
+      "subtitle": "ปรับพิกัดให้ตรงกับขอบเขตและชดเชยขนาดพื้นที่",
+      "hook": "หมุนไปเท่ากัน ทำไมบริเวณไกลแกนจึงกวาดพื้นที่ได้มากกว่า",
+      "outcomes": [
+        "เปลี่ยนจุดเป็นพิกัดขั้ว",
+        "คำนวณพื้นที่ย่อยและตั้งขอบ",
+        "ใช้จาโคเบียนกับพิกัดทั่วไป"
+      ],
+      "prerequisites": [
+        {
+          "question": "หนึ่งรอบมีกี่เรเดียน",
+          "explanation": "2π rad"
+        },
+        {
+          "question": "ดีเทอร์มิแนนต์ [a b / c d] เมื่อ / แบ่งแถวคืออะไร",
+          "explanation": "ad − bc"
+        }
+      ],
+      "intuition": [
+        "แขนกลที่ยาวกว่าวาดส่วนโค้งยาวกว่าเมื่อหมุนมุมเท่ากัน ที่รัศมี r การหมุนเล็กน้อย dθ เรเดียนให้ระยะโค้ง r dθ",
+        "คูณส่วนโค้งนี้ด้วยความหนาตามรัศมี dr ตัวคูณ r จึงทำหน้าที่แปลงสี่เหลี่ยมในระนาบพารามิเตอร์ให้เป็นพื้นที่จริงบนพื้น"
+      ],
+      "glossary": [
+        {
+          "term": "r, θ",
+          "meaning": "ระยะถึงศูนย์และมุมทวนเข็มจากแกน x บวกในเรเดียน"
+        },
+        {
+          "term": "dr,dθ",
+          "meaning": "ความหนารัศมีและการเปลี่ยนมุมเล็ก ๆ"
+        },
+        {
+          "term": "u,v,J",
+          "meaning": "พิกัดใหม่และ J = xᵤyᵥ − xᵥyᵤ"
+        },
+        {
+          "term": "Δr, Δθ, s",
+          "meaning": "ความหนา มุมกว้างเป็นเรเดียน และความยาวส่วนโค้ง s = rΔθ"
+        }
+      ],
+      "model": [
+        {
+          "heading": "เปลี่ยนจุดเป็นพิกัดขั้ว",
+          "body": [
+            "สร้างสามเหลี่ยมมุมฉากได้ x = r cos θ และ y = r sin θ ดังนั้น x²+y² = r²",
+            "เลือกตัวแปรให้เส้นขอบเขียนง่ายขึ้น วงกลมศูนย์กลางที่จุดกำเนิดจะกลายเป็น r คงที่ ส่วนเส้น x+y = c จะเป็น u คงที่ถ้าเลือก u = x+y"
+          ]
+        },
+        {
+          "heading": "คำนวณพื้นที่ย่อยและตั้งขอบ",
+          "body": [
+            "สำหรับภาควงแหวน พื้นที่จริงคือ [(r+Δr)²−r²]Δθ/2 เมื่อแบ่งละเอียด พจน์หลักคือ rΔrΔθ",
+            "dA = r dr dθ      •      dA = ∣∂(x,y)/∂(u,v)∣ du dv",
+            "ใช้ x = r cos θ และ y = r sin θ ต้องเปลี่ยนทั้งบริเวณ ฟังก์ชันที่รวม และส่วนพื้นที่ เลือกช่วงที่กวาดบริเวณครบหนึ่งครั้ง"
+          ]
+        },
+        {
+          "heading": "ใช้จาโคเบียนกับพิกัดทั่วไป",
+          "body": [
+            "เมื่อแผนที่เรียบและหนึ่งต่อหนึ่งภายในโดย J ไม่เป็นศูนย์ ใช้ค่าสัมบูรณ์ของ J แปลงพื้นที่ ตรวจทิศของแผนที่ว่าแปลงจาก u,v กลับเป็น x,y",
+            "เมื่อ u = x+y, v = x−y แก้กลับได้ x = (u+v)/2, y = (u−v)/2 ดีเทอร์มิแนนต์คือ −1/4−1/4 = −1/2 ขนาดของมันจึงให้ตัวคูณพื้นที่ 1/2",
+            "ถ้าสลับแกน u,v เครื่องหมายดีเทอร์มิแนนต์จะเปลี่ยน แต่พื้นที่เท่าเดิมเพราะใช้ ∣J∣"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกน x,y หน่วยเดียวกัน",
+        "controls": "ปรับรัศมีและมุมกวาด",
+        "predict": "รัศมีเพิ่มสามเท่า ส่วนโค้งเปลี่ยนอย่างไร",
+        "observe": "ส่วนโค้งเพิ่มสามเท่า",
+        "alt": "เมื่อช่วงรัศมีและช่วงมุมเท่ากัน ชิ้นที่อยู่ไกลศูนย์กลางจะมีพื้นที่มากกว่า"
+      },
+      "workedExamples": [
+        {
+          "question": "หาอินทิกรัลของ x²+y² บนแผ่นวงกลม x²+y² ≤ 4",
+          "steps": [
+            "แผ่นวงกลมให้ 0 ≤ r ≤ 2 และ 0 ≤ θ ≤ 2π ส่วนฟังก์ชันเปลี่ยนเป็น r²",
+            "รวมตัวคูณพื้นที่แล้วได้ r³ อินทิเกรตจาก 0 ถึง 2 ได้ 2⁴/4 = 4",
+            "รวมค่า 4 ตลอดหนึ่งรอบได้ 8π หารด้วยพื้นที่ 4π จะได้ค่าเฉลี่ยของรัศมีกำลังสองเท่ากับ 2"
+          ],
+          "answer": "8π",
+          "check": "แบ่งเป็นวงแหวนบาง รอบวง 2πr คูณ r² แล้วรวมได้ 2π[r⁴/4]₀² = 8π"
+        },
+        {
+          "question": "เปลี่ยน x²+y² ≤ 2x เป็นขอบเขตเชิงขั้ว",
+          "steps": [
+            "r² ≤ 2r cos θ",
+            "ถ้า r > 0 หารด้วย r แล้วกำหนด cos θ ≥ 0"
+          ],
+          "answer": "เมื่อ r บวกจะได้ r ≤ 2 cos θ รวม r = 0 ด้วย เลือก −π/2 ≤ θ ≤ π/2 เพื่อให้ขอบบนไม่ติดลบ",
+          "check": "จัดเป็น (x−1)²+y² ≤ 1 จึงเห็นว่าดิสก์อยู่ขวาแกน y"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ลืม r ใน dA",
+          "correction": "คูณความยาวส่วนโค้งด้วยความหนา"
+        },
+        {
+          "mistake": "ใช้ J ติดลบเป็นพื้นที่",
+          "correction": "เครื่องหมายบอกแนว ใช้ขนาดหาพื้นที่"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "หาพื้นที่หนึ่งในสี่วงกลมรัศมี 2",
+          "hint": "ใช้หนึ่งในสี่รอบ",
+          "solution": [
+            "0 ≤ r ≤ 2, 0 ≤ θ ≤ π/2",
+            "รวม r ได้ 2 ช่วงมุมยาว π/2 จึงได้พื้นที่ π"
+          ],
+          "answer": "π ตารางหน่วย"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "บริเวณ 1 ≤ r ≤ 3 และ 0 ≤ θ ≤ 2π คืออะไร",
+          "hint": "ดูรัศมีในและนอก",
+          "solution": [
+            "ลบดิสก์รัศมี 1 ออกจากดิสก์รัศมี 3",
+            "เป็นวงแหวนพื้นที่ π(9−1) = 8π"
+          ],
+          "answer": "วงแหวนพื้นที่ 8π"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ใช้การแปลง u,v ด้านบนหาพื้นที่จริงเมื่อ 0 ≤ u ≤ 2, 0 ≤ v ≤ 4",
+          "hint": "ใช้ขนาดจาโคเบียน",
+          "solution": [
+            "xᵤ = xᵥ = yᵤ = 1/2, yᵥ = −1/2",
+            "พื้นที่สี่เหลี่ยมพารามิเตอร์เท่ากับ 8 คูณ 1/2 ได้พื้นที่จริง 4"
+          ],
+          "answer": "4 ตารางหน่วย"
+        }
+      ],
+      "recap": [
+        "ที่ r = 1 กับ r = 3 หมุน 0.1 เรเดียนเท่ากันจะได้ส่วนโค้งยาว 0.1 กับ 0.3 ถ้าความหนาเล็กเท่ากัน ชิ้นนอกจึงมีพื้นที่ประมาณสามเท่า",
+        "ส่วนโค้งเพิ่มสามเท่า"
+      ],
+      "exitCheck": [
+        {
+          "question": "(0,2) มี r และ θ หลักใด",
+          "hint": "อยู่แกน y บวก",
+          "solution": "r = 2, θ = π/2",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "ดิสก์เต็มรัศมี 3 มีพื้นที่เท่าไร",
+          "hint": "ใช้ πr²",
+          "solution": "9π",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ถ้า x = 2u และ y = 3v ได้ J เท่าไร",
+          "hint": "อนุพันธ์ไขว้เป็นศูนย์",
+          "solution": "J = 2×3 = 6",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "แบ่งเป็นวงแหวนบาง รอบวง 2πr คูณ r² แล้วรวมได้ 2π[r⁴/4]₀² = 8π"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "จัดเป็น (x−1)²+y² ≤ 1 จึงเห็นว่าดิสก์อยู่ขวาแกน y"
+        },
+        {
+          "item": "เอกสารประจำสัปดาห์",
+          "method": "คงสถานะ Draft สำหรับสัปดาห์ 8 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้"
+        }
+      ],
+      "note": "คงสถานะ Draft สำหรับสัปดาห์ 8 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้"
+    },
+    "en": {
+      "title": "Polar coordinates and changes of variables",
+      "subtitle": "Adapt coordinates to boundaries and account for area scaling.",
+      "hook": "Why does the same turn sweep more area farther from the axis?",
+      "outcomes": [
+        "Convert to polar coordinates",
+        "Scale area and set bounds",
+        "Use a general Jacobian"
+      ],
+      "prerequisites": [
+        {
+          "question": "How many radians in one turn?",
+          "explanation": "2π rad"
+        },
+        {
+          "question": "Find the determinant of [a b / c d] with slash separating rows.",
+          "explanation": "ad − bc"
+        }
+      ],
+      "intuition": [
+        "The tip of a longer robot arm travels farther for the same angle. At radius r, a small turn through dθ radians traces length r dθ.",
+        "Multiply this arc by the radial thickness dr. The extra factor r converts a rectangle in parameter space into a physical area on the floor."
+      ],
+      "glossary": [
+        {
+          "term": "r, θ",
+          "meaning": "Radius from zero and counterclockwise angle from positive x in radians"
+        },
+        {
+          "term": "dr,dθ",
+          "meaning": "Small radial thickness and angle increment"
+        },
+        {
+          "term": "u,v,J",
+          "meaning": "New coordinates and J = xᵤyᵥ − xᵥyᵤ"
+        },
+        {
+          "term": "Δr, Δθ, s",
+          "meaning": "Thickness, angular span in radians and arc length s = rΔθ"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Convert to polar coordinates",
+          "body": [
+            "A right triangle gives x = r cos θ and y = r sin θ, hence x²+y² = r².",
+            "Choose variables that straighten boundaries. Circles centered at zero become constant r. Lines x+y = c become constant u if u = x+y."
+          ]
+        },
+        {
+          "heading": "Scale area and set bounds",
+          "body": [
+            "An annular sector has area [(r+Δr)²−r²]Δθ/2. On refining, its leading term is rΔrΔθ.",
+            "dA = r dr dθ      •      dA = ∣∂(x,y)/∂(u,v)∣ du dv",
+            "Use x = r cos θ and y = r sin θ. Transform the region, the integrand and the area element. Sweep the region once."
+          ]
+        },
+        {
+          "heading": "Use a general Jacobian",
+          "body": [
+            "For a smooth one-to-one interior map with nonzero J, use its magnitude to transform area. Check that the map runs from u,v back to x,y.",
+            "For u = x+y, v = x−y, invert to x = (u+v)/2, y = (u−v)/2. The determinant is −1/4−1/4 = −1/2. Its magnitude gives area scale 1/2.",
+            "Swapping u and v reverses the determinant sign. Area stays the same because its scale uses ∣J∣."
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Equal x,y units",
+        "controls": "Change radius and angular span.",
+        "predict": "Triple the radius at fixed angle. What happens to arc length?",
+        "observe": "Arc length triples.",
+        "alt": "Equal radial and angular steps give larger patches at larger radii."
+      },
+      "workedExamples": [
+        {
+          "question": "Integrate x²+y² over the disk x²+y² ≤ 4.",
+          "steps": [
+            "The disk has 0 ≤ r ≤ 2 and 0 ≤ θ ≤ 2π. The integrand becomes r².",
+            "Include the area scale. Integrate r³ from 0 to 2 to get 2⁴/4 = 4.",
+            "Integrating 4 over one turn yields 8π. Dividing by the area 4π gives mean squared radius 2."
+          ],
+          "answer": "8π",
+          "check": "Thin rings give circumference 2πr times r², yielding 2π[r⁴/4]₀² = 8π."
+        },
+        {
+          "question": "Convert x²+y² ≤ 2x to polar bounds.",
+          "steps": [
+            "r² ≤ 2r cos θ",
+            "For r > 0 divide by r and require cos θ ≥ 0."
+          ],
+          "answer": "For positive r, r ≤ 2 cos θ. Include r = 0 and take −π/2 ≤ θ ≤ π/2 so the upper bound stays nonnegative.",
+          "check": "Completing the square gives (x−1)²+y² ≤ 1, entirely at or right of the y-axis."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Omitting r in dA",
+          "correction": "Multiply arc length by thickness."
+        },
+        {
+          "mistake": "Using negative J as area",
+          "correction": "The sign records orientation. Use magnitude for area."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Find the area of a quarter disk of radius 2.",
+          "hint": "Use a quarter turn.",
+          "solution": [
+            "0 ≤ r ≤ 2, 0 ≤ θ ≤ π/2",
+            "The radial integral of r is 2 and the angle span is π/2. The area is π."
+          ],
+          "answer": "π square units"
+        },
+        {
+          "level": "Calculate",
+          "question": "What region has 1 ≤ r ≤ 3 and 0 ≤ θ ≤ 2π?",
+          "hint": "Read inner and outer radii.",
+          "solution": [
+            "Subtract the disk of radius 1 from the disk of radius 3.",
+            "It is an annulus with area π(9−1) = 8π."
+          ],
+          "answer": "Annulus of area 8π"
+        },
+        {
+          "level": "Apply",
+          "question": "Using the u,v map above, find the area for 0 ≤ u ≤ 2, 0 ≤ v ≤ 4.",
+          "hint": "Use the Jacobian magnitude.",
+          "solution": [
+            "xᵤ = xᵥ = yᵤ = 1/2, yᵥ = −1/2",
+            "The parameter rectangle has area 8. Multiply by 1/2 to obtain 4."
+          ],
+          "answer": "4 square units"
+        }
+      ],
+      "recap": [
+        "At r = 1 and r = 3, a turn of 0.1 radians sweeps arcs of 0.1 and 0.3. For the same small thickness the outer patch has about three times the area.",
+        "Arc length triples."
+      ],
+      "exitCheck": [
+        {
+          "question": "Give r and a principal θ for (0,2).",
+          "hint": "On positive y.",
+          "solution": "r = 2, θ = π/2",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Area of a full disk of radius 3?",
+          "hint": "Use πr².",
+          "solution": "9π",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "For x = 2u and y = 3v find J.",
+          "hint": "Cross terms vanish.",
+          "solution": "J = 2×3 = 6",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "Thin rings give circumference 2πr times r², yielding 2π[r⁴/4]₀² = 8π."
+        },
+        {
+          "item": "Second example check",
+          "method": "Completing the square gives (x−1)²+y² ≤ 1, entirely at or right of the y-axis."
+        },
+        {
+          "item": "Weekly instructor material",
+          "method": "Keep Week 8 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located."
+        }
+      ],
+      "note": "Keep Week 8 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located."
+    }
+  },
+  {
+    "id": "triple-integrals",
+    "subjectId": "mathematics",
+    "group": "math-2-post",
+    "number": 16,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "040283112 · Engineering Mathematics II · Syllabus 2/2569",
+        "url": "https://drive.google.com/file/d/1bTzEoDgSD4XxnyyGMinoJlm_y5f2cPsy/view",
+        "scope": "Teaching outline, week 9 · page 3"
+      },
+      {
+        "title": "OpenStax Calculus 3",
+        "url": "https://drive.google.com/file/d/17qksTC2n8jkPwpwabWDa2tKt1iW2XHwX/view",
+        "scope": "§5.4"
+      },
+      {
+        "title": "Ch. 5 Key Concepts - Calculus Volume 3 ∣ OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-3/pages/5-key-concepts",
+        "scope": "OpenStax Calculus Vol. 3 §5.4"
+      }
+    ],
+    "visualSpec": {
+      "type": "tetrahedron",
+      "formula": "x+y+z ≤ 2",
+      "x": [
+        0,
+        2
+      ],
+      "y": [
+        0,
+        2
+      ],
+      "controls": [
+        {
+          "symbol": "x",
+          "min": 0,
+          "max": 2,
+          "step": 0.1,
+          "initial": 0.5
+        },
+        {
+          "symbol": "y",
+          "min": 0,
+          "max": 2,
+          "step": 0.1,
+          "initial": 1
+        }
+      ],
+      "points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0.5,
+          1,
+          0.5
+        ]
+      ],
+      "constraint": "x+y ≤ 2",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><polygon points=\"128,236 325,202 44,321\" fill=\"#007768\" opacity=\".21\"/><polygon points=\"325,202 44,321 128,45\" fill=\"#1663ac\" opacity=\".21\"/><line x1=\"128\" y1=\"236\" x2=\"325\" y2=\"202\" stroke=\"#007768\" stroke-width=\"2\" stroke-dasharray=\"5 5\"/><line x1=\"128\" y1=\"236\" x2=\"44\" y2=\"321\" stroke=\"#007768\" stroke-width=\"2\" stroke-dasharray=\"5 5\"/><line x1=\"128\" y1=\"236\" x2=\"128\" y2=\"45\" stroke=\"#007768\" stroke-width=\"2\" stroke-dasharray=\"5 5\"/><polyline points=\"325,202 44,321 128,45 325,202\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"135.25\" y1=\"270\" x2=\"135.25\" y2=\"222.25\" stroke=\"#b44518\" stroke-width=\"5\" /><circle cx=\"135.25\" cy=\"270\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#17334b\"/><circle cx=\"135.25\" cy=\"222.25\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"317\" y=\"167\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x = 2</text><text x=\"57\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y = 2</text><text x=\"128\" y=\"31\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">z = 2</text><line x1=\"350\" y1=\"29\" x2=\"350\" y2=\"339\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"69\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x + y + z ≤ 2</text><line x1=\"366\" y1=\"88\" x2=\"524\" y2=\"88\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"125\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">x, y, z ≥ 0</text><text x=\"445\" y=\"167\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">z = 2 − x − y</text><text x=\"445\" y=\"209\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x = 0.5, y = 1</text><text x=\"445\" y=\"251\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">0 ≤ z ≤ 0.5</text></svg>"
+    },
+    "week": 9,
+    "sourceReview": {
+      "syllabusChecked": true,
+      "weeklyMaterialChecked": false,
+      "keepDraft": true,
+      "webReviewPending": true
+    },
+    "th": {
+      "title": "อินทิกรัลสามชั้น",
+      "subtitle": "หาปริมาตร มวล และตำแหน่งศูนย์กลางมวล",
+      "hook": "ถ้าความหนาแน่นของชิ้นงานเปลี่ยนตามความลึกด้วย จะหามวลอย่างไร",
+      "outcomes": [
+        "หาฐานและเพดาน",
+        "ตั้งอินทิกรัลซ้อน",
+        "ถ่วงน้ำหนักด้วยความหนาแน่น"
+      ],
+      "prerequisites": [
+        {
+          "question": "ฐาน 2 m² สูงคงที่ 3 m มีปริมาตรเท่าไร",
+          "explanation": "2×3 = 6 m³"
+        },
+        {
+          "question": "เมื่อ z = 0 เส้นขอบ x+y+z = 2 กลายเป็นอะไร",
+          "explanation": "x+y = 2"
+        }
+      ],
+      "intuition": [
+        "กล่องเล็กมีปริมาตร dx dy dz คูณความหนาแน่นจะได้มวลโดยประมาณ เมื่อรวมทั้งชิ้นงานและแบ่งกล่องให้เล็กลงจะได้อินทิกรัลสามชั้น",
+        "ถ้าจะรวมตาม z ก่อน ให้มองลงบนระนาบ xy วาดเงาของชิ้นงานแล้วตั้งแท่งแนวตั้งที่จุดหนึ่งในเงานั้น"
+      ],
+      "glossary": [
+        {
+          "term": "x,y,z",
+          "meaning": "พิกัดตั้งฉากสามแกน ใช้หน่วยความยาวเดียวกัน"
+        },
+        {
+          "term": "V,dV",
+          "meaning": "ปริมาตรและกล่องปริมาตรย่อย เช่น m³"
+        },
+        {
+          "term": "ρ,M,z̄",
+          "meaning": "ความหนาแน่น kg/m³ มวล kg และระดับศูนย์กลางมวล m"
+        },
+        {
+          "term": "∭, dz",
+          "meaning": "รวมทั่วปริมาตรและความหนาตามแกน z"
+        }
+      ],
+      "model": [
+        {
+          "heading": "หาฐานและเพดาน",
+          "body": [
+            "พิกัดไม่ติดลบทั้งหมดหมายถึงอยู่ในออกแทนต์แรก ต้องให้เพดาน 2−x−y สูงไม่น้อยกว่าพื้น z = 0",
+            "ไล่ตามแท่งจากพื้นถึงเพดาน อินทิกรัลชั้นในให้มวลต่อพื้นที่ฐาน จากนั้นสองชั้นที่เหลือจะกวาดครบทั้งเงา"
+          ]
+        },
+        {
+          "heading": "ตั้งอินทิกรัลซ้อน",
+          "body": [
+            "เริ่มจาก z ระหว่าง 0 กับ 2−x−y ย้ายออกเป็น y จาก 0 ถึง 2−x และ x จาก 0 ถึง 2",
+            "V = ∭ 1 dV     •     M = ∭ ρ dV     •     dV = dz dy dx",
+            "ตรวจลำดับ dz dy dx ขอบ x ต้องเป็นตัวเลข ขอบ y ใช้ x ได้ ส่วนขอบ z ใช้ได้ทั้งคู่ ลองแทนที่มุมซึ่งแท่งควรสูงเป็นศูนย์"
+          ]
+        },
+        {
+          "heading": "ถ่วงน้ำหนักด้วยความหนาแน่น",
+          "body": [
+            "ถ้า M > 0 ใช้ z̄ = (∭zρ dV)/M ตรวจว่าผลอยู่ระหว่างระดับต่ำสุดและสูงสุดของวัตถุ",
+            "รวม 1 จะได้ปริมาตร ถ้าความหนาแน่น ρ เปลี่ยนไปตามตำแหน่ง พิกัด z ของจุดศูนย์กลางมวลเท่ากับอินทิกรัลของ zρ หารด้วยมวลรวม",
+            "ถ้า ρ คงตัว มวลเท่ากับ ρV ถ้า ρ แปรตาม z ให้คูณความหนาแน่นของแต่ละชั้นด้วยปริมาตรชั้นนั้นก่อนรวม"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "ภาพฉายแกน x,y,z หน่วยความยาว",
+        "controls": "เลื่อนฐานแท่งให้ x+y ≤ 2",
+        "predict": "แท่งใดสูงสุด",
+        "observe": "ที่ (0,0) สูง 2 หน่วย",
+        "alt": "ในบริเวณที่พิกัดทั้งสามไม่ติดลบ ระนาบ x+y+z = 2 ทำหน้าที่เป็นเพดานเหนือฐานสามเหลี่ยม"
+      },
+      "workedExamples": [
+        {
+          "question": "หาปริมาตรเมื่อ x,y,z ≥ 0 ใต้ระนาบ x+y+z = 2",
+          "steps": [
+            "เมื่อตรึง x,y แท่งเริ่มจาก z = 0 ถึง 2−x−y ความสูงต้องไม่ติดลบจึงได้ y ≤ 2−x",
+            "รวม 2−x−y ในช่วง 0 ≤ y ≤ 2−x ได้ (2−x)²/2 ซึ่งคือพื้นที่หน้าตัดสามเหลี่ยม",
+            "รวมจาก x = 0 ถึง 2 ได้ 2³/6 = 4/3 ตรวจด้วยสูตรพีระมิด พื้นที่ฐาน 2 คูณความสูง 2 หาร 3"
+          ],
+          "answer": "4/3 ลูกบาศก์หน่วย",
+          "check": "ที่ z คงที่ พื้นที่หน้าตัดคือ (2−z)²/2 รวมจาก 0 ถึง 2 ได้ 4/3"
+        },
+        {
+          "question": "ลูกบาศก์ [0,1]³ มีความหนาแน่น ρ = 1+z จงหาความสูงของจุดศูนย์กลางมวล",
+          "steps": [
+            "ลูกบาศก์ [0,1]³ ความหนาแน่น 1+z มีมวล ∫₀¹(1+z)dz = 3/2",
+            "ถ่วงระดับด้วย z ได้ ∫₀¹(z+z²)dz"
+          ],
+          "answer": "โมเมนต์อันดับหนึ่งคือ 1/2+1/3 = 5/6 หารด้วย 3/2 ได้ 5/9 สูงกว่ากึ่งกลาง",
+          "check": "(5/9)(3/2) = 5/6 และ 1/2 < 5/9 < 1"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้กล่องครอบทั้งก้อน",
+          "correction": "ใช้เพดานที่เปลี่ยนตามฐาน"
+        },
+        {
+          "mistake": "ลืมหารมวลรวม",
+          "correction": "โมเมนต์มีหน่วยมวลคูณระยะ ต้องหารด้วย M"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "หาความสูงที่ (0.5,1)",
+          "hint": "แทน x,y ที่หลังคา",
+          "solution": [
+            "พื้นคือ z = 0",
+            "เพดานสูงจากพื้น 2−0.5−1 = 0.5"
+          ],
+          "answer": "0.5"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "หามวลของทรงสี่หน้าตัวอย่างเมื่อความหนาแน่นคงที่ 6",
+          "hint": "ใช้ปริมาตรตัวอย่าง",
+          "solution": [
+            "ความหนาแน่นคงที่ดึงออกได้",
+            "คูณ 6 กับ 4/3 ได้มวล 8 หน่วย"
+          ],
+          "answer": "8 หน่วยมวล"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "หามวลของลูกบาศก์ [0,1]³ ที่ ρ = 1+z",
+          "hint": "เริ่มตาม z",
+          "solution": [
+            "∫₀¹(1+z)dz = [z+z²/2]₀¹",
+            "รวม 1+z ตาม z ได้ 3/2 ฐานมีพื้นที่ 1 จึงได้มวล 3/2"
+          ],
+          "answer": "3/2 หน่วยมวล"
+        }
+      ],
+      "recap": [
+        "ถ้าความหนาแน่นเพิ่มเป็นสองเท่าเมื่ออยู่ลึกลงไป กล่องปริมาตรเท่ากันที่ต่างระดับก็มีมวลต่างกันได้ ให้รวมความหนาแน่นตามความสูงของแต่ละแท่งก่อนแล้วรวมทั่วฐาน",
+        "ที่ (0,0) สูง 2 หน่วย"
+      ],
+      "exitCheck": [
+        {
+          "question": "ที่ (1,1) เสาสูงเท่าไร",
+          "hint": "ใช้สมการเพดาน",
+          "solution": "2−1−1 = 0",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "ถ้า x = 1.5 ค่า y สูงสุดเท่าไร",
+          "hint": "ใช้ฐาน",
+          "solution": "2−1.5 = 0.5",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ลูกบาศก์หน่วยสม่ำเสมอมี z̄ เท่าไร",
+          "hint": "สมมาตร",
+          "solution": "z̄ = 1/2",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "ที่ z คงที่ พื้นที่หน้าตัดคือ (2−z)²/2 รวมจาก 0 ถึง 2 ได้ 4/3"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "(5/9)(3/2) = 5/6 และ 1/2 < 5/9 < 1"
+        },
+        {
+          "item": "เอกสารประจำสัปดาห์",
+          "method": "คงสถานะ Draft สำหรับสัปดาห์ 9 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้"
+        }
+      ],
+      "note": "คงสถานะ Draft สำหรับสัปดาห์ 9 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้"
+    },
+    "en": {
+      "title": "Triple integrals",
+      "subtitle": "Find volume, mass and the centre of mass.",
+      "hook": "How do we weigh a part whose density also changes with depth?",
+      "outcomes": [
+        "Locate the footprint and roof",
+        "Set nested limits",
+        "Weight by density"
+      ],
+      "prerequisites": [
+        {
+          "question": "A 2 m² base has constant height 3 m. Find the volume.",
+          "explanation": "2×3 = 6 m³"
+        },
+        {
+          "question": "Set z = 0 in x+y+z = 2.",
+          "explanation": "x+y = 2"
+        }
+      ],
+      "intuition": [
+        "A small box has volume dx dy dz. Multiplying by density gives its approximate mass. Summing over the solid and refining the boxes gives the triple integral.",
+        "To integrate z first, look down onto the xy-plane. Mark the footprint of the solid and stand a vertical column at a point inside it."
+      ],
+      "glossary": [
+        {
+          "term": "x,y,z",
+          "meaning": "Three perpendicular coordinates in common length units"
+        },
+        {
+          "term": "V,dV",
+          "meaning": "Volume and differential box volume such as m³"
+        },
+        {
+          "term": "ρ,M,z̄",
+          "meaning": "Density kg/m³, mass kg and centre height m"
+        },
+        {
+          "term": "∭, dz",
+          "meaning": "Integration throughout a volume and thickness along z"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Locate the footprint and roof",
+          "body": [
+            "Nonnegative coordinates describe the first octant. Require ceiling 2−x−y at least as high as floor z = 0.",
+            "Follow the column from floor to roof. The inner integral gives mass per unit base area. The two remaining integrations cover the footprint."
+          ]
+        },
+        {
+          "heading": "Set nested limits",
+          "body": [
+            "Start with z from 0 to 2−x−y. Move outward to y from 0 to 2−x and x from 0 to 2.",
+            "V = ∭ 1 dV     •     M = ∭ ρ dV     •     dV = dz dy dx",
+            "Check the nesting. For dz dy dx the x limits are numbers, y limits may use x, and z limits may use both. Test a corner where the column should disappear."
+          ]
+        },
+        {
+          "heading": "Weight by density",
+          "body": [
+            "For M > 0 use z̄ = (∭zρ dV)/M. Check that the result is between the bottom and top of the object.",
+            "A constant integrand of 1 counts volume. For a varying density ρ, the z coordinate of the center of mass is the integral of zρ divided by total mass.",
+            "For constant ρ the mass is ρV. For density varying with z, multiply each layer’s volume by its own density before adding."
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Projected x,y,z axes in length units",
+        "controls": "Move the column base within x+y ≤ 2.",
+        "predict": "Which column is tallest?",
+        "observe": "At (0,0) height is 2 units.",
+        "alt": "In the first octant, the plane x+y+z = 2 caps a triangular base."
+      },
+      "workedExamples": [
+        {
+          "question": "Find the volume in x,y,z ≥ 0 below x+y+z = 2.",
+          "steps": [
+            "At fixed x,y the column runs from z = 0 to 2−x−y. Its height must be nonnegative, hence y ≤ 2−x.",
+            "Integrate 2−x−y over 0 ≤ y ≤ 2−x. The result is (2−x)²/2, the triangular cross-sectional area.",
+            "Integrate from x = 0 to 2 to get 2³/6 = 4/3. The pyramid check gives base area 2 times height 2 divided by 3."
+          ],
+          "answer": "4/3 cubic units",
+          "check": "At fixed z the section area is (2−z)²/2. Integrating from 0 to 2 gives 4/3."
+        },
+        {
+          "question": "Find the height of the centre of mass of [0,1]³ with density ρ = 1+z.",
+          "steps": [
+            "The cube [0,1]³ with density 1+z has mass ∫₀¹(1+z)dz = 3/2.",
+            "Weight height by z for ∫₀¹(z+z²)dz."
+          ],
+          "answer": "The first moment is 1/2+1/3 = 5/6. Divide by 3/2 to get 5/9, above the midpoint.",
+          "check": "(5/9)(3/2) = 5/6 and 1/2 < 5/9 < 1."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Integrating over the bounding box",
+          "correction": "Use the varying roof."
+        },
+        {
+          "mistake": "Forgetting total mass",
+          "correction": "The moment has mass times length units. Divide by M."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Find the height at (0.5,1).",
+          "hint": "Evaluate the roof.",
+          "solution": [
+            "Floor z = 0.",
+            "The roof is at 2−0.5−1 = 0.5 above the floor."
+          ],
+          "answer": "0.5"
+        },
+        {
+          "level": "Calculate",
+          "question": "Find the mass of the example tetrahedron at constant density 6.",
+          "hint": "Use the example volume.",
+          "solution": [
+            "Factor out the constant density.",
+            "Multiply 6 by 4/3 to get 8 mass units."
+          ],
+          "answer": "8 mass units"
+        },
+        {
+          "level": "Apply",
+          "question": "Find the mass of a unit cube [0,1]³ with ρ = 1+z.",
+          "hint": "Start in z.",
+          "solution": [
+            "∫₀¹(1+z)dz = [z+z²/2]₀¹",
+            "Integrating 1+z in z gives 3/2. The base has area 1, so mass is 3/2."
+          ],
+          "answer": "3/2 mass units"
+        }
+      ],
+      "recap": [
+        "If density doubles with depth, equal volumes at two depths may have different masses. Integrate density through each column first, then add the columns across the base.",
+        "At (0,0) height is 2 units."
+      ],
+      "exitCheck": [
+        {
+          "question": "Height at (1,1)?",
+          "hint": "Use the roof equation.",
+          "solution": "2−1−1 = 0",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Largest y for x = 1.5?",
+          "hint": "Use the footprint.",
+          "solution": "2−1.5 = 0.5",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Find z̄ for a uniform unit cube.",
+          "hint": "Use symmetry.",
+          "solution": "z̄ = 1/2",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "At fixed z the section area is (2−z)²/2. Integrating from 0 to 2 gives 4/3."
+        },
+        {
+          "item": "Second example check",
+          "method": "(5/9)(3/2) = 5/6 and 1/2 < 5/9 < 1."
+        },
+        {
+          "item": "Weekly instructor material",
+          "method": "Keep Week 9 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located."
+        }
+      ],
+      "note": "Keep Week 9 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located."
+    }
+  },
+  {
+    "id": "cylindrical-spherical",
+    "subjectId": "mathematics",
+    "group": "math-2-post",
+    "number": 17,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "040283112 · Engineering Mathematics II · Syllabus 2/2569",
+        "url": "https://drive.google.com/file/d/1bTzEoDgSD4XxnyyGMinoJlm_y5f2cPsy/view",
+        "scope": "Teaching outline, week 10 · page 3"
+      },
+      {
+        "title": "OpenStax Calculus 3",
+        "url": "https://drive.google.com/file/d/17qksTC2n8jkPwpwabWDa2tKt1iW2XHwX/view",
+        "scope": "§5.5"
+      },
+      {
+        "title": "Ch. 5 Key Concepts - Calculus Volume 3 ∣ OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-3/pages/5-key-concepts",
+        "scope": "OpenStax Calculus Vol. 3 §5.5"
+      }
+    ],
+    "visualSpec": {
+      "type": "spherical",
+      "formula": "r = ρ sin φ, z = ρ cos φ",
+      "x": [
+        0,
+        6
+      ],
+      "y": [
+        0,
+        6
+      ],
+      "controls": [
+        {
+          "symbol": "ρ",
+          "min": 1,
+          "max": 6,
+          "step": 0.5,
+          "initial": 5
+        },
+        {
+          "symbol": "φ",
+          "min": 0,
+          "max": 90,
+          "step": 0.0001,
+          "initial": 36.8699
+        }
+      ],
+      "points": [
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><line x1=\"44\" y1=\"316\" x2=\"44\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"44\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"89.33333333333334\" y1=\"316\" x2=\"89.33333333333334\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"89.33333333333334\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"134.66666666666669\" y1=\"316\" x2=\"134.66666666666669\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"134.66666666666669\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"180\" y1=\"316\" x2=\"180\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"180\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"225.33333333333334\" y1=\"316\" x2=\"225.33333333333334\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"225.33333333333334\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"270.66666666666663\" y1=\"316\" x2=\"270.66666666666663\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"270.66666666666663\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">5</text><line x1=\"316\" y1=\"316\" x2=\"316\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"316\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">6</text><line x1=\"44\" y1=\"270.6666666666667\" x2=\"316\" y2=\"270.6666666666667\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"275.6666666666667\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"44\" y1=\"225.33333333333331\" x2=\"316\" y2=\"225.33333333333331\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"230.33333333333331\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"44\" y1=\"180\" x2=\"316\" y2=\"180\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"185\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"44\" y1=\"134.66666666666666\" x2=\"316\" y2=\"134.66666666666666\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"139.66666666666666\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">4</text><line x1=\"44\" y1=\"89.33333333333334\" x2=\"316\" y2=\"89.33333333333334\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"94.33333333333334\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">5</text><line x1=\"44\" y1=\"44\" x2=\"316\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"49\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">6</text><line x1=\"44\" y1=\"316\" x2=\"316\" y2=\"316\" stroke=\"#17334b\" stroke-width=\"2\" /><line x1=\"44\" y1=\"316\" x2=\"44\" y2=\"44\" stroke=\"#17334b\" stroke-width=\"2\" /><text x=\"331\" y=\"321\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">r</text><text x=\"44\" y=\"31\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">z</text><line x1=\"44\" y1=\"316\" x2=\"180\" y2=\"316\" stroke=\"#007768\" stroke-width=\"5\" /><line x1=\"180\" y1=\"316\" x2=\"180\" y2=\"134.66666666666666\" stroke=\"#007768\" stroke-width=\"3\" stroke-dasharray=\"5 5\"/><line x1=\"44\" y1=\"316\" x2=\"180\" y2=\"134.66666666666666\" stroke=\"#1663ac\" stroke-width=\"4\" /><polyline points=\"44,252.53 44.57,252.54 45.13,252.54 45.7,252.56 46.27,252.57 46.84,252.6 47.4,252.62 47.97,252.66 48.53,252.7 49.1,252.74 49.66,252.79 50.23,252.84 50.79,252.9 51.36,252.96 51.92,253.03 52.48,253.1 53.04,253.18 53.61,253.26 54.17,253.35 54.73,253.45 55.28,253.54 55.84,253.65 56.4,253.76 56.95,253.87 57.51,253.99 58.06,254.11 58.62,254.24 59.17,254.37 59.72,254.51 60.27,254.65 60.81,254.8 61.36,254.95 61.91,255.11 62.45,255.27 62.99,255.44 63.53,255.61 64.07,255.79 64.61,255.97 65.14,256.16 65.68,256.35 66.21,256.55 66.74,256.75 67.27,256.95 67.8,257.16 68.32,257.38 68.84,257.6 69.36,257.82 69.88,258.05 70.4,258.28 70.91,258.52 71.43,258.77 71.94,259.01 72.45,259.27 72.95,259.52 73.46,259.78 73.96,260.05 74.46,260.32 74.95,260.59 75.45,260.87 75.94,261.15 76.43,261.44 76.91,261.73 77.4,262.03 77.88,262.33 78.36,262.64 78.83,262.95 79.3,263.26 79.77,263.58 80.24,263.9 80.71,264.22 81.17,264.55 81.62,264.89 82.08,265.23\" stroke=\"#b44518\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"68.93333333333334\" y=\"238.02666666666667\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">φ</text><circle cx=\"180\" cy=\"134.66666666666666\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><line x1=\"350\" y1=\"29\" x2=\"350\" y2=\"339\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"69\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">r² + z² = ρ²</text><line x1=\"366\" y1=\"88\" x2=\"524\" y2=\"88\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"125\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">r = 3</text><text x=\"445\" y=\"167\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">z = 4</text><text x=\"445\" y=\"209\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">ρ = 5</text><text x=\"445\" y=\"251\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">φ ≈ 36.87°</text><text x=\"445\" y=\"293\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">cos φ = 4/5</text></svg>"
+    },
+    "week": 10,
+    "sourceReview": {
+      "syllabusChecked": true,
+      "weeklyMaterialChecked": false,
+      "keepDraft": true,
+      "webReviewPending": true
+    },
+    "th": {
+      "title": "พิกัดทรงกระบอกและทรงกลม",
+      "subtitle": "แยกรัศมีสองชนิดและมุมสองแนว",
+      "hook": "ระยะจากจุดถึงแกนกับระยะจากจุดถึงจุดกำเนิดต่างกันอย่างไร",
+      "outcomes": [
+        "แยกรัศมีสองระบบ",
+        "เลือกมุมที่ครอบคลุมบริเวณ",
+        "รวมปริมาตรในระบบที่เหมาะ"
+      ],
+      "prerequisites": [
+        {
+          "question": "ระยะจาก (3,4) ถึงศูนย์เท่าไร",
+          "explanation": "√(9+16) = 5"
+        },
+        {
+          "question": "∫₀^(π/2) sin φ dφ เท่าไร",
+          "explanation": "[−cos φ]₀^(π/2) = 1"
+        }
+      ],
+      "intuition": [
+        "พิกัดทรงกระบอกเก็บ z ไว้ แล้วใช้พิกัดเชิงขั้วกับเงาบนพื้น รัศมี r วัดระยะถึงแกน z จึงเขียนขอบทรงกระบอกได้ง่าย",
+        "รัศมีทรงกลม ρ วัดจากจุดกำเนิด วัด φ ลงมาจากแกน +z และวัด θ รอบแกน z จาก +x ฉายลงพื้นจะได้ r = ρ sin φ และ z = ρ cos φ"
+      ],
+      "glossary": [
+        {
+          "term": "r, ρ",
+          "meaning": "ระยะถึงแกน z และระยะถึงจุดกำเนิด ใช้หน่วยความยาว"
+        },
+        {
+          "term": "θ, φ",
+          "meaning": "มุมรอบแกน z และมุมจากแกน z บวก ใช้เรเดียนในอินทิกรัล"
+        },
+        {
+          "term": "dV",
+          "meaning": "ชิ้นปริมาตร หน่วยความยาวยกกำลังสาม"
+        },
+        {
+          "term": "dρ, dφ, dθ",
+          "meaning": "ส่วนเพิ่มเล็ก ๆ ของรัศมีทรงกลม มุมวัดจากแกน z บวก และมุมรอบแกน z"
+        }
+      ],
+      "model": [
+        {
+          "heading": "แยกรัศมีสองระบบ",
+          "body": [
+            "r² = x²+y² ส่วน ρ² = r²+z² ที่นี่ ρ เป็นรัศมีทรงกลม แตกต่างจากสัญลักษณ์ความหนาแน่นบทก่อน",
+            "กล่องเล็กในพิกัดทรงกลมมีด้านยาวประมาณ dρ, ρ dφ และ r dθ นำมาคูณกันจึงเกิดตัวคูณ ρ² sin φ",
+            "จากสามเหลี่ยมในรูปตัดได้ r = ρ sin φ และ z = ρ cos φ เมื่อ φ = 0 ตัวฉายบนพื้นหดเหลือจุดเดียว"
+          ]
+        },
+        {
+          "heading": "เลือกมุมที่ครอบคลุมบริเวณ",
+          "body": [
+            "จาก r เปลี่ยนกลับเป็น x = r cos θ, y = r sin θ ส่วน φ = 0 อยู่บนแกนบวกและ φ = π/2 อยู่ที่ระนาบฐาน",
+            "dV = r dz dr dθ       •       dV = ρ² sin φ dρ dφ dθ",
+            "ใช้พิกัดทรงกระบอกกับท่อหรือเพดาน z = 4−r² ใช้พิกัดทรงกลมเมื่อขอบเขตเป็นทรงกลมหรือกรวยยอดที่จุดกำเนิด",
+            "สำหรับลูกบอลเต็มลูก มุม φ อยู่ในช่วง 0 ถึง π ส่วน θ อยู่ในช่วง 0 ถึง 2π ใกล้ขั้วหมุนมุมเท่าเดิมจะได้ส่วนโค้งสั้นลง จึงมีตัวคูณไซน์"
+          ]
+        },
+        {
+          "heading": "รวมปริมาตรในระบบที่เหมาะ",
+          "body": [
+            "ตรวจว่าตัวประกอบแปลงปริมาตรและขอบเขตมาจากระบบเดียวกันเสมอ ตัวอย่างทรงกระบอกกำหนด r คงที่บนผิวข้าง ส่วนทรงกลมกำหนด ρ คงที่"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกนนอน r แนวตั้ง z",
+        "controls": "ปรับ ρ และ φ แปลงองศาเป็นเรเดียนก่อนคำนวณ",
+        "predict": "ที่ φ = 90° เกิดอะไร",
+        "observe": "z = 0 และ r = ρ",
+        "alt": "รูปตัดแนวตั้งแสดง ρ เป็นด้านตรงข้ามมุมฉาก และ r เป็นระยะฉายในแนวราบ"
+      },
+      "workedExamples": [
+        {
+          "question": "หาปริมาตรครึ่งบนของลูกบอลรัศมี 2 ศูนย์กลางที่จุดกำเนิด",
+          "steps": [
+            "รังสีเริ่มจาก ρ = 0 จนถึง 2 ครึ่งบนใช้ 0 ≤ φ ≤ π/2 และหมุน θ ครบรอบ",
+            "อินทิกรัลของ ρ² ตามรัศมีได้ 8/3 อินทิกรัลของ sin φ จาก 0 ถึง π/2 ได้ 1",
+            "คูณ 2π ได้ 16π/3 เพิ่มเป็นสองเท่าได้ 32π/3 ตรงกับปริมาตรเต็มลูก"
+          ],
+          "answer": "16π/3 ลูกบาศก์หน่วย",
+          "check": "รวมจานรัศมีกำลังสอง 4−z² จาก z = 0 ถึง 2 ได้ π[4z−z³/3]₀² = 16π/3"
+        },
+        {
+          "question": "หาปริมาตรเหนือ z = 0 ใต้ z = 4−r² ในส่วนที่เพดานไม่ติดลบ",
+          "steps": [
+            "เพดาน 4−r² ≥ 0 จึงมี r ≤ 2",
+            "ความสูงคูณพื้นที่วงแหวนให้ 2πr(4−r²)dr"
+          ],
+          "answer": "ใช้ 0 ≤ r ≤ 2 รวม (4−r²)r ได้ 8−4 = 4 แล้วคูณ 2π จึงได้ 8π",
+          "check": "รวมจานตาม z ได้ π∫₀⁴(4−z)dz = 8π"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "วัด φ จากพื้นโดยใช้สูตรเดิม",
+          "correction": "เริ่มที่แกน z บวก"
+        },
+        {
+          "mistake": "ลืม sin φ",
+          "correction": "ความยาวส่วนโค้งแนวนอนใช้ r = ρ sin φ"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "ที่ (3,4,12) หา r และ ρ",
+          "hint": "หารัศมีบนพื้นก่อน",
+          "solution": [
+            "r² = 3²+4², ρ² = r²+12²",
+            "r = √25 = 5 และ ρ = √(25+144) = 13"
+          ],
+          "answer": "r = 5, ρ = 13"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "กรวยบน z = r ตรงกับ φ เท่าใด",
+          "hint": "แทน r และ z ด้วย ρ,φ",
+          "solution": [
+            "ρ cos φ = ρ sin φ",
+            "นอกจุดยอดได้ cos φ = sin φ ดังนั้น φ = π/4"
+          ],
+          "answer": "φ = π/4"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "หาปริมาตรทรงกระบอกรัศมี 2 สูง 3",
+          "hint": "ใช้ปริมาตรทรงกระบอก",
+          "solution": [
+            "∫₀² r dr = 2",
+            "รวม r จาก 0 ถึง 2 คูณด้วย 3 และ 2π ได้ 12π"
+          ],
+          "answer": "12π"
+        }
+      ],
+      "recap": [
+        "จุดบนแกน z มีรัศมีทรงกระบอกเป็นศูนย์แม้อยู่ไกลจุดกำเนิด ที่ (0,0,5) รัศมีทรงกลมคือ 5 จึงต้องรู้ก่อนว่ารัศมีวัดจากไหน",
+        "z = 0 และ r = ρ"
+      ],
+      "exitCheck": [
+        {
+          "question": "ที่ (0,0,7) มีรัศมีใดบ้าง",
+          "hint": "ดูระยะถึงแกน",
+          "solution": "r = 0, ρ = 7",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "ครึ่งล่างใช้ช่วง φ ใด",
+          "hint": "z ≤ 0",
+          "solution": "π/2 ≤ φ ≤ π",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ลูกบอลรัศมี 1 มีปริมาตรเท่าไร",
+          "hint": "รวมทุกมุม",
+          "solution": "(1/3)×2×2π = 4π/3",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "รวมจานรัศมีกำลังสอง 4−z² จาก z = 0 ถึง 2 ได้ π[4z−z³/3]₀² = 16π/3"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "รวมจานตาม z ได้ π∫₀⁴(4−z)dz = 8π"
+        },
+        {
+          "item": "เอกสารประจำสัปดาห์",
+          "method": "คงสถานะ Draft สำหรับสัปดาห์ 10 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้"
+        }
+      ],
+      "note": "คงสถานะ Draft สำหรับสัปดาห์ 10 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้"
+    },
+    "en": {
+      "title": "Cylindrical and spherical coordinates",
+      "subtitle": "Distinguish two radii and two angle conventions.",
+      "hook": "How far is a point from the axis, and how far is it from the origin?",
+      "outcomes": [
+        "Distinguish the radii",
+        "Choose angular bounds",
+        "Integrate in suitable coordinates"
+      ],
+      "prerequisites": [
+        {
+          "question": "Distance from (3,4) to zero?",
+          "explanation": "√(9+16) = 5"
+        },
+        {
+          "question": "Evaluate ∫₀^(π/2) sin φ dφ.",
+          "explanation": "[−cos φ]₀^(π/2) = 1"
+        }
+      ],
+      "intuition": [
+        "Cylindrical coordinates keep z and use polar coordinates for the footprint. The radius r measures distance to the z-axis, making cylinders simple.",
+        "Spherical radius ρ measures distance from the origin. Measure φ down from +z and θ around the z-axis from +x. Projecting gives r = ρ sin φ and z = ρ cos φ."
+      ],
+      "glossary": [
+        {
+          "term": "r, ρ",
+          "meaning": "Distances to the z-axis and the origin in length units"
+        },
+        {
+          "term": "θ, φ",
+          "meaning": "Azimuth about z and angle from positive z. Integrate in radians."
+        },
+        {
+          "term": "dV",
+          "meaning": "Volume element in cubic length units"
+        },
+        {
+          "term": "dρ, dφ, dθ",
+          "meaning": "Small increments in spherical radius, polar angle from positive z and azimuth about z"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Distinguish the radii",
+          "body": [
+            "r² = x²+y² while ρ² = r²+z². Here ρ denotes spherical radius, distinct from the previous density symbol.",
+            "A tiny spherical box has edge lengths approximately dρ, ρ dφ and r dθ. Multiply them to explain the factor ρ² sin φ.",
+            "The section triangle gives r = ρ sin φ and z = ρ cos φ. At φ = 0 the horizontal projection shrinks to a point."
+          ]
+        },
+        {
+          "heading": "Choose angular bounds",
+          "body": [
+            "Recover x = r cos θ, y = r sin θ. The angle φ = 0 lies on the positive axis and φ = π/2 lies in the base plane.",
+            "dV = r dz dr dθ       •       dV = ρ² sin φ dρ dφ dθ",
+            "Use cylindrical coordinates for a tube or a roof z = 4−r². Use spherical coordinates when a sphere or a cone from the origin sets the bounds.",
+            "For a full ball the polar angle φ spans 0 to π while θ spans 0 to 2π. Near a pole, a small rotation traces a short arc, which explains the sine factor."
+          ]
+        },
+        {
+          "heading": "Integrate in suitable coordinates",
+          "body": [
+            "Keep the volume factor and bounds in the same coordinate system. A cylinder wall fixes r and a spherical surface fixes ρ."
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal r and vertical z",
+        "controls": "Adjust ρ and φ. Convert degrees to radians before evaluation.",
+        "predict": "What happens at φ = 90°?",
+        "observe": "z = 0 and r = ρ.",
+        "alt": "A vertical section shows ρ as the hypotenuse and r as its horizontal projection."
+      },
+      "workedExamples": [
+        {
+          "question": "Find the volume of the upper half of a ball of radius 2 centered at zero.",
+          "steps": [
+            "Rays start at ρ = 0 and stop at 2. The upper half needs 0 ≤ φ ≤ π/2 and a full turn in θ.",
+            "The radial integral of ρ² is 8/3. The integral of sin φ from 0 to π/2 is 1.",
+            "Multiply by 2π to obtain 16π/3. Doubling this gives 32π/3, the full ball volume."
+          ],
+          "answer": "16π/3 cubic units",
+          "check": "Stack disks of squared radius 4−z² from z = 0 to 2 for π[4z−z³/3]₀² = 16π/3."
+        },
+        {
+          "question": "Find the volume between z = 0 and z = 4−r² where the roof is nonnegative.",
+          "steps": [
+            "The roof 4−r² ≥ 0 requires r ≤ 2.",
+            "Height times ring area gives 2πr(4−r²)dr."
+          ],
+          "answer": "Use 0 ≤ r ≤ 2. Integrate (4−r²)r to get 8−4 = 4, then multiply by 2π for 8π.",
+          "check": "Stacking disks in z gives π∫₀⁴(4−z)dz = 8π."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Measuring φ from the floor in this formula",
+          "correction": "Start from positive z."
+        },
+        {
+          "mistake": "Omitting sin φ",
+          "correction": "Horizontal arc length uses r = ρ sin φ."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "At (3,4,12), find r and ρ.",
+          "hint": "Find the ground radius first.",
+          "solution": [
+            "r² = 3²+4², ρ² = r²+12²",
+            "r = √25 = 5 and ρ = √(25+144) = 13."
+          ],
+          "answer": "r = 5, ρ = 13"
+        },
+        {
+          "level": "Calculate",
+          "question": "Which φ describes the upper cone z = r?",
+          "hint": "Express r and z using ρ,φ.",
+          "solution": [
+            "ρ cos φ = ρ sin φ",
+            "Away from the vertex, cos φ = sin φ, so φ = π/4."
+          ],
+          "answer": "φ = π/4"
+        },
+        {
+          "level": "Apply",
+          "question": "Find cylinder volume for radius 2 and height 3.",
+          "hint": "Use cylindrical volume.",
+          "solution": [
+            "∫₀² r dr = 2",
+            "Integrate r from 0 to 2 and multiply by 3 and 2π. This gives 12π."
+          ],
+          "answer": "12π"
+        }
+      ],
+      "recap": [
+        "A point on the z-axis has cylindrical radius zero even if it is far from the origin. At (0,0,5) the spherical radius is 5. Always identify what the radius measures.",
+        "z = 0 and r = ρ."
+      ],
+      "exitCheck": [
+        {
+          "question": "Find both radii at (0,0,7).",
+          "hint": "Check distance to axis.",
+          "solution": "r = 0, ρ = 7",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Which φ interval covers the lower half?",
+          "hint": "z ≤ 0",
+          "solution": "π/2 ≤ φ ≤ π",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Volume of a ball of radius 1?",
+          "hint": "Use all angles.",
+          "solution": "(1/3)×2×2π = 4π/3",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "Stack disks of squared radius 4−z² from z = 0 to 2 for π[4z−z³/3]₀² = 16π/3."
+        },
+        {
+          "item": "Second example check",
+          "method": "Stacking disks in z gives π∫₀⁴(4−z)dz = 8π."
+        },
+        {
+          "item": "Weekly instructor material",
+          "method": "Keep Week 10 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located."
+        }
+      ],
+      "note": "Keep Week 10 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located."
+    }
+  }
+]

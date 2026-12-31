@@ -1,0 +1,1115 @@
+[
+  {
+    "id": "py-programming",
+    "subjectId": "com-prog",
+    "group": "programming",
+    "number": 1,
+    "level": "Beginner",
+    "sources": [
+      {
+        "title": "The Python Tutorial — Python 3 Documentation",
+        "url": "https://docs.python.org/3/tutorial/",
+        "scope": "Expressions, control flow, functions, data structures and modules."
+      },
+      {
+        "title": "Data Structures — Python 3 Documentation",
+        "url": "https://docs.python.org/3/tutorial/datastructures.html",
+        "scope": "Lists, dictionaries, iteration and common operations."
+      }
+    ],
+    "visualSpec": {
+      "type": "loop-trace",
+      "data": {
+        "readings": [
+          0.8,
+          0.35,
+          0.6
+        ],
+        "threshold": 0.5,
+        "unit": "m"
+      },
+      "controls": [
+        {
+          "symbol": "d1",
+          "label": "reading[0] (m)",
+          "min": 0.1,
+          "max": 1.5,
+          "step": 0.05,
+          "initial": 0.8
+        },
+        {
+          "symbol": "d2",
+          "label": "reading[1] (m)",
+          "min": 0.1,
+          "max": 1.5,
+          "step": 0.05,
+          "initial": 0.35
+        },
+        {
+          "symbol": "d3",
+          "label": "reading[2] (m)",
+          "min": 0.1,
+          "max": 1.5,
+          "step": 0.05,
+          "initial": 0.6
+        },
+        {
+          "symbol": "threshold",
+          "label": "threshold (m)",
+          "min": 0.1,
+          "max": 1.2,
+          "step": 0.05,
+          "initial": 0.5
+        }
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"270\" viewBox=\"0 0 640 270\" role=\"img\" aria-label=\"Python nearest-reading loop trace for readings [0.8, 0.35, 0.6] m\"><rect width=\"640\" height=\"270\" rx=\"14\" fill=\"#f6f9fc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"24\" y=\"30\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Loop Trace: nearest = min(readings)  [unit: m]</text><text x=\"24\" y=\"48\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" fill=\"#475569\">readings = [0.80, 0.35, 0.60] m  |  init: nearest = readings[0] = 0.80 m</text><rect x=\"24\" y=\"66\" width=\"322\" height=\"148\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\"/><rect x=\"24\" y=\"66\" width=\"322\" height=\"30\" rx=\"8\" fill=\"#e0f2fe\"/><rect x=\"24\" y=\"84\" width=\"322\" height=\"12\" fill=\"#e0f2fe\"/><text x=\"48\" y=\"86\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11\" font-weight=\"700\" fill=\"#0c4a6e\">k</text><text x=\"114\" y=\"86\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11\" font-weight=\"700\" fill=\"#0c4a6e\">value (m)</text><text x=\"206\" y=\"86\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11\" font-weight=\"700\" fill=\"#0c4a6e\">val &lt; nearest?</text><text x=\"298\" y=\"86\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11\" font-weight=\"700\" fill=\"#0c4a6e\">nearest (m)</text><line x1=\"24\" y1=\"134\" x2=\"346\" y2=\"134\" stroke=\"#e2e8f0\"/><text x=\"48\" y=\"120\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" fill=\"#1e293b\">1</text><text x=\"114\" y=\"120\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" fill=\"#1e293b\">0.80</text><text x=\"206\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">init</text><text x=\"298\" y=\"120\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" font-weight=\"700\" fill=\"#0369a1\">0.80</text><rect x=\"25\" y=\"135\" width=\"320\" height=\"39\" fill=\"#dcfce7\"/><line x1=\"24\" y1=\"174\" x2=\"346\" y2=\"174\" stroke=\"#e2e8f0\"/><text x=\"48\" y=\"159\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" fill=\"#14532d\">2</text><text x=\"114\" y=\"159\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" fill=\"#14532d\">0.35</text><text x=\"206\" y=\"159\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#15803d\">True (update)</text><text x=\"298\" y=\"159\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\">0.35</text><text x=\"48\" y=\"198\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" fill=\"#1e293b\">3</text><text x=\"114\" y=\"198\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" fill=\"#1e293b\">0.60</text><text x=\"206\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#64748b\">False (keep)</text><text x=\"298\" y=\"198\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\">0.35</text><rect x=\"366\" y=\"66\" width=\"250\" height=\"148\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\"/><line x1=\"406\" y1=\"86\" x2=\"406\" y2=\"188\" stroke=\"#64748b\" stroke-width=\"1.5\"/><line x1=\"406\" y1=\"188\" x2=\"600\" y2=\"188\" stroke=\"#64748b\" stroke-width=\"1.5\"/><line x1=\"406\" y1=\"138\" x2=\"598\" y2=\"138\" stroke=\"#f59e0b\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><rect x=\"483\" y=\"118\" width=\"60\" height=\"15\" rx=\"3\" fill=\"#fffbeb\" stroke=\"#fcd34d\" stroke-width=\"0.8\"/><text x=\"513\" y=\"129\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"9\" font-weight=\"700\" fill=\"#b45309\">thr 0.50m</text><text x=\"400\" y=\"92\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"9.5\" fill=\"#475569\">1.0</text><text x=\"400\" y=\"141\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"9.5\" fill=\"#475569\">0.5</text><text x=\"400\" y=\"191\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"9.5\" fill=\"#475569\">0.0</text><rect x=\"424\" y=\"108\" width=\"32\" height=\"80\" rx=\"3\" fill=\"#bae6fd\" stroke=\"#0284c7\"/><rect x=\"486\" y=\"153\" width=\"32\" height=\"35\" rx=\"3\" fill=\"#bbf7d0\" stroke=\"#16a34a\"/><rect x=\"548\" y=\"128\" width=\"32\" height=\"60\" rx=\"3\" fill=\"#bae6fd\" stroke=\"#0284c7\"/><path d=\"M424 108 H478 V153 H590\" fill=\"none\" stroke=\"#15803d\" stroke-width=\"2.5\"/><circle cx=\"440\" cy=\"108\" r=\"3.5\" fill=\"#0369a1\"/><circle cx=\"502\" cy=\"153\" r=\"3.5\" fill=\"#15803d\"/><circle cx=\"564\" cy=\"153\" r=\"3.5\" fill=\"#15803d\"/><text x=\"440\" y=\"203\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"10.5\" fill=\"#334155\">k=1</text><text x=\"502\" y=\"203\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"10.5\" fill=\"#334155\">k=2</text><text x=\"564\" y=\"203\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"10.5\" fill=\"#334155\">k=3</text><rect x=\"24\" y=\"226\" width=\"592\" height=\"28\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#bfdbfe\"/><text x=\"320\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" fill=\"#1e3a8a\">Loop invariant: after k items, nearest = minimum of first k readings  →  return 0.35 m</text></svg>",
+      "controlsMode": "specification-only"
+    },
+    "th": {
+      "title": "Python: จากโจทย์สู่โปรแกรม",
+      "subtitle": "ตัวแปร เงื่อนไข วนซ้ำ ฟังก์ชัน และชุดข้อมูลขนาดเล็ก",
+      "hook": "หุ่นยนต์อ่านระยะ 5 ค่า เราจะเขียนโปรแกรมสั้น ๆ ให้หาสิ่งกีดขวางที่ใกล้ที่สุดโดยไม่เขียนคำสั่งซ้ำ 5 ครั้งได้อย่างไร",
+      "outcomes": [
+        "ไล่ค่าทีละบรรทัดและทำนายผลลัพธ์ของโปรแกรม Python สั้น ๆ ได้",
+        "เลือกตัวแปรและโครงสร้างข้อมูลให้ตรงกับชนิดข้อมูล",
+        "ใช้เงื่อนไข วนซ้ำ และฟังก์ชันแก้โจทย์ซ้ำอย่างเป็นระบบ"
+      ],
+      "prerequisites": [
+        {
+          "question": "คำนวณ 7 + 3 × 2 ได้เท่าไร",
+          "explanation": "ลำดับการคำนวณให้ 7 + (3 × 2) = 13 โปรแกรมประเมินนิพจน์ตามกฎที่กำหนด"
+        },
+        {
+          "question": "เงื่อนไขแบบใช่/ไม่ใช่มีค่า True หรือ False ได้หรือไม่",
+          "explanation": "เงื่อนไขตรรกะมีค่าได้สองแบบคือ True หรือ False"
+        }
+      ],
+      "intuition": [
+        "ให้คิดว่าตัวแปรเป็นช่องเก็บค่าที่มีชื่อ list คือช่องเรียงตามลำดับ ส่วน dictionary จับคู่ key ที่มีความหมายกับค่า เงื่อนไขเลือกทางเดิน ลูปทำทางเดิมซ้ำ และฟังก์ชันตั้งชื่อให้ขั้นตอนที่นำกลับมาใช้ได้",
+        "การเยื้องบรรทัดระบุว่าคำสั่งใดอยู่ในเงื่อนไข ลูป หรือฟังก์ชัน ใน Python การเยื้องเป็นส่วนหนึ่งของไวยากรณ์ ไม่ใช่ของตกแต่ง"
+      ],
+      "glossary": [
+        {
+          "term": "ตัวแปร (variable)",
+          "meaning": "ชื่อที่ผูกกับค่า เช่น distance = 0.4; ชื่อเองไม่มีหน่วยทางกายภาพ"
+        },
+        {
+          "term": "ลิสต์ (list)",
+          "meaning": "ชุดข้อมูลที่เรียงลำดับและแก้ไขได้; index เริ่มที่ 0"
+        },
+        {
+          "term": "บูลีน (Boolean)",
+          "meaning": "ค่าความจริง True หรือ False"
+        },
+        {
+          "term": "ฟังก์ชัน (function)",
+          "meaning": "ชุดคำสั่งที่ตั้งชื่อและนำกลับมาใช้ได้; parameter คือข้อมูลเข้า และ return ส่งผลกลับ"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Algorithm / อัลกอริทึม",
+          "body": "รูปแบบแก้โจทย์: กำหนดค่าเริ่มต้น → ตรวจแต่ละรายการ → ปรับค่าที่ดีที่สุด → รายงานผล สำหรับระยะ dᵢ หน่วยเมตร ให้เลือกค่าบวกหรือตั้งแต่ศูนย์ที่น้อยที่สุด ค่าคงสภาพของลูปคือ หลังตรวจ k ค่า nearest ต้องเท่ากับค่าต่ำสุดของ k ค่านั้น"
+        },
+        {
+          "heading": "Algorithm / อัลกอริทึม",
+          "body": "แยกอัลกอริทึมออกจากการรับ/แสดงผลด้วยฟังก์ชัน: รับ list คำนวณ แล้ว return คำตอบ"
+        }
+      ],
+      "visual": {
+        "axes": "ตาราง trace: ลำดับรอบ k บนแกน x; ค่า nearest (m) บนแกน y.",
+        "controls": "แก้รายการ readings (m) และค่า threshold (m); แสดงค่าก่อน/หลังแต่ละรอบและกิ่งเงื่อนไขที่ทำงาน",
+        "predict": "สำหรับ readings = [0.8, 0.35, 0.6] ค่า nearest หลังรอบที่ 2 เป็นเท่าไร",
+        "observe": "หลังอ่าน 0.8 ค่า nearest = 0.8 m; หลังอ่าน 0.35 เปลี่ยนเป็น 0.35 m; หลังอ่าน 0.6 คงเดิม",
+        "alt": "ตารางสามแถว k=1..3 แสดง readings 0.8, 0.35, 0.6 และ nearest 0.8, 0.35, 0.35 m"
+      },
+      "workedExamples": [
+        {
+          "question": "กำหนด readings = [0.8, 0.35, 0.6] m ให้ไล่การทำงานของลูปหาค่าที่ใกล้ที่สุด (nearest)",
+          "steps": [
+            "ตั้งค่าเริ่มต้น nearest = readings[0] = 0.8 m",
+            "อ่านค่า 0.35 m เนื่องจาก 0.35 < 0.8 จึงอัปเดต nearest = 0.35 m",
+            "อ่านค่า 0.6 m เนื่องจาก 0.6 < 0.35 เป็นเท็จ จึงคงค่า nearest = 0.35 m",
+            "คืนค่า (return) nearest"
+          ],
+          "answer": "0.35 m",
+          "check": "เป็นค่าหนึ่งจากข้อมูลนำเข้าจริง และไม่มากกว่า 0.8 หรือ 0.6"
+        },
+        {
+          "question": "เขียนฟังก์ชันนับจำนวนค่าระยะที่น้อยกว่าหรือเท่ากับ 0.5 m ในรายการ [0.8, 0.35, 0.5]",
+          "steps": [
+            "ตั้งค่าเริ่มต้น count = 0",
+            "ตรวจทีละค่าด้วยเงื่อนไข value <= 0.5",
+            "ผลการทดสอบคือ False, True, True จึงเพิ่ม count สองครั้ง",
+            "คืนค่า count"
+          ],
+          "answer": "2 ค่า",
+          "check": "เครื่องหมาย <= รวมค่าขอบเขต 0.5 ด้วย"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้ range(len(items)) ทั้งที่ต้องการค่ารายการ",
+          "correction": "ใช้ for value in items; ใช้ enumerate(items) เมื่อจำเป็นต้องได้ทั้ง index และค่า"
+        },
+        {
+          "mistake": "ใช้ = ในเงื่อนไขเปรียบเทียบ",
+          "correction": "ใช้ == เพื่อเปรียบเทียบ ส่วน = ใช้กำหนดค่า"
+        },
+        {
+          "mistake": "คิดว่า input() คืนตัวเลข",
+          "correction": "input() คืนข้อความ ต้องแปลงด้วย int() หรือ float() และจัดการกรณีข้อมูลไม่ถูกต้อง"
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "ค่าของ [10, 20, 30][1] คือเท่าไร",
+          "hint": "ลิสต์เริ่มนับ index ที่ศูนย์",
+          "solution": "index 1 คือสมาชิกตัวที่สอง: 20",
+          "answer": "20"
+        },
+        {
+          "level": "Calculate",
+          "question": "ไล่ลูปหาผลรวม [2, 4, 1]",
+          "hint": "บวกทีละสมาชิก",
+          "solution": "0 → 2 → 6 → 7",
+          "answer": "7"
+        },
+        {
+          "level": "Apply",
+          "question": "ตั้งให้เซนเซอร์พบสิ่งกีดขวางเมื่อระยะ < 0.25 m; ค่า 0.25 m ทำให้พบหรือไม่",
+          "hint": "สังเกตว่า < ไม่รวมค่าขอบเขต",
+          "solution": "ไม่พบ เพราะ 0.25 < 0.25 เป็น False",
+          "answer": "ไม่พบ"
+        }
+      ],
+      "recap": [
+        "ชื่อตัวแปรเก็บค่า list เก็บลำดับ เงื่อนไขเลือกทาง ลูปทำซ้ำ และฟังก์ชันรวมตรรกะที่ใช้ซ้ำ",
+        "ไล่สถานะหลังแต่ละรอบ และระบุหน่วยในชื่อหรือตอนอธิบายเมื่อค่าเป็นการวัด"
+      ],
+      "exitCheck": [
+        {
+          "question": "เหตุใด nearest ควรเริ่มจากค่าการอ่านตัวแรกแทน 0",
+          "hint": "การหาค่าต่ำสุดควรเริ่มจากตัวเลือกที่มีอยู่จริง",
+          "solution": "ถ้าทุกค่าบวก การเริ่มที่ 0 จะคงคำตอบผิดเป็น 0 ซึ่งไม่ใช่ค่าที่วัดได้",
+          "review": "ค่าเริ่มต้นต้องสอดคล้องกับขอบเขตข้อมูลที่เป็นไปได้",
+          "outcome": "เริ่มจากค่าที่อ่านได้จริง หรือจัดการลิสต์ว่างแยกต่างหาก"
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจเฉลยโดยคำนวณซ้ำด้วยมือ และเทียบกับขอบเขตข้อมูลกับเงื่อนไขควบคุมการทำงานที่ระบุ",
+          "method": "คำนวณตัวอย่างซ้ำอย่างอิสระและตรวจหน่วย/ขอบเขต"
+        }
+      ]
+    },
+    "en": {
+      "title": "Python: From Problem to Program",
+      "subtitle": "Variables, decisions, loops, functions, and small data collections",
+      "hook": "A robot receives five distance readings. How can one short program find the nearest obstacle without repeating the same instruction five times?",
+      "outcomes": [
+        "Trace a small Python program and predict its output.",
+        "Choose variables and data structures that match the information.",
+        "Use conditions, loops, and functions to solve a simple repeated task."
+      ],
+      "prerequisites": [
+        {
+          "question": "What is 7 + 3 × 2?",
+          "explanation": "Operator precedence gives 7 + (3 × 2) = 13. Programs evaluate expressions by defined rules."
+        },
+        {
+          "question": "Can a yes/no condition be true or false?",
+          "explanation": "A Boolean condition has one of two values: True or False."
+        }
+      ],
+      "intuition": [
+        "Think of a variable as a labeled container for a value. A list is an ordered row of containers; a dictionary maps meaningful keys to values. A condition chooses a path, a loop repeats a path, and a function gives a reusable name to a small procedure.",
+        "Use indentation to show which statements belong to a decision, loop, or function. Python uses indentation as syntax, not decoration."
+      ],
+      "glossary": [
+        {
+          "term": "variable",
+          "meaning": "A name bound to a value, such as distance = 0.4; the name has no physical unit by itself."
+        },
+        {
+          "term": "list",
+          "meaning": "An ordered, mutable collection; indexing starts at 0."
+        },
+        {
+          "term": "Boolean",
+          "meaning": "A truth value: True or False."
+        },
+        {
+          "term": "function",
+          "meaning": "A named reusable block; parameters are inputs and return sends a result back."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Algorithm",
+          "body": "Problem pattern: initialize → inspect each item → update the best value → report. For distances dᵢ in metres, choose the smallest nonnegative reading. The loop invariant is: after processing the first k readings, nearest equals the minimum of those k readings."
+        },
+        {
+          "heading": "Algorithm",
+          "body": "A function can isolate the algorithm from input/output: it receives a list, computes a result, and returns it."
+        }
+      ],
+      "visual": {
+        "axes": "Trace table: iteration k on x; nearest reading (m) on y.",
+        "controls": "Edit readings (m) and threshold (m); show values before/after each iteration and the branch taken.",
+        "predict": "For readings = [0.8, 0.35, 0.6], what is nearest after iteration 2?",
+        "observe": "After 0.8, nearest = 0.8 m; after 0.35 it becomes 0.35 m; after 0.6 it stays unchanged.",
+        "alt": "Three-row table k=1..3 with readings 0.8, 0.35, 0.6 and nearest 0.8, 0.35, 0.35 m"
+      },
+      "workedExamples": [
+        {
+          "question": "Given readings = [0.8, 0.35, 0.6] m, trace the nearest-value loop.",
+          "steps": [
+            "Set nearest = readings[0] = 0.8 m.",
+            "Read 0.35 m. Since 0.35 < 0.8, update nearest to 0.35 m.",
+            "Read 0.6 m. Since 0.6 < 0.35 is false, keep 0.35 m.",
+            "Return nearest."
+          ],
+          "answer": "0.35 m",
+          "check": "It is one of the input readings and is no greater than 0.8 or 0.6."
+        },
+        {
+          "question": "Write a function that returns the number of readings at or below 0.5 m for [0.8, 0.35, 0.5].",
+          "steps": [
+            "Start count = 0.",
+            "Test each reading with value <= 0.5.",
+            "The tests are False, True, True; increment count twice.",
+            "Return count."
+          ],
+          "answer": "2 readings",
+          "check": "The boundary is inclusive because the condition is <=, so 0.5 is counted."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Using range(len(items)) when the value itself is needed",
+          "correction": "Prefer for value in items; use enumerate(items) only when both index and value are needed."
+        },
+        {
+          "mistake": "Writing = in a condition",
+          "correction": "Use == to compare values; = assigns a value."
+        },
+        {
+          "mistake": "Assuming input() returns a number",
+          "correction": "input() returns text; convert deliberately with int() or float() and handle invalid input."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "What is the value of [10, 20, 30][1]?",
+          "hint": "List indexing starts at zero.",
+          "solution": "Index 1 is the second element: 20.",
+          "answer": "20"
+        },
+        {
+          "level": "Calculate",
+          "question": "Trace a sum loop over [2, 4, 1].",
+          "hint": "Add one item per iteration.",
+          "solution": "0 → 2 → 6 → 7.",
+          "answer": "7"
+        },
+        {
+          "level": "Apply",
+          "question": "A sensor marks an obstacle when distance < 0.25 m. Does 0.25 m trigger it?",
+          "hint": "Compare the strict operator < with the boundary.",
+          "solution": "No. 0.25 < 0.25 is False.",
+          "answer": "No"
+        }
+      ],
+      "recap": [
+        "Names hold values; lists hold ordered sequences; conditions choose; loops repeat; functions package reusable logic.",
+        "Trace the state after each iteration and state units in comments or names when values represent measurements."
+      ],
+      "exitCheck": [
+        {
+          "question": "Why should nearest start at the first reading rather than 0?",
+          "hint": "A minimum search must initialize from a valid candidate.",
+          "solution": "If all readings are positive, starting at 0 would incorrectly remain 0, which was never measured.",
+          "review": "Initialization follows the domain of valid candidates.",
+          "outcome": "Initialize from a real reading (or handle an empty list separately)."
+        }
+      ],
+      "verification": [
+        {
+          "item": "Trace outputs independently: min([0.8,0.35,0.6]) = 0.35; count(x <= 0.5 for x in [0.8,0.35,0.5]) = 2.",
+          "method": "Recompute each trace independently and check units and boundaries."
+        }
+      ]
+    },
+    "sourceReview": {
+      "syllabusChecked": false,
+      "weeklyMaterialChecked": false,
+      "officialDocsReferenced": true,
+      "officialDocsVerified": true,
+      "keepDraft": false,
+      "webReviewPending": false,
+      "verifiedSources": [
+        "https://docs.python.org/3/tutorial/ (HTTP 200)",
+        "https://docs.python.org/3/tutorial/datastructures.html (HTTP 200)"
+      ],
+      "notes": "Cleared keepDraft: official Python 3 docs verified HTTP 200, TH/EN verified (swapped visual & untranslated workedExamples/practice[0] fixed), 1440px and 500px SVG screenshots inspected clean. visualSpec.controls is specification-only (no live slider UI yet)."
+    }
+  },
+  {
+    "id": "c-programming",
+    "subjectId": "com-prog",
+    "group": "programming",
+    "number": 2,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "C language — cppreference.com",
+        "url": "https://en.cppreference.com/w/c/language",
+        "scope": "C language types, expressions, statements, arrays and functions."
+      },
+      {
+        "title": "Functions — cppreference.com",
+        "url": "https://en.cppreference.com/w/c/language/functions",
+        "scope": "Function declarations, parameters, return values and scope."
+      },
+      {
+        "title": "Pointers — cppreference.com",
+        "url": "https://en.cppreference.com/w/c/language/pointer",
+        "scope": "Address, indirection and safe pointer use."
+      }
+    ],
+    "visualSpec": {
+      "type": "array-accumulator",
+      "data": {
+        "values": [
+          3,
+          5,
+          4
+        ],
+        "n": 3
+      },
+      "controls": [
+        {
+          "symbol": "n",
+          "label": "length n",
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "initial": 3
+        },
+        {
+          "symbol": "x0",
+          "label": "x[0]",
+          "min": -10,
+          "max": 20,
+          "step": 1,
+          "initial": 3
+        },
+        {
+          "symbol": "x1",
+          "label": "x[1]",
+          "min": -10,
+          "max": 20,
+          "step": 1,
+          "initial": 5
+        },
+        {
+          "symbol": "x2",
+          "label": "x[2]",
+          "min": -10,
+          "max": 20,
+          "step": 1,
+          "initial": 4
+        }
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"260\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"C array memory layout for int x[3] = {3, 5, 4} with sum accumulator and i &lt; n guard\"><rect width=\"640\" height=\"260\" rx=\"14\" fill=\"#f6f9fc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"24\" y=\"30\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Contiguous Array &amp; Accumulator: int x[3] = {3, 5, 4}</text><text x=\"24\" y=\"48\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" fill=\"#475569\">Valid indices: 0 .. n-1 (i &lt; 3)  |  Guard n == 0 before indexing</text><rect x=\"34\" y=\"76\" width=\"110\" height=\"62\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"89\" y=\"101\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.5\" fill=\"#1e3a8a\">x[0]</text><text x=\"89\" y=\"125\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"19\" font-weight=\"700\" fill=\"#0f172a\">3</text><rect x=\"148\" y=\"76\" width=\"110\" height=\"62\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"203\" y=\"101\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.5\" fill=\"#1e3a8a\">x[1]</text><text x=\"203\" y=\"125\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"19\" font-weight=\"700\" fill=\"#0f172a\">5</text><rect x=\"262\" y=\"76\" width=\"110\" height=\"62\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"317\" y=\"101\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.5\" fill=\"#1e3a8a\">x[2]</text><text x=\"317\" y=\"125\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"19\" font-weight=\"700\" fill=\"#0f172a\">4</text><rect x=\"392\" y=\"76\" width=\"116\" height=\"62\" rx=\"8\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"5 3\"/><text x=\"450\" y=\"101\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.5\" font-weight=\"700\" fill=\"#991b1b\">x[3] STOP</text><text x=\"450\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#b91c1c\">Out of bounds</text><rect x=\"524\" y=\"76\" width=\"92\" height=\"62\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><text x=\"570\" y=\"100\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11\" fill=\"#14532d\">mean</text><text x=\"570\" y=\"125\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"18\" font-weight=\"700\" fill=\"#15803d\">4.0</text><text x=\"34\" y=\"166\" font-family=\"monospace\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\">sum:</text><rect x=\"74\" y=\"150\" width=\"60\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#94a3b8\"/><text x=\"104\" y=\"167\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" fill=\"#0f172a\">0</text><path d=\"M136 163 H166 m-6-5 6 5-6 5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"151\" y=\"149\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"10\" fill=\"#1d4ed8\">+3</text><rect x=\"170\" y=\"150\" width=\"60\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#94a3b8\"/><text x=\"200\" y=\"167\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" fill=\"#0f172a\">3</text><path d=\"M232 163 H262 m-6-5 6 5-6 5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"247\" y=\"149\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"10\" fill=\"#1d4ed8\">+5</text><rect x=\"266\" y=\"150\" width=\"60\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#94a3b8\"/><text x=\"296\" y=\"167\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" fill=\"#0f172a\">8</text><path d=\"M328 163 H358 m-6-5 6 5-6 5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"343\" y=\"149\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"10\" fill=\"#1d4ed8\">+4</text><rect x=\"362\" y=\"150\" width=\"66\" height=\"26\" rx=\"6\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.4\"/><text x=\"395\" y=\"167\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\">12</text><path d=\"M430 163 H458 m-6-5 6 5-6 5\" fill=\"none\" stroke=\"#15803d\" stroke-width=\"1.8\"/><rect x=\"464\" y=\"147\" width=\"152\" height=\"34\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#86efac\"/><text x=\"540\" y=\"161\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"9.8\" font-weight=\"700\" fill=\"#14532d\">(double)sum / n</text><text x=\"540\" y=\"175\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"10.2\" fill=\"#15803d\">12.0 / 3 = 4.0</text><rect x=\"24\" y=\"198\" width=\"592\" height=\"40\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\"/><text x=\"320\" y=\"216\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.5\" font-weight=\"700\" fill=\"#92400e\">for (int i = 0; i &lt; n; i++) sum += x[i];   /* NEVER i &lt;= n */</text><text x=\"320\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#78350f\">Cast to double before dividing to preserve fractional mean; handle n == 0 separately.</text></svg>",
+      "controlsMode": "specification-only"
+    },
+    "th": {
+      "title": "C: ชนิดข้อมูล อาร์เรย์ และฟังก์ชัน",
+      "subtitle": "แทนค่าด้วยชนิดข้อมูลชัดเจนและส่งข้อมูลผ่านฟังก์ชันขนาดเล็ก",
+      "hook": "ไมโครคอนโทรลเลอร์อ่านค่าจำนวนเต็มจากเซนเซอร์และต้องหาค่าเฉลี่ยหลายตัว ทำไมชนิดข้อมูลและการจัดวางหน่วยความจำจึงสำคัญ",
+      "outcomes": [
+        "อธิบายได้ว่าชนิดข้อมูล C กำหนดความหมายของค่าที่เก็บอย่างไร",
+        "ไล่ลูปแบบนับรอบผ่านอาร์เรย์ขนาดคงที่ได้",
+        "ใช้ฟังก์ชันที่มีพารามิเตอร์และค่าคืน พร้อมตรวจขอบเขตอาร์เรย์"
+      ],
+      "prerequisites": [
+        {
+          "question": "หาผลบวก 3, 5 และ 4",
+          "explanation": "ผลรวมคือ 12 โปรแกรมสะสมผลรวมไว้ในตัวแปรได้"
+        },
+        {
+          "question": "ถ้าอาร์เรย์มี 4 สมาชิก index เริ่มศูนย์ที่ใช้ได้คืออะไร",
+          "explanation": "index ที่ถูกต้องคือ 0, 1, 2 และ 3"
+        }
+      ],
+      "intuition": [
+        "การประกาศตัวแปรกำหนดชนิดและชื่อของวัตถุที่เก็บค่า อาร์เรย์เป็นลำดับสมาชิกชนิดเดียวกันที่อยู่ต่อเนื่องกัน ฟังก์ชันเป็นขอบเขตของงาน: ค่าขาเข้าเข้าทางพารามิเตอร์ และผลลัพธ์ออกทาง return",
+        "เมื่อส่งอาร์เรย์ให้ฟังก์ชัน C ไม่ได้ส่งความยาวให้โดยอัตโนมัติ จึงส่งจำนวนสมาชิกแยกต่างหาก"
+      ],
+      "glossary": [
+        {
+          "term": "ชนิดข้อมูล (type)",
+          "meaning": "กฎตีความค่าที่เก็บ เช่น int สำหรับจำนวนเต็ม"
+        },
+        {
+          "term": "อาร์เรย์ (array)",
+          "meaning": "สมาชิกชนิดเดียวกันขนาดคงที่อยู่ต่อเนื่อง; index แรกคือ 0"
+        },
+        {
+          "term": "พารามิเตอร์ (parameter)",
+          "meaning": "ชื่อข้อมูลเข้าที่ประกาศในฟังก์ชัน"
+        },
+        {
+          "term": "ค่าคืน (return value)",
+          "meaning": "ผลลัพธ์ที่ฟังก์ชันส่งกลับไปยังผู้เรียก"
+        },
+        {
+          "term": "ขอบเขต (bounds)",
+          "meaning": "เมื่อความยาว n, index ที่ถูกต้องต้องเป็น 0 <= i < n"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Algorithm / อัลกอริทึม",
+          "body": "สำหรับตัวอย่าง x[0..n−1], ผลรวม sum = Σx[i], ค่าเฉลี่ย mean = sum/n ถ้า x เป็นอาร์เรย์จำนวนเต็ม ให้สะสมในชนิดจำนวนเต็มที่กว้างพอ และแปลงเป็นทศนิยมก่อนหารเมื่อคาดว่าจะได้ค่าเฉลี่ยเศษส่วน"
+        },
+        {
+          "heading": "Algorithm / อัลกอริทึม",
+          "body": "เงื่อนไขก่อนเรียก: n > 0 และอาร์เรย์มีสมาชิกที่ใช้ได้อย่างน้อย n ตัว เงื่อนไขหลังเรียก: ฟังก์ชันคืนค่าเฉลี่ยเลขคณิตของสมาชิกเหล่านั้น"
+        }
+      ],
+      "visual": {
+        "axes": "แถบหน่วยความจำ: index i บนแกน x; ค่าจำนวนเต็มที่เก็บบนแกน y",
+        "controls": "ปรับ n และค่าของอาร์เรย์; เน้นตำแหน่งที่ลูปกำลังอ่าน แสดง sum ก่อน/หลังและเงื่อนไข i < n",
+        "predict": "สำหรับ [3, 5, 4] หลังประมวลผล index 1 ค่า sum และ mean เป็นเท่าไร",
+        "observe": "หลัง index 0 sum=3; หลัง index 1 sum=8; สุดท้าย sum=12 และ mean=4",
+        "alt": "กล่องต่อเนื่องสามช่อง x[0]=3, x[1]=5, x[2]=4; ลูกศรแสดงลำดับลูปและค่า sum สะสม 3, 8, 12"
+      },
+      "workedExamples": [
+        {
+          "question": "ไล่การทำงานการบวกสะสมของ int x[3] = {3, 5, 4}",
+          "steps": [
+            "ตั้งค่าเริ่มต้น sum = 0",
+            "i = 0: sum = 0 + 3 = 3",
+            "i = 1: sum = 3 + 5 = 8",
+            "i = 2: sum = 8 + 4 = 12",
+            "หยุดลูปเมื่อ i = 3 เพราะ 3 < 3 เป็นเท็จ"
+          ],
+          "answer": "sum = 12",
+          "check": "3 + 5 + 4 = 12 และ index สุดท้ายที่ใช้ได้คือ 2"
+        },
+        {
+          "question": "หาค่าเฉลี่ยที่มีเศษได้อย่างปลอดภัยของ {3, 5, 4, 2}.",
+          "steps": [
+            "ผลรวม = 3+5+4+2 = 14.",
+            "ใช้การหารทศนิยม: (double)sum / 4.",
+            "14.0/4 = 3.5."
+          ],
+          "answer": "3.5",
+          "check": "ค่าเฉลี่ยอยู่ระหว่างค่าน้อยสุด 2 กับค่ามากสุด 5"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้ i <= n ในลูป",
+          "correction": "ใช้ i < n; index n อยู่นอกสมาชิกตัวสุดท้ายหนึ่งตำแหน่ง"
+        },
+        {
+          "mistake": "หารจำนวนเต็มทั้งที่ต้องการคำตอบเศษส่วน",
+          "correction": "แปลงตัวตั้งหรือตัวหารเป็น double ก่อน เช่น (double)sum / n"
+        },
+        {
+          "mistake": "เรียกฟังก์ชันด้วย n=0 หรือ pointer ว่าง/อาร์เรย์สั้นเกิน",
+          "correction": "ระบุและตรวจเงื่อนไขก่อนเรียก พร้อมจัดการข้อมูลว่างโดยชัดเจน"
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "อาร์เรย์ความยาว 5 มี index ที่ใช้ได้กี่ตำแหน่ง",
+          "hint": "เริ่มศูนย์และจบก่อนค่าความยาวหนึ่งตำแหน่ง",
+          "solution": "0, 1, 2, 3, 4 รวม 5 ตำแหน่ง",
+          "answer": "5"
+        },
+        {
+          "level": "Calculate",
+          "question": "หาผลรวม {2, 7, 1}",
+          "hint": "สะสมเริ่มจากศูนย์",
+          "solution": "0 → 2 → 9 → 10",
+          "answer": "10"
+        },
+        {
+          "level": "Apply",
+          "question": "เขียน cast อย่างไรให้ 5/2 ได้ 2.5 ใน C",
+          "hint": "C หารจำนวนเต็มก่อนกำหนดค่าให้ตัวแปร",
+          "solution": "แปลงก่อนหาร: (double)5 / 2",
+          "answer": "(double)5 / 2"
+        }
+      ],
+      "recap": [
+        "ชนิดข้อมูลกำหนดการตีความค่า อาร์เรย์เริ่ม index ที่ศูนย์ ฟังก์ชันช่วยแยกข้อมูลเข้า ผลลัพธ์ และหน้าที่ ตรวจความยาวกับขอบเขตก่อนเข้าถึงหน่วยความจำ"
+      ],
+      "exitCheck": [
+        {
+          "question": "เหตุใด int mean(int a[], int n) จึงอ่าน a[n-1] ไม่ได้อย่างปลอดภัยเมื่อ n=0",
+          "hint": "แทน n=0 ลงใน index ที่เสนอ",
+          "solution": "จะได้ a[-1] ซึ่งอยู่นอกอาร์เรย์ ต้องกำหนดกรณีข้อมูลว่างก่อนอ่านสมาชิก",
+          "review": "ต้องมีเงื่อนไขก่อนเรียกหรือกรณีว่างที่จัดการชัดเจน",
+          "outcome": "ปฏิเสธ n=0 หรือคืนสถานะ/ค่าแทนที่ระบุไว้โดยไม่อ่านสมาชิก"
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจเฉลยโดยคำนวณซ้ำด้วยมือ และเทียบกับขอบเขตข้อมูลกับเงื่อนไขควบคุมการทำงานที่ระบุ",
+          "method": "คำนวณตัวอย่างซ้ำอย่างอิสระและตรวจหน่วย/ขอบเขต"
+        }
+      ]
+    },
+    "en": {
+      "title": "C: Types, Arrays, and Functions",
+      "subtitle": "Represent values explicitly and pass data through small functions",
+      "hook": "A microcontroller reads an integer sensor count and must average several samples. Why does the type and memory layout matter?",
+      "outcomes": [
+        "Explain what a C type says about a stored value.",
+        "Trace a counted loop over a fixed-size array.",
+        "Use a function with parameters and a return value, while checking array bounds."
+      ],
+      "prerequisites": [
+        {
+          "question": "Compute the sum of 3, 5, and 4.",
+          "explanation": "The sum is 12; a program can accumulate it in a variable."
+        },
+        {
+          "question": "If an array has 4 elements, what are its valid zero-based indices?",
+          "explanation": "The valid indices are 0, 1, 2, and 3."
+        }
+      ],
+      "intuition": [
+        "A declaration gives a stored object a type and name. An array is a contiguous sequence of same-type elements. A function defines a boundary: input values enter through parameters, and a result may leave through return.",
+        "C does not automatically know an array’s length when it is passed to a function; pass the length separately."
+      ],
+      "glossary": [
+        {
+          "term": "type",
+          "meaning": "Rules for interpreting a stored value, such as int for an integer."
+        },
+        {
+          "term": "array",
+          "meaning": "Fixed-size contiguous elements of one type; first index is 0."
+        },
+        {
+          "term": "parameter",
+          "meaning": "A named input in a function definition."
+        },
+        {
+          "term": "return value",
+          "meaning": "The result sent from a function to its caller."
+        },
+        {
+          "term": "bounds",
+          "meaning": "For length n, valid indices satisfy 0 <= i < n."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Algorithm",
+          "body": "For samples x[0..n−1], sum = Σx[i], mean = sum/n. If x is an integer array, accumulate in a sufficiently wide integer type; convert to floating point before division when a fractional mean is expected."
+        },
+        {
+          "heading": "Algorithm",
+          "body": "Precondition: n > 0 and the array points to at least n valid elements. Postcondition: the function returns their arithmetic mean."
+        }
+      ],
+      "visual": {
+        "axes": "Memory strip: index i on x; stored integer value on y.",
+        "controls": "Change n and array values; highlight each address as the loop visits it; show sum before/after and the condition i < n.",
+        "predict": "For [3, 5, 4], what are sum and mean after processing index 1?",
+        "observe": "After index 0 sum=3; after index 1 sum=8; final sum=12 and mean=4.",
+        "alt": "Three contiguous boxes labelled x[0]=3, x[1]=5, x[2]=4; arrows show loop order and accumulator values 3, 8, 12."
+      },
+      "workedExamples": [
+        {
+          "question": "Trace the integer sum of int x[3] = {3, 5, 4}.",
+          "steps": [
+            "Initialize sum = 0.",
+            "i=0: sum = 0+3 = 3.",
+            "i=1: sum = 3+5 = 8.",
+            "i=2: sum = 8+4 = 12.",
+            "Stop because next i is 3 and 3 < 3 is false."
+          ],
+          "answer": "sum = 12",
+          "check": "The arithmetic check 3+5+4 also equals 12; last valid index is 2."
+        },
+        {
+          "question": "Compute a fractional mean safely for {3, 5, 4, 2}.",
+          "steps": [
+            "Sum = 3+5+4+2 = 14.",
+            "Use floating-point division: (double)sum / 4.",
+            "14.0/4 = 3.5."
+          ],
+          "answer": "3.5",
+          "check": "The mean lies between the minimum 2 and maximum 5."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Looping with i <= n",
+          "correction": "Use i < n; index n is one past the final valid index."
+        },
+        {
+          "mistake": "Integer division when a fractional answer is needed",
+          "correction": "Convert at least one operand to double before division, for example (double)sum / n."
+        },
+        {
+          "mistake": "Calling a function with n=0 or a null/too-short array",
+          "correction": "Document and check preconditions; handle empty input explicitly."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "How many valid indices does an array of length 5 have?",
+          "hint": "Start at zero and end one before length.",
+          "solution": "0, 1, 2, 3, 4: five indices.",
+          "answer": "5"
+        },
+        {
+          "level": "Calculate",
+          "question": "Find the sum of {2, 7, 1}.",
+          "hint": "Accumulate from zero.",
+          "solution": "0 → 2 → 9 → 10.",
+          "answer": "10"
+        },
+        {
+          "level": "Apply",
+          "question": "What cast makes 5/2 produce 2.5 in C?",
+          "hint": "C integer division truncates before assignment.",
+          "solution": "Convert before division: (double)5 / 2.",
+          "answer": "(double)5 / 2"
+        }
+      ],
+      "recap": [
+        "Types determine how values are interpreted. Arrays use zero-based indices. Functions clarify inputs, outputs, and responsibilities. Check lengths and bounds before accessing memory."
+      ],
+      "exitCheck": [
+        {
+          "question": "Why can int mean(int a[], int n) not safely read a[n-1] when n=0?",
+          "hint": "Substitute n=0 into the proposed index.",
+          "solution": "It becomes a[-1], outside the array; define behavior for empty input before indexing.",
+          "review": "A precondition or explicit empty-case is required.",
+          "outcome": "Reject n=0 or return a documented sentinel/status without reading an element."
+        }
+      ],
+      "verification": [
+        {
+          "item": "Independent arithmetic: 3+5+4=12; (3+5+4+2)/4=3.5; index domain for n=3 is {0,1,2}.",
+          "method": "Recompute each trace independently and check units and boundaries."
+        }
+      ]
+    },
+    "sourceReview": {
+      "syllabusChecked": false,
+      "weeklyMaterialChecked": false,
+      "officialDocsReferenced": true,
+      "officialDocsVerified": true,
+      "keepDraft": false,
+      "webReviewPending": false,
+      "verifiedSources": [
+        "https://en.cppreference.com/w/c/language (HTTP 200)",
+        "https://en.cppreference.com/w/c/language/functions (HTTP 200)",
+        "https://en.cppreference.com/w/c/language/pointer (HTTP 200)"
+      ],
+      "notes": "Cleared keepDraft: official cppreference C docs verified HTTP 200, level aligned to Intermediate matching existing ISO C99/C11 handbook, TH/EN verified (workedExamples[0] translated), 1440px and 500px SVG screenshots inspected clean. visualSpec.controls is specification-only (no live slider UI yet)."
+    }
+  },
+  {
+    "id": "ros",
+    "subjectId": "com-prog",
+    "group": "programming",
+    "number": 4,
+    "level": "Beginner",
+    "sources": [
+      {
+        "title": "ROS 2 Tutorials — Humble documentation",
+        "url": "https://docs.ros.org/en/humble/Tutorials.html",
+        "scope": "Ordered beginner tutorials on nodes, topics, services, parameters, packages and launch."
+      },
+      {
+        "title": "Understanding ROS 2 topics — Humble documentation",
+        "url": "https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html",
+        "scope": "Publisher/subscriber communication, topic names and message types."
+      },
+      {
+        "title": "Creating a launch file — ROS 2 Humble documentation",
+        "url": "https://docs.ros.org/en/humble/Tutorials/Intermediate/Launch/Creating-Launch-Files.html",
+        "scope": "Starting and configuring multiple nodes with a launch description."
+      }
+    ],
+    "visualSpec": {
+      "type": "ros2-pubsub-graph",
+      "data": {
+        "topic": "/distance",
+        "msgType": "Float32",
+        "samples": [
+          0.2,
+          0.6
+        ],
+        "unit": "m",
+        "rateHz": 10
+      },
+      "controls": [
+        {
+          "symbol": "topicMatch",
+          "label": "topic names match",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "initial": 1
+        },
+        {
+          "symbol": "typeMatch",
+          "label": "message type match",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "initial": 1
+        },
+        {
+          "symbol": "qosMatch",
+          "label": "QoS compatible",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "initial": 1
+        },
+        {
+          "symbol": "distance",
+          "label": "/distance sample (m)",
+          "min": 0.05,
+          "max": 2.0,
+          "step": 0.05,
+          "initial": 0.2
+        }
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"264\" viewBox=\"0 0 640 264\" role=\"img\" aria-label=\"ROS 2 Humble pub/sub graph: sensor_node publishes /distance Float32 to controller_node and /cmd\"><rect width=\"640\" height=\"264\" rx=\"14\" fill=\"#f6f9fc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"24\" y=\"30\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">ROS 2 Humble Graph: Publisher → Topic → Subscriber</text><text x=\"24\" y=\"48\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" fill=\"#475569\">Endpoints connect only when topic name, message type, and QoS match.</text><rect x=\"24\" y=\"76\" width=\"136\" height=\"68\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"92\" y=\"103\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" font-weight=\"700\" fill=\"#1e3a8a\">sensor_node</text><text x=\"92\" y=\"121\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#1d4ed8\">Publisher (10 Hz)</text><path d=\"M162 110 H298 m-8-6 8 6-8 6\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2.6\"/><rect x=\"172\" y=\"76\" width=\"118\" height=\"28\" rx=\"6\" fill=\"#ccfbf1\" stroke=\"#0d9488\"/><text x=\"231\" y=\"94\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.5\" font-weight=\"700\" fill=\"#115e59\">/distance</text><text x=\"231\" y=\"128\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"10.5\" fill=\"#334155\">Float32 [m conv.]</text><rect x=\"302\" y=\"76\" width=\"164\" height=\"68\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"384\" y=\"103\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" font-weight=\"700\" fill=\"#14532d\">controller_node</text><text x=\"384\" y=\"121\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#15803d\">Subscriber + Threshold</text><path d=\"M468 110 H538 m-8-6 8 6-8 6\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.6\"/><rect x=\"542\" y=\"88\" width=\"74\" height=\"44\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"579\" y=\"114\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12.5\" font-weight=\"700\" fill=\"#92400e\">/cmd</text><rect x=\"24\" y=\"162\" width=\"592\" height=\"42\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\"/><line x1=\"60\" y1=\"183\" x2=\"584\" y2=\"183\" stroke=\"#64748b\" stroke-width=\"1.6\"/><circle cx=\"180\" cy=\"183\" r=\"6\" fill=\"#dc2626\"/><text x=\"180\" y=\"175\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"10.5\" font-weight=\"700\" fill=\"#991b1b\">t1: 0.2 m (near)</text><circle cx=\"430\" cy=\"183\" r=\"6\" fill=\"#16a34a\"/><text x=\"430\" y=\"175\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"10.5\" font-weight=\"700\" fill=\"#15803d\">t2: 0.6 m (clear)</text><text x=\"584\" y=\"198\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">sample /distance stream</text><rect x=\"24\" y=\"216\" width=\"592\" height=\"32\" rx=\"6\" fill=\"#f1f5f9\" stroke=\"#cbd5e1\"/><text x=\"320\" y=\"236\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"9.8\" fill=\"#1e293b\">ros2 node list  •  ros2 topic info /distance (type, QoS)  •  ros2 topic echo /distance</text></svg>",
+      "controlsMode": "specification-only"
+    },
+    "th": {
+      "title": "ROS 2: Node, Topic และการสั่ง Launch",
+      "subtitle": "เชื่อมโปรแกรมหุ่นยนต์ขนาดเล็กให้เป็นกราฟการไหลของข้อมูล",
+      "hook": "เซนเซอร์วัดระยะกับตัวควบคุมเป็นคนละโปรแกรม จะส่งค่าที่วัดได้จากตัวหนึ่งไปอีกตัวโดยไม่รวมทุกอย่างเป็นโปรแกรมก้อนเดียวได้อย่างไร",
+      "outcomes": [
+        "อธิบาย Node, Topic, Publisher, Subscriber และชนิด Message ได้",
+        "ไล่เส้นทาง Message จาก Publisher ไป Subscriber ได้",
+        "อธิบายการตั้งค่าของ launch file และวิธีตรวจกราฟที่กำลังทำงานได้"
+      ],
+      "prerequisites": [
+        {
+          "question": "โปรแกรมต่างจากค่าข้อมูลที่โปรแกรมส่งอย่างไร",
+          "explanation": "โปรแกรมทำงาน ส่วน message คือค่าที่มีโครงสร้างและแลกเปลี่ยนระหว่างโปรแกรม"
+        },
+        {
+          "question": "ถ้าสองโมดูลใช้ข้อมูลร่วมกัน ทำไมต้องตกลงรูปแบบข้อมูล",
+          "explanation": "schema กลางทำให้ผู้ส่งและผู้รับตีความ field ตรงกัน"
+        }
+      ],
+      "intuition": [
+        "Node คือหน่วยโปรแกรมที่ทำงานและมีหน้าที่หนึ่งอย่าง Topic คือช่องข้อมูลที่ตั้งชื่อ Publisher ส่ง message ที่มีชนิดกำหนดไว้ และ Subscriber รับข้อมูลนั้นได้หลายตัว Launch file ใช้เริ่มและตั้งค่าหลาย Node พร้อมกัน",
+        "Topic ไม่ใช่การเรียกฟังก์ชันที่ต้องตอบกลับทันที ถ้าต้องการ request/response ใช้ service; ถ้าเป็นงานยาวที่ต้องมี feedback ใช้ action"
+      ],
+      "glossary": [
+        {
+          "term": "Node",
+          "meaning": "โปรเซสหรือผู้ร่วมระบบ ROS ที่ทำหน้าที่อย่างหนึ่ง"
+        },
+        {
+          "term": "Topic",
+          "meaning": "ช่องชื่อเฉพาะสำหรับแลกเปลี่ยน message แบบ publish/subscribe"
+        },
+        {
+          "term": "Publisher / Subscriber",
+          "meaning": "ผู้ส่ง / ผู้รับ message บน topic"
+        },
+        {
+          "term": "ชนิด Message",
+          "meaning": "โครงสร้าง message ที่ประกาศไว้ เช่น std_msgs/msg/Float32"
+        },
+        {
+          "term": "Launch file",
+          "meaning": "คำอธิบายการเริ่มและตั้งค่าโปรเซสหรือ Node หนึ่งตัวหรือหลายตัว"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Algorithm / อัลกอริทึม",
+          "body": "เส้นทางข้อมูล: sensor_node → publish /distance (Float32, หน่วยเมตร) → controller_node subscribe → เทียบ threshold → publish /cmd หน่วย m เป็นข้อตกลงด้านความหมาย; Float32 ไม่ได้เก็บหน่วยไว้ในชนิดข้อมูล กราฟทำงานได้เมื่อชื่อ topic และชนิด message ตรงกัน และ Node ค้นพบกันได้"
+        },
+        {
+          "heading": "Algorithm / อัลกอริทึม",
+          "body": "การตั้งค่า launch อาจเลือก executable, ชื่อ Node, namespace, parameter, remapping และ environment; ตัวเลือกจริงขึ้นกับแพ็กเกจและ ROS 2 distribution"
+        }
+      ],
+      "visual": {
+        "axes": "กราฟมีทิศทาง: Node เป็นกล่อง; Topic เป็นลูกศรพร้อมชื่อ ไม่มีแกนตัวเลข; อาจแสดง trace ค่า /distance หน่วยเมตรตามเวลาเพิ่มเติม",
+        "controls": "เปิด/ปิด Publisher และ Subscriber เปลี่ยนชื่อ topic กับชนิด message ส่งค่า 0.2, 0.6 m แล้วแสดงผู้รับ",
+        "predict": "ถ้า Publisher ใช้ /distance แต่ Subscriber ฟัง /range ข้อมูลจะถึงหรือไม่",
+        "observe": "ไม่ถึง เพราะชื่อไม่ตรง ต้อง remap ฝั่งหนึ่งหรือทำชื่อให้ตรง และชนิด message ต้องเข้ากันด้วย",
+        "alt": "กล่อง sensor_node → /distance [Float32, m] → controller_node; ด้านล่างมี timeline ค่า 0.2 แล้ว 0.6 m"
+      },
+      "workedExamples": [
+        {
+          "question": "Publisher ส่งค่า Float32 บน /distance ส่วน Subscriber ฟัง /distance แต่คาดชนิด Int32 ต้องแก้ตรงไหน",
+          "steps": [
+            "เทียบชื่อ topic: ทั้งคู่คือ /distance จึงตรงกัน",
+            "เทียบชนิด message: Float32 กับ Int32 ต่างกัน",
+            "เปลี่ยนชนิดฝั่ง Subscriber หรือส่งชนิดที่เข้ากัน อย่าคิดว่า middleware แปลงให้เอง",
+            "จากนั้นตรวจ discovery และข้อมูลด้วย ros2 topic info /distance และ ros2 topic echo /distance"
+          ],
+          "answer": "ทำชนิด message ให้เข้ากัน แล้วตรวจ topic",
+          "check": "ปลายทางทั้งสองต้องใช้ topic และ interface type ที่ตรงกัน; build ผ่านอย่างเดียวไม่ได้ยืนยันว่าข้อมูลไหลจริง"
+        },
+        {
+          "question": "launch description เริ่ม sensor_node และ controller_node; ต้องตรวจอะไรอย่างน้อยเพื่อเห็นค่าเซนเซอร์หนึ่งค่า",
+          "steps": [
+            "ยืนยันชื่อ topic และชนิด message ของ Publisher",
+            "ยืนยันว่า Subscriber ใช้ชื่อ/ชนิดเดียวกันและกำลังทำงาน",
+            "เริ่มทั้งคู่ผ่าน launch แล้วตรวจด้วย ros2 node list และ ros2 topic list",
+            "ใช้ ros2 topic echo /distance ดูข้อมูล หากชนิดเหมาะสม"
+          ],
+          "answer": "ต้องมีการเชื่อม Publisher→Topic→Subscriber ที่ชื่อและชนิดตรงกัน แล้วตรวจข้อมูลสด",
+          "check": "หากไม่เห็นค่า ให้ตรวจกราฟ Node ชื่อ topic ชนิด QoS และยืนยันว่า Publisher ส่งข้อมูลอยู่"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "คิดว่าชื่อ topic ตรงอย่างเดียวก็พอ",
+          "correction": "ตรวจชนิด interface และความเข้ากันของ QoS ด้วย"
+        },
+        {
+          "mistake": "ใช้ topic กับทุกลักษณะการสื่อสาร",
+          "correction": "ใช้ service กับ request/response ที่จบเป็นครั้ง และ action กับงานยาวที่ต้อง feedback/cancel"
+        },
+        {
+          "mistake": "คิดว่า launch ผ่านแล้วระบบต้องทำงานครบ",
+          "correction": "launch เริ่ม/ตั้งค่าโปรเซส ต้องตรวจ Node, topic, การไหลของ message, parameter และ environment เพิ่ม"
+        },
+        {
+          "mistake": "สับสน API แพ็กเกจ ROS 1 กับ ROS 2",
+          "correction": "บทนี้ใช้ศัพท์ ROS 2 และ rclpy/rclcpp; รายละเอียด build/package อาจต่างกันตาม distribution"
+        },
+        {
+          "mistake": "ตรวจเพียง ros2 topic info แบบปกติแล้วสรุปว่า QoS เข้ากันได้",
+          "correction": "ใช้ ros2 topic info /distance --verbose เพื่อดู publisher/subscriber QoS แล้วตรวจข้อมูลจริงด้วย ros2 topic echo /distance; ความเข้ากันได้ยังขึ้นกับ policy ของปลายทาง."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "สิ่งใดเป็นช่องข้อมูลที่ตั้งชื่อ: Node, Topic หรือ launch file",
+          "hint": "เป็นตัวเชื่อม Publisher กับ Subscriber",
+          "solution": "Topic คือช่องข้อมูลที่ตั้งชื่อ",
+          "answer": "Topic"
+        },
+        {
+          "level": "Calculate",
+          "question": "Node publish ที่ 10 Hz ประมาณ 3 s จะมี message กี่ข้อความ",
+          "hint": "อัตรา × เวลา",
+          "solution": "10 × 3 = ประมาณ 30 ข้อความ",
+          "answer": "30 ข้อความ"
+        },
+        {
+          "level": "Apply",
+          "question": "คำสั่งต้องการคำตอบเมื่อการทำงานจบ ควรเริ่มพิจารณาการสื่อสารแบบใด",
+          "hint": "คิดเป็น request/response ไม่ใช่กระแสข้อมูลต่อเนื่อง",
+          "solution": "service เหมาะกับ request/response ที่จบเป็นครั้ง; ใช้ action หากงานยาวและต้อง feedback/cancel",
+          "answer": "Service (หรือ action สำหรับงานยาว)"
+        }
+      ],
+      "recap": [
+        "Node ทำงาน Topic ส่งกระแส message ที่มีชนิดจาก Publisher ไป Subscriber ส่วน service และ action รองรับรูปแบบปฏิสัมพันธ์คนละแบบ Launch รวมการเริ่มและตั้งค่า ตรวจกราฟกับข้อมูลจริงเพื่อ debug"
+      ],
+      "exitCheck": [
+        {
+          "question": "เห็น Publisher และ Subscriber ใน ros2 node list แต่ ros2 topic echo ไม่แสดงข้อมูล ควรตรวจอะไรสองอย่าง",
+          "hint": "การเห็น Node ไม่ได้ยืนยันว่ามีการเชื่อมต่อข้อมูลจริง",
+          "solution": "ตรวจชื่อ topic กับชนิด interface ให้ตรง ตรวจ QoS และยืนยันว่า Publisher ส่งข้อมูลอยู่",
+          "review": "แยกตรวจ discovery, interface, QoS และ traffic",
+          "outcome": "ตรวจชื่อ/ชนิด, QoS และการส่งข้อมูลจริงด้วย ros2 topic info --verbose/echo"
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจเฉลยโดยคำนวณซ้ำด้วยมือ และเทียบกับขอบเขตข้อมูลกับเงื่อนไขควบคุมการทำงานที่ระบุ",
+          "method": "คำนวณตัวอย่างซ้ำอย่างอิสระและตรวจหน่วย/ขอบเขต"
+        }
+      ]
+    },
+    "en": {
+      "title": "ROS 2: Nodes, Topics, and Launch",
+      "subtitle": "Connect small robot programs into a visible data-flow graph",
+      "hook": "A distance sensor and a controller are separate programs. How can one send measurements to the other without making them one large program?",
+      "outcomes": [
+        "Describe a node, topic, publisher, subscriber, and message type.",
+        "Trace one sensor message from publisher to subscriber.",
+        "Explain what a launch file configures and how to inspect a running graph."
+      ],
+      "prerequisites": [
+        {
+          "question": "What is the difference between a program and a value sent by a program?",
+          "explanation": "A program performs work; a message is a structured value exchanged between programs."
+        },
+        {
+          "question": "If two modules need the same data format, why agree on a schema?",
+          "explanation": "A shared schema lets sender and receiver interpret fields consistently."
+        }
+      ],
+      "intuition": [
+        "A node is a running unit with one responsibility. A topic is a named stream; publishers send typed messages and subscribers receive them. Several subscribers may listen to one topic. A launch file starts and configures several nodes together.",
+        "A topic is not a function call with an immediate reply. For request/response use a service; for long-running goals with feedback use an action."
+      ],
+      "glossary": [
+        {
+          "term": "node",
+          "meaning": "A ROS process or logical participant that performs a task."
+        },
+        {
+          "term": "topic",
+          "meaning": "A named channel for stream-like publish/subscribe messages."
+        },
+        {
+          "term": "publisher / subscriber",
+          "meaning": "A sender / receiver of messages on a topic."
+        },
+        {
+          "term": "message type",
+          "meaning": "The declared structure of a message, such as std_msgs/msg/Float32."
+        },
+        {
+          "term": "launch file",
+          "meaning": "A description for starting and configuring one or more processes/nodes."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Algorithm",
+          "body": "Data path: sensor_node → publishes /distance (Float32, metres) → controller_node subscribes → applies a threshold → publishes /cmd. The unit “m” is a semantic convention; Float32 itself does not encode a unit. The graph works only when topic name and message type match and the nodes can discover one another."
+        },
+        {
+          "heading": "Algorithm",
+          "body": "Launch configuration may choose executable, node name, namespace, parameters, remappings, and environment; exact options depend on package and ROS 2 distribution."
+        }
+      ],
+      "visual": {
+        "axes": "Directed graph: nodes are boxes; topics are labeled arrows. No numeric axes; annotate /distance values in metres over time in an optional trace.",
+        "controls": "Toggle publisher/subscriber, change topic name and message type, publish sample values 0.2, 0.6 m; show which subscriber receives each message.",
+        "predict": "If the publisher uses /distance and the subscriber listens to /range, will the sample arrive?",
+        "observe": "No: the names differ. Remap one side or make names match; the message type must also be compatible.",
+        "alt": "Two boxes: sensor_node → /distance [Float32, m] → controller_node; below, a small timeline shows 0.2 then 0.6 m."
+      },
+      "workedExamples": [
+        {
+          "question": "A publisher sends Float32 values on /distance. A subscriber listens on /distance but expects Int32. What must be corrected?",
+          "steps": [
+            "Compare topic names: both are /distance, so the name matches.",
+            "Compare message types: Float32 and Int32 differ.",
+            "Change the subscriber type or publish a compatible type; do not assume the middleware converts it.",
+            "Then verify discovery and traffic with ros2 topic info /distance --verbose and ros2 topic echo /distance."
+          ],
+          "answer": "Make the message types compatible, then inspect the topic.",
+          "check": "Both endpoints must agree on the topic and its interface type; successful build alone does not prove data is arriving."
+        },
+        {
+          "question": "A launch description starts sensor_node and controller_node. What is the minimum data path to observe one sensor reading?",
+          "steps": [
+            "Confirm the publisher’s topic name and message type.",
+            "Confirm the subscriber uses the same topic/type and is running.",
+            "Start both through launch, then inspect with ros2 node list and ros2 topic list.",
+            "Use ros2 topic echo /distance to observe the message, if the type is appropriate."
+          ],
+          "answer": "A matching publisher→topic→subscriber connection, then inspect live traffic.",
+          "check": "If no values appear, check the node graph, exact topic spelling, type, QoS, and whether the publisher is actively sending."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Treating topic name as enough",
+          "correction": "Check the interface type and QoS compatibility too."
+        },
+        {
+          "mistake": "Using topic for every interaction",
+          "correction": "Use a service for a bounded request/response; use an action for a long task with feedback/cancel."
+        },
+        {
+          "mistake": "Assuming launch starts a complete working system",
+          "correction": "Launch starts/configures processes; verify nodes, topics, message flow, parameters, and environment."
+        },
+        {
+          "mistake": "Confusing ROS 1 and ROS 2 package APIs",
+          "correction": "This lesson uses ROS 2 terminology and rclpy/rclcpp; package/build details can differ by distribution."
+        },
+        {
+          "mistake": "Using basic ros2 topic info alone to conclude QoS is compatible",
+          "correction": "Use ros2 topic info /distance --verbose to inspect publisher/subscriber QoS, then verify data with ros2 topic echo /distance; compatibility still depends on endpoint policies."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Which element is the named data stream: node, topic, or launch file?",
+          "hint": "It connects publishers and subscribers.",
+          "solution": "The topic is the named data stream.",
+          "answer": "Topic"
+        },
+        {
+          "level": "Calculate",
+          "question": "A node publishes at 10 Hz. About how many messages in 3 s?",
+          "hint": "rate × time",
+          "solution": "10 × 3 = 30 messages, approximately.",
+          "answer": "30 messages"
+        },
+        {
+          "level": "Apply",
+          "question": "A command needs a reply once the operation finishes. Which communication style is a good starting choice?",
+          "hint": "Think request/response rather than continuous stream.",
+          "solution": "A service fits a bounded request/response; use an action if it is long-running and needs feedback/cancel.",
+          "answer": "Service (or action for long-running work)"
+        }
+      ],
+      "recap": [
+        "Nodes do work. Topics carry typed streams from publishers to subscribers. Services and actions serve different interaction patterns. Launch groups startup and configuration; inspect the running graph and traffic to debug it."
+      ],
+      "exitCheck": [
+        {
+          "question": "The publisher and subscriber show in ros2 node list, but ros2 topic echo shows no data. Name two checks.",
+          "hint": "Seeing nodes does not prove a matching live connection.",
+          "solution": "Check exact topic spelling and interface type; then check QoS compatibility and whether the publisher is actually publishing.",
+          "review": "Separate discovery, interface, QoS, and traffic checks.",
+          "outcome": "Check name/type, QoS, and active publishing; inspect with ros2 topic info --verbose/echo."
+        }
+      ],
+      "verification": [
+        {
+          "item": "Independent graph check: a connection requires matching topic name, compatible message interface, compatible QoS, and active publisher/subscriber; nodes being listed proves only discovery.",
+          "method": "Recompute each trace independently and check units and boundaries."
+        }
+      ]
+    },
+    "sourceReview": {
+      "syllabusChecked": false,
+      "weeklyMaterialChecked": false,
+      "officialDocsReferenced": true,
+      "officialDocsVerified": false,
+      "keepDraft": true,
+      "webReviewPending": false,
+      "verifiedSources": [
+        "search_web site:docs.ros.org confirmed ros2 topic echo, ros2 topic info, and ros2 topic info --verbose for QoS"
+      ],
+      "sourceGap": "Direct HTTP fetch to all three docs.ros.org/en/humble URLs returned an anti-bot challenge page ('Making sure you're not a bot!'), so full bodies of Tutorials.html and Creating-Launch-Files.html were not directly verified; also note ros2 topic info needs --verbose to display QoS profiles.",
+      "notes": "Retained keepDraft pending direct source confirmation of Launch/Tutorials pages and optional --verbose clarification. Layout/SVG inspected clean at 1440px and 500px; number=4 leaves slot 3 for untouched MCU. visualSpec.controls is specification-only. Added --verbose QoS inspection command and explanation; original documentation access limitation remains, so keep Draft."
+    }
+  }
+]

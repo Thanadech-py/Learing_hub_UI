@@ -1,8 +1,8 @@
 ---
 id: partial-derivatives
-title: "Partial derivatives (Draft)"
+title: "Partial derivatives"
 subtitle: "How can one point on a hill have two different slopes?"
-tag: "Week 3 · Midterm · Draft"
+tag: "Week 3 · Midterm"
 level: Beginner
 estimatedTime: "18 min read + graph & 4 practice problems"
 interactiveLab:

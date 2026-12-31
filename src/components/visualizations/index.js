@@ -15,7 +15,7 @@ export function getSubjectVisualization(subjectId, topicId, subTopicId) {
     return getPhysicsVisualization(topicId, subTopicId);
   }
   if (subjectId === 'mathematics') {
-    return getMathVisualization(topicId, subTopicId);
+    return getMathVisualization(topicId, subTopicId) || getEngineeringMath2Visualization(topicId);
   }
   if (subjectId === 'linear-algebra') {
     return getLinearAlgebraVisualization(topicId);

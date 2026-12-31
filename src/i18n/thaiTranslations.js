@@ -20,7 +20,7 @@ export const THAI_SUBJECT_META = {
   physics: {
     title: 'ฟิสิกส์ (Physics)',
     description:
-      'สำรวจกลศาสตร์ การเคลื่อนที่ แรง พลังงาน คลื่น ของไหล และอุณหพลศาสตร์ พร้อมการจำลองโต้ตอบ 2D และ 3D',
+      'รวมวิชาฟิสิกส์ I (กลศาสตร์ คลื่น ของไหล และอุณหพลศาสตร์) และฟิสิกส์ II (ไฟฟ้า แม่เหล็ก และวงจร) แยกหมวดรายวิชาไว้ด้านใน',
     topics: {
       'charge-force': {
         title: 'ประจุและแรงไฟฟ้า',
@@ -112,7 +112,7 @@ export const THAI_SUBJECT_META = {
   mathematics: {
     title: 'คณิตศาสตร์และแคลคูลัส (Mathematics)',
     description:
-      'สร้างความเข้าใจเชิงภาพสำหรับฟังก์ชัน ตรีโกณมิติ ลิมิต อนุพันธ์ และเทคนิคการอินทิเกรตครบทุกหัวข้อ',
+      'รวมวิชาคณิตศาสตร์ I (พื้นฐานและแคลคูลัส) และ 040283112 คณิตศาสตร์วิศวกรรม II (ก่อน/หลังกลางภาค) แยกหมวดรายวิชาไว้ด้านใน',
     topics: {
       'number-systems': {
         title: 'ระบบจำนวนและจำนวนเชิงซ้อน (Number Systems)',
@@ -141,6 +141,66 @@ export const THAI_SUBJECT_META = {
       integrals: {
         title: 'ปริพันธ์และเทคนิคการอินทิเกรต (Integrals)',
         description: 'ผลบวกรีมันน์, FTC, การแทนค่า u, การอินทิเกรตทีละส่วน (IBP), เศษส่วนย่อย และการหาพื้นที่/ปริมาตร',
+      },
+      'functions-surfaces-contours': {
+        title: "ฟังก์ชันหลายตัวแปร ผิวและเส้นระดับ",
+        description: "สัปดาห์ 1 · ก่อนกลางภาค · ฉบับร่าง · มองแผนที่แผ่นเดียว รู้ได้อย่างไรว่าตรงไหนชัน",
+      },
+      'limits-and-continuity': {
+        title: "ลิมิตและความต่อเนื่อง",
+        description: "สัปดาห์ 2 · ก่อนกลางภาค · ฉบับร่าง · ถ้าเดินเข้าหาจุดเดียวกันสองทางแล้วได้ค่าเท่ากัน ทางที่สามจะให้ค่าต่างออกไปได้ไหม",
+      },
+      'partial-derivatives': {
+        title: "อนุพันธ์ย่อย",
+        description: "สัปดาห์ 3 · ก่อนกลางภาค · ฉบับร่าง · ทำไมจุดเดียวบนเนินจึงมีความชันได้สองค่า",
+      },
+      'chain-rule-implicit': {
+        title: "กฎลูกโซ่และอนุพันธ์โดยปริยาย",
+        description: "สัปดาห์ 4 · ก่อนกลางภาค · ฉบับร่าง · เมื่อหุ่นยนต์พาเซนเซอร์เคลื่อนผ่านแผนที่อุณหภูมิ อะไรเป็นตัวกำหนดว่าร้อนขึ้นเร็วแค่ไหน",
+      },
+      'local-extrema-saddle': {
+        title: "จุดสุดขีดเฉพาะที่และจุดอาน",
+        description: "สัปดาห์ 5 · ก่อนกลางภาค · ฉบับร่าง · เซนเซอร์วัดความชันได้ศูนย์ทั้งสองแกน แปลว่าถึงก้นแอ่งแล้วหรือยัง",
+      },
+      'optimization-constraints': {
+        title: "การหาค่าที่เหมาะสมภายใต้ข้อจำกัด",
+        description: "สัปดาห์ 6 · ก่อนกลางภาค · ฉบับร่าง · ถ้าค่าที่มอเตอร์ทำงานดีที่สุดต้องใช้กระแสเกินงบ เราควรเลือกจุดไหน",
+      },
+      'double-integrals': {
+        title: "อินทิกรัลสองชั้น",
+        description: "สัปดาห์ 7 · ก่อนกลางภาค · ฉบับร่าง · ถ้าแผ่นบางหนักทางขวามากกว่า ทำไมรู้พื้นที่อย่างเดียวจึงหามวลไม่ได้",
+      },
+      'polar-change-of-variables': {
+        title: "พิกัดเชิงขั้วและการเปลี่ยนตัวแปร",
+        description: "สัปดาห์ 8 · หลังกลางภาค · ฉบับร่าง · หมุนไปเท่ากัน ทำไมบริเวณไกลแกนจึงกวาดพื้นที่ได้มากกว่า",
+      },
+      'triple-integrals': {
+        title: "อินทิกรัลสามชั้น",
+        description: "สัปดาห์ 9 · หลังกลางภาค · ฉบับร่าง · ถ้าความหนาแน่นของชิ้นงานเปลี่ยนตามความลึกด้วย จะหามวลอย่างไร",
+      },
+      'cylindrical-spherical': {
+        title: "พิกัดทรงกระบอกและทรงกลม",
+        description: "สัปดาห์ 10 · หลังกลางภาค · ฉบับร่าง · ระยะจากจุดถึงแกนกับระยะจากจุดถึงจุดกำเนิดต่างกันอย่างไร",
+      },
+      'sequences-infinite-series': {
+        title: "ลำดับและอนุกรมอนันต์",
+        description: "สัปดาห์ 11 · หลังกลางภาค · ฉบับร่าง · หุ่นยนต์ขยับทีละครึ่งของระยะที่เหลือทุกก้าว สุดท้ายเข้าใกล้ตำแหน่งไหน",
+      },
+      'convergence-tests': {
+        title: "การเลือกวิธีทดสอบการลู่เข้า",
+        description: "สัปดาห์ 12 · หลังกลางภาค · ฉบับร่าง · ถ้าพจน์ใหม่เล็กลงเรื่อย ๆ ทำไมผลรวมยังเพิ่มได้ไม่สิ้นสุด",
+      },
+      'power-series-taylor': {
+        title: "อนุกรมกำลังและการประมาณแบบเทย์เลอร์",
+        description: "สัปดาห์ 13 · หลังกลางภาค · ฉบับร่าง · ตัวควบคุมประมาณค่า sin x ด้วยการบวกและคูณได้อย่างไร",
+      },
+      'vectors-dot-cross': {
+        title: "เวกเตอร์ ดอตและครอส",
+        description: "สัปดาห์ 14 · หลังกลางภาค · ฉบับร่าง · ออกแรงดึงเครื่องมือเอียงกับราง แรงส่วนไหนทำงานตามแนวราง",
+      },
+      'lines-planes-3d': {
+        title: "เส้นตรงและระนาบในสามมิติ",
+        description: "สัปดาห์ 15 · หลังกลางภาค · ฉบับร่าง · จะทำนายได้อย่างไรว่าลำแสงจากเซนเซอร์กระทบแผ่นระนาบที่จุดใด",
       },
     },
   },
@@ -232,7 +292,7 @@ export const THAI_SUBJECT_META = {
       ros: {
         title: 'ROS 1 และ ROS 2: จาก roscore สู่ DDS',
         description:
-          'ชุดบทเรียน 5 บทแบบจบในเว็บเอง: สถาปัตยกรรม (roscore vs DDS), Pub/Sub (Python/C++), QoS, Services/Actions/Params และ Workspace/Launch/TF2/Bag',
+          'บทนำแบบทีละขั้น (Draft): ROS 2 Humble (Node, Topic, Launch) คู่กับคู่มืออ้างอิง 5 บท ROS 1 และ ROS 2 (roscore vs DDS, Pub/Sub Python/C++, QoS, Services/Actions/Params และ Workspace/Launch/TF2/Bag)',
       },
     },
   },
@@ -437,7 +497,7 @@ export const THAI_SUBJECT_META = {
 
 const ALL_THAI_TOPICS = {
   physics: { ...THAI_PHYSICS_TOPICS, ...thaiPhysicsMidterm.subPages },
-  mathematics: THAI_MATH_TOPICS,
+  mathematics: { ...THAI_MATH_TOPICS, ...THAI_ENGINEERING_MATH2_TOPICS },
   'linear-algebra': THAI_LINEAR_ALGEBRA_TOPICS,
   'com-prog': THAI_COMPROG_TOPICS,
   'mechanics-of-materials': THAI_MECHANICS_OF_MATERIALS_TOPICS,
@@ -450,7 +510,7 @@ const ALL_THAI_EQUATIONS = {
     ...THAI_EQUATIONS_PHYSICS_PART1,
     ...THAI_EQUATIONS_PHYSICS_PART2,
   },
-  mathematics: THAI_EQUATIONS_MATH,
+  mathematics: { ...THAI_EQUATIONS_MATH, ...THAI_EQUATIONS_ENGINEERING_MATH2 },
   'linear-algebra': THAI_EQUATIONS_LA,
   'com-prog': THAI_EQUATIONS_COMPROG,
   'mechanics-of-materials': THAI_EQUATIONS_MECHANICS_OF_MATERIALS,

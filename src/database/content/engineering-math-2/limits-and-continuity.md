@@ -1,8 +1,8 @@
 ---
 id: limits-and-continuity
-title: "Limits and continuity (Draft)"
+title: "Limits and continuity"
 subtitle: "If two routes give the same reading, can a third disagree?"
-tag: "Week 2 · Midterm · Draft"
+tag: "Week 2 · Midterm"
 level: Intermediate
 estimatedTime: "18 min read + graph & 4 practice problems"
 interactiveLab:

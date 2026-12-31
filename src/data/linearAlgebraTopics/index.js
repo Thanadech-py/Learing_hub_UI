@@ -22,12 +22,12 @@ const linearAlgebraTopics = [
   vectorSpacesData,
   determinantsData,
   linearTransformationsData,
+  eigenvaluesData,
   diagonalizationData,
+  orthogonalData,
   symmetricMatricesData,
   positiveDefiniteData,
-  orthogonalData,
   svdData,
-  eigenvaluesData,
 ];
 
 const linearAlgebraTopicMap = new Map(linearAlgebraTopics.map((t) => [t.id, t]));

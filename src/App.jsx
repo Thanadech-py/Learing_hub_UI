@@ -20,6 +20,11 @@ function MidtermLegacyRedirect() {
   return <Navigate to={`/subjects/physics/${subTopicId || 'charge-force'}`} replace />;
 }
 
+function Math2LegacyRedirect() {
+  const { topicId } = useParams();
+  return <Navigate to={`/subjects/mathematics/${topicId || ''}`} replace />;
+}
+
 export default function App() {
   return (
     <ThemeProvider>
@@ -33,6 +38,8 @@ export default function App() {
             <Route path="subjects/:subjectId" element={<SubjectPage />} />
             <Route path="subjects/physics/midterm" element={<Navigate to="/subjects/physics/charge-force" replace />} />
             <Route path="subjects/physics/midterm/:subTopicId" element={<MidtermLegacyRedirect />} />
+            <Route path="subjects/engineering-math-2" element={<Navigate to="/subjects/mathematics" replace />} />
+            <Route path="subjects/engineering-math-2/:topicId" element={<Math2LegacyRedirect />} />
             <Route path="subjects/engineering-mechanics/foundations-and-fbd" element={<Navigate to="/subjects/engineering-mechanics/2d-particles" replace />} />
             <Route path="subjects/engineering-mechanics/2d-forces" element={<Navigate to="/subjects/engineering-mechanics/2d-particles" replace />} />
             <Route path="subjects/engineering-mechanics/2d-moments" element={<Navigate to="/subjects/engineering-mechanics/moments-point-axis" replace />} />

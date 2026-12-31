@@ -17,8 +17,7 @@ const mechanicsOfMaterials = {
       title: "Mechanical Properties",
       description: "Why does a thin tie stretch more than a thick one under the same pull?",
       level: 'Beginner',
-      inDevelopment: true,
-      status: "Week 1 · Draft",
+      
     },
     {
       id: 'metallurgy-crystal-structures',

@@ -1,8 +1,8 @@
 ---
 id: functions-surfaces-contours
-title: "Functions, surfaces and contours (Draft)"
+title: "Functions, surfaces and contours"
 subtitle: "How can a flat map tell us how steep a hill is?"
-tag: "Week 1 · Midterm · Draft"
+tag: "Week 1 · Midterm"
 level: Beginner
 estimatedTime: "18 min read + graph & 4 practice problems"
 interactiveLab:

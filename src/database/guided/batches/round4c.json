@@ -1,0 +1,2170 @@
+[
+  {
+    "id": "sequences-infinite-series",
+    "subjectId": "mathematics",
+    "group": "math-2-post",
+    "number": 18,
+    "level": "Beginner",
+    "sources": [
+      {
+        "title": "040283112 · Engineering Mathematics II · Syllabus 2/2569",
+        "url": "https://drive.google.com/file/d/1bTzEoDgSD4XxnyyGMinoJlm_y5f2cPsy/view",
+        "scope": "Teaching outline, week 11 · page 3"
+      },
+      {
+        "title": "OpenStax Calculus 2",
+        "url": "https://drive.google.com/file/d/1wuUMA22VuIJsbsVckWjdo_ujAuYf0ZkG/view",
+        "scope": "§5.1–5.2"
+      },
+      {
+        "title": "Ch. 5 Key Concepts - Calculus Volume 2 ∣ OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-2/pages/5-key-concepts",
+        "scope": "OpenStax Calculus Vol. 2 §5.1–5.2"
+      }
+    ],
+    "visualSpec": {
+      "type": "sequence",
+      "formula": "aₙ = 2⁻ⁿ, Sₙ = 1 − 2⁻ⁿ",
+      "x": [
+        1,
+        7
+      ],
+      "y": [
+        0,
+        1
+      ],
+      "controls": [
+        {
+          "symbol": "n",
+          "min": 1,
+          "max": 7,
+          "step": 1,
+          "initial": 4
+        }
+      ],
+      "points": [
+        [
+          1,
+          0.5,
+          0.5
+        ],
+        [
+          2,
+          0.25,
+          0.75
+        ],
+        [
+          3,
+          0.125,
+          0.875
+        ],
+        [
+          4,
+          0.0625,
+          0.9375
+        ],
+        [
+          5,
+          0.03125,
+          0.96875
+        ],
+        [
+          6,
+          0.015625,
+          0.984375
+        ],
+        [
+          7,
+          0.0078125,
+          0.9921875
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><line x1=\"44\" y1=\"316\" x2=\"44\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"44\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"89.33333333333334\" y1=\"316\" x2=\"89.33333333333334\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"89.33333333333334\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"134.66666666666669\" y1=\"316\" x2=\"134.66666666666669\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"134.66666666666669\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"180\" y1=\"316\" x2=\"180\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"180\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"225.33333333333334\" y1=\"316\" x2=\"225.33333333333334\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"225.33333333333334\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">5</text><line x1=\"270.66666666666663\" y1=\"316\" x2=\"270.66666666666663\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"270.66666666666663\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">6</text><line x1=\"316\" y1=\"316\" x2=\"316\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"316\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">7</text><line x1=\"44\" y1=\"180\" x2=\"316\" y2=\"180\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"185\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0.5</text><line x1=\"44\" y1=\"44\" x2=\"316\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"49\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"44\" y1=\"316\" x2=\"316\" y2=\"316\" stroke=\"#17334b\" stroke-width=\"2\" /><line x1=\"44\" y1=\"316\" x2=\"44\" y2=\"44\" stroke=\"#17334b\" stroke-width=\"2\" /><text x=\"331\" y=\"321\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">n</text><text x=\"44\" y=\"31\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">m</text><line x1=\"44\" y1=\"44\" x2=\"316\" y2=\"44\" stroke=\"#17334b\" stroke-width=\"2\" stroke-dasharray=\"5 5\"/><line x1=\"44\" y1=\"316\" x2=\"44\" y2=\"180\" stroke=\"#1663ac\" stroke-width=\"3\" /><circle cx=\"44\" cy=\"180\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#1663ac\"/><circle cx=\"44\" cy=\"180\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><line x1=\"89.33333333333334\" y1=\"316\" x2=\"89.33333333333334\" y2=\"248\" stroke=\"#1663ac\" stroke-width=\"3\" /><circle cx=\"89.33333333333334\" cy=\"248\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#1663ac\"/><circle cx=\"89.33333333333334\" cy=\"112\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><line x1=\"134.66666666666669\" y1=\"316\" x2=\"134.66666666666669\" y2=\"282\" stroke=\"#1663ac\" stroke-width=\"3\" /><circle cx=\"134.66666666666669\" cy=\"282\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#1663ac\"/><circle cx=\"134.66666666666669\" cy=\"78\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><line x1=\"180\" y1=\"316\" x2=\"180\" y2=\"299\" stroke=\"#1663ac\" stroke-width=\"3\" /><circle cx=\"180\" cy=\"299\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#1663ac\"/><circle cx=\"180\" cy=\"61\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><line x1=\"225.33333333333334\" y1=\"316\" x2=\"225.33333333333334\" y2=\"307.5\" stroke=\"#1663ac\" stroke-width=\"3\" /><circle cx=\"225.33333333333334\" cy=\"307.5\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#1663ac\"/><circle cx=\"225.33333333333334\" cy=\"52.5\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><line x1=\"270.66666666666663\" y1=\"316\" x2=\"270.66666666666663\" y2=\"311.75\" stroke=\"#1663ac\" stroke-width=\"3\" /><circle cx=\"270.66666666666663\" cy=\"311.75\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#1663ac\"/><circle cx=\"270.66666666666663\" cy=\"48.25\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><line x1=\"316\" y1=\"316\" x2=\"316\" y2=\"313.875\" stroke=\"#1663ac\" stroke-width=\"3\" /><circle cx=\"316\" cy=\"313.875\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#1663ac\"/><circle cx=\"316\" cy=\"46.125\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><line x1=\"350\" y1=\"29\" x2=\"350\" y2=\"339\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"69\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">n = 1 … 7</text><line x1=\"366\" y1=\"88\" x2=\"524\" y2=\"88\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"125\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">aₙ = 2⁻ⁿ</text><text x=\"445\" y=\"167\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">Sₙ = 1 − 2⁻ⁿ</text><text x=\"445\" y=\"209\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">a₄ = 1/16</text><text x=\"445\" y=\"251\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">S₄ = 15/16</text><text x=\"445\" y=\"293\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">Sₙ → 1</text></svg>"
+    },
+    "week": 11,
+    "sourceReview": {
+      "syllabusChecked": true,
+      "weeklyMaterialChecked": false,
+      "keepDraft": true,
+      "webReviewPending": true
+    },
+    "th": {
+      "title": "ลำดับและอนุกรมอนันต์",
+      "subtitle": "แยกก้าวล่าสุดจากตำแหน่งสะสม",
+      "hook": "หุ่นยนต์ขยับทีละครึ่งของระยะที่เหลือทุกก้าว สุดท้ายเข้าใกล้ตำแหน่งไหน",
+      "outcomes": [
+        "แยกพจน์และผลบวกย่อย",
+        "หาผลรวมเรขาคณิต",
+        "ประเมินระยะที่เหลือ"
+      ],
+      "prerequisites": [
+        {
+          "question": "ครึ่งหนึ่งของ 1/4 เท่าไร",
+          "explanation": "(1/2)(1/4) = 1/8"
+        },
+        {
+          "question": "หนึ่งเมตรมีกี่เซนติเมตร",
+          "explanation": "1 m = 100 cm = 1,000 mm"
+        }
+      ],
+      "intuition": [
+        "ลำดับ aₙ บันทึกระยะของแต่ละก้าว ถ้าเริ่มห่างเป้าหนึ่งเมตร ระยะก้าวคือ 1/2, 1/4, 1/8 ต่อไปเรื่อย ๆ และลู่เข้าศูนย์",
+        "ผลบวกย่อย Sₙ บันทึกระยะสะสมหลังเดิน n ก้าว จึงได้ 1/2, 3/4 และ 7/8 อนุกรมอนันต์ลู่เข้าเมื่อผลบวกย่อยนี้มีลิมิตจำกัด"
+      ],
+      "glossary": [
+        {
+          "term": "n, aₙ",
+          "meaning": "ลำดับขั้นเต็มบวกและขนาดก้าวที่ขั้นนั้น"
+        },
+        {
+          "term": "r, Sₙ",
+          "meaning": "อัตราส่วนร่วมและผลบวก n พจน์แรก"
+        },
+        {
+          "term": "S∞, Rₙ",
+          "meaning": "ผลรวมอนันต์เมื่อลู่เข้าและส่วนที่เหลือ S∞−Sₙ"
+        },
+        {
+          "term": "a, m, cm",
+          "meaning": "พจน์แรก หน่วยเมตร และเซนติเมตร โดย 1 m = 100 cm"
+        }
+      ],
+      "model": [
+        {
+          "heading": "แยกพจน์และผลบวกย่อย",
+          "body": [
+            "ลำดับคือรายการเรียงตาม n ส่วนอนุกรมคือการนำพจน์มาบวก ก้าวเล็กลงไม่รับประกันว่าผลรวมมีขอบเขต",
+            "ช่องว่างทุกครั้งเหลือครึ่งหนึ่งของครั้งก่อน หลัง n ก้าวเหลือ (1/2)ⁿ เมตร ระยะนี้เข้าใกล้ศูนย์แม้จะไม่ถึงศูนย์ในจำนวนก้าวจำกัด"
+          ]
+        },
+        {
+          "heading": "หาผลรวมเรขาคณิต",
+          "body": [
+            "เขียน Sₙ = a + ar + ⋯ + arⁿ⁻¹ แล้วคูณด้วย r จะได้ (1−r)Sₙ = a−arⁿ ถ้า r = 1 ให้ใช้ Sₙ = na โดยตรง",
+            "Sₙ = a₁ + ⋯ + aₙ     •     S∞ = a₁/(1−r)    (∣r∣ < 1)",
+            "ลำดับเรขาคณิตมีพจน์ถัดไปเท่ากับพจน์ก่อนคูณ r ลองนำ Sₙ ลบ rSₙ พจน์กลางจะหักล้างกัน เหลือพจน์แรกหักพจน์แรกที่ยังไม่รวม"
+          ]
+        },
+        {
+          "heading": "ประเมินระยะที่เหลือ",
+          "body": [
+            "เมื่อต้องการระยะเหลือน้อยกว่าเกณฑ์ ให้ทดสอบทั้งจำนวนก้าวที่เลือกและจำนวนก่อนหน้าเพื่อยืนยันว่าถึงเกณฑ์ครั้งแรก",
+            "เมื่อพจน์แรกคือ a และ r ≠ 1 จะได้ Sₙ = a(1−rⁿ)/(1−r) เมื่อลองหาลิมิต จะตัด rⁿ ออกได้เมื่อขนาดอัตราส่วนน้อยกว่า 1",
+            "สำหรับอนุกรมเรขาคณิตลู่เข้า เศษเหลือคือผลรวมตั้งแต่พจน์ถัดไป Rₙ = arⁿ/(1−r) ใช้ ∣Rₙ∣ เมื่อถามขนาดความคลาดเคลื่อน"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกนนอน n แนวตั้งเมตร m",
+        "controls": "เลือกขั้นเต็ม n",
+        "predict": "เมื่อ n เพิ่ม ค่าชุดใดสูงขึ้น",
+        "observe": "Sₙ เพิ่มสู่ 1 แต่ aₙ ลดสู่ 0",
+        "alt": "ระยะก้าวลดลง ส่วนระยะสะสมเพิ่มขึ้นเข้าใกล้ 1 เมตร"
+      },
+      "workedExamples": [
+        {
+          "question": "ต้องเดินอย่างน้อยกี่ก้าวจึงจะห่างเป้าน้อยกว่า 1 เซนติเมตร",
+          "steps": [
+            "ใช้หน่วยเมตร ต้องการ 2⁻ⁿ < 0.01 หรือเท่ากับต้องมี 2ⁿ > 100",
+            "เพราะ 2⁶ = 64 และ 2⁷ = 128 จึงผ่านเงื่อนไขครั้งแรกที่ก้าวที่ 7",
+            "ก้าวที่ 7 เหลือระยะ 1/128 m หรือประมาณ 7.81 mm และเดินไปแล้ว 127/128 m"
+          ],
+          "answer": "7 ก้าว",
+          "check": "ขั้น 6 เหลือ 1.5625 cm แต่ขั้น 7 เหลือ 0.78125 cm"
+        },
+        {
+          "question": "รวม 1/[n(n+1)] ตั้งแต่ n = 1 ถึงอนันต์",
+          "steps": [
+            "1/[n(n+1)] = (n+1−n)/[n(n+1)]",
+            "เขียน 1−1/2 + 1/2−1/3 แล้วตามหาพจน์ท้ายที่ไม่หักล้าง"
+          ],
+          "answer": "เขียนเป็น 1/n−1/(n+1) พจน์กลางหักล้างกันได้ Sₙ = 1−1/(n+1) → 1",
+          "check": "เมื่อ n = 3 ได้ 1/2 + 1/6 + 1/12 = 3/4"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "เห็น aₙ → 0 แล้วสรุปว่าผลรวมลู่เข้า",
+          "correction": "ตรวจลิมิต Sₙ เสมอ"
+        },
+        {
+          "mistake": "ปัดก่อนเทียบเกณฑ์",
+          "correction": "ใช้เศษส่วนจริงก่อนปัด"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "หาลิมิตของ n/(n+1)",
+          "hint": "หารด้วย n",
+          "solution": [
+            "1/n → 0",
+            "หารทั้งเศษและส่วนด้วย n ได้ 1/(1+1/n) → 1"
+          ],
+          "answer": "1"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "หาผลรวม 3+1+1/3+⋯",
+          "hint": "เทียบพจน์ติดกัน",
+          "solution": [
+            "a = 3, r = 1/3",
+            "อัตราส่วนคือ 1/3 ผลรวมคือ 3/(1−1/3) = 9/2"
+          ],
+          "answer": "9/2"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "อนุกรม 1−1+1−1+⋯ ลู่เข้าตามนิยามปกติไหม",
+          "hint": "เขียนผลบวกย่อย",
+          "solution": [
+            "S₁ = 1, S₂ = 0, S₃ = 1",
+            "ผลบวกย่อยสลับระหว่าง 1 กับ 0 จึงไม่มีลิมิต"
+          ],
+          "answer": "ลู่ออก"
+        }
+      ],
+      "recap": [
+        "ระยะก้าวเข้าใกล้ศูนย์ ส่วนระยะสะสมเข้าใกล้หนึ่งเมตร ลิมิตของพจน์กับลิมิตของผลบวกย่อยจึงตอบคนละคำถาม",
+        "Sₙ เพิ่มสู่ 1 แต่ aₙ ลดสู่ 0"
+      ],
+      "exitCheck": [
+        {
+          "question": "ก้าวที่ 3 และผลรวมต่างกันอย่างไร",
+          "hint": "รวมก้าวก่อนหน้าด้วย",
+          "solution": "a₃ = 1/8 m, S₃ = 7/8 m",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "ผลรวม 2 + 1 + 1/2 + ⋯ เท่าไร",
+          "hint": "r = 1/2",
+          "solution": "2/(1−1/2) = 4",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "หลัง 4 ก้าวเหลือเท่าไร",
+          "hint": "ใช้ 2⁻ⁿ",
+          "solution": "1/16 m = 6.25 cm",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "ขั้น 6 เหลือ 1.5625 cm แต่ขั้น 7 เหลือ 0.78125 cm"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "เมื่อ n = 3 ได้ 1/2 + 1/6 + 1/12 = 3/4"
+        },
+        {
+          "item": "เอกสารประจำสัปดาห์",
+          "method": "คงสถานะ Draft สำหรับสัปดาห์ 11 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้"
+        }
+      ],
+      "note": "คงสถานะ Draft สำหรับสัปดาห์ 11 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้"
+    },
+    "en": {
+      "title": "Sequences and infinite series",
+      "subtitle": "Distinguish the latest step from the cumulative position.",
+      "hook": "A robot moves half the remaining distance at every step. Where does it end up?",
+      "outcomes": [
+        "Separate terms and partial sums",
+        "Sum a geometric series",
+        "Bound the remaining gap"
+      ],
+      "prerequisites": [
+        {
+          "question": "What is half of 1/4?",
+          "explanation": "(1/2)(1/4) = 1/8"
+        },
+        {
+          "question": "How many centimetres in a metre?",
+          "explanation": "1 m = 100 cm = 1,000 mm"
+        }
+      ],
+      "intuition": [
+        "The sequence aₙ records the size of each step. Starting one metre away gives 1/2, 1/4, 1/8 and so on. These step lengths approach zero.",
+        "The partial sum Sₙ records the distance covered after n steps. Here the totals are 1/2, 3/4 and 7/8. An infinite series converges when these totals have a finite limit."
+      ],
+      "glossary": [
+        {
+          "term": "n, aₙ",
+          "meaning": "Positive integer index and step length at that index"
+        },
+        {
+          "term": "r, Sₙ",
+          "meaning": "Common ratio and sum of the first n terms"
+        },
+        {
+          "term": "S∞, Rₙ",
+          "meaning": "Limit of convergent partial sums and remainder S∞−Sₙ"
+        },
+        {
+          "term": "a, m, cm",
+          "meaning": "First term, metres and centimetres with 1 m = 100 cm"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Separate terms and partial sums",
+          "body": [
+            "A sequence lists terms indexed by n. A series adds them. Shrinking terms alone do not guarantee bounded totals.",
+            "Each remaining gap is half the previous gap. After n moves the gap is (1/2)ⁿ metres. It tends to zero even though no finite step closes it."
+          ]
+        },
+        {
+          "heading": "Sum a geometric series",
+          "body": [
+            "Write Sₙ = a + ar + ⋯ + arⁿ⁻¹. Multiplying by r and subtracting gives (1−r)Sₙ = a−arⁿ. If r = 1 use Sₙ = na directly.",
+            "Sₙ = a₁ + ⋯ + aₙ     •     S∞ = a₁/(1−r)    (∣r∣ < 1)",
+            "In a geometric sequence each term equals the previous one times r. Subtract rSₙ from Sₙ. The middle terms cancel, leaving the first term minus the next omitted term."
+          ]
+        },
+        {
+          "heading": "Bound the remaining gap",
+          "body": [
+            "For a strict gap threshold, test the chosen step and its predecessor to show this is the first success.",
+            "For first term a and r ≠ 1, Sₙ = a(1−rⁿ)/(1−r). Passing to the limit drops rⁿ only when the ratio has magnitude below 1.",
+            "For a convergent geometric series the remaining tail starts with the next term, giving Rₙ = arⁿ/(1−r). Use ∣Rₙ∣ for the error magnitude."
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal n and vertical metres m",
+        "controls": "Choose integer n.",
+        "predict": "Which series of points rises as n grows?",
+        "observe": "Sₙ rises toward 1 while aₙ falls toward 0.",
+        "alt": "Step sizes decrease while the accumulated distance rises toward 1 m."
+      },
+      "workedExamples": [
+        {
+          "question": "How many moves put the robot less than 1 cm from the target?",
+          "steps": [
+            "Work in metres. We need 2⁻ⁿ < 0.01, or equivalently 2ⁿ > 100.",
+            "Since 2⁶ = 64 and 2⁷ = 128, the first successful step is number 7.",
+            "At step 7 the gap is 1/128 m, about 7.81 mm. The distance covered is 127/128 m."
+          ],
+          "answer": "7 moves",
+          "check": "Step 6 leaves 1.5625 cm and step 7 leaves 0.78125 cm."
+        },
+        {
+          "question": "Sum 1/[n(n+1)] over n ≥ 1.",
+          "steps": [
+            "1/[n(n+1)] = (n+1−n)/[n(n+1)]",
+            "Write 1−1/2 + 1/2−1/3 and identify the uncancelled last term."
+          ],
+          "answer": "Write 1/n−1/(n+1). Cancellation gives Sₙ = 1−1/(n+1) → 1.",
+          "check": "At n = 3 the sum is 1/2 + 1/6 + 1/12 = 3/4."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Assuming aₙ → 0 proves series convergence",
+          "correction": "Check the limit of Sₙ."
+        },
+        {
+          "mistake": "Rounding before testing",
+          "correction": "Compare exact fractions first."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Find the limit of n/(n+1).",
+          "hint": "Divide by n.",
+          "solution": [
+            "1/n → 0",
+            "Divide by n to get 1/(1+1/n) → 1."
+          ],
+          "answer": "1"
+        },
+        {
+          "level": "Calculate",
+          "question": "Sum 3+1+1/3+⋯.",
+          "hint": "Compare successive terms.",
+          "solution": [
+            "a = 3, r = 1/3",
+            "The ratio is 1/3. The sum is 3/(1−1/3) = 9/2."
+          ],
+          "answer": "9/2"
+        },
+        {
+          "level": "Apply",
+          "question": "Does 1−1+1−1+⋯ converge in the usual sense?",
+          "hint": "List partial sums.",
+          "solution": [
+            "S₁ = 1, S₂ = 0, S₃ = 1",
+            "The partial sums alternate between 1 and 0, so there is no common limit."
+          ],
+          "answer": "Divergent"
+        }
+      ],
+      "recap": [
+        "The steps shrink to zero while the distance traveled tends to one metre. The limit of the terms and the limit of their partial sums answer different questions.",
+        "Sₙ rises toward 1 while aₙ falls toward 0."
+      ],
+      "exitCheck": [
+        {
+          "question": "Compare step 3 with the accumulated distance.",
+          "hint": "Include earlier moves.",
+          "solution": "a₃ = 1/8 m, S₃ = 7/8 m",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Sum 2 + 1 + 1/2 + ⋯.",
+          "hint": "r = 1/2",
+          "solution": "2/(1−1/2) = 4",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "What gap remains after 4 moves?",
+          "hint": "Use 2⁻ⁿ.",
+          "solution": "1/16 m = 6.25 cm",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "Step 6 leaves 1.5625 cm and step 7 leaves 0.78125 cm."
+        },
+        {
+          "item": "Second example check",
+          "method": "At n = 3 the sum is 1/2 + 1/6 + 1/12 = 3/4."
+        },
+        {
+          "item": "Weekly instructor material",
+          "method": "Keep Week 11 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located."
+        }
+      ],
+      "note": "Keep Week 11 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located."
+    }
+  },
+  {
+    "id": "convergence-tests",
+    "subjectId": "mathematics",
+    "group": "math-2-post",
+    "number": 19,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "040283112 · Engineering Mathematics II · Syllabus 2/2569",
+        "url": "https://drive.google.com/file/d/1bTzEoDgSD4XxnyyGMinoJlm_y5f2cPsy/view",
+        "scope": "Teaching outline, week 12 · page 3"
+      },
+      {
+        "title": "OpenStax Calculus 2",
+        "url": "https://drive.google.com/file/d/1wuUMA22VuIJsbsVckWjdo_ujAuYf0ZkG/view",
+        "scope": "§5.3–5.6"
+      },
+      {
+        "title": "Ch. 5 Key Concepts - Calculus Volume 2 ∣ OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-2/pages/5-key-concepts",
+        "scope": "OpenStax Calculus Vol. 2 §5.3–5.6"
+      }
+    ],
+    "visualSpec": {
+      "type": "blocks",
+      "formula": "aₙ = 1/n",
+      "x": [
+        1,
+        16
+      ],
+      "y": [
+        0,
+        1
+      ],
+      "controls": [
+        {
+          "symbol": "k",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "initial": 4
+        }
+      ],
+      "points": [
+        [
+          2,
+          2,
+          0.5
+        ],
+        [
+          3,
+          4,
+          0.25
+        ],
+        [
+          5,
+          8,
+          0.125
+        ],
+        [
+          9,
+          16,
+          0.0625
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><line x1=\"52.5\" y1=\"316\" x2=\"52.5\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"52.5\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"69.5\" y1=\"316\" x2=\"69.5\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"69.5\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"103.5\" y1=\"316\" x2=\"103.5\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"103.5\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"171.5\" y1=\"316\" x2=\"171.5\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"171.5\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">8</text><line x1=\"307.5\" y1=\"316\" x2=\"307.5\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"307.5\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">16</text><line x1=\"44\" y1=\"180\" x2=\"316\" y2=\"180\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"185\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0.5</text><line x1=\"44\" y1=\"44\" x2=\"316\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"49\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"44\" y1=\"316\" x2=\"316\" y2=\"316\" stroke=\"#17334b\" stroke-width=\"2\" /><line x1=\"44\" y1=\"316\" x2=\"44\" y2=\"44\" stroke=\"#17334b\" stroke-width=\"2\" /><text x=\"331\" y=\"321\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">n</text><text x=\"44\" y=\"31\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">aₙ</text><polygon points=\"61,316 61,180 78,180 78,316\" fill=\"#1663ac\" opacity=\".21\"/><polyline points=\"61,316 61,180 78,180 78,316\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"78,316 78,248 112,248 112,316\" fill=\"#007768\" opacity=\".21\"/><polyline points=\"78,316 78,248 112,248 112,316\" stroke=\"#007768\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"112,316 112,282 180,282 180,316\" fill=\"#1663ac\" opacity=\".21\"/><polyline points=\"112,316 112,282 180,282 180,316\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"180,316 180,299 316,299 316,316\" fill=\"#007768\" opacity=\".21\"/><polyline points=\"180,316 180,299 316,299 316,316\" stroke=\"#007768\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"52.5\" cy=\"44\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"69.5\" cy=\"180\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"86.5\" cy=\"225.33333333333334\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"103.5\" cy=\"248\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"120.5\" cy=\"261.6\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"137.5\" cy=\"270.6666666666667\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"154.5\" cy=\"277.14285714285717\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"171.5\" cy=\"282\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"188.5\" cy=\"285.77777777777777\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"205.5\" cy=\"288.8\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"222.5\" cy=\"291.27272727272725\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"239.5\" cy=\"293.3333333333333\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"256.5\" cy=\"295.0769230769231\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"273.5\" cy=\"296.57142857142856\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"290.5\" cy=\"297.8666666666667\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"307.5\" cy=\"299\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><line x1=\"350\" y1=\"29\" x2=\"350\" y2=\"339\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"69\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">Σ 1/n</text><line x1=\"366\" y1=\"88\" x2=\"524\" y2=\"88\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"125\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">aₙ = 1/n</text><text x=\"445\" y=\"167\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">1 × 1/2</text><text x=\"445\" y=\"209\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">2 × 1/4</text><text x=\"445\" y=\"251\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">4 × 1/8</text><text x=\"445\" y=\"293\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">8 × 1/16</text></svg>"
+    },
+    "week": 12,
+    "sourceReview": {
+      "syllabusChecked": true,
+      "weeklyMaterialChecked": false,
+      "keepDraft": true,
+      "webReviewPending": true
+    },
+    "th": {
+      "title": "การเลือกวิธีทดสอบการลู่เข้า",
+      "subtitle": "เลือกวิธีจากพฤติกรรมของพจน์และเครื่องหมาย",
+      "hook": "ถ้าพจน์ใหม่เล็กลงเรื่อย ๆ ทำไมผลรวมยังเพิ่มได้ไม่สิ้นสุด",
+      "outcomes": [
+        "คัดกรองด้วยพจน์ทั่วไป",
+        "เลือกการเปรียบเทียบ",
+        "แยกสัมบูรณ์กับมีเงื่อนไข"
+      ],
+      "prerequisites": [
+        {
+          "question": "ถ้า Sₙ และ Sₙ₋₁ ลู่เข้าค่าเดียวกัน ผลต่างไปไหน",
+          "explanation": "ลู่เข้า 0"
+        },
+        {
+          "question": "(n+1)! ต่างจาก n! อย่างไร",
+          "explanation": "แฟกทอเรียลคูณจำนวนเต็มบวกถึงดัชนี ดังนั้น (n+1)! = (n+1)n!"
+        }
+      ],
+      "intuition": [
+        "อนุกรมที่ลู่เข้าต้องมี aₙ → 0 เพราะ aₙ = Sₙ−Sₙ₋₁ เริ่มตรวจตรงนี้ก่อน ถ้าได้ศูนย์ต้องทดสอบต่อ",
+        "จัดกลุ่มอนุกรมฮาร์มอนิกเป็นกลุ่มแรก 1/2 กลุ่มถัดไป 1/3+1/4 แล้ว 1/5 ถึง 1/8 กลุ่มที่จบตรง 2ᵏ มี 2ᵏ⁻¹ พจน์ แต่ละพจน์ไม่น้อยกว่า 1/2ᵏ"
+      ],
+      "glossary": [
+        {
+          "term": "aₙ, Sₙ",
+          "meaning": "พจน์ที่ n และผลบวกย่อยถึง n"
+        },
+        {
+          "term": "p, Σ",
+          "meaning": "เลขชี้กำลังใน 1/nᵖ และเครื่องหมายรวมพจน์"
+        },
+        {
+          "term": "L, n!",
+          "meaning": "ลิมิตอัตราส่วนขนาดพจน์และแฟกทอเรียล"
+        },
+        {
+          "term": "bₙ, k",
+          "meaning": "พจน์ที่ใช้เปรียบเทียบและลำดับกลุ่มที่สิ้นสุดที่ตัวส่วน 2ᵏ"
+        }
+      ],
+      "model": [
+        {
+          "heading": "คัดกรองด้วยพจน์ทั่วไป",
+          "body": [
+            "ถ้า aₙ ไม่เข้าใกล้ศูนย์ให้หยุดและสรุปลู่ออก ถ้าเข้าใกล้ศูนย์ต้องทดสอบต่อ เช่นอนุกรมฮาร์มอนิก",
+            "แต่ละกลุ่มจึงเพิ่มอย่างน้อย 1/2 เมื่อมีกลุ่มไม่สิ้นสุดผลรวมจึงลู่ออก สำหรับอนุกรมพี Σ 1/nᵖ จะลู่เข้าก็ต่อเมื่อ p > 1",
+            "เพราะ aₙ = Sₙ−Sₙ₋₁ ถ้า Sₙ ลู่เข้า ผลต่างนี้ต้องเข้าใกล้ศูนย์ นี่อธิบายว่าทำไมทดสอบพจน์ทั่วไปเพื่อตัดกรณีลู่ออกได้"
+          ]
+        },
+        {
+          "heading": "เลือกการเปรียบเทียบ",
+          "body": [
+            "ถ้าเทียบตรงยาก ให้หารพจน์บวกสองอนุกรม ถ้าอัตราส่วนเข้าใกล้ค่าบวกจำกัด ทั้งคู่จะลู่เข้าหรือลู่ออกเหมือนกัน อีกวิธีคือเทียบกับอินทิกรัลเมื่อฟังก์ชันต่อเนื่อง บวก และลดลงในช่วงท้าย ถ้า aₙ = f(n) อนุกรมกับอินทิกรัลไม่ตรงแบบของ f ในช่วงท้ายจะลู่เข้าหรือลู่ออกเหมือนกัน",
+            "สำหรับพจน์บวก ให้เทียบกับอนุกรมที่รู้ผล ถ้าเล็กกว่าอนุกรมที่ลู่เข้าก็ลู่เข้า ถ้าใหญ่กว่าอนุกรมที่ลู่ออกก็ลู่ออก"
+          ]
+        },
+        {
+          "heading": "แยกสัมบูรณ์กับมีเงื่อนไข",
+          "body": [
+            "ลู่เข้าสัมบูรณ์เมื่อผลรวมค่าสัมบูรณ์ลู่เข้า ถ้าอนุกรมเดิมลู่เข้าแต่ผลรวมขนาดลู่ออกจะลู่เข้าแบบมีเงื่อนไข เกณฑ์รากใช้ลิมิตของ ∣aₙ∣^(1/n) เทียบกับ 1 เช่นเดียวกับเกณฑ์อัตราส่วน",
+            "L = lim ∣aₙ₊₁ / aₙ∣      (n → ∞)",
+            "เมื่อมีแฟกทอเรียลหรือเลขยกกำลัง ลองใช้อัตราส่วนค่าสัมบูรณ์ L < 1 ลู่เข้าสัมบูรณ์ L > 1 ลู่ออก ส่วน L = 1 ยังสรุปไม่ได้",
+            "เมื่อเครื่องหมายสลับกัน ถ้าขนาดพจน์ลดลงสู่ศูนย์ อนุกรมจะลู่เข้าและความคลาดเคลื่อนจะไม่เกินขนาดพจน์แรกที่ละไว้"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกนนอน n แนวตั้ง 1/n ไร้หน่วย",
+        "controls": "ปรับจำนวนกลุ่ม k",
+        "predict": "กลุ่ม 5–8 ให้ผลรวมขั้นต่ำเท่าไร",
+        "observe": "4 × 1/8 = 1/2",
+        "alt": "จำนวนพจน์ในกลุ่มเพิ่มเป็นสองเท่า สี่เหลี่ยมแรเงาที่รองอยู่ด้านล่างมีพื้นที่เท่ากันคือ 1/2"
+      },
+      "workedExamples": [
+        {
+          "question": "จำแนกการลู่เข้าของ 1−1/2+1/3−1/4+⋯",
+          "steps": [
+            "ขนาด 1/n ลดลงเข้าสู่ศูนย์และเครื่องหมายสลับกัน จึงลู่เข้าตามเกณฑ์อนุกรมสลับ",
+            "เมื่อใส่ค่าสัมบูรณ์จะได้อนุกรมฮาร์มอนิก ซึ่งลู่ออกตามเหตุผลเรื่องการจัดกลุ่ม",
+            "การลู่เข้าอาศัยการหักล้าง จึงเรียกว่าลู่เข้าแบบมีเงื่อนไข หลังรวม n พจน์ ความคลาดเคลื่อนมีขนาดไม่เกิน 1/(n+1)"
+          ],
+          "answer": "ลู่เข้าแบบมีเงื่อนไข",
+          "check": "ผลบวกย่อยคู่เพิ่มขึ้น ผลบวกย่อยคี่ลดลง ช่องว่าง 1/(2n+1) มุ่งสู่ 0 จึงบรรจบกัน"
+        },
+        {
+          "question": "เหตุใด L = 1 ต้องเปลี่ยนวิธี",
+          "steps": [
+            "สำหรับ 1/n อัตราส่วน n/(n+1) → 1",
+            "สำหรับ 1/n² ได้ (n/(n+1))² → 1"
+          ],
+          "answer": "ทั้ง 1/n และ 1/n² มีลิมิตอัตราส่วนเป็น 1 แต่อันแรกลู่ออกและอันหลังลู่เข้า",
+          "check": "เกณฑ์ p ให้คำตอบต่างกันเมื่อ p = 1 และ p = 2"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "เห็นสลับเครื่องหมายแล้วสรุป",
+          "correction": "ตรวจว่าขนาดลดลงในที่สุดและลู่ศูนย์ก่อนใช้เกณฑ์สลับ"
+        },
+        {
+          "mistake": "เปรียบเทียบผิดทิศ",
+          "correction": "เล็กกว่าอนุกรมลู่ออกยังตัดสินไม่ได้"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "Σ n/(n+1) ลู่เข้าไหม",
+          "hint": "ดูพจน์ก่อน",
+          "solution": [
+            "n/(n+1) = 1/(1+1/n)",
+            "พจน์ทั่วไปเข้าใกล้ 1 จึงลู่ออกทันที"
+          ],
+          "answer": "ลู่ออก"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ทดสอบ Σ 1/(n²+1) เมื่อ n ≥ 1",
+          "hint": "เทียบ 1/n²",
+          "solution": [
+            "n² + 1 > n²",
+            "พจน์บวกและน้อยกว่า 1/n² เทียบกับ p = 2 จึงลู่เข้า"
+          ],
+          "answer": "ลู่เข้า"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ทดสอบ Σ 3ⁿ/n!",
+          "hint": "ตัดแฟกทอเรียลในอัตราส่วน",
+          "solution": [
+            "(3ⁿ⁺¹/3ⁿ)(n!/(n+1)!) = 3/(n+1)",
+            "อัตราส่วนเท่ากับ 3/(n+1) → 0 จึงลู่เข้าสัมบูรณ์"
+          ],
+          "answer": "ลู่เข้าสัมบูรณ์"
+        }
+      ],
+      "recap": [
+        "แม้แต่ละพจน์จะเล็ก แต่เมื่อรวมพจน์เล็กจำนวนมากเข้าด้วยกัน อนุกรมฮาร์มอนิกยังเพิ่มอย่างน้อยครึ่งหน่วยทุกครั้งที่รวมครบกลุ่มซึ่งมีจำนวนพจน์เพิ่มเป็นสองเท่า",
+        "4 × 1/8 = 1/2"
+      ],
+      "exitCheck": [
+        {
+          "question": "Σ 2 ลู่เข้าไหม",
+          "hint": "ดูพจน์",
+          "solution": "ลู่ออก เพราะ 2 ไม่ไปศูนย์",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Σ 1/n³ ลู่เข้าไหม",
+          "hint": "ดู p",
+          "solution": "ลู่เข้า 3 > 1",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ถ้า L = 0.4 ผลคืออะไร",
+          "hint": "เทียบ 1",
+          "solution": "ลู่เข้าสัมบูรณ์เพราะ 0.4 < 1",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "ผลบวกย่อยคู่เพิ่มขึ้น ผลบวกย่อยคี่ลดลง ช่องว่าง 1/(2n+1) มุ่งสู่ 0 จึงบรรจบกัน"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "เกณฑ์ p ให้คำตอบต่างกันเมื่อ p = 1 และ p = 2"
+        },
+        {
+          "item": "เอกสารประจำสัปดาห์",
+          "method": "คงสถานะ Draft สำหรับสัปดาห์ 12 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้"
+        }
+      ],
+      "note": "คงสถานะ Draft สำหรับสัปดาห์ 12 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้"
+    },
+    "en": {
+      "title": "Choosing a convergence test",
+      "subtitle": "Choose tests from term behaviour and signs.",
+      "hook": "If every new term becomes tiny, why can the sum still grow forever?",
+      "outcomes": [
+        "Screen with the term test",
+        "Choose a comparison",
+        "Separate absolute from conditional convergence"
+      ],
+      "prerequisites": [
+        {
+          "question": "If Sₙ and Sₙ₋₁ approach the same limit, where does their difference go?",
+          "explanation": "It tends to 0."
+        },
+        {
+          "question": "How does (n+1)! relate to n!?",
+          "explanation": "A factorial multiplies positive integers up to the index, so (n+1)! = (n+1)n!."
+        }
+      ],
+      "intuition": [
+        "A convergent series requires aₙ → 0 because aₙ = Sₙ−Sₙ₋₁. This is the first check. A zero limit leaves more work.",
+        "Group the harmonic tail as 1/2, then 1/3+1/4, then terms from 1/5 to 1/8. Each block ending at 2ᵏ has 2ᵏ⁻¹ terms of size at least 1/2ᵏ."
+      ],
+      "glossary": [
+        {
+          "term": "aₙ, Sₙ",
+          "meaning": "Term n and partial sum through n"
+        },
+        {
+          "term": "p, Σ",
+          "meaning": "Exponent in 1/nᵖ and summation symbol"
+        },
+        {
+          "term": "L, n!",
+          "meaning": "Limiting absolute ratio and factorial"
+        },
+        {
+          "term": "bₙ, k",
+          "meaning": "Comparison term and index of the block ending at denominator 2ᵏ"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Screen with the term test",
+          "body": [
+            "If aₙ fails to approach zero, stop and conclude divergence. Otherwise test further, as the harmonic series illustrates.",
+            "Each block adds at least 1/2. Infinitely many such blocks force divergence. The p-series Σ 1/nᵖ converges exactly when p > 1.",
+            "Since aₙ = Sₙ−Sₙ₋₁, convergence of the partial sums forces this difference to zero. This explains why the term test can establish divergence."
+          ]
+        },
+        {
+          "heading": "Choose a comparison",
+          "body": [
+            "For eventually positive terms aₙ and bₙ, if aₙ/bₙ tends to a finite positive constant, both series converge or both diverge. If aₙ = f(n) and f is eventually continuous, positive and decreasing, the series and the improper integral over the same tail also agree on convergence.",
+            "For positive terms compare with a known series. An upper bound by a convergent series proves convergence. A lower bound by a divergent one proves divergence."
+          ]
+        },
+        {
+          "heading": "Separate absolute from conditional convergence",
+          "body": [
+            "Absolute convergence means the series of magnitudes converges. If only the signed sum converges it is conditional. The root test compares the limit of ∣aₙ∣^(1/n) against 1 just like the ratio test.",
+            "L = lim ∣aₙ₊₁ / aₙ∣      (n → ∞)",
+            "For factorials or exponentials, use the ratio test on absolute values. L < 1 gives absolute convergence, L > 1 gives divergence and L = 1 is inconclusive.",
+            "For alternating signs, decreasing magnitudes that tend to zero guarantee convergence. The first omitted magnitude bounds the error."
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal n and vertical unitless 1/n",
+        "controls": "Vary block count k.",
+        "predict": "What lower bound comes from block 5–8?",
+        "observe": "4 × 1/8 = 1/2",
+        "alt": "Blocks double in length. The shaded lower rectangles have equal area 1/2."
+      },
+      "workedExamples": [
+        {
+          "question": "Classify 1−1/2+1/3−1/4+⋯.",
+          "steps": [
+            "The magnitudes 1/n decrease to zero and the signs alternate. The alternating series test gives convergence.",
+            "Take absolute values. This gives the harmonic series, which diverges by the block argument.",
+            "Convergence depends on cancellation, so it is conditional. After n terms the absolute error is at most 1/(n+1)."
+          ],
+          "answer": "Conditionally convergent",
+          "check": "Even partial sums rise, odd sums fall and the gap 1/(2n+1) tends to 0, so they meet."
+        },
+        {
+          "question": "Why does L = 1 need another test?",
+          "steps": [
+            "For 1/n the ratio n/(n+1) → 1.",
+            "For 1/n² get (n/(n+1))² → 1."
+          ],
+          "answer": "Both 1/n and 1/n² have limiting ratio 1, yet one series diverges and the other converges.",
+          "check": "The p test gives different outcomes at p = 1 and p = 2."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Trusting alternating signs alone",
+          "correction": "Check eventual decrease to zero before applying the alternating test."
+        },
+        {
+          "mistake": "Reversing the comparison",
+          "correction": "Being smaller than a divergent series proves nothing."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Does Σ n/(n+1) converge?",
+          "hint": "Inspect the term first.",
+          "solution": [
+            "n/(n+1) = 1/(1+1/n)",
+            "The term tends to 1, so the series diverges immediately."
+          ],
+          "answer": "Diverges"
+        },
+        {
+          "level": "Calculate",
+          "question": "Test Σ 1/(n²+1) for n ≥ 1.",
+          "hint": "Compare with 1/n².",
+          "solution": [
+            "n² + 1 > n²",
+            "Each term is positive and less than 1/n². The p = 2 comparison proves convergence."
+          ],
+          "answer": "Converges"
+        },
+        {
+          "level": "Apply",
+          "question": "Test Σ 3ⁿ/n!.",
+          "hint": "Cancel factorials in the ratio.",
+          "solution": [
+            "(3ⁿ⁺¹/3ⁿ)(n!/(n+1)!) = 3/(n+1)",
+            "The ratio is 3/(n+1) → 0. This is absolute convergence."
+          ],
+          "answer": "Absolutely convergent"
+        }
+      ],
+      "recap": [
+        "Even a tiny term can matter when enough such terms are grouped together. The harmonic series adds at least half a unit in every complete doubling block.",
+        "4 × 1/8 = 1/2"
+      ],
+      "exitCheck": [
+        {
+          "question": "Does Σ 2 converge?",
+          "hint": "Inspect terms.",
+          "solution": "Diverges because 2 does not tend to zero.",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Does Σ 1/n³ converge?",
+          "hint": "Read p.",
+          "solution": "Converges since 3 > 1.",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "What follows from L = 0.4?",
+          "hint": "Compare with 1.",
+          "solution": "Absolutely convergent since 0.4 < 1.",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "Even partial sums rise, odd sums fall and the gap 1/(2n+1) tends to 0, so they meet."
+        },
+        {
+          "item": "Second example check",
+          "method": "The p test gives different outcomes at p = 1 and p = 2."
+        },
+        {
+          "item": "Weekly instructor material",
+          "method": "Keep Week 12 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located."
+        }
+      ],
+      "note": "Keep Week 12 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located."
+    }
+  },
+  {
+    "id": "power-series-taylor",
+    "subjectId": "mathematics",
+    "group": "math-2-post",
+    "number": 20,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "040283112 · Engineering Mathematics II · Syllabus 2/2569",
+        "url": "https://drive.google.com/file/d/1bTzEoDgSD4XxnyyGMinoJlm_y5f2cPsy/view",
+        "scope": "Teaching outline, week 13 · page 3"
+      },
+      {
+        "title": "OpenStax Calculus 2",
+        "url": "https://drive.google.com/file/d/1wuUMA22VuIJsbsVckWjdo_ujAuYf0ZkG/view",
+        "scope": "§6.1–6.4"
+      },
+      {
+        "title": "Ch. 6 Key Concepts - Calculus Volume 2 ∣ OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-2/pages/6-key-concepts",
+        "scope": "OpenStax Calculus Vol. 2 §6.1–6.4"
+      }
+    ],
+    "visualSpec": {
+      "type": "taylor",
+      "formula": "P₃(x) = x − x³/6",
+      "x": [
+        -2,
+        2
+      ],
+      "y": [
+        -2,
+        2
+      ],
+      "controls": [
+        {
+          "symbol": "x",
+          "min": -2,
+          "max": 2,
+          "step": 0.1,
+          "initial": 0.2
+        }
+      ],
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.2,
+          0.19866933079506122
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><line x1=\"44\" y1=\"316\" x2=\"44\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"44\" y=\"201\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-2</text><line x1=\"112\" y1=\"316\" x2=\"112\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"112\" y=\"201\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-1</text><line x1=\"248\" y1=\"316\" x2=\"248\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"248\" y=\"201\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"316\" y1=\"316\" x2=\"316\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"316\" y=\"201\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"44\" y1=\"316\" x2=\"316\" y2=\"316\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"171\" y=\"321\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-2</text><line x1=\"44\" y1=\"248\" x2=\"316\" y2=\"248\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"171\" y=\"253\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-1</text><line x1=\"44\" y1=\"112\" x2=\"316\" y2=\"112\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"171\" y=\"117\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"44\" y1=\"44\" x2=\"316\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"171\" y=\"49\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"44\" y1=\"180\" x2=\"316\" y2=\"180\" stroke=\"#17334b\" stroke-width=\"2\" /><line x1=\"180\" y1=\"316\" x2=\"180\" y2=\"44\" stroke=\"#17334b\" stroke-width=\"2\" /><text x=\"331\" y=\"185\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x</text><text x=\"180\" y=\"31\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y</text><polyline points=\"44,316 47.78,312.22 51.56,308.44 55.33,304.67 59.11,300.89 62.89,297.11 66.67,293.33 70.44,289.56 74.22,285.78 78,282 81.78,278.22 85.56,274.44 89.33,270.67 93.11,266.89 96.89,263.11 100.67,259.33 104.44,255.56 108.22,251.78 112,248 115.78,244.22 119.56,240.44 123.33,236.67 127.11,232.89 130.89,229.11 134.67,225.33 138.44,221.56 142.22,217.78 146,214 149.78,210.22 153.56,206.44 157.33,202.67 161.11,198.89 164.89,195.11 168.67,191.33 172.44,187.56 176.22,183.78 180,180 183.78,176.22 187.56,172.44 191.33,168.67 195.11,164.89 198.89,161.11 202.67,157.33 206.44,153.56 210.22,149.78 214,146 217.78,142.22 221.56,138.44 225.33,134.67 229.11,130.89 232.89,127.11 236.67,123.33 240.44,119.56 244.22,115.78 248,112 251.78,108.22 255.56,104.44 259.33,100.67 263.11,96.89 266.89,93.11 270.67,89.33 274.44,85.56 278.22,81.78 282,78 285.78,74.22 289.56,70.44 293.33,66.67 297.11,62.89 300.89,59.11 304.67,55.33 308.44,51.56 312.22,47.78 316,44\" stroke=\"#17334b\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"44,225.33 47.78,228.9 51.56,232.06 55.33,234.83 59.11,237.21 62.89,239.22 66.67,240.86 70.44,242.16 74.22,243.12 78,243.75 81.78,244.07 85.56,244.08 89.33,243.8 93.11,243.24 96.89,242.42 100.67,241.34 104.44,240.01 108.22,238.45 112,236.67 115.78,234.67 119.56,232.48 123.33,230.11 127.11,227.56 130.89,224.84 134.67,221.98 138.44,218.97 142.22,215.83 146,212.58 149.78,209.23 153.56,205.78 157.33,202.25 161.11,198.65 164.89,194.99 168.67,191.28 172.44,187.54 176.22,183.78 180,180 183.78,176.22 187.56,172.46 191.33,168.72 195.11,165.01 198.89,161.35 202.67,157.75 206.44,154.22 210.22,150.77 214,147.42 217.78,144.17 221.56,141.03 225.33,138.02 229.11,135.16 232.89,132.44 236.67,129.89 240.44,127.52 244.22,125.33 248,123.33 251.78,121.55 255.56,119.99 259.33,118.66 263.11,117.58 266.89,116.76 270.67,116.2 274.44,115.92 278.22,115.93 282,116.25 285.78,116.88 289.56,117.84 293.33,119.14 297.11,120.78 300.89,122.79 304.67,125.17 308.44,127.94 312.22,131.1 316,134.67\" stroke=\"#007768\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"44,241.83 47.78,243.31 51.56,244.59 55.33,245.67 59.11,246.55 62.89,247.22 66.67,247.69 70.44,247.94 74.22,247.99 78,247.83 81.78,247.46 85.56,246.88 89.33,246.09 93.11,245.1 96.89,243.91 100.67,242.52 104.44,240.94 108.22,239.17 112,237.22 115.78,235.09 119.56,232.79 123.33,230.33 127.11,227.72 130.89,224.95 134.67,222.05 138.44,219.02 142.22,215.86 146,212.6 149.78,209.24 153.56,205.78 157.33,202.25 161.11,198.65 164.89,194.99 168.67,191.28 172.44,187.54 176.22,183.78 180,180 183.78,176.22 187.56,172.46 191.33,168.72 195.11,165.01 198.89,161.35 202.67,157.75 206.44,154.22 210.22,150.76 214,147.4 217.78,144.14 221.56,140.98 225.33,137.95 229.11,135.05 232.89,132.28 236.67,129.67 240.44,127.21 244.22,124.91 248,122.78 251.78,120.83 255.56,119.06 259.33,117.48 263.11,116.09 266.89,114.9 270.67,113.91 274.44,113.12 278.22,112.54 282,112.17 285.78,112.01 289.56,112.06 293.33,112.31 297.11,112.78 300.89,113.45 304.67,114.33 308.44,115.41 312.22,116.69 316,118.17\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"193.60000000000002\" cy=\"166.49048550593582\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><line x1=\"350\" y1=\"29\" x2=\"350\" y2=\"339\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"69\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x  (rad)</text><line x1=\"366\" y1=\"88\" x2=\"524\" y2=\"88\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"125\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">sin x</text><text x=\"445\" y=\"167\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">P₁ = x</text><text x=\"445\" y=\"209\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">P₃ = x − x³/6</text><text x=\"445\" y=\"251\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">x = 0.2</text></svg>"
+    },
+    "week": 13,
+    "sourceReview": {
+      "syllabusChecked": true,
+      "weeklyMaterialChecked": false,
+      "keepDraft": true,
+      "webReviewPending": true
+    },
+    "th": {
+      "title": "อนุกรมกำลังและการประมาณแบบเทย์เลอร์",
+      "subtitle": "สร้างพหุนามใกล้จุดสนใจพร้อมรับรองความคลาดเคลื่อน",
+      "hook": "ตัวควบคุมประมาณค่า sin x ด้วยการบวกและคูณได้อย่างไร",
+      "outcomes": [
+        "สร้างพหุนามที่ศูนย์กลาง",
+        "ตรวจช่วงลู่เข้า",
+        "ประเมินค่าพร้อมขอบเขตผิดพลาด"
+      ],
+      "prerequisites": [
+        {
+          "question": "0! กับ 3! เท่าไร",
+          "explanation": "0! = 1, 3! = 3×2×1 = 6"
+        },
+        {
+          "question": "อนุพันธ์สองครั้งของ sin x คืออะไร",
+          "explanation": "sin x → cos x → −sin x เมื่อใช้เรเดียน"
+        }
+      ],
+      "intuition": [
+        "พหุนามเทย์เลอร์เริ่มจากให้ค่าเท่าฟังก์ชันที่จุดศูนย์กลาง a แล้วจับคู่อนุพันธ์อันดับหนึ่งให้ความชันเท่ากัน ตามด้วยอนุพันธ์อันดับสองเพื่อปรับความโค้ง",
+        "ดิฟ (x−a)ᵏ ครบ k ครั้งจะได้ k! จึงต้องหารสัมประสิทธิ์ด้วยแฟกทอเรียลนี้เพื่อคืนค่าอนุพันธ์ที่ต้องการ เมื่อเลือก a = 0 เรียกว่าพหุนามแมคลอริน"
+      ],
+      "glossary": [
+        {
+          "term": "a, k!, Pₙ",
+          "meaning": "จุดศูนย์กลาง แฟกทอเรียล และพหุนามถึงอันดับ n"
+        },
+        {
+          "term": "R, Σ",
+          "meaning": "รัศมีและผลรวมอนุกรม"
+        },
+        {
+          "term": "M, f⁽ᵏ⁾",
+          "meaning": "ขอบบนของขนาดอนุพันธ์ที่ต้องใช้และอนุพันธ์อันดับ k"
+        },
+        {
+          "term": "cₙ, n, exp(x)",
+          "meaning": "สัมประสิทธิ์ของ (x−a)ⁿ อันดับพจน์ และฟังก์ชัน eˣ"
+        }
+      ],
+      "model": [
+        {
+          "heading": "สร้างพหุนามที่ศูนย์กลาง",
+          "body": [
+            "เริ่มจากค่าคงตัว f(a) เติม f′(a)(x−a) และ f″(a)(x−a)²/2 เพื่อให้อนุพันธ์ตรงทีละอันดับ",
+            "Pₙ(x) = Σ f⁽ᵏ⁾(a) (x−a)ᵏ / k!     (k = 0,…,n)"
+          ]
+        },
+        {
+          "heading": "ตรวจช่วงลู่เข้า",
+          "body": [
+            "เขียนเป็น Σ cₙ(x−a)ⁿ ทดสอบอัตราส่วนหรือรากเพื่อหา ∣x−a∣ < R แล้วแทนปลายแต่ละด้านลงในอนุกรมเดิม",
+            "อนุกรมกำลังลู่เข้าสัมบูรณ์ภายในรัศมี และลู่ออกนอกช่วง ต้องทดสอบปลายทั้งสองแยกกัน อนุกรมเทย์เลอร์จะแทนฟังก์ชันเดิมได้เมื่อเศษเหลือลู่เข้าศูนย์",
+            "สำหรับ Σ xⁿ/n เริ่ม n = 1 ลิมิตอัตราส่วนสัมบูรณ์คือ ∣x∣ เมื่อ x ≠ 0 ที่ 0 ทุกพจน์เป็นศูนย์ ที่ 1 ได้ฮาร์มอนิก ที่ −1 ได้อนุกรมสลับ ช่วงลู่เข้าจึงเป็น [−1,1)"
+          ]
+        },
+        {
+          "heading": "ประเมินค่าพร้อมขอบเขตผิดพลาด",
+          "body": [
+            "ถ้าสัมประสิทธิ์อันดับถัดไปเป็นศูนย์ พหุนามเดิมอาจใช้สูตรเศษเหลืออันดับสูงขึ้นได้เมื่ออนุพันธ์ครบตามสมมติฐาน",
+            "ถ้าขนาดอนุพันธ์อันดับ n+1 ไม่เกิน M ตลอดช่วงจาก a ถึง x ขนาดความคลาดเคลื่อนดีกรี n จะไม่เกิน M∣x−a∣ⁿ⁺¹/(n+1)!",
+            "ถ้าต้องการให้ความคลาดเคลื่อนจากการตัดพจน์ไม่เกินค่าที่กำหนด ให้เลือกอันดับที่ขอบบนเล็กพอก่อนปัดคำตอบ"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกนนอน x เรเดียน แนวตั้งค่าฟังก์ชันไร้หน่วย",
+        "controls": "ขยับ x เทียบสามเส้น",
+        "predict": "ที่ x = 1 เส้นใดใกล้ไซน์กว่า",
+        "observe": "ค่าลูกบาศก์ 5/6 ใกล้ 0.84147 กว่าเส้นตรงที่ให้ 1",
+        "alt": "เปรียบเทียบ sin x, x และ x−x³/6 ใกล้ศูนย์ โดยวัดมุมเป็นเรเดียน"
+      },
+      "workedExamples": [
+        {
+          "question": "ประมาณ sin(0.2) ด้วยพหุนามดีกรีสามพร้อมหาขอบเขตความคลาดเคลื่อน",
+          "steps": [
+            "ที่ศูนย์ ค่า sin และอนุพันธ์เรียงเป็น 0, 1, 0, −1, 0 จึงได้ P₃ = P₄ = x−x³/6",
+            "แทน 0.2 ได้ 0.2−0.008/6 ≈ 0.1986667",
+            "อนุพันธ์อันดับห้าคือ cos x ซึ่งมีขนาดไม่เกิน 1 ก่อนปัดเศษ ค่าผิดพลาดไม่เกิน 0.2⁵/120 ≈ 0.00000267"
+          ],
+          "answer": "P₃(0.2) ≈ 0.1986667",
+          "check": "ค่าอ้างอิง sin(0.2) ≈ 0.198669331 ผลต่างก่อนปัดประมาณ 0.000002664 น้อยกว่า 0.2⁵/120"
+        },
+        {
+          "question": "หาช่วงลู่เข้าของ Σ xⁿ/n² เมื่อ n ≥ 1",
+          "steps": [
+            "อัตราส่วนขนาดคือ ∣x∣ n²/(n+1)² เมื่อ x ≠ 0 และที่ 0 ทุกพจน์เป็นศูนย์",
+            "ที่ x = 1 กับ −1 ขนาดพจน์เป็น 1/n²"
+          ],
+          "answer": "เกณฑ์อัตราส่วนให้รัศมี 1 ที่ปลายทั้งสอง ค่าสัมบูรณ์ให้อนุกรมพีที่ p = 2 จึงรวมทั้งสองปลายเป็น [−1,1]",
+          "check": "ถ้า ∣x∣ > 1 พจน์ไม่เข้าศูนย์ จึงไม่มีจุดภายนอกเพิ่ม"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "สรุปรวมปลายทั้งคู่จากรัศมี",
+          "correction": "ตรวจทีละปลาย"
+        },
+        {
+          "mistake": "ละเลยความผิดพลาดจากการปัด",
+          "correction": "แยกการตัดพจน์จากการปัดผล"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "หา P₂ ของ exp(x) ที่ศูนย์",
+          "hint": "หาอนุพันธ์ถึงอันดับ 2",
+          "solution": [
+            "exp(0) = 1, 2! = 2",
+            "ทุกอนุพันธ์ที่ศูนย์เท่ากับ 1 จึงได้ 1+x+x²/2"
+          ],
+          "answer": "1 + x + x²/2"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "หารัศมีของ Σ (x−2)ⁿ/3ⁿ เมื่อ n ≥ 0",
+          "hint": "อ่านอัตราส่วนร่วม",
+          "solution": [
+            "r = (x−2)/3",
+            "ต้องมี ∣x−2∣ < 3 จึงได้ R = 3 ที่ปลายทั้งคู่พจน์มีขนาด 1 จึงลู่ออก"
+          ],
+          "answer": "R = 3"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ประมาณ cos(0.1) ถึงอันดับสองรอบศูนย์",
+          "hint": "ใช้มุมเรเดียน",
+          "solution": [
+            "cos(0) = 1, cos′(0) = 0, cos″(0) = −1",
+            "ใช้ 1−x²/2 ได้ 1−0.005 = 0.995"
+          ],
+          "answer": "0.995"
+        }
+      ],
+      "recap": [
+        "เมื่อมุมเล็กและใช้เรเดียน ให้คำนวณ x² แล้วคูณ x อีกครั้ง นำหนึ่งในหกของผลลัพธ์ไปลบออกจาก x ขอบเขตความคลาดเคลื่อนช่วยตัดสินว่าวิธีนี้แม่นพอสำหรับงานหรือยัง",
+        "ค่าลูกบาศก์ 5/6 ใกล้ 0.84147 กว่าเส้นตรงที่ให้ 1"
+      ],
+      "exitCheck": [
+        {
+          "question": "P₁ ของ sin x ที่ศูนย์คืออะไร",
+          "hint": "ใช้ค่าและความชัน",
+          "solution": "0 + 1x = x",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "ศูนย์กลาง 2 รัศมี 3 ต้องทดสอบจุดใด",
+          "hint": "ใช้ a ± R",
+          "solution": "−1, 5",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ถ้า M = 1, n = 1 และ ∣x−a∣ = 0.1 ผิดพลาดไม่เกินเท่าไร",
+          "hint": "ใช้ 2!",
+          "solution": "0.1²/2 = 0.005",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "ค่าอ้างอิง sin(0.2) ≈ 0.198669331 ผลต่างก่อนปัดประมาณ 0.000002664 น้อยกว่า 0.2⁵/120"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "ถ้า ∣x∣ > 1 พจน์ไม่เข้าศูนย์ จึงไม่มีจุดภายนอกเพิ่ม"
+        },
+        {
+          "item": "เอกสารประจำสัปดาห์",
+          "method": "คงสถานะ Draft สำหรับสัปดาห์ 13 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้"
+        }
+      ],
+      "note": "คงสถานะ Draft สำหรับสัปดาห์ 13 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้"
+    },
+    "en": {
+      "title": "Power series and Taylor approximation",
+      "subtitle": "Build a local polynomial and certify the approximation error.",
+      "hook": "How can a controller estimate sin x using only additions and multiplications?",
+      "outcomes": [
+        "Build a centred polynomial",
+        "Find the convergence interval",
+        "Estimate with an error bound"
+      ],
+      "prerequisites": [
+        {
+          "question": "Evaluate 0! and 3!.",
+          "explanation": "0! = 1, 3! = 3×2×1 = 6"
+        },
+        {
+          "question": "What is the second derivative of sin x?",
+          "explanation": "sin x → cos x → −sin x in radians."
+        }
+      ],
+      "intuition": [
+        "A Taylor polynomial matches a function at a chosen center a. Matching the first derivative aligns the slope. Matching the next derivative adjusts curvature.",
+        "Differentiating (x−a)ᵏ exactly k times gives k!. Dividing by that factorial makes the coefficient reproduce the required derivative. Centering at a = 0 gives a Maclaurin polynomial."
+      ],
+      "glossary": [
+        {
+          "term": "a, k!, Pₙ",
+          "meaning": "Centre, factorial and Taylor polynomial through order n"
+        },
+        {
+          "term": "R, Σ",
+          "meaning": "Radius and series sum"
+        },
+        {
+          "term": "M, f⁽ᵏ⁾",
+          "meaning": "Upper bound on the required derivative magnitude and derivative of order k"
+        },
+        {
+          "term": "cₙ, n, exp(x)",
+          "meaning": "Coefficient of (x−a)ⁿ, term index and the function eˣ"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Build a centred polynomial",
+          "body": [
+            "Start with f(a), then add f′(a)(x−a) and f″(a)(x−a)²/2 to match successive derivatives.",
+            "Pₙ(x) = Σ f⁽ᵏ⁾(a) (x−a)ᵏ / k!     (k = 0,…,n)"
+          ]
+        },
+        {
+          "heading": "Find the convergence interval",
+          "body": [
+            "Write Σ cₙ(x−a)ⁿ. Use a ratio or root test for ∣x−a∣ < R and substitute each finite endpoint into the original series.",
+            "A power series converges absolutely inside its radius and diverges outside. Test both endpoints separately. A Taylor series represents its function where the remainder tends to zero.",
+            "For Σ xⁿ/n starting at n = 1, the absolute ratio tends to ∣x∣ for x ≠ 0. At 0 every term vanishes. At 1 we get the harmonic series and at −1 an alternating series. The interval is [−1,1)."
+          ]
+        },
+        {
+          "heading": "Estimate with an error bound",
+          "body": [
+            "A zero next coefficient can let the same polynomial use a higher-order remainder bound when the required derivatives exist.",
+            "If the magnitude of derivative n+1 is bounded by M between a and x, the degree n error is at most M∣x−a∣ⁿ⁺¹/(n+1)!.",
+            "For a specified truncation tolerance, choose an order whose error bound is small enough before rounding."
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal x in radians and vertical unitless value",
+        "controls": "Move x to compare three curves.",
+        "predict": "Which approximation is closer at x = 1?",
+        "observe": "The cubic 5/6 is closer to 0.84147 than the line giving 1.",
+        "alt": "Compare sin x, x and x−x³/6 near zero. Angles are in radians."
+      },
+      "workedExamples": [
+        {
+          "question": "Estimate sin(0.2) with a cubic and bound the error.",
+          "steps": [
+            "At zero the successive values of sin and its derivatives are 0, 1, 0, −1, 0. Thus P₃ = P₄ = x−x³/6.",
+            "Substitute 0.2 to obtain 0.2−0.008/6 ≈ 0.1986667.",
+            "The fifth derivative is cos x, bounded in magnitude by 1. Before rounding, error ≤ 0.2⁵/120 ≈ 0.00000267."
+          ],
+          "answer": "P₃(0.2) ≈ 0.1986667",
+          "check": "Reference sin(0.2) ≈ 0.198669331. The unrounded error is about 0.000002664, below 0.2⁵/120."
+        },
+        {
+          "question": "Find the interval for Σ xⁿ/n², n ≥ 1.",
+          "steps": [
+            "The absolute ratio is ∣x∣ n²/(n+1)² for x ≠ 0 and all terms vanish at 0.",
+            "At x = 1 and −1 the magnitudes are 1/n²."
+          ],
+          "answer": "The radius is 1 by the ratio test. At both endpoints absolute values give a p-series with p = 2. Include both ends, [−1,1].",
+          "check": "For ∣x∣ > 1 the terms fail to vanish, excluding every exterior point."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Including endpoints from radius alone",
+          "correction": "Test each endpoint."
+        },
+        {
+          "mistake": "Ignoring rounding error",
+          "correction": "Separate truncation and rounding."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Find P₂ for exp(x) at zero.",
+          "hint": "Differentiate through order 2.",
+          "solution": [
+            "exp(0) = 1, 2! = 2",
+            "All derivatives at zero equal 1. Hence 1+x+x²/2."
+          ],
+          "answer": "1 + x + x²/2"
+        },
+        {
+          "level": "Calculate",
+          "question": "Find the radius of Σ (x−2)ⁿ/3ⁿ for n ≥ 0.",
+          "hint": "Identify the common ratio.",
+          "solution": [
+            "r = (x−2)/3",
+            "Require ∣x−2∣ < 3, so R = 3. Both endpoints give terms of magnitude 1 and fail."
+          ],
+          "answer": "R = 3"
+        },
+        {
+          "level": "Apply",
+          "question": "Estimate cos(0.1) to second order about zero.",
+          "hint": "Use radians.",
+          "solution": [
+            "cos(0) = 1, cos′(0) = 0, cos″(0) = −1",
+            "Use 1−x²/2 to get 1−0.005 = 0.995."
+          ],
+          "answer": "0.995"
+        }
+      ],
+      "recap": [
+        "For a small angle in radians, compute x² once, multiply by x and subtract one sixth of the result from x. The error bound tells you whether this is accurate enough for the application.",
+        "The cubic 5/6 is closer to 0.84147 than the line giving 1."
+      ],
+      "exitCheck": [
+        {
+          "question": "Find P₁ for sin x at zero.",
+          "hint": "Use value and slope.",
+          "solution": "0 + 1x = x",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "With centre 2 and radius 3 which endpoints need testing?",
+          "hint": "Use a ± R.",
+          "solution": "−1, 5",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "For M = 1, n = 1 and ∣x−a∣ = 0.1 bound the error.",
+          "hint": "Use 2!.",
+          "solution": "0.1²/2 = 0.005",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "Reference sin(0.2) ≈ 0.198669331. The unrounded error is about 0.000002664, below 0.2⁵/120."
+        },
+        {
+          "item": "Second example check",
+          "method": "For ∣x∣ > 1 the terms fail to vanish, excluding every exterior point."
+        },
+        {
+          "item": "Weekly instructor material",
+          "method": "Keep Week 13 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located."
+        }
+      ],
+      "note": "Keep Week 13 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located."
+    }
+  },
+  {
+    "id": "vectors-dot-cross",
+    "subjectId": "mathematics",
+    "group": "math-2-post",
+    "number": 21,
+    "level": "Beginner",
+    "sources": [
+      {
+        "title": "040283112 · Engineering Mathematics II · Syllabus 2/2569",
+        "url": "https://drive.google.com/file/d/1bTzEoDgSD4XxnyyGMinoJlm_y5f2cPsy/view",
+        "scope": "Teaching outline, week 14 · page 4"
+      },
+      {
+        "title": "OpenStax Calculus 3",
+        "url": "https://drive.google.com/file/d/17qksTC2n8jkPwpwabWDa2tKt1iW2XHwX/view",
+        "scope": "§2.1–2.4"
+      },
+      {
+        "title": "Ch. 2 Key Concepts - Calculus Volume 3 ∣ OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-3/pages/2-key-concepts",
+        "scope": "OpenStax Calculus Vol. 3 §2.1–2.4"
+      }
+    ],
+    "visualSpec": {
+      "type": "force",
+      "formula": "F = (3,4,0)",
+      "x": [
+        0,
+        4
+      ],
+      "y": [
+        0,
+        5
+      ],
+      "controls": [
+        {
+          "symbol": "Fx",
+          "min": 0,
+          "max": 4,
+          "step": 1,
+          "initial": 3
+        },
+        {
+          "symbol": "Fy",
+          "min": 0,
+          "max": 5,
+          "step": 1,
+          "initial": 4
+        }
+      ],
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><line x1=\"71.2\" y1=\"316\" x2=\"71.2\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"71.2\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"125.6\" y1=\"316\" x2=\"125.6\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"125.6\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"180\" y1=\"316\" x2=\"180\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"180\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"234.4\" y1=\"316\" x2=\"234.4\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"234.4\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"288.8\" y1=\"316\" x2=\"288.8\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"288.8\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"44\" y1=\"261.6\" x2=\"316\" y2=\"261.6\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"62.2\" y=\"266.6\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"44\" y1=\"207.2\" x2=\"316\" y2=\"207.2\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"62.2\" y=\"212.2\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"44\" y1=\"152.8\" x2=\"316\" y2=\"152.8\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"62.2\" y=\"157.8\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"44\" y1=\"98.4\" x2=\"316\" y2=\"98.4\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"62.2\" y=\"103.4\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">4</text><line x1=\"44\" y1=\"44\" x2=\"316\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"62.2\" y=\"49\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">5</text><line x1=\"44\" y1=\"316\" x2=\"316\" y2=\"316\" stroke=\"#17334b\" stroke-width=\"2\" /><line x1=\"71.2\" y1=\"316\" x2=\"71.2\" y2=\"44\" stroke=\"#17334b\" stroke-width=\"2\" /><text x=\"331\" y=\"321\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">Fₓ</text><text x=\"71.2\" y=\"31\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">Fᵧ</text><line x1=\"71.2\" y1=\"316\" x2=\"234.4\" y2=\"316\" stroke=\"#007768\" stroke-width=\"5\" /><line x1=\"234.4\" y1=\"316\" x2=\"234.4\" y2=\"98.4\" stroke=\"#b44518\" stroke-width=\"4\" stroke-dasharray=\"5 5\"/><line x1=\"71.2\" y1=\"316\" x2=\"234.4\" y2=\"98.4\" stroke=\"#1663ac\" stroke-width=\"5\" /><polyline points=\"216.45,105.47 234.4,98.4 232.22,117.44\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"350\" y1=\"29\" x2=\"350\" y2=\"339\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"69\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">F  (N)</text><line x1=\"366\" y1=\"88\" x2=\"524\" y2=\"88\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"125\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">Fₓ = 3 N</text><text x=\"445\" y=\"167\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">Fᵧ = 4 N</text><text x=\"445\" y=\"209\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">‖F‖ = 5 N</text><text x=\"445\" y=\"251\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">F = 3i + 4j</text></svg>"
+    },
+    "week": 14,
+    "sourceReview": {
+      "syllabusChecked": true,
+      "weeklyMaterialChecked": false,
+      "keepDraft": true,
+      "webReviewPending": true
+    },
+    "th": {
+      "title": "เวกเตอร์ ดอตและครอส",
+      "subtitle": "เลือกดอตหรือครอสจากชนิดผลลัพธ์ที่ต้องการ",
+      "hook": "ออกแรงดึงเครื่องมือเอียงกับราง แรงส่วนไหนทำงานตามแนวราง",
+      "outcomes": [
+        "หาขนาดและทิศ",
+        "ใช้ดอตหาองค์ประกอบและงาน",
+        "ใช้ครอสหาโมเมนต์"
+      ],
+      "prerequisites": [
+        {
+          "question": "จาก (1,1) ไป (4,5) มีการกระจัดเท่าไร",
+          "explanation": "(4−1,5−1) = (3,4)"
+        },
+        {
+          "question": "รากของ 3²+4² เท่าไร",
+          "explanation": "√25 = 5"
+        }
+      ],
+      "intuition": [
+        "ลบพิกัดปลายด้วยพิกัดต้นเพื่อได้เวกเตอร์การกระจัด ความยาวคือรากของผลบวกกำลังสองของแต่ละองค์ประกอบ หารเวกเตอร์ที่ไม่เป็นศูนย์ด้วยความยาวของมันจะได้เวกเตอร์หนึ่งหน่วย",
+        "ดอตแรงกับเวกเตอร์หนึ่งหน่วยจะได้แรงตามทิศนั้นพร้อมเครื่องหมาย ถ้าดอตกับการกระจัดจะได้งานเมื่อแรงคงที่"
+      ],
+      "glossary": [
+        {
+          "term": "a, ‖a‖, θ",
+          "meaning": "เวกเตอร์ ขนาด และมุมระหว่างเวกเตอร์ไม่ศูนย์"
+        },
+        {
+          "term": "F, d, W",
+          "meaning": "แรงนิวตัน N การกระจัดเมตร m และงานจูล J"
+        },
+        {
+          "term": "r, τ",
+          "meaning": "แขนตำแหน่งจากจุดหมุนและโมเมนต์เวกเตอร์หน่วย N·m"
+        },
+        {
+          "term": "·, ×, â",
+          "meaning": "ดอตให้จำนวน ครอสให้เวกเตอร์ในสามมิติ และ â เป็นเวกเตอร์หนึ่งหน่วยตาม a"
+        }
+      ],
+      "model": [
+        {
+          "heading": "หาขนาดและทิศ",
+          "body": [
+            "เขียน (a₁,a₂,a₃) เป็น a₁i+a₂j+a₃k เมื่อ i,j,k คือแกนหนึ่งหน่วย แล้วใช้พีทาโกรัสทั้งสามพิกัด",
+            "สำหรับเวกเตอร์ที่ไม่เป็นศูนย์ หารด้วยขนาดเพื่อคงทิศและได้เวกเตอร์หนึ่งหน่วย â = a/‖a‖"
+          ]
+        },
+        {
+          "heading": "ใช้ดอตหาองค์ประกอบและงาน",
+          "body": [
+            "สำหรับแรงคงที่ W = F·d ผลเป็นจำนวนมีเครื่องหมาย ถ้าแรงตั้งฉากกับการกระจัด งานเป็นศูนย์",
+            "a·b = ‖a‖ ‖b‖ cos θ       •       ‖a×b‖ = ‖a‖ ‖b‖ sin θ",
+            "ดอตโดยคูณองค์ประกอบตำแหน่งเดียวกันแล้วบวก เมื่อเวกเตอร์ทั้งคู่ไม่เป็นศูนย์ หารด้วยผลคูณความยาวจะได้ cos θ ถ้าดอตเป็นศูนย์ในกรณีนี้แสดงว่าตั้งฉาก",
+            "ถ้ารางชี้ตามเวกเตอร์หน่วย u องค์ประกอบแรงตามรางแบบมีเครื่องหมายคือ F·u ส่วนเวกเตอร์ฉายคือ (F·u)u"
+          ]
+        },
+        {
+          "heading": "ใช้ครอสหาโมเมนต์",
+          "body": [
+            "ครอสของเวกเตอร์ที่ไม่ขนานกันให้เวกเตอร์ตั้งฉากกับทั้งคู่ ขนาดเท่าพื้นที่สี่เหลี่ยมด้านขนาน ใช้กฎมือขวาหาทิศ",
+            "τ = r×F ใช้มือขวาจาก r ไป F เมื่อแขนเริ่มตาม i และแรงตาม j ผลอยู่ตาม k เพราะ i×j = k",
+            "หา a×b จาก (a₂b₃−a₃b₂, a₃b₁−a₁b₃, a₁b₂−a₂b₁) สลับลำดับแล้วทิศกลับกัน สำหรับโมเมนต์ให้ใช้เวกเตอร์ตำแหน่งจากจุดหมุนครอสกับแรง"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกนแรง Fx,Fy หน่วย N",
+        "controls": "ปรับองค์ประกอบแรงทั้งคู่",
+        "predict": "เมื่อเพิ่มเฉพาะ Fy งานตามรางเปลี่ยนไหม",
+        "observe": "งานคงเดิมเพราะการกระจัดตาม y เป็นศูนย์",
+        "alt": "แรง (3,4) N แยกเป็นแรงตามรางแนวนอน 3 N และแรงตั้งฉากกับราง 4 N"
+      },
+      "workedExamples": [
+        {
+          "question": "ให้ F = (3,4,0) N การกระจัด d = (2,0,0) m และแขนเริ่มต้น r = (0.5,0,0) m หางานและโมเมนต์เริ่มต้น",
+          "steps": [
+            "แรงมีขนาด √(9+16) = 5 N รางอยู่แนว (1,0,0) จึงมีแรงตามรางเพียง 3 N",
+            "งานคือ F·d = 3×2+4×0 = 6 J องค์ประกอบตั้งฉากจึงไม่มีส่วนในงาน",
+            "โมเมนต์เริ่มต้น r×F = (0,0,0.5×4) = (0,0,2) N·m ในกรณีนี้มีเพียงแรงตั้งฉากที่ทำให้เกิดโมเมนต์"
+          ],
+          "answer": "W = 6 J, τ = (0,0,2) N·m",
+          "check": "ใช้มุมแรง cos θ = 3/5 และ sin θ = 4/5 ได้ 5×2×3/5 = 6 และ 0.5×5×4/5 = 2"
+        },
+        {
+          "question": "หาพื้นที่สามเหลี่ยมที่มีด้านจากจุดเดียวกันเป็น (2,0,0) และ (1,3,0)",
+          "steps": [
+            "เขียนเวกเตอร์เป็น 2i และ i+3j",
+            "2i × (i+3j) = 6k"
+          ],
+          "answer": "ครอสได้ (0,0,6) นำขนาดหารสองจึงได้ 3 ตารางหน่วย",
+          "check": "ใช้ฐาน 2 สูง 3 ได้พื้นที่ 2×3/2 = 3"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้ครอสคำนวณงาน",
+          "correction": "งานเป็นสเกลาร์จากดอต"
+        },
+        {
+          "mistake": "เขียนโมเมนต์เป็นจูล",
+          "correction": "ใช้ N·m พร้อมทิศของโมเมนต์"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "ทำ (0,3,4) ให้เป็นเวกเตอร์หนึ่งหน่วย",
+          "hint": "หาขนาดก่อนหาร",
+          "solution": [
+            "√(0²+3²+4²) = 5",
+            "ขนาดเท่ากับ 5 หารแล้วได้ (0,3/5,4/5)"
+          ],
+          "answer": "(0,3/5,4/5)"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "หามุมระหว่าง (1,1,0) และ (1,−1,0)",
+          "hint": "ดอตสองเวกเตอร์",
+          "solution": [
+            "ผลคูณขนาดคือ √2×√2 = 2",
+            "ดอตได้ 1−1 = 0 ทั้งคู่ไม่เป็นศูนย์ จึงทำมุม 90°"
+          ],
+          "answer": "90°"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "หา (0,1,0)×(1,0,0)",
+          "hint": "ตรวจลำดับมือขวา",
+          "solution": [
+            "j×i = −(i×j)",
+            "สลับจากลำดับ x ครอส y จึงได้ (0,0,−1)"
+          ],
+          "answer": "(0,0,−1)"
+        }
+      ],
+      "recap": [
+        "แรงตามแนวรางทำงานเมื่อวัตถุเลื่อน ส่วนแรงตั้งฉากกับแขนเริ่มต้นทำให้เกิดโมเมนต์ จึงเลือกดอตหรือครอสจากความสัมพันธ์ทางเรขาคณิตที่โจทย์ถาม",
+        "งานคงเดิมเพราะการกระจัดตาม y เป็นศูนย์"
+      ],
+      "exitCheck": [
+        {
+          "question": "หาเวกเตอร์หน่วยของ (−2,0,0)",
+          "hint": "หารด้วย 2",
+          "solution": "(−1,0,0)",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "แรงตามราง 3 N เคลื่อนตามแรง 4 m ให้งานเท่าไร",
+          "hint": "มุมศูนย์",
+          "solution": "3×4 = 12 J",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ถ้า F ขนานกับ r โมเมนต์เท่าไร",
+          "hint": "ใช้ไซน์",
+          "solution": "sin 0° = 0 ⇒ τ = (0,0,0) N·m",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "ใช้มุมแรง cos θ = 3/5 และ sin θ = 4/5 ได้ 5×2×3/5 = 6 และ 0.5×5×4/5 = 2"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "ใช้ฐาน 2 สูง 3 ได้พื้นที่ 2×3/2 = 3"
+        },
+        {
+          "item": "เอกสารประจำสัปดาห์",
+          "method": "คงสถานะ Draft สำหรับสัปดาห์ 14 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้"
+        }
+      ],
+      "note": "คงสถานะ Draft สำหรับสัปดาห์ 14 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้"
+    },
+    "en": {
+      "title": "Vectors, dot products and cross products",
+      "subtitle": "Choose dot or cross by the output you need.",
+      "hook": "A force pulls a sliding tool at an angle. Which part actually moves it along the rail?",
+      "outcomes": [
+        "Find length and direction",
+        "Use dot products for components and work",
+        "Use a cross product for torque"
+      ],
+      "prerequisites": [
+        {
+          "question": "Displacement from (1,1) to (4,5)?",
+          "explanation": "(4−1,5−1) = (3,4)"
+        },
+        {
+          "question": "Find the square root of 3²+4².",
+          "explanation": "√25 = 5"
+        }
+      ],
+      "intuition": [
+        "Subtract start coordinates from end coordinates to form a displacement. Its length is the square root of the sum of squared components. Divide a nonzero vector by its length for a unit direction.",
+        "Dotting force with a unit direction returns the signed force along that direction. Dotting with displacement instead gives work for a constant force."
+      ],
+      "glossary": [
+        {
+          "term": "a, ‖a‖, θ",
+          "meaning": "Vector, magnitude and angle between nonzero vectors"
+        },
+        {
+          "term": "F, d, W",
+          "meaning": "Force in newtons N, displacement in metres m and work in joules J"
+        },
+        {
+          "term": "r, τ",
+          "meaning": "Position from the pivot and vector torque in N·m"
+        },
+        {
+          "term": "·, ×, â",
+          "meaning": "Dot produces a scalar, cross produces a vector in three dimensions and â is a unit vector along a"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Find length and direction",
+          "body": [
+            "Write (a₁,a₂,a₃) as a₁i+a₂j+a₃k using coordinate unit vectors i,j,k. Apply Pythagoras across the three components.",
+            "For a nonzero vector, divide by its length to keep its direction and obtain a unit vector â = a/‖a‖."
+          ]
+        },
+        {
+          "heading": "Use dot products for components and work",
+          "body": [
+            "For constant force W = F·d is a signed scalar. A force perpendicular to displacement does zero work.",
+            "a·b = ‖a‖ ‖b‖ cos θ       •       ‖a×b‖ = ‖a‖ ‖b‖ sin θ",
+            "Multiply corresponding components and add for a dot product. For nonzero vectors divide by both lengths to recover cos θ. A zero dot product means a right angle in this case.",
+            "For a rail along unit vector u, the signed force component is F·u. The projected vector is (F·u)u."
+          ]
+        },
+        {
+          "heading": "Use a cross product for torque",
+          "body": [
+            "The cross product is a vector perpendicular to both inputs when they are nonparallel. Its magnitude equals the parallelogram area. Use the right hand for orientation.",
+            "For τ = r×F use the right hand from r toward F. An initial arm along i and force along j produce torque along k since i×j = k.",
+            "For a×b use (a₂b₃−a₃b₂, a₃b₁−a₁b₃, a₁b₂−a₂b₁). Reversing order reverses direction. Torque uses position from the pivot crossed with force."
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Force axes Fx,Fy in N",
+        "controls": "Vary both force components.",
+        "predict": "Does changing only Fy alter work along the rail?",
+        "observe": "Work stays fixed because displacement along y is zero.",
+        "alt": "The force (3,4) N splits into 3 N along a horizontal rail and 4 N normal to it."
+      },
+      "workedExamples": [
+        {
+          "question": "Let F = (3,4,0) N, displacement d = (2,0,0) m and initial arm r = (0.5,0,0) m. Find work and initial torque.",
+          "steps": [
+            "The force magnitude is √(9+16) = 5 N. The rail direction is (1,0,0), so only 3 N pulls along it.",
+            "Work is F·d = 3×2+4×0 = 6 J. The perpendicular component contributes zero work.",
+            "The initial torque is r×F = (0,0,0.5×4) = (0,0,2) N·m. Here the perpendicular component alone produces torque."
+          ],
+          "answer": "W = 6 J, τ = (0,0,2) N·m",
+          "check": "Using cos θ = 3/5 and sin θ = 4/5 gives 5×2×3/5 = 6 and 0.5×5×4/5 = 2."
+        },
+        {
+          "question": "Find the triangle area spanned by (2,0,0) and (1,3,0).",
+          "steps": [
+            "Write the sides as 2i and i+3j.",
+            "2i × (i+3j) = 6k"
+          ],
+          "answer": "The cross product is (0,0,6). Halve its length to obtain 3 square units.",
+          "check": "Base 2 and height 3 give area 2×3/2 = 3."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Using cross for work",
+          "correction": "Work is a scalar from the dot product."
+        },
+        {
+          "mistake": "Reporting torque in joules",
+          "correction": "Use N·m and specify torque direction."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Normalize (0,3,4).",
+          "hint": "Compute length first.",
+          "solution": [
+            "√(0²+3²+4²) = 5",
+            "Its magnitude is 5. Divide to obtain (0,3/5,4/5)."
+          ],
+          "answer": "(0,3/5,4/5)"
+        },
+        {
+          "level": "Calculate",
+          "question": "Find the angle between (1,1,0) and (1,−1,0).",
+          "hint": "Dot the vectors.",
+          "solution": [
+            "Product of lengths is √2×√2 = 2.",
+            "Their dot product is 1−1 = 0. Both are nonzero, so the angle is 90°."
+          ],
+          "answer": "90°"
+        },
+        {
+          "level": "Apply",
+          "question": "Compute (0,1,0)×(1,0,0).",
+          "hint": "Check right-hand order.",
+          "solution": [
+            "j×i = −(i×j)",
+            "Reversing the usual x then y order yields (0,0,−1)."
+          ],
+          "answer": "(0,0,−1)"
+        }
+      ],
+      "recap": [
+        "A component along the rail does work over the displacement. A component perpendicular to the initial arm contributes torque. The geometry of the question selects the product.",
+        "Work stays fixed because displacement along y is zero."
+      ],
+      "exitCheck": [
+        {
+          "question": "Normalize (−2,0,0).",
+          "hint": "Divide by 2.",
+          "solution": "(−1,0,0)",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "A 3 N axial force acts over 4 m in its direction. Work?",
+          "hint": "Angle zero.",
+          "solution": "3×4 = 12 J",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "If F is parallel to r what is the torque?",
+          "hint": "Use sine.",
+          "solution": "sin 0° = 0 ⇒ τ = (0,0,0) N·m",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "Using cos θ = 3/5 and sin θ = 4/5 gives 5×2×3/5 = 6 and 0.5×5×4/5 = 2."
+        },
+        {
+          "item": "Second example check",
+          "method": "Base 2 and height 3 give area 2×3/2 = 3."
+        },
+        {
+          "item": "Weekly instructor material",
+          "method": "Keep Week 14 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located."
+        }
+      ],
+      "note": "Keep Week 14 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located."
+    }
+  },
+  {
+    "id": "lines-planes-3d",
+    "subjectId": "mathematics",
+    "group": "math-2-post",
+    "number": 22,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "040283112 · Engineering Mathematics II · Syllabus 2/2569",
+        "url": "https://drive.google.com/file/d/1bTzEoDgSD4XxnyyGMinoJlm_y5f2cPsy/view",
+        "scope": "Teaching outline, week 15 · page 4"
+      },
+      {
+        "title": "OpenStax Calculus 3",
+        "url": "https://drive.google.com/file/d/17qksTC2n8jkPwpwabWDa2tKt1iW2XHwX/view",
+        "scope": "§2.5"
+      },
+      {
+        "title": "Ch. 2 Key Concepts - Calculus Volume 3 ∣ OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-3/pages/2-key-concepts",
+        "scope": "OpenStax Calculus Vol. 3 §2.5"
+      }
+    ],
+    "visualSpec": {
+      "type": "ray",
+      "formula": "X = (t,1,1+2t)",
+      "x": [
+        0,
+        3
+      ],
+      "y": [
+        0,
+        7
+      ],
+      "controls": [
+        {
+          "symbol": "t",
+          "min": 0,
+          "max": 3,
+          "step": 0.25,
+          "initial": 2
+        },
+        {
+          "symbol": "z",
+          "min": 0,
+          "max": 7,
+          "step": 1,
+          "initial": 5
+        }
+      ],
+      "points": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          5
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><line x1=\"44\" y1=\"316\" x2=\"44\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"44\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"134.66666666666669\" y1=\"316\" x2=\"134.66666666666669\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"134.66666666666669\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"225.33333333333334\" y1=\"316\" x2=\"225.33333333333334\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"225.33333333333334\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"316\" y1=\"316\" x2=\"316\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"316\" y=\"337\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"44\" y1=\"277.14285714285717\" x2=\"316\" y2=\"277.14285714285717\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"282.14285714285717\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"44\" y1=\"199.42857142857144\" x2=\"316\" y2=\"199.42857142857144\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"204.42857142857144\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"44\" y1=\"121.71428571428572\" x2=\"316\" y2=\"121.71428571428572\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"126.71428571428572\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">5</text><line x1=\"44\" y1=\"44\" x2=\"316\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"35\" y=\"49\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">7</text><line x1=\"44\" y1=\"316\" x2=\"316\" y2=\"316\" stroke=\"#17334b\" stroke-width=\"2\" /><line x1=\"44\" y1=\"316\" x2=\"44\" y2=\"44\" stroke=\"#17334b\" stroke-width=\"2\" /><text x=\"331\" y=\"321\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x</text><text x=\"44\" y=\"31\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">z</text><line x1=\"44\" y1=\"121.71428571428572\" x2=\"316\" y2=\"121.71428571428572\" stroke=\"#007768\" stroke-width=\"4\" /><polyline points=\"44,277.14 47.78,273.9 51.56,270.67 55.33,267.43 59.11,264.19 62.89,260.95 66.67,257.71 70.44,254.48 74.22,251.24 78,248 81.78,244.76 85.56,241.52 89.33,238.29 93.11,235.05 96.89,231.81 100.67,228.57 104.44,225.33 108.22,222.1 112,218.86 115.78,215.62 119.56,212.38 123.33,209.14 127.11,205.9 130.89,202.67 134.67,199.43 138.44,196.19 142.22,192.95 146,189.71 149.78,186.48 153.56,183.24 157.33,180 161.11,176.76 164.89,173.52 168.67,170.29 172.44,167.05 176.22,163.81 180,160.57 183.78,157.33 187.56,154.1 191.33,150.86 195.11,147.62 198.89,144.38 202.67,141.14 206.44,137.9 210.22,134.67 214,131.43 217.78,128.19 221.56,124.95 225.33,121.71 229.11,118.48 232.89,115.24 236.67,112 240.44,108.76 244.22,105.52 248,102.29 251.78,99.05 255.56,95.81 259.33,92.57 263.11,89.33 266.89,86.1 270.67,82.86 274.44,79.62 278.22,76.38 282,73.14 285.78,69.9 289.56,66.67 293.33,63.43 297.11,60.19 300.89,56.95 304.67,53.71 308.44,50.48 312.22,47.24 316,44\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"277.14285714285717\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#1663ac\"/><circle cx=\"225.33333333333334\" cy=\"121.71428571428572\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><line x1=\"350\" y1=\"29\" x2=\"350\" y2=\"339\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"69\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y = 1</text><line x1=\"366\" y1=\"88\" x2=\"524\" y2=\"88\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"445\" y=\"125\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">z = 1 + 2t</text><text x=\"445\" y=\"167\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">z = 5</text><text x=\"445\" y=\"209\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">t = 2</text><text x=\"445\" y=\"251\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">(2, 1, 5)</text><text x=\"445\" y=\"293\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">‖2d‖ = 2√5</text></svg>"
+    },
+    "week": 15,
+    "sourceReview": {
+      "syllabusChecked": true,
+      "weeklyMaterialChecked": false,
+      "keepDraft": true,
+      "webReviewPending": true
+    },
+    "th": {
+      "title": "เส้นตรงและระนาบในสามมิติ",
+      "subtitle": "ใช้ทิศกับเวกเตอร์ปกติหาจุดตัด ระยะ และมุม",
+      "hook": "จะทำนายได้อย่างไรว่าลำแสงจากเซนเซอร์กระทบแผ่นระนาบที่จุดใด",
+      "outcomes": [
+        "สร้างเส้นตรงและรังสี",
+        "แก้จุดตัดกับระนาบ",
+        "วัดระยะและมุม"
+      ],
+      "prerequisites": [
+        {
+          "question": "เวกเตอร์ปกติของระนาบทำมุมใดกับแนวบนระนาบ",
+          "explanation": "90° เพราะดอตเป็นศูนย์"
+        },
+        {
+          "question": "แก้ 1+2t = 5",
+          "explanation": "t = (5−1)/2 = 2"
+        }
+      ],
+      "intuition": [
+        "เส้นตรงกำหนดจากจุด P และทิศ d ที่ไม่เป็นศูนย์ เปลี่ยนพารามิเตอร์ t เพื่อเลื่อนไปตามเส้น ถ้าเป็นรังสีไปข้างหน้าต้องมี t ≥ 0",
+        "ระนาบกำหนดจากจุด Q กับเวกเตอร์ปกติ n ที่ไม่เป็นศูนย์ การกระจัดจาก Q ไปจุดใดบนระนาบตั้งฉากกับ n เสมอ ดอตกันจึงเป็นศูนย์"
+      ],
+      "glossary": [
+        {
+          "term": "P, d, t",
+          "meaning": "จุดเริ่ม เวกเตอร์ทิศต่อหนึ่งขั้น และพารามิเตอร์จริง"
+        },
+        {
+          "term": "Q, n, X",
+          "meaning": "จุดบนระนาบ เวกเตอร์ปกติไม่เป็นศูนย์ และจุดที่เคลื่อนตามเส้น"
+        },
+        {
+          "term": "‖d‖, θ",
+          "meaning": "ความยาวต่อขั้นและมุมเล็กระหว่างระนาบ"
+        },
+        {
+          "term": "a,b,c,k",
+          "meaning": "สัมประสิทธิ์ของ x,y,z และค่าคงตัวด้านขวาของสมการระนาบ"
+        }
+      ],
+      "model": [
+        {
+          "heading": "สร้างเส้นตรงและรังสี",
+          "body": [
+            "เส้นตรงใช้ t ทุกจำนวนจริง รังสีจำกัด t ≥ 0 ส่วนเส้นเชื่อม P ไป P+d ใช้ 0 ≤ t ≤ 1"
+          ]
+        },
+        {
+          "heading": "แก้จุดตัดกับระนาบ",
+          "body": [
+            "แทนจุดที่เคลื่อนที่ลงในสมการระนาบ แก้หา t ที่ชนระนาบ ถ้า d ยาวหนึ่งหน่วย ∣t∣ จะเท่ากับระยะทาง",
+            "แทน X ในสมการระนาบได้ n·(P−Q) + t(n·d) = 0 ตรวจตัวหารก่อนแก้ t เสมอ",
+            "X = P + t d      •      n·(X−Q) = 0      •      t = n·(Q−P)/(n·d)     (n·d ≠ 0)",
+            "ถ้า n·d = 0 เส้นตรงขนานกับระนาบหรืออยู่บนระนาบ ให้แทนจุดเริ่มต้นเพื่อตรวจสองกรณีนี้ก่อนหาร"
+          ]
+        },
+        {
+          "heading": "วัดระยะและมุม",
+          "body": [
+            "ระยะตามเส้นคือ ∣t∣‖d‖ สำหรับเวกเตอร์ปกติ n และ m มุมเล็กระหว่างระนาบมี cos θ = ∣n·m∣/(‖n‖‖m‖) ส่วนมุมเส้นกับระนาบใช้ sin θ = ∣n·d∣/(‖n‖‖d‖)",
+            "ระนาบ ax+by+cz = k มีเวกเตอร์ปกติ (a,b,c) ระยะจาก P ถึงระนาบคือ ∣n·P−k∣/‖n‖ มุมเล็กระหว่างระนาบหาได้จากมุมเล็กระหว่างแนวปกติ",
+            "คูณสมการระนาบทั้งสองข้างด้วยค่าที่ไม่เป็นศูนย์จะเปลี่ยนขนาดตัวเศษและตัวส่วนในสูตรระยะด้วยปัจจัยเดียวกัน ระยะจึงไม่เปลี่ยน"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "รูปตัด x,z เมื่อ y = 1 หน่วยระยะ",
+        "controls": "เลื่อน t และระดับ z ของแผ่น",
+        "predict": "ถ้าเพิ่มระดับแผ่นอีก 2 หน่วย t เพิ่มเท่าไร",
+        "observe": "เพิ่ม 1 เพราะแนวตั้งเปลี่ยน 2 ต่อขั้น",
+        "alt": "รังสีสูงขึ้น 2 หน่วยเมื่อเดินแนวราบ 1 หน่วย และตัดระนาบ z = 5 ที่ t = 2"
+      },
+      "workedExamples": [
+        {
+          "question": "รังสีเริ่มที่ (0,1,1) ทิศ (1,0,2) หาจุดชนระนาบ z = 5 และระยะที่ลำแสงเดินทาง",
+          "steps": [
+            "อ่านทีละแกนได้ x = t, y = 1 และ z = 1+2t โดยพิกัด y ไม่เปลี่ยน",
+            "ให้ 1+2t = 5 ได้ t = 2 เป็นบวก จึงเป็นจุดชนด้านหน้าที่ (2,1,5)",
+            "การกระจัดคือ (2,0,4) มีขนาด √20 = 2√5 มากกว่าระยะตั้งฉาก 4"
+          ],
+          "answer": "X = (2,1,5), ระยะ 2√5",
+          "check": "ใช้ n = (0,0,1) กับ Q = (0,0,5) ได้ t = 4/2 = 2 และระยะ 2‖d‖"
+        },
+        {
+          "question": "รังสีตัวอย่างจะชน z = −1 ไหม",
+          "steps": [
+            "สำหรับเป้าหมาย z = −1 แทนใน z = 1+2t",
+            "ตรวจเงื่อนไข t ≥ 0"
+          ],
+          "answer": "แก้ 1+2t = −1 ได้ t = −1 เส้นตรงตัดด้านหลังต้นกำเนิดซึ่งอยู่นอกรังสี",
+          "check": "เมื่อ t ≥ 0 จะได้ z ≥ 1 เสมอ"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ถือว่า t เป็นระยะเสมอ",
+          "correction": "คูณขนาดทิศและใช้ค่าสัมบูรณ์"
+        },
+        {
+          "mistake": "นับจุดตัดด้านหลังเป็นผลรังสี",
+          "correction": "ตรวจ t ≥ 0 ก่อน"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "หาทิศจาก (1,2,3) ไป (4,2,1)",
+          "hint": "ปลายลบต้น",
+          "solution": [
+            "(4−1,2−2,1−3)",
+            "นำปลายลบต้นได้ (3,0,−2)"
+          ],
+          "answer": "(3,0,−2)"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "หาระนาบผ่าน (1,0,2) ที่มีเวกเตอร์ปกติ (2,−1,1)",
+          "hint": "ใช้ n·(X−Q) = 0",
+          "solution": [
+            "X−Q = (x−1,y,z−2)",
+            "กระจาย 2(x−1)−y+(z−2) = 0 ได้ 2x−y+z = 4"
+          ],
+          "answer": "2x−y+z = 4"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "หาระยะจากจุดกำเนิดถึง 2x−y+2z = 6",
+          "hint": "หารผลต่างด้วยขนาดปกติ",
+          "solution": [
+            "‖n‖ = √(4+1+4) = 3",
+            "เวกเตอร์ปกติยาว 3 ขนาดผลต่างคือ 6 จึงได้ระยะ 2"
+          ],
+          "answer": "2 หน่วย"
+        }
+      ],
+      "recap": [
+        "ตามรังสีไปจนพิกัดสอดคล้องกับสมการระนาบ ถ้า t ติดลบ จุดตัดจะอยู่ด้านหลังต้นกำเนิด จึงต้องตรวจเครื่องหมายก่อนสรุปว่าเซนเซอร์ตรวจพบแผ่นระนาบ",
+        "เพิ่ม 1 เพราะแนวตั้งเปลี่ยน 2 ต่อขั้น"
+      ],
+      "exitCheck": [
+        {
+          "question": "จากตัวอย่าง t = 1 ให้จุดใด",
+          "hint": "บวกทิศหนึ่งครั้ง",
+          "solution": "(1,1,3)",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "รังสีเดิมชน z = 7 เมื่อไร",
+          "hint": "1+2t = 7",
+          "solution": "t = 3",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ระนาบ x = 0 กับ z = 0 ทำมุมกันเท่าไร",
+          "hint": "ดอตเวกเตอร์ปกติ",
+          "solution": "cos θ = 0 ⇒ θ = 90°",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "ใช้ n = (0,0,1) กับ Q = (0,0,5) ได้ t = 4/2 = 2 และระยะ 2‖d‖"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "เมื่อ t ≥ 0 จะได้ z ≥ 1 เสมอ"
+        },
+        {
+          "item": "เอกสารประจำสัปดาห์",
+          "method": "คงสถานะ Draft สำหรับสัปดาห์ 15 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้"
+        }
+      ],
+      "note": "คงสถานะ Draft สำหรับสัปดาห์ 15 ตรวจโครงเรื่องจากแผนการสอนและใช้ตำราเสริม ยังไม่พบเอกสารผู้สอนประจำสัปดาห์นี้"
+    },
+    "en": {
+      "title": "Lines and planes in space",
+      "subtitle": "Use directions and normals for intersections, distances and angles.",
+      "hook": "How can we predict where a sensor ray hits a flat panel?",
+      "outcomes": [
+        "Construct lines and rays",
+        "Find the plane intersection",
+        "Measure distance and angle"
+      ],
+      "prerequisites": [
+        {
+          "question": "What angle does a normal make with a nonzero in-plane direction?",
+          "explanation": "90° because the dot vanishes."
+        },
+        {
+          "question": "Solve 1+2t = 5.",
+          "explanation": "t = (5−1)/2 = 2"
+        }
+      ],
+      "intuition": [
+        "A line starts with a known point P and a nonzero direction d. Vary a single parameter t to move along it. A forward ray adds the restriction t ≥ 0.",
+        "A plane needs a point Q and a nonzero normal n. Every displacement from Q to a point on the plane is perpendicular to n, so their dot product vanishes."
+      ],
+      "glossary": [
+        {
+          "term": "P, d, t",
+          "meaning": "Starting point, direction per step and real parameter"
+        },
+        {
+          "term": "Q, n, X",
+          "meaning": "Plane point, nonzero normal and moving line point"
+        },
+        {
+          "term": "‖d‖, θ",
+          "meaning": "Length per step and smaller angle between planes"
+        },
+        {
+          "term": "a,b,c,k",
+          "meaning": "Coefficients of x,y,z and the constant on the right of the plane equation"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Construct lines and rays",
+          "body": [
+            "Lines allow all real t, rays require t ≥ 0 and the segment from P to P+d uses 0 ≤ t ≤ 1."
+          ]
+        },
+        {
+          "heading": "Find the plane intersection",
+          "body": [
+            "Substitute the moving point into the plane equation. Solving for t gives the contact parameter. For unit d, ∣t∣ equals distance traveled.",
+            "Substitution gives n·(P−Q) + t(n·d) = 0. Inspect the denominator before solving for t.",
+            "X = P + t d      •      n·(X−Q) = 0      •      t = n·(Q−P)/(n·d)     (n·d ≠ 0)",
+            "If n·d = 0 the line is parallel to the plane or lies in it. Test the starting point to distinguish these cases before dividing."
+          ]
+        },
+        {
+          "heading": "Measure distance and angle",
+          "body": [
+            "Travel distance is ∣t∣‖d‖. For normals n and m the smaller plane angle satisfies cos θ = ∣n·m∣/(‖n‖‖m‖). For a line and plane use sin θ = ∣n·d∣/(‖n‖‖d‖).",
+            "For ax+by+cz = k the normal is (a,b,c). The distance from P to the plane is ∣n·P−k∣/‖n‖. For two planes use the smaller angle between normal directions.",
+            "Scaling a plane equation by a nonzero factor scales both the absolute residual and the normal length by its magnitude. The distance stays fixed."
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Section in x,z at y = 1 in distance units",
+        "controls": "Vary t and panel height z.",
+        "predict": "If the panel rises 2 units how much does t increase?",
+        "observe": "It rises by 1 because height changes by 2 per step.",
+        "alt": "The ray rises 2 units for each horizontal step of 1 unit and intersects z = 5 at t = 2."
+      },
+      "workedExamples": [
+        {
+          "question": "A ray starts at (0,1,1) in direction (1,0,2). Find its hit point on z = 5 and the travel distance.",
+          "steps": [
+            "Read the components as x = t, y = 1 and z = 1+2t. The y coordinate stays fixed.",
+            "Set 1+2t = 5 to obtain t = 2. It is positive, so the forward ray hits (2,1,5).",
+            "The displacement is (2,0,4). Its length is √20 = 2√5, greater than the perpendicular distance 4."
+          ],
+          "answer": "X = (2,1,5), distance 2√5",
+          "check": "Using n = (0,0,1) and Q = (0,0,5) gives t = 4/2 = 2 and distance 2‖d‖."
+        },
+        {
+          "question": "Does the example ray reach z = −1?",
+          "steps": [
+            "For target z = −1 substitute into z = 1+2t.",
+            "Check t ≥ 0."
+          ],
+          "answer": "Solving 1+2t = −1 gives t = −1. The full line intersects behind the source, outside the ray.",
+          "check": "For t ≥ 0 we always have z ≥ 1."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Treating t as distance",
+          "correction": "Use absolute t times direction length."
+        },
+        {
+          "mistake": "Counting a hit behind the ray",
+          "correction": "Check t ≥ 0 first."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Find a direction from (1,2,3) to (4,2,1).",
+          "hint": "End minus start.",
+          "solution": [
+            "(4−1,2−2,1−3)",
+            "Subtract the start from the end to get (3,0,−2)."
+          ],
+          "answer": "(3,0,−2)"
+        },
+        {
+          "level": "Calculate",
+          "question": "Find the plane through (1,0,2) normal to (2,−1,1).",
+          "hint": "Use n·(X−Q) = 0.",
+          "solution": [
+            "X−Q = (x−1,y,z−2)",
+            "Expand 2(x−1)−y+(z−2) = 0 to obtain 2x−y+z = 4."
+          ],
+          "answer": "2x−y+z = 4"
+        },
+        {
+          "level": "Apply",
+          "question": "Find the distance from the origin to 2x−y+2z = 6.",
+          "hint": "Divide residual by normal length.",
+          "solution": [
+            "‖n‖ = √(4+1+4) = 3",
+            "The normal length is 3. The absolute residual is 6, so the distance is 2."
+          ],
+          "answer": "2 units"
+        }
+      ],
+      "recap": [
+        "Follow the ray until its coordinates satisfy the plane equation. A negative value of t means the intersection is behind the source. Check the sign before accepting a sensor hit.",
+        "It rises by 1 because height changes by 2 per step."
+      ],
+      "exitCheck": [
+        {
+          "question": "What is the example point at t = 1?",
+          "hint": "Add the direction once.",
+          "solution": "(1,1,3)",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "When does the same ray reach z = 7?",
+          "hint": "1+2t = 7",
+          "solution": "t = 3",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Angle between x = 0 and z = 0?",
+          "hint": "Dot the normals.",
+          "solution": "cos θ = 0 ⇒ θ = 90°",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "Using n = (0,0,1) and Q = (0,0,5) gives t = 4/2 = 2 and distance 2‖d‖."
+        },
+        {
+          "item": "Second example check",
+          "method": "For t ≥ 0 we always have z ≥ 1."
+        },
+        {
+          "item": "Weekly instructor material",
+          "method": "Keep Week 15 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located."
+        }
+      ],
+      "note": "Keep Week 15 in Draft. The outline and supplementary text are available. The weekly instructor material has not been located."
+    }
+  }
+]

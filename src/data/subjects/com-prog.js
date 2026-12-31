@@ -37,7 +37,7 @@ const comProg = {
       id: 'ros',
       title: 'ROS 1 & ROS 2',
       description:
-        'ชุดบทเรียน ROS 5 บทแบบจบในเว็บเอง: สถาปัตยกรรม (roscore vs DDS), Nodes/Topics (เทียบโค้ด Python & C++), QoS, Services/Actions/Params และ Workspace/Launch/TF2/Bag',
+        'Guided intro (Draft): ROS 2 Humble Nodes, Topics & Launch, paired with the 5-chapter ROS 1 & ROS 2 reference handbook (roscore vs DDS, Python/C++ Pub/Sub, QoS, Services/Actions/Params, Workspace/Launch/TF2/Bag).',
       level: 'Beginner',
     },
   ],

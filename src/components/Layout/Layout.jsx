@@ -45,7 +45,6 @@ export default function Layout() {
     'com-prog': false,
     'engineering-mechanics': false,
     'mechanics-of-materials': false,
-    'engineering-math-2': false,
   }));
 
   useEffect(() => {

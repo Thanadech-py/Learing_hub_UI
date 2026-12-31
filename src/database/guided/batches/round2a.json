@@ -1,0 +1,1293 @@
+[
+  {
+    "id": "number-systems",
+    "subjectId": "mathematics",
+    "group": "math-1",
+    "number": 1,
+    "level": "Beginner",
+    "sources": [
+      {
+        "title": "2.4 Complex Numbers - Algebra and Trigonometry 2e | OpenStax",
+        "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-4-complex-numbers",
+        "scope": "Complex arithmetic"
+      },
+      {
+        "title": "10.5 Polar Form of Complex Numbers - Algebra and Trigonometry 2e | OpenStax",
+        "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/10-5-polar-form-of-complex-numbers",
+        "scope": "Polar representation and products"
+      },
+      {
+        "title": "8.8 Use the Complex Number System - Intermediate Algebra | OpenStax",
+        "url": "https://openstax.org/books/intermediate-algebra/pages/8-8-use-the-complex-number-system",
+        "scope": "Number system and imaginary unit"
+      }
+    ],
+    "visualSpec": {
+      "type": "complex-rotation",
+      "formula": "(a,b) → (−b,a)",
+      "x": [
+        -5,
+        5
+      ],
+      "y": [
+        -5,
+        5
+      ],
+      "controls": [
+        {
+          "symbol": "a",
+          "min": -4,
+          "max": 4,
+          "step": 1,
+          "initial": 3
+        },
+        {
+          "symbol": "b",
+          "min": -4,
+          "max": 4,
+          "step": 1,
+          "initial": 2
+        }
+      ],
+      "points": [
+        [
+          3,
+          2
+        ],
+        [
+          -2,
+          3
+        ],
+        [
+          -3,
+          -2
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><line x1=\"130\" y1=\"324\" x2=\"130\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"130\" y1=\"324\" x2=\"410\" y2=\"324\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"158\" y1=\"324\" x2=\"158\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"130\" y1=\"296\" x2=\"410\" y2=\"296\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"158\" y=\"201\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-4</text><text x=\"254\" y=\"301\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-4</text><line x1=\"186\" y1=\"324\" x2=\"186\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"130\" y1=\"268\" x2=\"410\" y2=\"268\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"214\" y1=\"324\" x2=\"214\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"130\" y1=\"240\" x2=\"410\" y2=\"240\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"214\" y=\"201\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-2</text><text x=\"254\" y=\"245\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-2</text><line x1=\"242\" y1=\"324\" x2=\"242\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"130\" y1=\"212\" x2=\"410\" y2=\"212\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"270\" y1=\"324\" x2=\"270\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"130\" y1=\"184\" x2=\"410\" y2=\"184\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"298\" y1=\"324\" x2=\"298\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"130\" y1=\"156\" x2=\"410\" y2=\"156\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"326\" y1=\"324\" x2=\"326\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"130\" y1=\"128\" x2=\"410\" y2=\"128\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"326\" y=\"201\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><text x=\"254\" y=\"133\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"354\" y1=\"324\" x2=\"354\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"130\" y1=\"100\" x2=\"410\" y2=\"100\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"382\" y1=\"324\" x2=\"382\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"130\" y1=\"72\" x2=\"410\" y2=\"72\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"382\" y=\"201\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><text x=\"254\" y=\"77\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"410\" y1=\"324\" x2=\"410\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"130\" y1=\"44\" x2=\"410\" y2=\"44\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"130\" y1=\"184\" x2=\"410\" y2=\"184\" stroke=\"#17334b\" stroke-width=\"1.7\" /><line x1=\"270\" y1=\"324\" x2=\"270\" y2=\"44\" stroke=\"#17334b\" stroke-width=\"1.7\" /><text x=\"436\" y=\"189\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">Re</text><text x=\"270\" y=\"28\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">Im</text><line x1=\"270\" y1=\"184\" x2=\"354\" y2=\"128\" stroke=\"#1663ac\" stroke-width=\"3\" /><path fill=\"#1663ac\" d=\"M0 0 L-14 -6 L-14 6 Z\" transform=\"translate(354 128) rotate(-33.690067525979785)\"/><line x1=\"270\" y1=\"184\" x2=\"214\" y2=\"100\" stroke=\"#007768\" stroke-width=\"3\" /><path fill=\"#007768\" d=\"M0 0 L-14 -6 L-14 6 Z\" transform=\"translate(214 100) rotate(-123.69006752597979)\"/><line x1=\"270\" y1=\"184\" x2=\"186\" y2=\"240\" stroke=\"#b44518\" stroke-width=\"3\" /><path fill=\"#b44518\" d=\"M0 0 L-14 -6 L-14 6 Z\" transform=\"translate(186 240) rotate(146.30993247402023)\"/><text x=\"418\" y=\"119\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">z = 3 + 2i</text><text x=\"152\" y=\"87\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">iz = −2 + 3i</text><text x=\"130\" y=\"266\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">−z = −3 − 2i</text><text x=\"270\" y=\"352\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">× i    ↺   90°</text></svg>"
+    },
+    "th": {
+      "visual": {
+        "axes": "แกนนอนส่วนจริง แกนตั้งส่วนจินตภาพ สเกลเท่ากัน",
+        "controls": "ลากปลาย z ปรับ a กับ b แล้วแสดง iz และ −z",
+        "predict": "หลังหมุน 2 ครั้ง ระยะเปลี่ยนหรือไม่",
+        "observe": "ระยะคงเดิมและพิกัดทั้งคู่กลับเครื่องหมาย",
+        "alt": "ลูกศรจากศูนย์ไป (3, 2) หมุนไป (−2, 3) แล้วถึง (−3, −2)"
+      },
+      "title": "ระบบจำนวนและจำนวนเชิงซ้อน",
+      "subtitle": "จากการนับบนเส้นจำนวนสู่การหมุนบนระนาบ",
+      "hook": "ถ้าการคูณด้วย −1 ทำให้ลูกศรกลับทิศ เราจะคูณด้วยอะไรซ้ำ สองครั้งเพื่อให้ได้ผลเดียวกัน",
+      "outcomes": [
+        "จำแนกจำนวนและอธิบายว่าทำไมต้องขยายเซต",
+        "คำนวณจำนวนเชิงซ้อนและหาขนาด",
+        "ใช้พิกัดอธิบายการคูณด้วย i"
+      ],
+      "prerequisites": [
+        {
+          "question": "−3 กับ (−3)² อยู่ฝั่งเดียวกันของศูนย์ไหม",
+          "explanation": "−3 อยู่ซ้าย ส่วน (−3)(−3) = 9 อยู่ขวา"
+        },
+        {
+          "question": "จากศูนย์ไปขวา 3 แล้วขึ้น 4 ไกลจากจุดเริ่มเท่าไร",
+          "explanation": "สามเหลี่ยมมุมฉากมีด้านตรงข้ามมุมฉากยาว √(3² + 4²) = 5 ระยะตรงสั้นกว่าระยะเดิน"
+        }
+      ],
+      "intuition": [
+        "ลองเริ่มด้วยจำนวนนับ 2 − 5 ทำให้ต้องมีค่าลบ แบ่งของ 1 ชิ้นเท่า ๆ กันให้ 3 คนทำให้ต้องมีเศษส่วน สมการใหม่แต่ละแบบชี้ให้เห็นว่าเซตเดิมขาดอะไร",
+        "เส้นจำนวนจริงบอกซ้ายขวาได้ครบ แต่กำลังสองของจำนวนจริงไม่ติดลบ จึงหันมาแทนจำนวนด้วยพิกัด สองค่าและเพิ่มกฎ i² = −1"
+      ],
+      "glossary": [
+        {
+          "term": "ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ ⊂ ℂ",
+          "meaning": "จำนวนนับ จำนวนเต็ม ตรรกยะ จริง และเชิงซ้อน ตามลำดับ ⊂ แปลว่าเป็นเซตย่อยแท้ บทนี้เริ่ม ℕ ที่ 1 บางตำรารวม 0"
+        },
+        {
+          "term": "p/q",
+          "meaning": "อัตราส่วนจำนวนเต็ม p และ q โดย q ≠ 0"
+        },
+        {
+          "term": "z = a + bi",
+          "meaning": "a และ b เป็นจำนวนจริง แกนนอน Re คือ a แกนตั้ง Im คือ b หน่วยจินตภาพ i มี i² = −1"
+        },
+        {
+          "term": "z̄, r, θ",
+          "meaning": "สังยุค z̄ = a − bi ขนาด r คือระยะจากศูนย์ มุม θ วัดทวนเข็มจากแกนจริงบวก รูปนี้ใช้พิกัดไร้หน่วย"
+        }
+      ],
+      "model": [
+        {
+          "heading": "เลือกเซตที่เล็กที่สุด",
+          "body": [
+            "จำนวนเต็มรวมศูนย์และค่าลบ ทุกจำนวนเต็มเขียนเป็นเศษส่วนส่วน 1 ได้ ทศนิยมที่สิ้นสุดหรือซ้ำตั้งแต่บางตำแหน่งเป็นตรรกยะ เช่น 0.125 = 1/8",
+            "จำนวนอตรรกยะอยู่ใน ℝ แต่นอก ℚ เช่น √2 ถ้าสมมติว่า √2 = p/q ในรูปอย่างต่ำ จะได้ p² = 2q² จึงมี p เป็นคู่ เขียน p = 2k โดย k เป็นจำนวนเต็ม จะได้ q² = 2k² ทำให้ q เป็นคู่ด้วย ขัดกับการเป็นเศษส่วนอย่างต่ำ"
+          ]
+        },
+        {
+          "heading": "คิดทีละส่วน",
+          "body": [
+            "บวกส่วนจริงกับส่วนจริงและส่วนจินตภาพกับส่วนจินตภาพ เวลาคูณให้กระจายทุกคู่แล้วแทน i² ด้วย −1 เช่น (1 + i)² = 1 + 2i − 1 = 2i",
+            "จากพีทาโกรัส r = √(a² + b²) คูณ z ด้วย z̄ แล้วพจน์ที่มี i หักล้างกัน เหลือ a² + b² = r² จึงหารได้โดยคูณทั้งเศษและส่วนด้วยสังยุคของตัวส่วนที่ไม่เป็นศูนย์"
+          ]
+        },
+        {
+          "heading": "มองการคูณเป็นการหมุน",
+          "body": [
+            "iz = ai + bi² = −b + ai ดังนั้น (a, b) ไปที่ (−b, a) เป็นการหมุนทวนเข็ม 90° ระยะเดิมคงอยู่ เพราะ (−b)² + a² = a² + b²",
+            "ทำซ้ำจะได้ i² = −1, i³ = −i, i⁴ = 1 จึงลดเลขชี้กำลังเต็มบวกด้วยเศษจากการหารด้วย 4 ได้"
+          ]
+        },
+        {
+          "heading": "สะพานสู่ตรีโกณมิติ",
+          "body": [
+            "สำหรับ z ที่ไม่ใช่ศูนย์ หารพิกัดด้วย r จะได้ cos θ = a/r และ sin θ = b/r ซึ่งเป็นพิกัดบนวงกลมรัศมี 1 จึงเขียน z = r(cos θ + i sin θ) มุมที่ต่างกันครบหนึ่งรอบให้จุดเดิม ที่ศูนย์ไม่มีมุมเฉพาะ",
+            "สูตรออยเลอร์ย่อวงเล็บเป็น e^(iθ) เมื่อ e คือฐานลอการิทึมธรรมชาติและใช้เรเดียน 180° = π เรเดียน จึงได้ e^(iπ) = −1 การคูณจำนวนเชิงซ้อนที่ไม่เป็นศูนย์จึงคูณขนาดและบวกมุม"
+          ]
+        }
+      ],
+      "workedExamples": [
+        {
+          "question": "0.272727… ที่ซ้ำ 27 เป็นจำนวนชนิดใด",
+          "steps": [
+            "ให้ x เป็นจำนวนนี้ เลื่อนทศนิยมครบชุดโดยคูณ 100",
+            "100x − x = 27 จึงได้ 99x = 27 หารทั้งคู่ด้วย 9 แล้วแก้หา x"
+          ],
+          "answer": "3/11 อยู่ใน ℚ",
+          "check": "หาร 3 ด้วย 11 ได้เศษ 8 แล้ว 3 เมื่อดึงเลขลงมาทีละหลัก จึงซ้ำ 27"
+        },
+        {
+          "question": "จากภาพ จงหา iz, i²z และขนาด เมื่อ z = 3 + 2i",
+          "steps": [
+            "กระจาย i(3 + 2i) = 3i − 2",
+            "หมุนซ้ำ i(−2 + 3i) = −2i − 3 แล้วใช้ r² = 3² + 2²"
+          ],
+          "answer": "−2 + 3i, −3 − 2i, r = √13",
+          "check": "ตรวจด้วย i²z = −z และ (−2)² + 3² = 13"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ทศนิยมไม่จบจึงอตรรกยะเสมอ",
+          "correction": "ตรวจว่าซ้ำหรือไม่ เช่น 1/3 ซ้ำตลอดและเป็นตรรกยะ"
+        },
+        {
+          "mistake": "ส่วนจินตภาพของ 2 − 5i คือ −5i",
+          "correction": "ค่าสัมประสิทธิ์ −5 คือพิกัดบนแกนตั้ง"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "−√49 อยู่ในเซตเล็กที่สุดใดในลำดับนี้",
+          "hint": "หารากก่อน",
+          "solution": [
+            "√49 = 7 จึงได้ −7",
+            "เป็นจำนวนเต็มลบ จึงอยู่นอก ℕ"
+          ],
+          "answer": "ℤ"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "หา (3 + i)/(1 − i)",
+          "hint": "ใช้ 1 + i",
+          "solution": [
+            "ส่วนเป็น (1 − i)(1 + i) = 2",
+            "เศษเป็น 3 + 4i − 1 = 2 + 4i แล้วหารด้วย 2"
+          ],
+          "answer": "1 + 2i"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ลูกศรที่ (2, −1) หมุนทวนเข็ม 5 ครั้ง ครั้งละ 90° จะจบที่ใด",
+          "hint": "ตัดรอบเต็ม",
+          "solution": [
+            "i⁵ = i⁴i = i",
+            "i(2 − i) = 1 + 2i"
+          ],
+          "answer": "(1, 2)"
+        }
+      ],
+      "recap": [
+        "เริ่มจากเซตเล็กแล้วขยายเท่าที่จำเป็น",
+        "การคูณด้วย i หรือ −i ซ้ำ สองครั้งให้ −1 ทั้งคู่ แต่หมุนคนละทิศ"
+      ],
+      "exitCheck": [
+        {
+          "question": "√18 เป็นตรรกยะไหม",
+          "hint": "แยกตัวประกอบ 9",
+          "solution": "√18 = 3√2 เป็นอตรรกยะ เพราะถ้าเป็นตรรกยะ เมื่อหารด้วย 3 ก็จะทำให้ √2 เป็นตรรกยะ",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "หา r ของ −5 + 12i",
+          "hint": "ใช้กำลังสอง",
+          "solution": "r = √(25 + 144) = 13",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "หมุน (1, 4) ตามเข็ม 90° ได้อะไร",
+          "hint": "คูณด้วย −i",
+          "solution": "−i(1 + 4i) = 4 − i ⇒ (4, −1)",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่าง",
+          "method": "99 × 3/11 = 27 ตรวจความยาวทั้ง 3 ลูกศรด้วยผลรวมกำลังสองเท่ากับ 13"
+        },
+        {
+          "item": "ตรวจแบบฝึกและท้ายบท",
+          "method": "(1 + 2i)(1 − i) = 3 + i หมุน (4, −1) ทวนเข็มกลับได้ (1, 4)"
+        }
+      ]
+    },
+    "en": {
+      "visual": {
+        "axes": "Real horizontal and imaginary vertical axes with equal scales.",
+        "controls": "Drag z to adjust a and b. Display iz and −z.",
+        "predict": "Does distance change after 2 turns?",
+        "observe": "Distance stays fixed and both coordinates change signs.",
+        "alt": "An arrow from zero to (3, 2) turns to (−2, 3) then (−3, −2)."
+      },
+      "title": "Number systems and complex numbers",
+      "subtitle": "From counting on a line to rotation in a plane",
+      "hook": "Multiplying an arrow by −1 reverses it. What multiplier applied twice would do the same?",
+      "outcomes": [
+        "Classify a number and explain why number sets grow.",
+        "Compute with complex numbers and find their magnitude.",
+        "Explain multiplication by i in coordinates."
+      ],
+      "prerequisites": [
+        {
+          "question": "Are −3 and (−3)² on the same side of zero?",
+          "explanation": "−3 lies to the left. The product (−3)(−3) = 9 lies to the right."
+        },
+        {
+          "question": "Move 3 right and 4 up. How far are you from the start?",
+          "explanation": "The right triangle has hypotenuse √(3² + 4²) = 5. Straight-line distance is shorter than the path."
+        }
+      ],
+      "intuition": [
+        "Start with counting numbers. For 2 − 5 we need negatives. Sharing 1 item among 3 people requires fractions. Each new problem reveals a gap in the earlier set.",
+        "The real line covers both directions, but real squares cannot be negative. Add a second coordinate and the rule i² = −1."
+      ],
+      "glossary": [
+        {
+          "term": "ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ ⊂ ℂ",
+          "meaning": "Natural numbers, integers, rationals, reals and complex numbers. The symbol ⊂ means proper subset. Here ℕ starts at 1. Some texts include 0."
+        },
+        {
+          "term": "p/q",
+          "meaning": "Ratio of integers p and q with q ≠ 0."
+        },
+        {
+          "term": "z = a + bi",
+          "meaning": "Real numbers a and b give horizontal component Re = a and vertical component Im = b. The imaginary unit i satisfies i² = −1."
+        },
+        {
+          "term": "z̄, r, θ",
+          "meaning": "The conjugate is z̄ = a − bi. Magnitude r is distance from zero. Angle θ runs counterclockwise from the positive real axis. Coordinates here are unitless."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Choose the smallest set",
+          "body": [
+            "Integers include zero and negatives. Every integer has denominator 1 when written as a fraction. Terminating or eventually repeating decimals are rational, for example 0.125 = 1/8.",
+            "An irrational is real but outside ℚ. Suppose √2 = p/q in lowest terms. Then p² = 2q² forces p even. Writing p = 2k for integer k gives q² = 2k², making q even too. A common factor of 2 contradicts lowest terms."
+          ]
+        },
+        {
+          "heading": "Work component by component",
+          "body": [
+            "Add matching components. For multiplication distribute every term, then replace i² by −1. For example (1 + i)² = 1 + 2i − 1 = 2i.",
+            "Pythagoras gives r = √(a² + b²). In z times z̄ the imaginary terms cancel, leaving a² + b² = r². To divide, multiply top and bottom by the conjugate of the nonzero denominator."
+          ]
+        },
+        {
+          "heading": "See multiplication as rotation",
+          "body": [
+            "iz = ai + bi² = −b + ai. Thus (a, b) moves to (−b, a), a 90° counterclockwise turn. Distance is unchanged because (−b)² + a² = a² + b².",
+            "Repeating gives i² = −1, i³ = −i and i⁴ = 1. Reduce positive integer exponents by taking the remainder on division by 4."
+          ]
+        },
+        {
+          "heading": "Link to trigonometry",
+          "body": [
+            "For nonzero z, divide by r to get cos θ = a/r and sin θ = b/r on the circle of radius 1. Thus z = r(cos θ + i sin θ). A full turn preserves the point. Zero has no unique direction.",
+            "Euler’s formula abbreviates the parentheses as e^(iθ), with e the natural logarithm base and angles in radians. Since 180° = π radians, e^(iπ) = −1. Multiply nonzero complex numbers by multiplying magnitudes and adding angles."
+          ]
+        }
+      ],
+      "workedExamples": [
+        {
+          "question": "What kind of number is 0.272727… with repeating block 27?",
+          "steps": [
+            "Call the number x. Shift one block by multiplying by 100.",
+            "100x − x = 27 gives 99x = 27. Divide both sides by 9 and solve for x."
+          ],
+          "answer": "3/11 belongs to ℚ.",
+          "check": "Long division of 3 by 11 leaves remainders 8 then 3 as digits are brought down, repeating 27."
+        },
+        {
+          "question": "For the illustrated z = 3 + 2i, find iz, i²z and the magnitude.",
+          "steps": [
+            "Expand i(3 + 2i) = 3i − 2.",
+            "Turn again. i(−2 + 3i) = −2i − 3. Use r² = 3² + 2²."
+          ],
+          "answer": "−2 + 3i, −3 − 2i, r = √13",
+          "check": "Check i²z = −z and (−2)² + 3² = 13."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Every infinite decimal is irrational",
+          "correction": "Check for repetition. The repeating decimal 1/3 is rational."
+        },
+        {
+          "mistake": "Calling −5i the imaginary part of 2 − 5i",
+          "correction": "The coefficient −5 is the vertical coordinate."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "What is the smallest listed set containing −√49?",
+          "hint": "Evaluate the root first.",
+          "solution": [
+            "√49 = 7 gives −7.",
+            "A negative integer lies outside ℕ."
+          ],
+          "answer": "ℤ"
+        },
+        {
+          "level": "Calculate",
+          "question": "Evaluate (3 + i)/(1 − i).",
+          "hint": "Use 1 + i.",
+          "solution": [
+            "The denominator is (1 − i)(1 + i) = 2.",
+            "The numerator is 3 + 4i − 1 = 2 + 4i. Divide by 2."
+          ],
+          "answer": "1 + 2i"
+        },
+        {
+          "level": "Apply",
+          "question": "An arrow at (2, −1) makes 5 counterclockwise turns of 90° each. Where does it end?",
+          "hint": "Remove full revolutions.",
+          "solution": [
+            "i⁵ = i⁴i = i",
+            "i(2 − i) = 1 + 2i"
+          ],
+          "answer": "(1, 2)"
+        }
+      ],
+      "recap": [
+        "Start with the smallest set that works.",
+        "Applying either i or −i twice gives −1. The turns go in opposite directions."
+      ],
+      "exitCheck": [
+        {
+          "question": "Is √18 rational?",
+          "hint": "Factor out 9.",
+          "solution": "√18 = 3√2 is irrational. Otherwise dividing by 3 would make √2 rational.",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Find r for −5 + 12i.",
+          "hint": "Use squares.",
+          "solution": "r = √(25 + 144) = 13",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Rotate (1, 4) clockwise by 90°.",
+          "hint": "Multiply by −i.",
+          "solution": "−i(1 + 4i) = 4 − i ⇒ (4, −1)",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Example checks",
+          "method": "99 × 3/11 = 27. All 3 arrow lengths square to 13."
+        },
+        {
+          "item": "Practice and exit checks",
+          "method": "Multiplying back gives (1 + 2i)(1 − i) = 3 + i. Turning (4, −1) counterclockwise recovers (1, 4)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "algebraic-expressions",
+    "subjectId": "mathematics",
+    "group": "math-1",
+    "number": 2,
+    "level": "Beginner",
+    "sources": [
+      {
+        "title": "Ch. 2 Key Concepts - College Algebra 2e | OpenStax",
+        "url": "https://openstax.org/books/college-algebra-2e/pages/2-key-concepts",
+        "scope": "Equations and inequalities"
+      },
+      {
+        "title": "5.5 Zeros of Polynomial Functions - College Algebra 2e | OpenStax",
+        "url": "https://openstax.org/books/college-algebra-2e/pages/5-5-zeros-of-polynomial-functions",
+        "scope": "Factors and remainders"
+      },
+      {
+        "title": "Ch. 9 Key Concepts - College Algebra 2e | OpenStax",
+        "url": "https://openstax.org/books/college-algebra-2e/pages/9-key-concepts",
+        "scope": "Binomial expansion"
+      }
+    ],
+    "visualSpec": {
+      "type": "rectangle-area",
+      "formula": "A = x(6 − x)",
+      "x": [
+        0,
+        6
+      ],
+      "y": [
+        0,
+        10
+      ],
+      "controls": [
+        {
+          "symbol": "x",
+          "min": 0.1,
+          "max": 5.9,
+          "step": 0.1,
+          "initial": 3
+        },
+        {
+          "symbol": "target",
+          "min": 0,
+          "max": 10,
+          "step": 0.5,
+          "initial": 8
+        }
+      ],
+      "points": [
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          8
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><line x1=\"59\" y1=\"310\" x2=\"59\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"59\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"131.83333333333331\" y1=\"310\" x2=\"131.83333333333331\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"131.83333333333331\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"204.66666666666666\" y1=\"310\" x2=\"204.66666666666666\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"204.66666666666666\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"277.5\" y1=\"310\" x2=\"277.5\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"277.5\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"350.3333333333333\" y1=\"310\" x2=\"350.3333333333333\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"350.3333333333333\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"423.1666666666667\" y1=\"310\" x2=\"423.1666666666667\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"423.1666666666667\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">5</text><line x1=\"496\" y1=\"310\" x2=\"496\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"496\" y=\"333\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">6</text><line x1=\"59\" y1=\"310\" x2=\"496\" y2=\"310\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"46\" y=\"315\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0</text><line x1=\"59\" y1=\"259\" x2=\"496\" y2=\"259\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"46\" y=\"264\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"59\" y1=\"208\" x2=\"496\" y2=\"208\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"46\" y=\"213\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">4</text><line x1=\"59\" y1=\"157\" x2=\"496\" y2=\"157\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"46\" y=\"162\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">6</text><line x1=\"59\" y1=\"106\" x2=\"496\" y2=\"106\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"46\" y=\"111\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">8</text><line x1=\"59\" y1=\"55\" x2=\"496\" y2=\"55\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"46\" y=\"60\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">10</text><line x1=\"59\" y1=\"310\" x2=\"496\" y2=\"310\" stroke=\"#17334b\" stroke-width=\"1.7\" /><line x1=\"59\" y1=\"310\" x2=\"59\" y2=\"55\" stroke=\"#17334b\" stroke-width=\"1.7\" /><text x=\"27\" y=\"30\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"start\">A (m²)</text><text x=\"505\" y=\"356\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">x (m)</text><polygon points=\"204.66666666666666,310 350.3333333333333,310 350.3333333333333,106 204.66666666666666,106\" fill=\"#d9f2ec\"/><line x1=\"277.5\" y1=\"310\" x2=\"277.5\" y2=\"224.575\" stroke=\"#007768\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><line x1=\"277.5\" y1=\"184.28500000000003\" x2=\"277.5\" y2=\"80.5\" stroke=\"#007768\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><line x1=\"59\" y1=\"106\" x2=\"496\" y2=\"106\" stroke=\"#b44518\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><polyline points=\"59,310 67.74,292.01 76.48,274.75 85.22,258.22 93.96,242.44 102.7,227.38 111.44,213.06 120.18,199.47 128.92,186.62 137.66,174.5 146.4,163.12 155.14,152.47 163.88,142.56 172.62,133.38 181.36,124.93 190.1,117.22 198.84,110.24 207.58,104 216.32,98.49 225.06,93.72 233.8,89.68 242.54,86.38 251.28,83.8 260.02,81.97 268.76,80.87 277.5,80.5 286.24,80.87 294.98,81.97 303.72,83.8 312.46,86.38 321.2,89.68 329.94,93.72 338.68,98.49 347.42,104 356.16,110.24 364.9,117.22 373.64,124.93 382.38,133.38 391.12,142.56 399.86,152.47 408.6,163.12 417.34,174.5 426.08,186.62 434.82,199.47 443.56,213.06 452.3,227.38 461.04,242.44 469.78,258.22 478.52,274.75 487.26,292.01 496,310\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"204.66666666666666\" cy=\"106\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"277.5\" cy=\"80.5\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><circle cx=\"350.3333333333333\" cy=\"106\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"277.5\" y=\"64.69\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">(3, 9)</text><text x=\"170.435\" y=\"90.69999999999999\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">(2, 8)</text><text x=\"386.0216666666667\" y=\"90.69999999999999\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">(4, 8)</text><text x=\"277.5\" y=\"205.45\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">2 ≤ x ≤ 4</text><line x1=\"204.66666666666666\" y1=\"310\" x2=\"350.3333333333333\" y2=\"310\" stroke=\"#007768\" stroke-width=\"4\" /><circle cx=\"59\" cy=\"310\" r=\"5\" fill=\"white\" stroke=\"#1663ac\" stroke-width=\"3\"/><circle cx=\"496\" cy=\"310\" r=\"5\" fill=\"white\" stroke=\"#1663ac\" stroke-width=\"3\"/><text x=\"279\" y=\"28\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"18\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">A = x(6 − x)</text></svg>"
+    },
+    "th": {
+      "visual": {
+        "axes": "แกนนอนด้าน x (m) แกนตั้ง A (m²)",
+        "controls": "เลื่อน x และระดับพื้นที่เป้าหมาย ระบายช่วงที่ผ่านเกณฑ์",
+        "predict": "หากขยับเกณฑ์จาก 8 เป็น 9 จะเหลือกี่ค่า",
+        "observe": "เหลือเพียง x = 3 ที่จุดยอด",
+        "alt": "เส้นระดับ 8 ตัดพาราโบลาคว่ำที่ 2 และ 4 จุดยอด (3, 9) ปลาย 0 และ 6 ไม่เป็นสี่เหลี่ยมจริง"
+      },
+      "title": "นิพจน์ สมการ และอสมการ",
+      "subtitle": "เลือกรูปพหุนามให้เห็นราก จุดยอด และช่วงคำตอบ",
+      "hook": "มีรั้วยาว 12 m ล้อมสี่เหลี่ยมผืนผ้าให้ได้พื้นที่อย่างน้อย 8 m² ได้กี่แบบ แบบใดให้พื้นที่มากที่สุด",
+      "outcomes": [
+        "จัดรูปนิพจน์โดยรักษาเงื่อนไขเดิม",
+        "หารากและจุดยอดด้วยการแยกตัวประกอบและทำกำลังสองสมบูรณ์",
+        "แก้อสมการและแปลช่วงคำตอบตามสถานการณ์"
+      ],
+      "prerequisites": [
+        {
+          "question": "2(x + 3) เมื่อ x = 4 ได้เท่าไร",
+          "explanation": "คิดในวงเล็บได้ 2 × 7 = 14 หรือแจกแจงเป็น 2x + 6 = 14"
+        },
+        {
+          "question": "ถ้า 2 < 5 แล้ว −2 กับ −5 เรียงอย่างไร",
+          "explanation": "สะท้อนบนเส้นจำนวน ซ้ายขวาสลับกัน จึงได้ −2 > −5"
+        }
+      ],
+      "intuition": [
+        "นิพจน์เช่น 3x + 1 ให้ค่าเมื่อรู้ x สมการ 3x + 1 = 7 ถามว่าค่าใดทำให้สองข้างเท่ากัน อสมการ 3x + 1 ≥ 7 ถามว่าช่วงใดทำให้เงื่อนไขจริง",
+        "รูปกระจายช่วยรวมพจน์ รูปผลคูณช่วยหาราก รูปกำลังสองช่วยอ่านค่าสูงสุดหรือต่ำสุด ทั้งหมดอาจแทนกฎเดียวกัน"
+      ],
+      "glossary": [
+        {
+          "term": "x, P(x)",
+          "meaning": "x เป็นตัวแปรจริง P(x) คือค่าพหุนามที่ได้จากการรวมพจน์กำลังเต็มไม่ติดลบของ x ดีกรีคือเลขชี้กำลังสูงสุดที่สัมประสิทธิ์ไม่เป็นศูนย์"
+        },
+        {
+          "term": "a, b, c, D",
+          "meaning": "ใน ax² + bx + c เมื่อ a ≠ 0 ค่าคงตัว a, b, c คือสัมประสิทธิ์ และ D = b² − 4ac คือตัวจำแนกราก"
+        },
+        {
+          "term": "h, k, ±",
+          "meaning": "(h, k) คือจุดยอด เครื่องหมาย ± ให้พิจารณาทั้งบวกและลบ"
+        },
+        {
+          "term": "A, m, m²",
+          "meaning": "ในโจทย์รั้ว x คือด้านหนึ่งวัดเป็นเมตร m และ A คือพื้นที่ตารางเมตร m² ช่วง [p, q] รวมปลาย p และ q ทั้งคู่"
+        },
+        {
+          "term": "≥, ≤, ≠",
+          "meaning": "มากกว่าหรือเท่ากับ น้อยกว่าหรือเท่ากับ และไม่เท่ากับ ตามลำดับ"
+        }
+      ],
+      "model": [
+        {
+          "heading": "รวมเฉพาะพจน์ที่เหมือนกัน",
+          "body": [
+            "3x + 2x = (3 + 2)x = 5x เพราะมี x เหมือนกัน แต่ x² กับ x มีกำลังต่างกัน เมื่อเจอเครื่องหมายลบหน้าวงเล็บ ให้คูณทุกพจน์ด้วย −1 เช่น 4x − (x − 2) = 3x + 2",
+            "การตัดทอนคือหารทั้งเศษและส่วนด้วยตัวประกอบเดียวกันที่ไม่เป็นศูนย์ เช่น (x² − 4)/(x − 2) = (x − 2)(x + 2)/(x − 2) = x + 2 เฉพาะ x ≠ 2"
+          ]
+        },
+        {
+          "heading": "แก้สมการและตรวจราก",
+          "body": [
+            "ทำสิ่งเดียวกันทั้งสองข้างด้วยขั้นตอนที่ย้อนกลับได้ เช่น 3x + 1 = 7 ลบ 1 แล้วหาร 3 ได้ x = 2 หลีกเลี่ยงการหารด้วย x ถ้า x อาจเป็นศูนย์",
+            "ถ้า P(x) = (x − 2)(x − 4) ผลคูณเป็นศูนย์เมื่อมีตัวประกอบเป็นศูนย์ จึงมีราก 2 และ 4 โดยทั่วไปหาร P(x) ด้วย x − r จะได้ P(x) = (x − r)Q(x) + R เมื่อ Q คือผลหารและ R คือเศษคงที่ แทน x = r ได้ R = P(r) ถ้าเศษศูนย์ก็หารลงตัว"
+          ]
+        },
+        {
+          "heading": "เติมส่วนที่ขาดของกำลังสอง",
+          "body": [
+            "จาก (x − 3)² = x² − 6x + 9 จึงเติม 9 แล้วลบ 9 เพื่อรักษาค่าเดิม x² − 6x + 8 = (x − 3)² − 1 เลข 3 มาจากครึ่งหนึ่งของขนาดสัมประสิทธิ์เชิงเส้นหลังทำให้สัมประสิทธิ์ x² เป็น 1",
+            "ทั่วไป P(x) = a(x − h)² + k โดย h = −b/(2a), k = P(h) เพราะกำลังสองต่ำสุดคือ 0 จุดยอดเป็นจุดต่ำสุดเมื่อ a > 0 และสูงสุดเมื่อ a < 0",
+            "ตั้ง P(x) = 0 แล้วจัดเป็น (2ax + b)² = D ได้ x = (−b ± √D)/(2a) เมื่อ D เป็นบวก ศูนย์ หรือลบ จะมีรากจริงต่างกัน 2, 1 หรือ 0 ค่าตามลำดับ"
+          ]
+        },
+        {
+          "heading": "อสมการต้องตรวจทั้งช่วง",
+          "body": [
+            "เมื่อคูณหรือหารด้วยจำนวนลบให้กลับทิศ เช่น −2x ≤ 6 ให้ x ≥ −3 ถ้าตัวคูณยังไม่ทราบเครื่องหมายให้แยกกรณีแทน",
+            "ย้ายทุกพจน์ไปด้านเดียว แยกตัวประกอบ ใช้จุดที่ทำให้เป็นศูนย์หรือไม่กำหนดแบ่งช่วง ทดสอบค่าภายในแต่ละช่วง แล้วพิจารณาปลายแยกกัน จุดที่ไม่กำหนดต้องตัดออกเสมอ"
+          ]
+        },
+        {
+          "heading": "ต่อยอดด้วยสามเหลี่ยมปาสกาล",
+          "body": [
+            "ขยาย (x + y)³ โดยเลือก x หรือ y จากวงเล็บแต่ละชุด พจน์ x²y เกิดได้ 3 วิธี จึงได้ x³ + 3x²y + 3xy² + y³ แถวสัมประสิทธิ์ 1, 3, 3, 1 สร้างจากแถว 1, 2, 1 โดยบวกคู่ข้างเคียงและเติม 1 ที่ปลาย",
+            "สำหรับกำลังเต็ม n ≥ 0 พจน์ที่เลือก y จำนวน j ครั้งมีรูป C(n,j)x^(n−j)y^j โดย C(n,j) นับวิธีเลือก j ตำแหน่งจาก n และรวมทุก j ตั้งแต่ 0 ถึง n"
+          ]
+        }
+      ],
+      "workedExamples": [
+        {
+          "question": "แก้ x² − 6x + 8 = 0 แล้วบอกจุดต่ำสุดของพหุนาม",
+          "steps": [
+            "หาคู่ที่คูณได้ 8 บวกได้ −6 คือ −2 กับ −4",
+            "ตั้ง (x − 2)(x − 4) = 0 แล้วอ่านจุดต่ำสุดจาก (x − 3)² − 1"
+          ],
+          "answer": "ราก 2, 4 จุดต่ำสุด (3, −1)",
+          "check": "D = 36 − 32 = 4 ดังนั้น (6 ± 2)/2 ให้รากเดิม"
+        },
+        {
+          "question": "ใช้รูปตอบโจทย์รั้ว 12 m และเกณฑ์ 8 m²",
+          "steps": [
+            "ด้านติดกันรวม 12/2 = 6 จึงมี A = x(6 − x) เมื่อ 0 < x < 6",
+            "A ≥ 8 ให้ (x − 2)(x − 4) ≤ 0 เมื่อคูณด้วย −1 ผลคูณติดลบระหว่างรากและเป็นศูนย์ที่ราก",
+            "A = 9 − (x − 3)² ≤ 9"
+          ],
+          "answer": "2 ≤ x ≤ 4 มีได้ไม่จำกัดแบบ พื้นที่สูงสุด 9 m² เมื่อด้านละ 3 m",
+          "check": "ที่ x = 1 ได้ 5 ไม่ผ่าน ที่ x = 2 และ 4 ได้ 8 พอดี"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ตัด x ใน (x + 2)/x",
+          "correction": "แยกเป็น 1 + 2/x โดย x ≠ 0"
+        },
+        {
+          "mistake": "หาร x² = 3x ด้วย x ทันที",
+          "correction": "x(x − 3) = 0 รักษาราก 0 ไว้ด้วย"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "(x² − 9)/(x − 3) เท่ากับ x + 3 ทุกจำนวนจริงไหม",
+          "hint": "ตรวจตัวส่วนเดิม",
+          "solution": [
+            "x² − 9 = (x − 3)(x + 3)",
+            "ที่ 3 ตัวส่วนเป็นศูนย์"
+          ],
+          "answer": "เท่ากันเฉพาะ x ≠ 3"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "แก้ 2x² + x − 3 = 0",
+          "hint": "ลองแยกตัวประกอบ",
+          "solution": [
+            "(2x + 3)(x − 1) = 0",
+            "2x + 3 = 0 หรือ x − 1 = 0"
+          ],
+          "answer": "x = 1, −3/2"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ถ้าต้องการพื้นที่มากกว่า 8 m² และด้าน x เป็นจำนวนเต็มเมตร เลือกอะไร",
+          "hint": "ตรวจปลายช่วง",
+          "solution": [
+            "ตัด 2 และ 4 เพราะได้แค่ 8",
+            "จำนวนเต็มเดียวภายในคือ 3"
+          ],
+          "answer": "x = 3 m"
+        }
+      ],
+      "recap": [
+        "แยกตัวประกอบเพื่อหาราก ทำกำลังสองเพื่ออ่านจุดยอด",
+        "รั้วยาวเท่ากันให้พื้นที่ต่างกัน พื้นที่สูงสุดเมื่อด้านเท่ากัน"
+      ],
+      "exitCheck": [
+        {
+          "question": "ย่อ 5x − 2(x + 1)",
+          "hint": "แจกแจง −2",
+          "solution": "5x − 2x − 2 = 3x − 2",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "หาแกนสมมาตรและรากของ x² + 4x + 4",
+          "hint": "เขียนเป็นกำลังสอง",
+          "solution": "(x + 2)² ให้แกน x = −2 และรากซ้ำ −2",
+          "review": 3,
+          "outcome": 2
+        },
+        {
+          "question": "แก้ 7 − 3x > 1",
+          "hint": "ระวังเครื่องหมาย",
+          "solution": "−3x > −6 หารด้วย −3 ได้ x < 2",
+          "review": 4,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่าง",
+          "method": "แทนรากทั้งคู่ในพหุนามและตรวจพื้นที่จากผลคูณของด้าน 2 × 4 และ 3 × 3"
+        },
+        {
+          "item": "ตรวจแบบฝึกและท้ายบท",
+          "method": "สูตรกำลังสองให้ (−1 ± 5)/4 ตรงกับการแยกตัวประกอบ ตรวจอสมการด้วย x = 1 และ 3"
+        }
+      ]
+    },
+    "en": {
+      "visual": {
+        "axes": "Horizontal side x (m) and vertical area A (m²).",
+        "controls": "Move x and the target area. Highlight the feasible interval.",
+        "predict": "How many choices survive if the target rises from 8 to 9?",
+        "observe": "Only x = 3 survives at the vertex.",
+        "alt": "The level 8 meets a downward parabola at 2 and 4. Vertex (3, 9). Endpoints 0 and 6 are degenerate."
+      },
+      "title": "Expressions, equations and inequalities",
+      "subtitle": "Choose a polynomial form that reveals roots, a vertex or solution intervals.",
+      "hook": "With 12 m of fencing, which rectangles enclose at least 8 m²? Which one encloses the most?",
+      "outcomes": [
+        "Simplify an expression while preserving restrictions.",
+        "Find roots and the vertex by factoring and completing the square.",
+        "Solve inequalities and interpret intervals in context."
+      ],
+      "prerequisites": [
+        {
+          "question": "Evaluate 2(x + 3) at x = 4.",
+          "explanation": "The brackets give 2 × 7 = 14. Distribution gives 2x + 6 = 14."
+        },
+        {
+          "question": "If 2 < 5, how do −2 and −5 compare?",
+          "explanation": "Reflect the number line. Left and right swap, giving −2 > −5."
+        }
+      ],
+      "intuition": [
+        "An expression such as 3x + 1 gives a value once x is known. The equation 3x + 1 = 7 asks which inputs make the sides equal. The inequality 3x + 1 ≥ 7 asks which inputs meet a condition.",
+        "Expansion collects terms, products reveal roots and squares expose extrema. These forms can describe the same rule."
+      ],
+      "glossary": [
+        {
+          "term": "x, P(x)",
+          "meaning": "x is a real variable. P(x) combines nonnegative integer powers of x. The highest power with nonzero coefficient is the degree."
+        },
+        {
+          "term": "a, b, c, D",
+          "meaning": "For ax² + bx + c with a ≠ 0, the constants a, b, c are coefficients. D = b² − 4ac is the discriminant."
+        },
+        {
+          "term": "h, k, ±",
+          "meaning": "The vertex is (h, k). The sign ± requests both the plus and minus cases."
+        },
+        {
+          "term": "A, m, m²",
+          "meaning": "For the fence, x is one side in metres m and A is area in square metres m². The interval [p, q] includes both endpoints p and q."
+        },
+        {
+          "term": "≥, ≤, ≠",
+          "meaning": "Greater than or equal to, less than or equal to, and unequal to, respectively."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Collect like terms only",
+          "body": [
+            "3x + 2x = (3 + 2)x = 5x because the variable parts match. The powers in x² and x differ. A leading minus multiplies every term by −1, so 4x − (x − 2) = 3x + 2.",
+            "Cancellation divides numerator and denominator by the same nonzero factor. Thus (x² − 4)/(x − 2) = (x − 2)(x + 2)/(x − 2) = x + 2 only for x ≠ 2."
+          ]
+        },
+        {
+          "heading": "Solve equations and check roots",
+          "body": [
+            "Use reversible operations on both sides. In 3x + 1 = 7 subtract 1 and divide by 3 to get x = 2. Avoid dividing by x when x might be zero.",
+            "For P(x) = (x − 2)(x − 4), a zero product has a zero factor, giving roots 2 and 4. In general division by x − r gives P(x) = (x − r)Q(x) + R with quotient Q and constant remainder R. Substitution at r gives R = P(r). Zero remainder means exact divisibility."
+          ]
+        },
+        {
+          "heading": "Complete the square",
+          "body": [
+            "Since (x − 3)² = x² − 6x + 9, add 9 and subtract 9 to keep the value unchanged. Then x² − 6x + 8 = (x − 3)² − 1. The 3 is half the magnitude of the linear coefficient after making the leading coefficient 1.",
+            "In general P(x) = a(x − h)² + k with h = −b/(2a) and k = P(h). A square has minimum 0. The vertex is a minimum for a > 0 and a maximum for a < 0.",
+            "Setting P(x) = 0 gives (2ax + b)² = D and x = (−b ± √D)/(2a). Positive, zero and negative D give 2, 1 and 0 distinct real roots respectively."
+          ]
+        },
+        {
+          "heading": "Test intervals for inequalities",
+          "body": [
+            "Reverse the inequality when multiplying or dividing by a negative. For example −2x ≤ 6 gives x ≥ −3. Split into cases when a factor’s sign is unknown.",
+            "Move terms to one side and factor. Split at zeros and undefined points. Test inside each interval and decide separately about the endpoints. Always exclude undefined points."
+          ]
+        },
+        {
+          "heading": "Extend with Pascal’s triangle",
+          "body": [
+            "Expand (x + y)³ by choosing x or y from each bracket. There are 3 choices producing x²y. The result is x³ + 3x²y + 3xy² + y³. Obtain the row 1, 3, 3, 1 from 1, 2, 1 by adding neighbours and placing 1 at each end.",
+            "For an integer exponent n ≥ 0, choosing y exactly j times gives C(n,j)x^(n−j)y^j. Here C(n,j) counts ways to choose j positions out of n. Sum over j from 0 to n."
+          ]
+        }
+      ],
+      "workedExamples": [
+        {
+          "question": "Solve x² − 6x + 8 = 0 and locate the polynomial minimum.",
+          "steps": [
+            "Find numbers multiplying to 8 and adding to −6. Use −2 and −4.",
+            "Set (x − 2)(x − 4) = 0 and read the minimum from (x − 3)² − 1."
+          ],
+          "answer": "Roots 2, 4. Minimum (3, −1).",
+          "check": "D = 36 − 32 = 4, so (6 ± 2)/2 reproduces the roots."
+        },
+        {
+          "question": "Use the plot for the 12 m fence with an 8 m² target.",
+          "steps": [
+            "Adjacent sides sum to 12/2 = 6, so A = x(6 − x) for 0 < x < 6.",
+            "Multiplying by −1 in A ≥ 8 gives (x − 2)(x − 4) ≤ 0. The product is negative between roots and zero at them.",
+            "A = 9 − (x − 3)² ≤ 9"
+          ],
+          "answer": "2 ≤ x ≤ 4 gives infinitely many choices. Maximum 9 m² with sides of 3 m.",
+          "check": "At x = 1 the area 5 fails. Both x = 2 and 4 give exactly 8."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Cancelling x in (x + 2)/x",
+          "correction": "Split into 1 + 2/x with x ≠ 0."
+        },
+        {
+          "mistake": "Dividing x² = 3x by x immediately",
+          "correction": "x(x − 3) = 0 retains the root 0."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Does (x² − 9)/(x − 3) equal x + 3 for every real x?",
+          "hint": "Inspect the original denominator.",
+          "solution": [
+            "x² − 9 = (x − 3)(x + 3)",
+            "At 3 the denominator vanishes."
+          ],
+          "answer": "Only for x ≠ 3."
+        },
+        {
+          "level": "Calculate",
+          "question": "Solve 2x² + x − 3 = 0.",
+          "hint": "Try factoring.",
+          "solution": [
+            "(2x + 3)(x − 1) = 0",
+            "2x + 3 = 0 or x − 1 = 0."
+          ],
+          "answer": "x = 1, −3/2"
+        },
+        {
+          "level": "Apply",
+          "question": "For area strictly above 8 m² and whole metres for x, what works?",
+          "hint": "Check endpoints.",
+          "solution": [
+            "Exclude 2 and 4 since they give only 8.",
+            "The only integer inside is 3."
+          ],
+          "answer": "x = 3 m"
+        }
+      ],
+      "recap": [
+        "Factor for roots and complete the square for the vertex.",
+        "Equal perimeters allow different areas. The square maximizes area."
+      ],
+      "exitCheck": [
+        {
+          "question": "Simplify 5x − 2(x + 1).",
+          "hint": "Distribute −2.",
+          "solution": "5x − 2x − 2 = 3x − 2",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Find the symmetry axis and root of x² + 4x + 4.",
+          "hint": "Write as a square.",
+          "solution": "The square (x + 2)² has axis x = −2 and repeated root −2.",
+          "review": 3,
+          "outcome": 2
+        },
+        {
+          "question": "Solve 7 − 3x > 1.",
+          "hint": "Watch the sign.",
+          "solution": "−3x > −6. Dividing by −3 gives x < 2.",
+          "review": 4,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Example checks",
+          "method": "Substitute both roots and verify areas using side products 2 × 4 and 3 × 3."
+        },
+        {
+          "item": "Practice and exit checks",
+          "method": "The quadratic formula gives (−1 ± 5)/4, matching the factors. Test the inequality at x = 1 and 3."
+        }
+      ]
+    }
+  },
+  {
+    "id": "trigonometry",
+    "subjectId": "mathematics",
+    "group": "math-1",
+    "number": 4,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "5.2 Unit Circle: Sine and Cosine Functions - Precalculus 2e | OpenStax",
+        "url": "https://openstax.org/books/precalculus-2e/pages/5-2-unit-circle-sine-and-cosine-functions",
+        "scope": "Unit circle"
+      },
+      {
+        "title": "7.2 Sum and Difference Identities - Precalculus 2e | OpenStax",
+        "url": "https://openstax.org/books/precalculus-2e/pages/7-2-sum-and-difference-identities",
+        "scope": "Angle addition"
+      },
+      {
+        "title": "1.3 Trigonometric Functions - Calculus Volume 1 | OpenStax",
+        "url": "https://openstax.org/books/calculus-volume-1/pages/1-3-trigonometric-functions",
+        "scope": "Periodic graphs"
+      }
+    ],
+    "visualSpec": {
+      "type": "unit-circle",
+      "formula": "(x,y) = (r cos θ, r sin θ)",
+      "x": [
+        -1.25,
+        1.25
+      ],
+      "y": [
+        -1.25,
+        1.25
+      ],
+      "controls": [
+        {
+          "symbol": "θ",
+          "min": 0,
+          "max": 360,
+          "step": 5,
+          "initial": 120
+        },
+        {
+          "symbol": "r",
+          "min": 1,
+          "max": 5,
+          "step": 0.5,
+          "initial": 2
+        }
+      ],
+      "points": [
+        [
+          -0.5,
+          0.8660254037844386
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><circle cx=\"270\" cy=\"184\" r=\"112\" fill=\"white\" stroke=\"#1663ac\" stroke-width=\"3\"/><line x1=\"130\" y1=\"184\" x2=\"410\" y2=\"184\" stroke=\"#17334b\" stroke-width=\"1.6\" /><line x1=\"270\" y1=\"324\" x2=\"270\" y2=\"44\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"432\" y=\"189\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x/r</text><text x=\"270\" y=\"28\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y/r</text><text x=\"135\" y=\"205\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">−1</text><text x=\"401\" y=\"205\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><text x=\"285\" y=\"64\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><text x=\"290\" y=\"310\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">−1</text><line x1=\"214\" y1=\"184\" x2=\"214\" y2=\"87.00515477614287\" stroke=\"#b44518\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"214\" y1=\"87.00515477614287\" x2=\"270\" y2=\"87.00515477614287\" stroke=\"#b44518\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"270\" y1=\"184\" x2=\"214\" y2=\"87.00515477614287\" stroke=\"#007768\" stroke-width=\"3.6\" /><circle cx=\"214\" cy=\"87.00515477614287\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><polyline points=\"309.2,184 309.09,181.07 308.76,178.16 308.22,175.28 307.46,172.45 306.49,169.68 305.32,166.99 303.95,164.4 302.39,161.92 300.65,159.56 298.74,157.34 296.66,155.26 294.44,153.35 292.08,151.61 289.6,150.05 287.01,148.68 284.32,147.51 281.55,146.54 278.72,145.78 275.84,145.24 272.93,144.91 270,144.8 267.07,144.91 264.16,145.24 261.28,145.78 258.45,146.54 255.68,147.51 252.99,148.68 250.4,150.05\" stroke=\"#007768\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"321\" y=\"139\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">120°</text><text x=\"205\" y=\"208\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">−1/2</text><text x=\"301\" y=\"105\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">√3/2</text><line x1=\"160\" y1=\"66\" x2=\"207\" y2=\"84\" stroke=\"#b44518\" stroke-width=\"1.4\" /><text x=\"151\" y=\"65\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"end\">(−1/2, √3/2)</text><text x=\"270\" y=\"350\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">120° = 2π/3 rad</text></svg>"
+    },
+    "th": {
+      "visual": {
+        "axes": "แกนนอน x/r แกนตั้ง y/r สเกลเท่ากัน",
+        "controls": "หมุน θ ในหน่วยองศา ปรับ r เพื่ออ่านระยะจริง แสดงพิกัดหารด้วย r บนวงกลม",
+        "predict": "ที่ 60° กับ 120° พิกัดใดเท่ากัน",
+        "observe": "ความสูงเท่ากัน แนวนอนกลับเครื่องหมาย",
+        "alt": "จุดมุม 120° อยู่ซ้ายบนที่ (−1/2, √3/2) เส้นประฉายบนแกนทั้งคู่"
+      },
+      "title": "ตรีโกณมิติและวงกลมหนึ่งหน่วย",
+      "subtitle": "เปลี่ยนมุมเป็นพิกัด แล้วมองการหมุนเป็นคลื่น",
+      "hook": "แขนกลยาว 2 m หมุนจากแกนขวาทวนเข็ม 120° ปลายแขนอยู่ซ้ายหรือขวาของฐาน และสูงจากฐานเท่าไร",
+      "outcomes": [
+        "แปลงองศาเป็นเรเดียนและอ่านเครื่องหมายพิกัด",
+        "หาอัตราส่วนและใช้เอกลักษณ์คำนวณมุมใหม่",
+        "หาพิกัดปลายแขนและอ่านคาบของสัญญาณ"
+      ],
+      "prerequisites": [
+        {
+          "question": "วงกลมรัศมี r มีเส้นรอบวงเท่าไร",
+          "explanation": "2πr เมื่อ π ≈ 3.14159 ครึ่งรอบจึงยาว πr"
+        },
+        {
+          "question": "จุด (−3, 4) อยู่ด้านใดของศูนย์",
+          "explanation": "ไปซ้าย 3 ขึ้น 4 จึงอยู่จตุภาคที่ 2"
+        }
+      ],
+      "intuition": [
+        "วาดเส้นจากฐานไปปลายแขน แล้วฉายปลายลงบนแกนนอน สามเหลี่ยมมุมฉากนี้บอกระยะตามแนวนอนและแนวตั้ง ถ้าขยายแขนโดยคงมุมเดิม ทุกด้านขยายในสัดส่วนเดียวกัน",
+        "หารแต่ละระยะด้วยความยาวแขน จะได้พิกัดของวงกลมรัศมี 1 จึงใช้ตารางเดียวได้กับแขนทุกขนาด"
+      ],
+      "glossary": [
+        {
+          "term": "θ, α, β",
+          "meaning": "ตัวอักษรกรีกแทนมุม วัดจากแกน x บวก ทวนเข็มเป็นบวก ° คือองศา rad คือเรเดียน"
+        },
+        {
+          "term": "s, r, x, y",
+          "meaning": "s คือระยะตามส่วนโค้ง r คือรัศมี x และ y คือพิกัดแนวนอนและแนวตั้ง ใช้หน่วยความยาวเดียวกัน เช่น เมตร m"
+        },
+        {
+          "term": "cos, sin, tan",
+          "meaning": "โคไซน์และไซน์เป็นพิกัดบนวงกลมหนึ่งหน่วย แทนเจนต์คืออัตราส่วนแนวตั้งต่อแนวนอน ทั้งหมดไร้หน่วย"
+        },
+        {
+          "term": "A, ω, t, T",
+          "meaning": "A คือขนาดการแกว่งกรณี A > 0, ω คืออัตราเชิงมุมใน rad/s, t คือเวลา และ T คือคาบในวินาที s"
+        }
+      ],
+      "model": [
+        {
+          "heading": "กำหนดขนาดมุมด้วยส่วนโค้ง",
+          "body": [
+            "เมื่อ r > 0 ให้ θ = s/r ในเรเดียนสำหรับส่วนโค้งทวนเข็ม หน่วยความยาวตัดกัน หนึ่งรอบได้ 2πr/r = 2π rad = 360° จึงคูณองศาด้วย π/180 เพื่อแปลงเป็นเรเดียน",
+            "แกนแบ่งวงกลมเป็น 4 จตุภาค เริ่มจากขวาบนแล้วทวนเข็ม เครื่องหมาย (x, y) เรียงเป็น (+,+), (−,+), (−,−), (+,−) จุดบนแกนมีอย่างน้อยหนึ่งพิกัดเป็นศูนย์"
+          ]
+        },
+        {
+          "heading": "สร้างค่ามุมสำคัญจากสามเหลี่ยม",
+          "body": [
+            "ในสามเหลี่ยมมุมฉาก cos θ = ด้านประชิด/ด้านตรงข้ามมุมฉาก และ sin θ = ด้านตรงข้าม/ด้านตรงข้ามมุมฉาก สำหรับมุมทั่วไปใช้ cos θ = x/r, sin θ = y/r และ tan θ = y/x เมื่อ x ≠ 0",
+            "ผ่าครึ่งสามเหลี่ยมด้านเท่าด้านละ 2 จะได้ฐาน 1 สูง √3 จึงมี (cos 60°, sin 60°) = (1/2, √3/2) สลับพิกัดได้มุม 30° ส่วนมุม 45° มีขาเท่ากันจึงได้ (√2/2, √2/2)"
+          ]
+        },
+        {
+          "heading": "รู้ที่มาของเอกลักษณ์",
+          "body": [
+            "หาร x² + y² = r² ด้วย r² ได้ cos²θ + sin²θ = 1 โดย sin²θ หมายถึง (sin θ)² หารทั้งสมการด้วย cos²θ เมื่อไม่เป็นศูนย์จะได้ 1 + tan²θ = 1/cos²θ",
+            "หมุนแกนขวาด้วยมุม α ได้ (cos α, sin α) ส่วนแกนขึ้นกลายเป็น (−sin α, cos α) นำ 2 เวกเตอร์นี้คูณด้วย cos β และ sin β ตามลำดับแล้วบวก จะได้พิกัดของมุมรวม",
+            "cos(α + β) = cos α cos β − sin α sin β และ sin(α + β) = sin α cos β + cos α sin β ถ้าลบมุมให้แทน β ด้วย −β โดย cos ไม่เปลี่ยน ส่วน sin กลับเครื่องหมาย"
+          ]
+        },
+        {
+          "heading": "จากการหมุนสู่คลื่น",
+          "body": [
+            "ให้ปลายแขนหมุนสม่ำเสมอจากมุมศูนย์ ความสูง y = A sin(ωt) แกว่งระหว่าง −A กับ A ถ้า ω > 0 มุมเพิ่ม 2π เมื่อผ่านไป T = 2π/ω โคไซน์มีคาบเดียวกันแต่เริ่มที่ค่าสูงสุด",
+            "แทนเจนต์ซ้ำทุก π เพราะกลับเครื่องหมายทั้งเศษและส่วนพร้อมกัน ที่ π/2 บวกจำนวนเต็มเท่าของ π โคไซน์เป็นศูนย์ กราฟแทนเจนต์จึงขาดและมีเส้นกำกับแนวดิ่ง"
+          ]
+        }
+      ],
+      "workedExamples": [
+        {
+          "question": "หาพิกัดปลายแขน 2 m ที่ 120° ตามภาพ",
+          "steps": [
+            "120° = 2π/3 rad มุมอ้างอิงกับแกนซ้ายคือ 180° − 120° = 60°",
+            "ใช้ cos ติดลบ sin เป็นบวก คูณพิกัดวงกลมทั้งคู่ด้วย 2"
+          ],
+          "answer": "(−1, √3) m ≈ (−1, 1.732) m",
+          "check": "ตรวจระยะ √(1 + 3) = 2 m และจตุภาคที่ 2"
+        },
+        {
+          "question": "หา sin 75° โดยไม่ใช้เครื่องคิดเลข",
+          "steps": [
+            "75° = 45° + 30°",
+            "sin 75° = (√2/2)(√3/2) + (√2/2)(1/2)",
+            "รวมตัวส่วน 4"
+          ],
+          "answer": "(√6 + √2)/4",
+          "check": "ตรวจด้วย cos 15° จากสูตรผลต่าง 45° − 30° ได้ค่าเดียวกัน"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใส่ 120 ในโหมด rad",
+          "correction": "ใช้ 2π/3 ในโหมด rad หรือ 120 ในโหมดองศา"
+        },
+        {
+          "mistake": "ให้ tan 90° = 0",
+          "correction": "cos 90° = 0 ทำให้หารไม่ได้"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "ที่ 210° ค่า sin และ cos มีเครื่องหมายใด",
+          "hint": "เทียบกับ 180° และ 270°",
+          "solution": [
+            "อยู่จตุภาคที่ 3",
+            "จุดอยู่ซ้ายและล่าง"
+          ],
+          "answer": "ติดลบทั้งคู่"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ให้ sin θ = 3/5 ในจตุภาคที่ 2 หา cos θ และ tan θ",
+          "hint": "เลือกเครื่องหมายจากแกนนอน",
+          "solution": [
+            "cos²θ = 1 − 9/25 = 16/25",
+            "cos θ < 0, tan θ = (3/5)/(−4/5)"
+          ],
+          "answer": "cos θ = −4/5, tan θ = −3/4"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ความสูง y = 2 sin(πt) m เมื่อ t เป็นวินาที มีคาบและเวลาถึงยอดแรกเท่าไรเมื่อเริ่มที่ t = 0",
+          "hint": "ยอดแรกอยู่ที่มุม π/2",
+          "solution": [
+            "T = 2π/π = 2 s",
+            "πt = π/2 ⇒ t = 0.5 s"
+          ],
+          "answer": "T = 2 s, t = 0.5 s"
+        }
+      ],
+      "recap": [
+        "พิกัดวงกลมเรียง cos ก่อน sin แล้วคูณรัศมีเพื่อหาระยะจริง",
+        "ปลายแขนอยู่ซ้าย 1 m สูง √3 m จากฐาน"
+      ],
+      "exitCheck": [
+        {
+          "question": "แปลง 315° เป็นเรเดียนและบอกจตุภาค",
+          "hint": "คูณ π/180",
+          "solution": "315π/180 = 7π/4 จตุภาคที่ 4",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "หา cos 60° จากมุม 30° สองมุม",
+          "hint": "ใช้ผลบวกมุม",
+          "solution": "(√3/2)² − (1/2)² = 1/2",
+          "review": 3,
+          "outcome": 2
+        },
+        {
+          "question": "ถ้า ω = 4π rad/s จะครบหนึ่งรอบเมื่อไร",
+          "hint": "ตั้ง ωT = 2π",
+          "solution": "T = 2π/(4π) = 0.5 s",
+          "review": 4,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่าง",
+          "method": "ตรวจความยาวแขนด้วยพีทาโกรัส และเทียบ sin 75° ≈ 0.965926"
+        },
+        {
+          "item": "ตรวจแบบฝึกและท้ายบท",
+          "method": "(−4/5)² + (3/5)² = 1 และแทน t = 0.5 ในคลื่นได้ 2 m"
+        }
+      ]
+    },
+    "en": {
+      "visual": {
+        "axes": "Equal scales for horizontal x/r and vertical y/r.",
+        "controls": "Turn θ in degrees. Vary r to read physical distances. Plot normalized coordinates on the circle.",
+        "predict": "Which coordinate agrees at 60° and 120°?",
+        "observe": "Equal heights and opposite horizontal signs.",
+        "alt": "At 120° the upper-left point (−1/2, √3/2) projects to both axes along dashed lines."
+      },
+      "title": "Trigonometry and the unit circle",
+      "subtitle": "Turn angles into coordinates and rotation into waves.",
+      "hook": "A 2 m arm turns 120° counterclockwise from the rightward axis. Which side of the base does its tip reach, and how high is it?",
+      "outcomes": [
+        "Convert degrees to radians and determine coordinate signs.",
+        "Find ratios and use identities to evaluate new angles.",
+        "Locate an arm tip and read a signal period."
+      ],
+      "prerequisites": [
+        {
+          "question": "What is the circumference of a circle of radius r?",
+          "explanation": "2πr with π ≈ 3.14159. A half turn spans πr."
+        },
+        {
+          "question": "Where is (−3, 4) relative to the origin?",
+          "explanation": "Move left 3 and up 4 into quadrant 2."
+        }
+      ],
+      "intuition": [
+        "Draw a line to the arm tip and project it onto the horizontal axis. The right triangle gives horizontal and vertical displacements. Lengthening the arm at fixed angle scales every side equally.",
+        "Divide each displacement by arm length to obtain coordinates on a circle of radius 1. One table now serves every arm length."
+      ],
+      "glossary": [
+        {
+          "term": "θ, α, β",
+          "meaning": "Greek letters denote angles measured from positive x. Counterclockwise is positive. ° denotes degrees and rad denotes radians."
+        },
+        {
+          "term": "s, r, x, y",
+          "meaning": "s is arc length, r radius, and x and y horizontal and vertical coordinates. Use common length units such as metres m."
+        },
+        {
+          "term": "cos, sin, tan",
+          "meaning": "Cosine and sine are unit-circle coordinates. Tangent is the vertical to horizontal ratio. All are dimensionless."
+        },
+        {
+          "term": "A, ω, t, T",
+          "meaning": "For A > 0, A denotes amplitude. Angular rate ω is in rad/s. Time t and period T are in seconds s."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Measure angles by arcs",
+          "body": [
+            "For r > 0, the counterclockwise arc gives θ = s/r in radians. Length units cancel. A full turn is 2πr/r = 2π rad = 360°. Multiply degrees by π/180 to get radians.",
+            "The axes form 4 quadrants. Starting upper right and moving counterclockwise, signs are (+,+), (−,+), (−,−), (+,−). Points on an axis have a zero coordinate."
+          ]
+        },
+        {
+          "heading": "Build special angles from triangles",
+          "body": [
+            "In a right triangle cos θ = adjacent/hypotenuse and sin θ = opposite/hypotenuse. For general angles use cos θ = x/r, sin θ = y/r and tan θ = y/x when x ≠ 0.",
+            "Bisect an equilateral triangle of side 2. The base becomes 1 and height √3, giving (cos 60°, sin 60°) = (1/2, √3/2). Swap coordinates for 30°. Equal legs at 45° give (√2/2, √2/2)."
+          ]
+        },
+        {
+          "heading": "Derive the identities",
+          "body": [
+            "Divide x² + y² = r² by r² to obtain cos²θ + sin²θ = 1. Here sin²θ means (sin θ)². Dividing by nonzero cos²θ gives 1 + tan²θ = 1/cos²θ.",
+            "Rotate the right unit vector through α to (cos α, sin α). The upward unit vector becomes (−sin α, cos α). Scale these 2 vectors by cos β and sin β respectively and add to get the sum-angle coordinates.",
+            "cos(α + β) = cos α cos β − sin α sin β and sin(α + β) = sin α cos β + cos α sin β. For subtraction replace β by −β. Cosine stays the same and sine changes sign."
+          ]
+        },
+        {
+          "heading": "From rotation to waves",
+          "body": [
+            "For uniform rotation starting at zero angle, height y = A sin(ωt) oscillates between −A and A. If ω > 0, advancing 2π takes T = 2π/ω. Cosine has the same period but starts at its maximum.",
+            "Tangent repeats every π because numerator and denominator both change sign. At π/2 plus integer multiples of π, cosine vanishes, giving gaps and vertical asymptotes in the tangent graph."
+          ]
+        }
+      ],
+      "workedExamples": [
+        {
+          "question": "Locate the 2 m arm tip at 120° using the diagram.",
+          "steps": [
+            "120° = 2π/3 rad. The reference angle to the left axis is 180° − 120° = 60°.",
+            "Use negative cosine and positive sine. Multiply both unit coordinates by 2."
+          ],
+          "answer": "(−1, √3) m ≈ (−1, 1.732) m",
+          "check": "Check the radius √(1 + 3) = 2 m and quadrant 2."
+        },
+        {
+          "question": "Find sin 75° without a calculator.",
+          "steps": [
+            "75° = 45° + 30°",
+            "sin 75° = (√2/2)(√3/2) + (√2/2)(1/2)",
+            "Combine over denominator 4."
+          ],
+          "answer": "(√6 + √2)/4",
+          "check": "Check with cos 15° using the difference 45° − 30°. It gives the same value."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Entering 120 in rad mode",
+          "correction": "Use 2π/3 in radians or 120 in degrees."
+        },
+        {
+          "mistake": "Setting tan 90° = 0",
+          "correction": "cos 90° = 0 makes the ratio undefined."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "What signs do sine and cosine have at 210°?",
+          "hint": "Compare 180° and 270°.",
+          "solution": [
+            "It lies in quadrant 3.",
+            "The point lies left and below."
+          ],
+          "answer": "Both negative."
+        },
+        {
+          "level": "Calculate",
+          "question": "Given sin θ = 3/5 in quadrant 2 find cos θ and tan θ.",
+          "hint": "Use the horizontal sign.",
+          "solution": [
+            "cos²θ = 1 − 9/25 = 16/25",
+            "cos θ < 0, tan θ = (3/5)/(−4/5)"
+          ],
+          "answer": "cos θ = −4/5, tan θ = −3/4"
+        },
+        {
+          "level": "Apply",
+          "question": "For height y = 2 sin(πt) m with t in seconds, find the period and first peak after t = 0.",
+          "hint": "The first peak occurs at π/2.",
+          "solution": [
+            "T = 2π/π = 2 s",
+            "πt = π/2 ⇒ t = 0.5 s"
+          ],
+          "answer": "T = 2 s, t = 0.5 s"
+        }
+      ],
+      "recap": [
+        "Read cosine before sine and multiply by radius for distances.",
+        "The tip lies 1 m left and √3 m above the base."
+      ],
+      "exitCheck": [
+        {
+          "question": "Convert 315° to radians and name the quadrant.",
+          "hint": "Multiply by π/180.",
+          "solution": "315π/180 = 7π/4 in quadrant 4.",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Compute cos 60° from two 30° angles.",
+          "hint": "Use angle addition.",
+          "solution": "(√3/2)² − (1/2)² = 1/2",
+          "review": 3,
+          "outcome": 2
+        },
+        {
+          "question": "For ω = 4π rad/s when is a full turn complete?",
+          "hint": "Set ωT = 2π.",
+          "solution": "T = 2π/(4π) = 0.5 s",
+          "review": 4,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Example checks",
+          "method": "Check length with Pythagoras and compare sin 75° ≈ 0.965926."
+        },
+        {
+          "item": "Practice and exit checks",
+          "method": "Check (−4/5)² + (3/5)² = 1 and evaluate the wave at t = 0.5 to recover 2 m."
+        }
+      ]
+    }
+  }
+]

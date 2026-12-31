@@ -1,0 +1,2360 @@
+[
+  {
+    "id": "3d-rigid-equilibrium",
+    "subjectId": "engineering-mechanics",
+    "group": "statics",
+    "number": 6,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Engineering Mechanics: Statics and Dynamics — course chapter handouts (TH/EN)",
+        "url": "",
+        "scope": "สมดุลวัตถุแข็งเกร็งสามมิติ; vector/FBD model and worked calculation."
+      }
+    ],
+    "visualSpec": {
+      "type": "fbd-vector-model",
+      "controls": [
+        {
+          "symbol": "F",
+          "label": "force magnitude (N)",
+          "min": 10,
+          "max": 300,
+          "step": 10,
+          "initial": 100
+        },
+        {
+          "symbol": "theta",
+          "label": "force angle (deg)",
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "initial": 30
+        },
+        {
+          "symbol": "L",
+          "label": "length / lever arm (m)",
+          "min": 0.1,
+          "max": 2,
+          "step": 0.1,
+          "initial": 0.5
+        },
+        {
+          "symbol": "m",
+          "label": "mass (kg)",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "initial": 5
+        }
+      ],
+      "controlsMode": "specification-only",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"260\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"สมดุลวัตถุแข็งเกร็งสามมิติ schematic\"><rect width=\"640\" height=\"260\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"24\" y=\"30\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">สมดุลวัตถุแข็งเกร็งสามมิติ</text><line x1=\"70\" y1=\"210\" x2=\"580\" y2=\"210\" stroke=\"#94a3b8\"/><line x1=\"90\" y1=\"220\" x2=\"90\" y2=\"62\" stroke=\"#94a3b8\"/><text x=\"566\" y=\"229\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">x / process</text><text x=\"45\" y=\"70\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">y / value</text><circle cx=\"132\" cy=\"146\" r=\"13\" fill=\"#be123c\"/><line x1=\"132\" y1=\"146\" x2=\"207\" y2=\"146\" stroke=\"#be123c\" stroke-width=\"3\" marker-end=\"url(#a)\"/><line x1=\"132\" y1=\"146\" x2=\"132\" y2=\"88\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"212\" y=\"150\" font-family=\"monospace\" font-size=\"12\" fill=\"#be123c\">Fx / load</text><text x=\"140\" y=\"93\" font-family=\"monospace\" font-size=\"12\" fill=\"#b91c1c\">Fy</text><rect x=\"345\" y=\"96\" width=\"155\" height=\"92\" rx=\"9\" fill=\"#fff\" stroke=\"#be123c\" stroke-width=\"2\"/><text x=\"357\" y=\"119\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Model / check</text><text x=\"357\" y=\"143\" font-family=\"monospace\" font-size=\"10\" fill=\"#334155\">ΣF=0, ΣM_O=0</text><text x=\"357\" y=\"166\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">M_O=(0,−10,0) N·m</text><rect x=\"24\" y=\"232\" width=\"592\" height=\"18\" rx=\"5\" fill=\"#eff6ff\"/><text x=\"35\" y=\"245\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#1e3a8a\">แรงที่ r=(0.2,0,0) m คือ (0,0,50) N</text><defs><marker id=\"a\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0 0L7 3.5L0 7Z\" fill=\"#be123c\"/></marker></defs></svg>"
+    },
+    "th": {
+      "title": "สมดุลวัตถุแข็งเกร็งสามมิติ",
+      "subtitle": "Statics / Dynamics · อ่านรูป → FBD → ตั้งสมการ → ตรวจหน่วย",
+      "hook": "สมดุล 3D ต้องมีสมการแรงสามแกนและโมเมนต์สามแกน โดยนับชนิดแรงรองรับให้ตรง โจทย์นำร่อง: แรงที่ r=(0.2,0,0) m คือ (0,0,50) N ต้องหา M_O=(0,−10,0) N·m อย่างไร?",
+      "outcomes": [
+        "วาด FBD หรือแผนภาพการเคลื่อนที่พร้อมแกนและทิศบวกได้",
+        "แปลงรูปเป็นสมการเวกเตอร์และสมการองค์ประกอบได้",
+        "ตรวจคำตอบด้วยหน่วย เครื่องหมาย และสมดุล/กฎการเคลื่อนที่ได้"
+      ],
+      "prerequisites": [
+        {
+          "question": "แตกเวกเตอร์ขนาด 10 N ที่ทำมุม 30° จาก +x ได้ Fx,Fy เท่าไร?",
+          "explanation": "Fx=10cos30°≈8.66 N และ Fy=10sin30°=5 N; ถ้าทิศลง องค์ประกอบ y ต้องติดลบ."
+        },
+        {
+          "question": "เวกเตอร์ตำแหน่งต้องเริ่มจากจุดอ้างอิงใด?",
+          "explanation": "ระบุจุดเริ่มและจุดปลายชัดเจน เช่น r_B/A จาก A ไป B เพื่อให้ทิศเครื่องหมายไม่กำกวม."
+        }
+      ],
+      "intuition": [
+        "สมดุล 3D ต้องมีสมการแรงสามแกนและโมเมนต์สามแกน โดยนับชนิดแรงรองรับให้ตรง",
+        "ภาพเป็นแผนผัง ไม่จำเป็นต้องวาดตามสัดส่วน; ใช้ค่าระยะและมุมที่โจทย์ระบุเท่านั้น."
+      ],
+      "glossary": [
+        {
+          "term": "FBD",
+          "meaning": "แผนภาพวัตถุอิสระ: วัตถุที่แยกแล้วพร้อมแรงภายนอก/แรงรองรับ"
+        },
+        {
+          "term": "i, j, k",
+          "meaning": "เวกเตอร์หน่วยตามแกน x,y,z; ไม่มีหน่วย"
+        },
+        {
+          "term": "Linear Algebra",
+          "meaning": "แทนองค์ประกอบเวกเตอร์ด้วยคอลัมน์และจัดสมการหลายตัวไม่ทราบค่าเป็น Ax=b"
+        },
+        {
+          "term": "ΣF, ΣM",
+          "meaning": "ผลรวมแรง หน่วย N; ผลรวมโมเมนต์ หน่วย N·m. แรงปฏิกิริยา; โมเมนต์เวกเตอร์; ข้อจำกัด"
+        }
+      ],
+      "model": [
+        {
+          "heading": "1) เลือกระบบและ FBD",
+          "body": "แยกวัตถุที่สนใจ วาดแรงภายนอกและแรงรองรับครบ พร้อมกำหนดแกน x,y,z และเครื่องหมายก่อนคำนวณ; อย่าเพิ่มแรงภายในที่ไม่กระทำบนวัตถุอิสระ."
+        },
+        {
+          "heading": "2) เขียนแบบองค์ประกอบและแบบ Linear Algebra",
+          "body": "วิธี i,j,k: F=Fx i+Fy j+Fz k. วิธี Linear Algebra ใช้คอลัมน์ f=[Fx,Fy,Fz]ᵀ; นำแรงหลายแรงมาต่อเป็นเมทริกซ์สมการ Af=b เพื่อแก้พร้อมกัน. ทั้งสองวิธีเป็นข้อมูลเดียวกัน แต่รูปเมทริกซ์ช่วยจัดระบบหลายตัวไม่ทราบค่า. สมการหลัก: ΣF=0, ΣM_O=0."
+        }
+      ],
+      "visual": {
+        "axes": "ภาพ FBD แสดงแกน x,y,z ตามบท; ลูกศรแรงมีทิศและหน่วยชัดเจน; กล่องข้างแสดงสมการและคำตอบตัวอย่าง.",
+        "controls": "ปรับขนาดแรง/มุม/ระยะที่กำหนด; สลับดูองค์ประกอบ i,j,k กับคอลัมน์เวกเตอร์และเมทริกซ์; controls เป็นสเปกเท่านั้น.",
+        "predict": "ก่อนแก้: แรงใดมีองค์ประกอบติดลบ และสมการใดใช้ตรวจคำตอบ?",
+        "observe": "ตัวอย่าง: แรงที่ r=(0.2,0,0) m คือ (0,0,50) N; คำนวณได้ M_O=(0,−10,0) N·m; ตรวจทิศ หน่วย และสมการ ΣF=0, ΣM_O=0.",
+        "alt": "FBD สำรองมีแกน x,y,z, ลูกศรแรงที่กำกับองค์ประกอบ และกรอบสมการ ΣF=0, ΣM_O=0."
+      },
+      "workedExamples": [
+        {
+          "question": "แรงที่ r=(0.2,0,0) m คือ (0,0,50) N",
+          "steps": [
+            "กำหนดระบบ SI และแกน; แยกข้อมูลที่รู้: แรงที่ r=(0.2,0,0) m คือ (0,0,50) N.",
+            "เลือกแบบจำลองและเขียนสมการ: ΣF=0, ΣM_O=0.",
+            "แยกองค์ประกอบตามแกนและแทนเฉพาะข้อมูลที่โจทย์ให้; รักษาเครื่องหมายตามทิศลูกศร.",
+            "แก้ได้ M_O=(0,−10,0) N·m.",
+            "ตรวจย้อนกลับ: ใส่คำตอบในสมการเดิม ตรวจหน่วยและความสมเหตุสมผล; ถ้าสมการไม่ครบให้ระบุข้อมูลที่ยังขาด ไม่เดาค่า."
+          ],
+          "answer": "M_O=(0,−10,0) N·m",
+          "check": "หน่วยผลลัพธ์ N, N·m; ตรวจสมการ ΣF=0, ΣM_O=0 และทิศแกนอีกครั้ง."
+        },
+        {
+          "question": "เปรียบเทียบการเขียน i,j,k กับ Linear Algebra สำหรับแรงตัวอย่างเดียวกัน",
+          "steps": [
+            "เขียน F=Fx i+Fy j(+Fz k) โดยกำหนดองค์ประกอบพร้อมเครื่องหมาย.",
+            "เขียนคอลัมน์ f=[Fx,Fy(,Fz)]ᵀ ด้วยตัวเลขชุดเดียวกัน.",
+            "เทียบสมาชิกทีละแถว: ค่าและเครื่องหมายต้องตรงกัน; ถ้ามีหลายแรงให้บวกคอลัมน์หรือจัดเป็นเมทริกซ์.",
+            "นำองค์ประกอบไปแทนในสมการสมดุล/จลนศาสตร์ของบท."
+          ],
+          "answer": "ได้องค์ประกอบเดียวกัน; ต่างกันที่รูปเขียนและความสะดวกในการจัดสมการหลายตัวแปร.",
+          "check": "ตรวจมิติของเวกเตอร์ให้ตรงจำนวนแกน และตรวจเครื่องหมายตาม FBD."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "เริ่มแทนค่าก่อนกำหนดแกนหรือทิศแรง",
+          "correction": "วาด FBD และกำหนดแกนบวกก่อน แล้วค่อยเขียนองค์ประกอบ."
+        },
+        {
+          "mistake": "คิดว่า i,j,k กับเวกเตอร์คอลัมน์เป็นคนละฟิสิกส์",
+          "correction": "ทั้งคู่บันทึกองค์ประกอบเดียวกัน; คอลัมน์เหมาะกับการประกอบเป็นระบบสมการ."
+        },
+        {
+          "mistake": "ละเลยหน่วยหรือใช้ระยะแขนไม่ตั้งฉาก",
+          "correction": "ตรวจหน่วยทุกบรรทัด และโมเมนต์ใช้ r×F หรือระยะตั้งฉากเท่านั้น."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "ถ้าแรงชี้ลงในแกน y ที่บวกชี้ขึ้น เครื่องหมายของ Fy คืออะไร?",
+          "hint": "ตามแกนที่กำหนด ไม่ใช่ตามตำแหน่งในภาพ",
+          "solution": [
+            "ทิศลงตรงข้ามกับ +y",
+            "ดังนั้น Fy มีเครื่องหมายลบ"
+          ],
+          "answer": "Fy<0"
+        },
+        {
+          "level": "Calculate",
+          "question": "ใช้ข้อมูลตัวอย่าง แรงที่ r=(0.2,0,0) m คือ (0,0,50) N คำนวณ/ตรวจค่า M_O=(0,−10,0) N·m",
+          "hint": "เริ่มจาก FBD แล้วใช้สมการใน model",
+          "solution": [
+            "จัดสมการ ΣF=0, ΣM_O=0",
+            "แทนค่าตัวอย่างและได้ M_O=(0,−10,0) N·m"
+          ],
+          "answer": "M_O=(0,−10,0) N·m"
+        },
+        {
+          "level": "Apply",
+          "question": "มีข้อมูลไม่พอหาค่าปฏิกิริยาทุกตัวหรือไม่? บอกสิ่งที่ควรตรวจเป็นอันดับแรก",
+          "hint": "นับตัวไม่ทราบค่าและสมการอิสระหลังวาด FBD",
+          "solution": [
+            "นับแรงปฏิกิริยาที่ไม่ทราบและสมการสมดุลอิสระ",
+            "ถ้าสมการไม่พอ ต้องมีข้อจำกัด/ข้อมูลเพิ่ม หรือระบุว่าเป็นระบบสถิตเกินกำหนด"
+          ],
+          "answer": "เปรียบเทียบจำนวนตัวไม่ทราบค่ากับสมการอิสระ; อย่าอ้างคำตอบเอกลักษณ์เมื่อข้อมูลไม่พอ"
+        }
+      ],
+      "recap": [
+        "อ่านระบบและแกนก่อนวาด FBD",
+        "i,j,k และเวกเตอร์คอลัมน์เป็นการเขียนองค์ประกอบเดียวกัน",
+        "แทนกลับ ตรวจหน่วย เครื่องหมาย และความครบของข้อมูล"
+      ],
+      "exitCheck": [
+        {
+          "question": "ขั้นแรกก่อนเขียนสมการคืออะไร?",
+          "hint": "แสดงวัตถุและแรงภายนอก",
+          "solution": "แยกระบบ วาด FBD และกำหนดแกน",
+          "review": "เริ่มจากภาพและระบบก่อนคำนวณ",
+          "outcome": "วาด FBD พร้อมแกนได้"
+        },
+        {
+          "question": "เวกเตอร์แรงแบบ i,j,k ต่างจากคอลัมน์อย่างไร?",
+          "hint": "เทียบองค์ประกอบตามแถว",
+          "solution": "ค่าทางกายภาพเหมือนกัน; ต่างรูปแทน",
+          "review": "ตรวจองค์ประกอบและเครื่องหมายทีละแกน",
+          "outcome": "แปลงรูปแทนเวกเตอร์ได้"
+        },
+        {
+          "question": "ตรวจคำตอบสุดท้ายอย่างน้อยสองอย่างอะไร?",
+          "hint": "หน่วยและสมการเดิม",
+          "solution": "หน่วย/มิติและการแทนกลับในสมการ พร้อมตรวจทิศ/ความสมเหตุสมผล",
+          "review": "ทำ dimensional check และ substitution check",
+          "outcome": "ตรวจคำตอบย้อนกลับได้"
+        }
+      ],
+      "verification": [
+        {
+          "item": "คำนวณตัวอย่างซ้ำโดยแทนกลับในสมการ governing และตรวจหน่วย/เครื่องหมาย",
+          "method": "ตรวจเชิงอิสระด้วยองค์ประกอบและเวกเตอร์คอลัมน์; คำตอบต้องตรงกัน"
+        }
+      ]
+    },
+    "en": {
+      "title": "3D Rigid-Body Equilibrium",
+      "subtitle": "Statics / Dynamics · Read the diagram → FBD → equations → unit check",
+      "hook": "3D equilibrium uses three force and three moment equations; match support reactions to the actual constraint. Example: แรงที่ r=(0.2,0,0) m คือ (0,0,50) N. How do we obtain M_O=(0,−10,0) N·m?",
+      "outcomes": [
+        "Draw an FBD or motion diagram with axes and positive directions",
+        "Translate the diagram into vector and component equations",
+        "Check units, signs, and equilibrium or motion laws"
+      ],
+      "prerequisites": [
+        {
+          "question": "Resolve a 10 N vector at 30° from +x into Fx,Fy.",
+          "explanation": "Fx=10cos30°≈8.66 N and Fy=10sin30°=5 N; a downward direction makes y negative."
+        },
+        {
+          "question": "From which reference point should a position vector start?",
+          "explanation": "Name its start and end, e.g. r_B/A from A to B, so direction and signs are unambiguous."
+        }
+      ],
+      "intuition": [
+        "3D equilibrium uses three force and three moment equations; match support reactions to the actual constraint.",
+        "A diagram is a model, not necessarily to scale; use only stated distances and angles."
+      ],
+      "glossary": [
+        {
+          "term": "FBD",
+          "meaning": "Free-body diagram: an isolated body with its external and support forces"
+        },
+        {
+          "term": "i, j, k",
+          "meaning": "Unit vectors along x,y,z; dimensionless"
+        },
+        {
+          "term": "Linear Algebra",
+          "meaning": "Represent vector components as columns and organize coupled unknowns as Ax=b"
+        },
+        {
+          "term": "ΣF, ΣM",
+          "meaning": "Resultant force in N; resultant moment in N·m. แรงปฏิกิริยา; โมเมนต์เวกเตอร์; ข้อจำกัด"
+        }
+      ],
+      "model": [
+        {
+          "heading": "1) System and FBD",
+          "body": "Isolate the body, draw every external and support force, and set x,y,z axes and signs before calculation; do not add internal forces that do not act on the free body."
+        },
+        {
+          "heading": "2) Components and Linear Algebra",
+          "body": "i,j,k form: F=Fx i+Fy j+Fz k. Linear Algebra form: f=[Fx,Fy,Fz]ᵀ; stack forces into A x=b to solve several unknowns together. Both encode the same vector; the matrix form organizes coupled unknowns. Governing relation: ΣF=0, ΣM_O=0."
+        }
+      ],
+      "visual": {
+        "axes": "FBD axes x,y,z as relevant; force arrows carry direction and units; adjacent panel shows the equation and example result.",
+        "controls": "Adjust stated force/angle/distance; switch between i,j,k components and vector-column/matrix form; controls are specification only.",
+        "predict": "Before solving: which component is negative, and which equation checks the result?",
+        "observe": "Example: แรงที่ r=(0.2,0,0) m คือ (0,0,50) N; the result is M_O=(0,−10,0) N·m; check direction, units, and ΣF=0, ΣM_O=0.",
+        "alt": "Fallback FBD shows x,y,z axes, labeled force components, and the equation ΣF=0, ΣM_O=0."
+      },
+      "workedExamples": [
+        {
+          "question": "แรงที่ r=(0.2,0,0) m คือ (0,0,50) N",
+          "steps": [
+            "Set SI units and axes; list the known information: แรงที่ r=(0.2,0,0) m คือ (0,0,50) N.",
+            "Choose the model and write ΣF=0, ΣM_O=0.",
+            "Resolve components and substitute only given data; preserve signs from the arrows.",
+            "Solve to obtain M_O=(0,−10,0) N·m.",
+            "Back-substitute into the original equation and check units and plausibility; state missing data instead of inventing values."
+          ],
+          "answer": "M_O=(0,−10,0) N·m",
+          "check": "The result uses N, N·m; recheck ΣF=0, ΣM_O=0 and axis directions."
+        },
+        {
+          "question": "Compare i,j,k notation with Linear Algebra for the same force example.",
+          "steps": [
+            "Write F=Fx i+Fy j(+Fz k), including component signs.",
+            "Write the column f=[Fx,Fy(,Fz)]ᵀ with the same values.",
+            "Compare entries row by row; stack columns or equations when several unknowns are coupled.",
+            "Substitute the components into the chapter’s equilibrium or kinematics equations."
+          ],
+          "answer": "The components are identical; only the notation and convenience for organizing multiple unknowns differ.",
+          "check": "Check vector dimension against the number of axes and verify signs against the FBD."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Substituting before setting axes or force directions",
+          "correction": "Draw the FBD and define positive axes first."
+        },
+        {
+          "mistake": "Treating i,j,k and a vector column as different physics",
+          "correction": "Both encode the same components; columns are convenient for systems of equations."
+        },
+        {
+          "mistake": "Ignoring units or using a nonperpendicular moment arm",
+          "correction": "Check units at every step; use r×F or a perpendicular lever arm for moments."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "If a force points downward while +y points upward, what is the sign of Fy?",
+          "hint": "Use the defined axis, not the page position.",
+          "solution": [
+            "Down is opposite to +y.",
+            "Therefore Fy is negative."
+          ],
+          "answer": "Fy<0"
+        },
+        {
+          "level": "Calculate",
+          "question": "Use the example แรงที่ r=(0.2,0,0) m คือ (0,0,50) N to calculate/check M_O=(0,−10,0) N·m.",
+          "hint": "Start with the FBD and use the model equation.",
+          "solution": [
+            "Set up ΣF=0, ΣM_O=0",
+            "Substitute the example data to obtain M_O=(0,−10,0) N·m"
+          ],
+          "answer": "M_O=(0,−10,0) N·m"
+        },
+        {
+          "level": "Apply",
+          "question": "Could the data be insufficient to find every support reaction? What should be checked first?",
+          "hint": "Count unknowns and independent equations after drawing the FBD.",
+          "solution": [
+            "Count unknown reactions and independent equilibrium equations.",
+            "If equations are insufficient, more constraints/data are needed or the system is statically indeterminate."
+          ],
+          "answer": "Compare unknowns with independent equations; do not claim a unique answer from insufficient data."
+        }
+      ],
+      "recap": [
+        "Read the system and axes before drawing an FBD",
+        "i,j,k and vector columns encode the same components",
+        "Substitute back and check units, signs, and data sufficiency"
+      ],
+      "exitCheck": [
+        {
+          "question": "What comes first, before writing equations?",
+          "hint": "Show the body and external forces.",
+          "solution": "Isolate the system, draw its FBD, and define axes.",
+          "review": "Start with the diagram and system boundary.",
+          "outcome": "Draw an FBD with axes"
+        },
+        {
+          "question": "How does i,j,k notation differ from a column vector?",
+          "hint": "Compare components axis by axis.",
+          "solution": "The physical component values are the same; only the representation differs.",
+          "review": "Check each component and sign.",
+          "outcome": "Convert vector representations"
+        },
+        {
+          "question": "Name two checks for a final answer.",
+          "hint": "Units and the original equation.",
+          "solution": "Check units/dimensions and substitute into the original equation; also verify direction and plausibility.",
+          "review": "Perform dimensional and substitution checks.",
+          "outcome": "Verify a result"
+        }
+      ],
+      "verification": [
+        {
+          "item": "Independently recompute the example by substitution and check units/signs.",
+          "method": "Cross-check components in i,j,k notation against the vector-column form."
+        }
+      ]
+    },
+    "sourceReview": {
+      "syllabusChecked": false,
+      "weeklyMaterialChecked": false,
+      "officialDocsReferenced": false,
+      "officialDocsVerified": false,
+      "keepDraft": true,
+      "webReviewPending": false,
+      "verifiedSources": [
+        "Local Engineering Mechanics chapter PDFs (TH and EN), supplied in Shared/Transfers/generated; syllabus/week-by-week alignment remains to be confirmed."
+      ],
+      "notes": "Keep Draft until Henry verifies import/render and checks the source PDFs against chapter-specific details; calculations are worked examples and independently checked by substitution. Controls are specification-only."
+    }
+  },
+  {
+    "id": "trusses-frames-machines",
+    "subjectId": "engineering-mechanics",
+    "group": "statics",
+    "number": 7,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Engineering Mechanics: Statics and Dynamics — course chapter handouts (TH/EN)",
+        "url": "",
+        "scope": "โครงถัก เฟรม และเครื่องกล; vector/FBD model and worked calculation."
+      }
+    ],
+    "visualSpec": {
+      "type": "fbd-vector-model",
+      "controls": [
+        {
+          "symbol": "F",
+          "label": "force magnitude (N)",
+          "min": 10,
+          "max": 300,
+          "step": 10,
+          "initial": 100
+        },
+        {
+          "symbol": "theta",
+          "label": "force angle (deg)",
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "initial": 30
+        },
+        {
+          "symbol": "L",
+          "label": "length / lever arm (m)",
+          "min": 0.1,
+          "max": 2,
+          "step": 0.1,
+          "initial": 0.5
+        },
+        {
+          "symbol": "m",
+          "label": "mass (kg)",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "initial": 5
+        }
+      ],
+      "controlsMode": "specification-only",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"260\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"โครงถัก เฟรม และเครื่องกล schematic\"><rect width=\"640\" height=\"260\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"24\" y=\"30\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">โครงถัก เฟรม และเครื่องกล</text><line x1=\"70\" y1=\"210\" x2=\"580\" y2=\"210\" stroke=\"#94a3b8\"/><line x1=\"90\" y1=\"220\" x2=\"90\" y2=\"62\" stroke=\"#94a3b8\"/><text x=\"566\" y=\"229\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">x / process</text><text x=\"45\" y=\"70\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">y / value</text><circle cx=\"144\" cy=\"138\" r=\"13\" fill=\"#2563eb\"/><line x1=\"144\" y1=\"138\" x2=\"219\" y2=\"138\" stroke=\"#2563eb\" stroke-width=\"3\" marker-end=\"url(#a)\"/><line x1=\"144\" y1=\"138\" x2=\"144\" y2=\"80\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"224\" y=\"142\" font-family=\"monospace\" font-size=\"12\" fill=\"#2563eb\">Fx / load</text><text x=\"152\" y=\"85\" font-family=\"monospace\" font-size=\"12\" fill=\"#b91c1c\">Fy</text><rect x=\"365\" y=\"96\" width=\"155\" height=\"92\" rx=\"9\" fill=\"#fff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"377\" y=\"119\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Model / check</text><text x=\"377\" y=\"143\" font-family=\"monospace\" font-size=\"10\" fill=\"#334155\">ΣF_node=0; method of j</text><text x=\"377\" y=\"166\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">แรงอัดสมาชิกละ 300 N</text><rect x=\"24\" y=\"232\" width=\"592\" height=\"18\" rx=\"5\" fill=\"#eff6ff\"/><text x=\"35\" y=\"245\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#1e3a8a\">ข้อต่อรับลง 300 N สมาชิกสมมาตรเอียง ±30°</text><defs><marker id=\"a\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0 0L7 3.5L0 7Z\" fill=\"#2563eb\"/></marker></defs></svg>"
+    },
+    "th": {
+      "title": "โครงถัก เฟรม และเครื่องกล",
+      "subtitle": "Statics / Dynamics · อ่านรูป → FBD → ตั้งสมการ → ตรวจหน่วย",
+      "hook": "เริ่มจากแยกชิ้นส่วนและวาด FBD; โครงถักสองแรงรับแรงตามแนวแกนสมาชิก โจทย์นำร่อง: ข้อต่อรับลง 300 N สมาชิกสมมาตรเอียง ±30° ต้องหา แรงอัดสมาชิกละ 300 N; แรงดึงแนวนอนลัพธ์ 0 อย่างไร?",
+      "outcomes": [
+        "วาด FBD หรือแผนภาพการเคลื่อนที่พร้อมแกนและทิศบวกได้",
+        "แปลงรูปเป็นสมการเวกเตอร์และสมการองค์ประกอบได้",
+        "ตรวจคำตอบด้วยหน่วย เครื่องหมาย และสมดุล/กฎการเคลื่อนที่ได้"
+      ],
+      "prerequisites": [
+        {
+          "question": "แตกเวกเตอร์ขนาด 10 N ที่ทำมุม 30° จาก +x ได้ Fx,Fy เท่าไร?",
+          "explanation": "Fx=10cos30°≈8.66 N และ Fy=10sin30°=5 N; ถ้าทิศลง องค์ประกอบ y ต้องติดลบ."
+        },
+        {
+          "question": "เวกเตอร์ตำแหน่งต้องเริ่มจากจุดอ้างอิงใด?",
+          "explanation": "ระบุจุดเริ่มและจุดปลายชัดเจน เช่น r_B/A จาก A ไป B เพื่อให้ทิศเครื่องหมายไม่กำกวม."
+        }
+      ],
+      "intuition": [
+        "เริ่มจากแยกชิ้นส่วนและวาด FBD; โครงถักสองแรงรับแรงตามแนวแกนสมาชิก",
+        "ภาพเป็นแผนผัง ไม่จำเป็นต้องวาดตามสัดส่วน; ใช้ค่าระยะและมุมที่โจทย์ระบุเท่านั้น."
+      ],
+      "glossary": [
+        {
+          "term": "FBD",
+          "meaning": "แผนภาพวัตถุอิสระ: วัตถุที่แยกแล้วพร้อมแรงภายนอก/แรงรองรับ"
+        },
+        {
+          "term": "i, j, k",
+          "meaning": "เวกเตอร์หน่วยตามแกน x,y,z; ไม่มีหน่วย"
+        },
+        {
+          "term": "Linear Algebra",
+          "meaning": "แทนองค์ประกอบเวกเตอร์ด้วยคอลัมน์และจัดสมการหลายตัวไม่ทราบค่าเป็น Ax=b"
+        },
+        {
+          "term": "ΣF, ΣM",
+          "meaning": "ผลรวมแรง หน่วย N; ผลรวมโมเมนต์ หน่วย N·m. แรงดึง/อัด; สมาชิกสองแรง; ข้อต่อ"
+        }
+      ],
+      "model": [
+        {
+          "heading": "1) เลือกระบบและ FBD",
+          "body": "แยกวัตถุที่สนใจ วาดแรงภายนอกและแรงรองรับครบ พร้อมกำหนดแกน x,y และเครื่องหมายก่อนคำนวณ; อย่าเพิ่มแรงภายในที่ไม่กระทำบนวัตถุอิสระ."
+        },
+        {
+          "heading": "2) เขียนแบบองค์ประกอบและแบบ Linear Algebra",
+          "body": "วิธี i,j,k: F=Fx i+Fy j. วิธี Linear Algebra ใช้คอลัมน์ f=[Fx,Fy]ᵀ; นำแรงหลายแรงมาต่อเป็นเมทริกซ์สมการ Af=b เพื่อแก้พร้อมกัน. ทั้งสองวิธีเป็นข้อมูลเดียวกัน แต่รูปเมทริกซ์ช่วยจัดระบบหลายตัวไม่ทราบค่า. สมการหลัก: ΣF_node=0; method of joints/sections."
+        }
+      ],
+      "visual": {
+        "axes": "ภาพ FBD แสดงแกน x,y,z ตามบท; ลูกศรแรงมีทิศและหน่วยชัดเจน; กล่องข้างแสดงสมการและคำตอบตัวอย่าง.",
+        "controls": "ปรับขนาดแรง/มุม/ระยะที่กำหนด; สลับดูองค์ประกอบ i,j,k กับคอลัมน์เวกเตอร์และเมทริกซ์; controls เป็นสเปกเท่านั้น.",
+        "predict": "ก่อนแก้: แรงใดมีองค์ประกอบติดลบ และสมการใดใช้ตรวจคำตอบ?",
+        "observe": "ตัวอย่าง: ข้อต่อรับลง 300 N สมาชิกสมมาตรเอียง ±30°; คำนวณได้ แรงอัดสมาชิกละ 300 N; แรงดึงแนวนอนลัพธ์ 0; ตรวจทิศ หน่วย และสมการ ΣF_node=0; method of joints/sections.",
+        "alt": "FBD สำรองมีแกน x,y, ลูกศรแรงที่กำกับองค์ประกอบ และกรอบสมการ ΣF_node=0; method of joints/sections."
+      },
+      "workedExamples": [
+        {
+          "question": "ข้อต่อรับลง 300 N สมาชิกสมมาตรเอียง ±30°",
+          "steps": [
+            "กำหนดระบบ SI และแกน; แยกข้อมูลที่รู้: ข้อต่อรับลง 300 N สมาชิกสมมาตรเอียง ±30°.",
+            "เลือกแบบจำลองและเขียนสมการ: ΣF_node=0; method of joints/sections.",
+            "แยกองค์ประกอบตามแกนและแทนเฉพาะข้อมูลที่โจทย์ให้; รักษาเครื่องหมายตามทิศลูกศร.",
+            "แก้ได้ แรงอัดสมาชิกละ 300 N; แรงดึงแนวนอนลัพธ์ 0.",
+            "ตรวจย้อนกลับ: ใส่คำตอบในสมการเดิม ตรวจหน่วยและความสมเหตุสมผล; ถ้าสมการไม่ครบให้ระบุข้อมูลที่ยังขาด ไม่เดาค่า."
+          ],
+          "answer": "แรงอัดสมาชิกละ 300 N; แรงดึงแนวนอนลัพธ์ 0",
+          "check": "หน่วยผลลัพธ์ N; ตรวจสมการ ΣF_node=0; method of joints/sections และทิศแกนอีกครั้ง."
+        },
+        {
+          "question": "เปรียบเทียบการเขียน i,j,k กับ Linear Algebra สำหรับแรงตัวอย่างเดียวกัน",
+          "steps": [
+            "เขียน F=Fx i+Fy j(+Fz k) โดยกำหนดองค์ประกอบพร้อมเครื่องหมาย.",
+            "เขียนคอลัมน์ f=[Fx,Fy(,Fz)]ᵀ ด้วยตัวเลขชุดเดียวกัน.",
+            "เทียบสมาชิกทีละแถว: ค่าและเครื่องหมายต้องตรงกัน; ถ้ามีหลายแรงให้บวกคอลัมน์หรือจัดเป็นเมทริกซ์.",
+            "นำองค์ประกอบไปแทนในสมการสมดุล/จลนศาสตร์ของบท."
+          ],
+          "answer": "ได้องค์ประกอบเดียวกัน; ต่างกันที่รูปเขียนและความสะดวกในการจัดสมการหลายตัวแปร.",
+          "check": "ตรวจมิติของเวกเตอร์ให้ตรงจำนวนแกน และตรวจเครื่องหมายตาม FBD."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "เริ่มแทนค่าก่อนกำหนดแกนหรือทิศแรง",
+          "correction": "วาด FBD และกำหนดแกนบวกก่อน แล้วค่อยเขียนองค์ประกอบ."
+        },
+        {
+          "mistake": "คิดว่า i,j,k กับเวกเตอร์คอลัมน์เป็นคนละฟิสิกส์",
+          "correction": "ทั้งคู่บันทึกองค์ประกอบเดียวกัน; คอลัมน์เหมาะกับการประกอบเป็นระบบสมการ."
+        },
+        {
+          "mistake": "ละเลยหน่วยหรือใช้ระยะแขนไม่ตั้งฉาก",
+          "correction": "ตรวจหน่วยทุกบรรทัด และโมเมนต์ใช้ r×F หรือระยะตั้งฉากเท่านั้น."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "ถ้าแรงชี้ลงในแกน y ที่บวกชี้ขึ้น เครื่องหมายของ Fy คืออะไร?",
+          "hint": "ตามแกนที่กำหนด ไม่ใช่ตามตำแหน่งในภาพ",
+          "solution": [
+            "ทิศลงตรงข้ามกับ +y",
+            "ดังนั้น Fy มีเครื่องหมายลบ"
+          ],
+          "answer": "Fy<0"
+        },
+        {
+          "level": "Calculate",
+          "question": "ใช้ข้อมูลตัวอย่าง ข้อต่อรับลง 300 N สมาชิกสมมาตรเอียง ±30° คำนวณ/ตรวจค่า แรงอัดสมาชิกละ 300 N; แรงดึงแนวนอนลัพธ์ 0",
+          "hint": "เริ่มจาก FBD แล้วใช้สมการใน model",
+          "solution": [
+            "จัดสมการ ΣF_node=0; method of joints/sections",
+            "แทนค่าตัวอย่างและได้ แรงอัดสมาชิกละ 300 N; แรงดึงแนวนอนลัพธ์ 0"
+          ],
+          "answer": "แรงอัดสมาชิกละ 300 N; แรงดึงแนวนอนลัพธ์ 0"
+        },
+        {
+          "level": "Apply",
+          "question": "มีข้อมูลไม่พอหาค่าปฏิกิริยาทุกตัวหรือไม่? บอกสิ่งที่ควรตรวจเป็นอันดับแรก",
+          "hint": "นับตัวไม่ทราบค่าและสมการอิสระหลังวาด FBD",
+          "solution": [
+            "นับแรงปฏิกิริยาที่ไม่ทราบและสมการสมดุลอิสระ",
+            "ถ้าสมการไม่พอ ต้องมีข้อจำกัด/ข้อมูลเพิ่ม หรือระบุว่าเป็นระบบสถิตเกินกำหนด"
+          ],
+          "answer": "เปรียบเทียบจำนวนตัวไม่ทราบค่ากับสมการอิสระ; อย่าอ้างคำตอบเอกลักษณ์เมื่อข้อมูลไม่พอ"
+        }
+      ],
+      "recap": [
+        "อ่านระบบและแกนก่อนวาด FBD",
+        "i,j,k และเวกเตอร์คอลัมน์เป็นการเขียนองค์ประกอบเดียวกัน",
+        "แทนกลับ ตรวจหน่วย เครื่องหมาย และความครบของข้อมูล"
+      ],
+      "exitCheck": [
+        {
+          "question": "ขั้นแรกก่อนเขียนสมการคืออะไร?",
+          "hint": "แสดงวัตถุและแรงภายนอก",
+          "solution": "แยกระบบ วาด FBD และกำหนดแกน",
+          "review": "เริ่มจากภาพและระบบก่อนคำนวณ",
+          "outcome": "วาด FBD พร้อมแกนได้"
+        },
+        {
+          "question": "เวกเตอร์แรงแบบ i,j,k ต่างจากคอลัมน์อย่างไร?",
+          "hint": "เทียบองค์ประกอบตามแถว",
+          "solution": "ค่าทางกายภาพเหมือนกัน; ต่างรูปแทน",
+          "review": "ตรวจองค์ประกอบและเครื่องหมายทีละแกน",
+          "outcome": "แปลงรูปแทนเวกเตอร์ได้"
+        },
+        {
+          "question": "ตรวจคำตอบสุดท้ายอย่างน้อยสองอย่างอะไร?",
+          "hint": "หน่วยและสมการเดิม",
+          "solution": "หน่วย/มิติและการแทนกลับในสมการ พร้อมตรวจทิศ/ความสมเหตุสมผล",
+          "review": "ทำ dimensional check และ substitution check",
+          "outcome": "ตรวจคำตอบย้อนกลับได้"
+        }
+      ],
+      "verification": [
+        {
+          "item": "คำนวณตัวอย่างซ้ำโดยแทนกลับในสมการ governing และตรวจหน่วย/เครื่องหมาย",
+          "method": "ตรวจเชิงอิสระด้วยองค์ประกอบและเวกเตอร์คอลัมน์; คำตอบต้องตรงกัน"
+        }
+      ]
+    },
+    "en": {
+      "title": "Trusses, Frames, and Machines",
+      "subtitle": "Statics / Dynamics · Read the diagram → FBD → equations → unit check",
+      "hook": "Start by separating members and drawing FBDs; a two-force truss member carries axial force. Example: ข้อต่อรับลง 300 N สมาชิกสมมาตรเอียง ±30°. How do we obtain แรงอัดสมาชิกละ 300 N; แรงดึงแนวนอนลัพธ์ 0?",
+      "outcomes": [
+        "Draw an FBD or motion diagram with axes and positive directions",
+        "Translate the diagram into vector and component equations",
+        "Check units, signs, and equilibrium or motion laws"
+      ],
+      "prerequisites": [
+        {
+          "question": "Resolve a 10 N vector at 30° from +x into Fx,Fy.",
+          "explanation": "Fx=10cos30°≈8.66 N and Fy=10sin30°=5 N; a downward direction makes y negative."
+        },
+        {
+          "question": "From which reference point should a position vector start?",
+          "explanation": "Name its start and end, e.g. r_B/A from A to B, so direction and signs are unambiguous."
+        }
+      ],
+      "intuition": [
+        "Start by separating members and drawing FBDs; a two-force truss member carries axial force.",
+        "A diagram is a model, not necessarily to scale; use only stated distances and angles."
+      ],
+      "glossary": [
+        {
+          "term": "FBD",
+          "meaning": "Free-body diagram: an isolated body with its external and support forces"
+        },
+        {
+          "term": "i, j, k",
+          "meaning": "Unit vectors along x,y,z; dimensionless"
+        },
+        {
+          "term": "Linear Algebra",
+          "meaning": "Represent vector components as columns and organize coupled unknowns as Ax=b"
+        },
+        {
+          "term": "ΣF, ΣM",
+          "meaning": "Resultant force in N; resultant moment in N·m. แรงดึง/อัด; สมาชิกสองแรง; ข้อต่อ"
+        }
+      ],
+      "model": [
+        {
+          "heading": "1) System and FBD",
+          "body": "Isolate the body, draw every external and support force, and set x,y axes and signs before calculation; do not add internal forces that do not act on the free body."
+        },
+        {
+          "heading": "2) Components and Linear Algebra",
+          "body": "i,j,k form: F=Fx i+Fy j. Linear Algebra form: f=[Fx,Fy]ᵀ; stack forces into A x=b to solve several unknowns together. Both encode the same vector; the matrix form organizes coupled unknowns. Governing relation: ΣF_node=0; method of joints/sections."
+        }
+      ],
+      "visual": {
+        "axes": "FBD axes x,y,z as relevant; force arrows carry direction and units; adjacent panel shows the equation and example result.",
+        "controls": "Adjust stated force/angle/distance; switch between i,j,k components and vector-column/matrix form; controls are specification only.",
+        "predict": "Before solving: which component is negative, and which equation checks the result?",
+        "observe": "Example: ข้อต่อรับลง 300 N สมาชิกสมมาตรเอียง ±30°; the result is แรงอัดสมาชิกละ 300 N; แรงดึงแนวนอนลัพธ์ 0; check direction, units, and ΣF_node=0; method of joints/sections.",
+        "alt": "Fallback FBD shows x,y axes, labeled force components, and the equation ΣF_node=0; method of joints/sections."
+      },
+      "workedExamples": [
+        {
+          "question": "ข้อต่อรับลง 300 N สมาชิกสมมาตรเอียง ±30°",
+          "steps": [
+            "Set SI units and axes; list the known information: ข้อต่อรับลง 300 N สมาชิกสมมาตรเอียง ±30°.",
+            "Choose the model and write ΣF_node=0; method of joints/sections.",
+            "Resolve components and substitute only given data; preserve signs from the arrows.",
+            "Solve to obtain แรงอัดสมาชิกละ 300 N; แรงดึงแนวนอนลัพธ์ 0.",
+            "Back-substitute into the original equation and check units and plausibility; state missing data instead of inventing values."
+          ],
+          "answer": "แรงอัดสมาชิกละ 300 N; แรงดึงแนวนอนลัพธ์ 0",
+          "check": "The result uses N; recheck ΣF_node=0; method of joints/sections and axis directions."
+        },
+        {
+          "question": "Compare i,j,k notation with Linear Algebra for the same force example.",
+          "steps": [
+            "Write F=Fx i+Fy j(+Fz k), including component signs.",
+            "Write the column f=[Fx,Fy(,Fz)]ᵀ with the same values.",
+            "Compare entries row by row; stack columns or equations when several unknowns are coupled.",
+            "Substitute the components into the chapter’s equilibrium or kinematics equations."
+          ],
+          "answer": "The components are identical; only the notation and convenience for organizing multiple unknowns differ.",
+          "check": "Check vector dimension against the number of axes and verify signs against the FBD."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Substituting before setting axes or force directions",
+          "correction": "Draw the FBD and define positive axes first."
+        },
+        {
+          "mistake": "Treating i,j,k and a vector column as different physics",
+          "correction": "Both encode the same components; columns are convenient for systems of equations."
+        },
+        {
+          "mistake": "Ignoring units or using a nonperpendicular moment arm",
+          "correction": "Check units at every step; use r×F or a perpendicular lever arm for moments."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "If a force points downward while +y points upward, what is the sign of Fy?",
+          "hint": "Use the defined axis, not the page position.",
+          "solution": [
+            "Down is opposite to +y.",
+            "Therefore Fy is negative."
+          ],
+          "answer": "Fy<0"
+        },
+        {
+          "level": "Calculate",
+          "question": "Use the example ข้อต่อรับลง 300 N สมาชิกสมมาตรเอียง ±30° to calculate/check แรงอัดสมาชิกละ 300 N; แรงดึงแนวนอนลัพธ์ 0.",
+          "hint": "Start with the FBD and use the model equation.",
+          "solution": [
+            "Set up ΣF_node=0; method of joints/sections",
+            "Substitute the example data to obtain แรงอัดสมาชิกละ 300 N; แรงดึงแนวนอนลัพธ์ 0"
+          ],
+          "answer": "แรงอัดสมาชิกละ 300 N; แรงดึงแนวนอนลัพธ์ 0"
+        },
+        {
+          "level": "Apply",
+          "question": "Could the data be insufficient to find every support reaction? What should be checked first?",
+          "hint": "Count unknowns and independent equations after drawing the FBD.",
+          "solution": [
+            "Count unknown reactions and independent equilibrium equations.",
+            "If equations are insufficient, more constraints/data are needed or the system is statically indeterminate."
+          ],
+          "answer": "Compare unknowns with independent equations; do not claim a unique answer from insufficient data."
+        }
+      ],
+      "recap": [
+        "Read the system and axes before drawing an FBD",
+        "i,j,k and vector columns encode the same components",
+        "Substitute back and check units, signs, and data sufficiency"
+      ],
+      "exitCheck": [
+        {
+          "question": "What comes first, before writing equations?",
+          "hint": "Show the body and external forces.",
+          "solution": "Isolate the system, draw its FBD, and define axes.",
+          "review": "Start with the diagram and system boundary.",
+          "outcome": "Draw an FBD with axes"
+        },
+        {
+          "question": "How does i,j,k notation differ from a column vector?",
+          "hint": "Compare components axis by axis.",
+          "solution": "The physical component values are the same; only the representation differs.",
+          "review": "Check each component and sign.",
+          "outcome": "Convert vector representations"
+        },
+        {
+          "question": "Name two checks for a final answer.",
+          "hint": "Units and the original equation.",
+          "solution": "Check units/dimensions and substitute into the original equation; also verify direction and plausibility.",
+          "review": "Perform dimensional and substitution checks.",
+          "outcome": "Verify a result"
+        }
+      ],
+      "verification": [
+        {
+          "item": "Independently recompute the example by substitution and check units/signs.",
+          "method": "Cross-check components in i,j,k notation against the vector-column form."
+        }
+      ]
+    },
+    "sourceReview": {
+      "syllabusChecked": false,
+      "weeklyMaterialChecked": false,
+      "officialDocsReferenced": false,
+      "officialDocsVerified": false,
+      "keepDraft": true,
+      "webReviewPending": false,
+      "verifiedSources": [
+        "Local Engineering Mechanics chapter PDFs (TH and EN), supplied in Shared/Transfers/generated; syllabus/week-by-week alignment remains to be confirmed."
+      ],
+      "notes": "Keep Draft until Henry verifies import/render and checks the source PDFs against chapter-specific details; calculations are worked examples and independently checked by substitution. Controls are specification-only."
+    }
+  },
+  {
+    "id": "particle-kinematics",
+    "subjectId": "engineering-mechanics",
+    "group": "dynamics",
+    "number": 8,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Engineering Mechanics: Statics and Dynamics — course chapter handouts (TH/EN)",
+        "url": "",
+        "scope": "จลนศาสตร์อนุภาค; vector/FBD model and worked calculation."
+      }
+    ],
+    "visualSpec": {
+      "type": "fbd-vector-model",
+      "controls": [
+        {
+          "symbol": "F",
+          "label": "force magnitude (N)",
+          "min": 10,
+          "max": 300,
+          "step": 10,
+          "initial": 100
+        },
+        {
+          "symbol": "theta",
+          "label": "force angle (deg)",
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "initial": 30
+        },
+        {
+          "symbol": "L",
+          "label": "length / lever arm (m)",
+          "min": 0.1,
+          "max": 2,
+          "step": 0.1,
+          "initial": 0.5
+        },
+        {
+          "symbol": "m",
+          "label": "mass (kg)",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "initial": 5
+        }
+      ],
+      "controlsMode": "specification-only",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"260\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"จลนศาสตร์อนุภาค schematic\"><rect width=\"640\" height=\"260\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"24\" y=\"30\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">จลนศาสตร์อนุภาค</text><line x1=\"70\" y1=\"210\" x2=\"580\" y2=\"210\" stroke=\"#94a3b8\"/><line x1=\"90\" y1=\"220\" x2=\"90\" y2=\"62\" stroke=\"#94a3b8\"/><text x=\"566\" y=\"229\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">x / process</text><text x=\"45\" y=\"70\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">y / value</text><circle cx=\"156\" cy=\"142\" r=\"13\" fill=\"#059669\"/><line x1=\"156\" y1=\"142\" x2=\"231\" y2=\"142\" stroke=\"#059669\" stroke-width=\"3\" marker-end=\"url(#a)\"/><line x1=\"156\" y1=\"142\" x2=\"156\" y2=\"84\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"236\" y=\"146\" font-family=\"monospace\" font-size=\"12\" fill=\"#059669\">Fx / load</text><text x=\"164\" y=\"89\" font-family=\"monospace\" font-size=\"12\" fill=\"#b91c1c\">Fy</text><rect x=\"355\" y=\"96\" width=\"155\" height=\"92\" rx=\"9\" fill=\"#fff\" stroke=\"#059669\" stroke-width=\"2\"/><text x=\"367\" y=\"119\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Model / check</text><text x=\"367\" y=\"143\" font-family=\"monospace\" font-size=\"10\" fill=\"#334155\">v=dx/dt; a=dv/dt</text><text x=\"367\" y=\"166\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">x=14 m, v=11 m/s, a=</text><rect x=\"24\" y=\"232\" width=\"592\" height=\"18\" rx=\"5\" fill=\"#eff6ff\"/><text x=\"35\" y=\"245\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#1e3a8a\">x(t)=2t²+3t m ที่ t=2 s</text><defs><marker id=\"a\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0 0L7 3.5L0 7Z\" fill=\"#059669\"/></marker></defs></svg>"
+    },
+    "th": {
+      "title": "จลนศาสตร์อนุภาค",
+      "subtitle": "Statics / Dynamics · อ่านรูป → FBD → ตั้งสมการ → ตรวจหน่วย",
+      "hook": "บรรยายตำแหน่ง ความเร็ว และความเร่ง โดยยังไม่ถามว่าแรงใดทำให้เกิดการเคลื่อนที่ โจทย์นำร่อง: x(t)=2t²+3t m ที่ t=2 s ต้องหา x=14 m, v=11 m/s, a=4 m/s² อย่างไร?",
+      "outcomes": [
+        "วาด FBD หรือแผนภาพการเคลื่อนที่พร้อมแกนและทิศบวกได้",
+        "แปลงรูปเป็นสมการเวกเตอร์และสมการองค์ประกอบได้",
+        "ตรวจคำตอบด้วยหน่วย เครื่องหมาย และสมดุล/กฎการเคลื่อนที่ได้"
+      ],
+      "prerequisites": [
+        {
+          "question": "แตกเวกเตอร์ขนาด 10 N ที่ทำมุม 30° จาก +x ได้ Fx,Fy เท่าไร?",
+          "explanation": "Fx=10cos30°≈8.66 N และ Fy=10sin30°=5 N; ถ้าทิศลง องค์ประกอบ y ต้องติดลบ."
+        },
+        {
+          "question": "เวกเตอร์ตำแหน่งต้องเริ่มจากจุดอ้างอิงใด?",
+          "explanation": "ระบุจุดเริ่มและจุดปลายชัดเจน เช่น r_B/A จาก A ไป B เพื่อให้ทิศเครื่องหมายไม่กำกวม."
+        }
+      ],
+      "intuition": [
+        "บรรยายตำแหน่ง ความเร็ว และความเร่ง โดยยังไม่ถามว่าแรงใดทำให้เกิดการเคลื่อนที่",
+        "ภาพเป็นแผนผัง ไม่จำเป็นต้องวาดตามสัดส่วน; ใช้ค่าระยะและมุมที่โจทย์ระบุเท่านั้น."
+      ],
+      "glossary": [
+        {
+          "term": "FBD",
+          "meaning": "แผนภาพวัตถุอิสระ: วัตถุที่แยกแล้วพร้อมแรงภายนอก/แรงรองรับ"
+        },
+        {
+          "term": "i, j, k",
+          "meaning": "เวกเตอร์หน่วยตามแกน x,y,z; ไม่มีหน่วย"
+        },
+        {
+          "term": "Linear Algebra",
+          "meaning": "แทนองค์ประกอบเวกเตอร์ด้วยคอลัมน์และจัดสมการหลายตัวไม่ทราบค่าเป็น Ax=b"
+        },
+        {
+          "term": "ΣF, ΣM",
+          "meaning": "ผลรวมแรง หน่วย N; ผลรวมโมเมนต์ หน่วย N·m. ตำแหน่ง x; ความเร็ว v; ความเร่ง a"
+        }
+      ],
+      "model": [
+        {
+          "heading": "1) เลือกระบบและ FBD",
+          "body": "แยกวัตถุที่สนใจ วาดแรงภายนอกและแรงรองรับครบ พร้อมกำหนดแกน x,y และเครื่องหมายก่อนคำนวณ; อย่าเพิ่มแรงภายในที่ไม่กระทำบนวัตถุอิสระ."
+        },
+        {
+          "heading": "2) เขียนแบบองค์ประกอบและแบบ Linear Algebra",
+          "body": "วิธี i,j,k: F=Fx i+Fy j. วิธี Linear Algebra ใช้คอลัมน์ f=[Fx,Fy]ᵀ; นำแรงหลายแรงมาต่อเป็นเมทริกซ์สมการ Af=b เพื่อแก้พร้อมกัน. ทั้งสองวิธีเป็นข้อมูลเดียวกัน แต่รูปเมทริกซ์ช่วยจัดระบบหลายตัวไม่ทราบค่า. สมการหลัก: v=dx/dt; a=dv/dt."
+        }
+      ],
+      "visual": {
+        "axes": "ภาพ FBD แสดงแกน x,y,z ตามบท; ลูกศรแรงมีทิศและหน่วยชัดเจน; กล่องข้างแสดงสมการและคำตอบตัวอย่าง.",
+        "controls": "ปรับขนาดแรง/มุม/ระยะที่กำหนด; สลับดูองค์ประกอบ i,j,k กับคอลัมน์เวกเตอร์และเมทริกซ์; controls เป็นสเปกเท่านั้น.",
+        "predict": "ก่อนแก้: แรงใดมีองค์ประกอบติดลบ และสมการใดใช้ตรวจคำตอบ?",
+        "observe": "ตัวอย่าง: x(t)=2t²+3t m ที่ t=2 s; คำนวณได้ x=14 m, v=11 m/s, a=4 m/s²; ตรวจทิศ หน่วย และสมการ v=dx/dt; a=dv/dt.",
+        "alt": "FBD สำรองมีแกน x,y, ลูกศรแรงที่กำกับองค์ประกอบ และกรอบสมการ v=dx/dt; a=dv/dt."
+      },
+      "workedExamples": [
+        {
+          "question": "x(t)=2t²+3t m ที่ t=2 s",
+          "steps": [
+            "กำหนดระบบ SI และแกน; แยกข้อมูลที่รู้: x(t)=2t²+3t m ที่ t=2 s.",
+            "เลือกแบบจำลองและเขียนสมการ: v=dx/dt; a=dv/dt.",
+            "แยกองค์ประกอบตามแกนและแทนเฉพาะข้อมูลที่โจทย์ให้; รักษาเครื่องหมายตามทิศลูกศร.",
+            "แก้ได้ x=14 m, v=11 m/s, a=4 m/s².",
+            "ตรวจย้อนกลับ: ใส่คำตอบในสมการเดิม ตรวจหน่วยและความสมเหตุสมผล; ถ้าสมการไม่ครบให้ระบุข้อมูลที่ยังขาด ไม่เดาค่า."
+          ],
+          "answer": "x=14 m, v=11 m/s, a=4 m/s²",
+          "check": "หน่วยผลลัพธ์ m, s; ตรวจสมการ v=dx/dt; a=dv/dt และทิศแกนอีกครั้ง."
+        },
+        {
+          "question": "เปรียบเทียบการเขียน i,j,k กับ Linear Algebra สำหรับแรงตัวอย่างเดียวกัน",
+          "steps": [
+            "เขียน F=Fx i+Fy j(+Fz k) โดยกำหนดองค์ประกอบพร้อมเครื่องหมาย.",
+            "เขียนคอลัมน์ f=[Fx,Fy(,Fz)]ᵀ ด้วยตัวเลขชุดเดียวกัน.",
+            "เทียบสมาชิกทีละแถว: ค่าและเครื่องหมายต้องตรงกัน; ถ้ามีหลายแรงให้บวกคอลัมน์หรือจัดเป็นเมทริกซ์.",
+            "นำองค์ประกอบไปแทนในสมการสมดุล/จลนศาสตร์ของบท."
+          ],
+          "answer": "ได้องค์ประกอบเดียวกัน; ต่างกันที่รูปเขียนและความสะดวกในการจัดสมการหลายตัวแปร.",
+          "check": "ตรวจมิติของเวกเตอร์ให้ตรงจำนวนแกน และตรวจเครื่องหมายตาม FBD."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "เริ่มแทนค่าก่อนกำหนดแกนหรือทิศแรง",
+          "correction": "วาด FBD และกำหนดแกนบวกก่อน แล้วค่อยเขียนองค์ประกอบ."
+        },
+        {
+          "mistake": "คิดว่า i,j,k กับเวกเตอร์คอลัมน์เป็นคนละฟิสิกส์",
+          "correction": "ทั้งคู่บันทึกองค์ประกอบเดียวกัน; คอลัมน์เหมาะกับการประกอบเป็นระบบสมการ."
+        },
+        {
+          "mistake": "ละเลยหน่วยหรือใช้ระยะแขนไม่ตั้งฉาก",
+          "correction": "ตรวจหน่วยทุกบรรทัด และโมเมนต์ใช้ r×F หรือระยะตั้งฉากเท่านั้น."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "ถ้าแรงชี้ลงในแกน y ที่บวกชี้ขึ้น เครื่องหมายของ Fy คืออะไร?",
+          "hint": "ตามแกนที่กำหนด ไม่ใช่ตามตำแหน่งในภาพ",
+          "solution": [
+            "ทิศลงตรงข้ามกับ +y",
+            "ดังนั้น Fy มีเครื่องหมายลบ"
+          ],
+          "answer": "Fy<0"
+        },
+        {
+          "level": "Calculate",
+          "question": "ใช้ข้อมูลตัวอย่าง x(t)=2t²+3t m ที่ t=2 s คำนวณ/ตรวจค่า x=14 m, v=11 m/s, a=4 m/s²",
+          "hint": "เริ่มจาก FBD แล้วใช้สมการใน model",
+          "solution": [
+            "จัดสมการ v=dx/dt; a=dv/dt",
+            "แทนค่าตัวอย่างและได้ x=14 m, v=11 m/s, a=4 m/s²"
+          ],
+          "answer": "x=14 m, v=11 m/s, a=4 m/s²"
+        },
+        {
+          "level": "Apply",
+          "question": "มีข้อมูลไม่พอหาค่าปฏิกิริยาทุกตัวหรือไม่? บอกสิ่งที่ควรตรวจเป็นอันดับแรก",
+          "hint": "นับตัวไม่ทราบค่าและสมการอิสระหลังวาด FBD",
+          "solution": [
+            "นับแรงปฏิกิริยาที่ไม่ทราบและสมการสมดุลอิสระ",
+            "ถ้าสมการไม่พอ ต้องมีข้อจำกัด/ข้อมูลเพิ่ม หรือระบุว่าเป็นระบบสถิตเกินกำหนด"
+          ],
+          "answer": "เปรียบเทียบจำนวนตัวไม่ทราบค่ากับสมการอิสระ; อย่าอ้างคำตอบเอกลักษณ์เมื่อข้อมูลไม่พอ"
+        }
+      ],
+      "recap": [
+        "อ่านระบบและแกนก่อนวาด FBD",
+        "i,j,k และเวกเตอร์คอลัมน์เป็นการเขียนองค์ประกอบเดียวกัน",
+        "แทนกลับ ตรวจหน่วย เครื่องหมาย และความครบของข้อมูล"
+      ],
+      "exitCheck": [
+        {
+          "question": "ขั้นแรกก่อนเขียนสมการคืออะไร?",
+          "hint": "แสดงวัตถุและแรงภายนอก",
+          "solution": "แยกระบบ วาด FBD และกำหนดแกน",
+          "review": "เริ่มจากภาพและระบบก่อนคำนวณ",
+          "outcome": "วาด FBD พร้อมแกนได้"
+        },
+        {
+          "question": "เวกเตอร์แรงแบบ i,j,k ต่างจากคอลัมน์อย่างไร?",
+          "hint": "เทียบองค์ประกอบตามแถว",
+          "solution": "ค่าทางกายภาพเหมือนกัน; ต่างรูปแทน",
+          "review": "ตรวจองค์ประกอบและเครื่องหมายทีละแกน",
+          "outcome": "แปลงรูปแทนเวกเตอร์ได้"
+        },
+        {
+          "question": "ตรวจคำตอบสุดท้ายอย่างน้อยสองอย่างอะไร?",
+          "hint": "หน่วยและสมการเดิม",
+          "solution": "หน่วย/มิติและการแทนกลับในสมการ พร้อมตรวจทิศ/ความสมเหตุสมผล",
+          "review": "ทำ dimensional check และ substitution check",
+          "outcome": "ตรวจคำตอบย้อนกลับได้"
+        }
+      ],
+      "verification": [
+        {
+          "item": "คำนวณตัวอย่างซ้ำโดยแทนกลับในสมการ governing และตรวจหน่วย/เครื่องหมาย",
+          "method": "ตรวจเชิงอิสระด้วยองค์ประกอบและเวกเตอร์คอลัมน์; คำตอบต้องตรงกัน"
+        }
+      ]
+    },
+    "en": {
+      "title": "Particle Kinematics",
+      "subtitle": "Statics / Dynamics · Read the diagram → FBD → equations → unit check",
+      "hook": "Describe position, velocity, and acceleration without yet asking which force causes the motion. Example: x(t)=2t²+3t m ที่ t=2 s. How do we obtain x=14 m, v=11 m/s, a=4 m/s²?",
+      "outcomes": [
+        "Draw an FBD or motion diagram with axes and positive directions",
+        "Translate the diagram into vector and component equations",
+        "Check units, signs, and equilibrium or motion laws"
+      ],
+      "prerequisites": [
+        {
+          "question": "Resolve a 10 N vector at 30° from +x into Fx,Fy.",
+          "explanation": "Fx=10cos30°≈8.66 N and Fy=10sin30°=5 N; a downward direction makes y negative."
+        },
+        {
+          "question": "From which reference point should a position vector start?",
+          "explanation": "Name its start and end, e.g. r_B/A from A to B, so direction and signs are unambiguous."
+        }
+      ],
+      "intuition": [
+        "Describe position, velocity, and acceleration without yet asking which force causes the motion.",
+        "A diagram is a model, not necessarily to scale; use only stated distances and angles."
+      ],
+      "glossary": [
+        {
+          "term": "FBD",
+          "meaning": "Free-body diagram: an isolated body with its external and support forces"
+        },
+        {
+          "term": "i, j, k",
+          "meaning": "Unit vectors along x,y,z; dimensionless"
+        },
+        {
+          "term": "Linear Algebra",
+          "meaning": "Represent vector components as columns and organize coupled unknowns as Ax=b"
+        },
+        {
+          "term": "ΣF, ΣM",
+          "meaning": "Resultant force in N; resultant moment in N·m. ตำแหน่ง x; ความเร็ว v; ความเร่ง a"
+        }
+      ],
+      "model": [
+        {
+          "heading": "1) System and FBD",
+          "body": "Isolate the body, draw every external and support force, and set x,y axes and signs before calculation; do not add internal forces that do not act on the free body."
+        },
+        {
+          "heading": "2) Components and Linear Algebra",
+          "body": "i,j,k form: F=Fx i+Fy j. Linear Algebra form: f=[Fx,Fy]ᵀ; stack forces into A x=b to solve several unknowns together. Both encode the same vector; the matrix form organizes coupled unknowns. Governing relation: v=dx/dt; a=dv/dt."
+        }
+      ],
+      "visual": {
+        "axes": "FBD axes x,y,z as relevant; force arrows carry direction and units; adjacent panel shows the equation and example result.",
+        "controls": "Adjust stated force/angle/distance; switch between i,j,k components and vector-column/matrix form; controls are specification only.",
+        "predict": "Before solving: which component is negative, and which equation checks the result?",
+        "observe": "Example: x(t)=2t²+3t m ที่ t=2 s; the result is x=14 m, v=11 m/s, a=4 m/s²; check direction, units, and v=dx/dt; a=dv/dt.",
+        "alt": "Fallback FBD shows x,y axes, labeled force components, and the equation v=dx/dt; a=dv/dt."
+      },
+      "workedExamples": [
+        {
+          "question": "x(t)=2t²+3t m ที่ t=2 s",
+          "steps": [
+            "Set SI units and axes; list the known information: x(t)=2t²+3t m ที่ t=2 s.",
+            "Choose the model and write v=dx/dt; a=dv/dt.",
+            "Resolve components and substitute only given data; preserve signs from the arrows.",
+            "Solve to obtain x=14 m, v=11 m/s, a=4 m/s².",
+            "Back-substitute into the original equation and check units and plausibility; state missing data instead of inventing values."
+          ],
+          "answer": "x=14 m, v=11 m/s, a=4 m/s²",
+          "check": "The result uses m, s; recheck v=dx/dt; a=dv/dt and axis directions."
+        },
+        {
+          "question": "Compare i,j,k notation with Linear Algebra for the same force example.",
+          "steps": [
+            "Write F=Fx i+Fy j(+Fz k), including component signs.",
+            "Write the column f=[Fx,Fy(,Fz)]ᵀ with the same values.",
+            "Compare entries row by row; stack columns or equations when several unknowns are coupled.",
+            "Substitute the components into the chapter’s equilibrium or kinematics equations."
+          ],
+          "answer": "The components are identical; only the notation and convenience for organizing multiple unknowns differ.",
+          "check": "Check vector dimension against the number of axes and verify signs against the FBD."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Substituting before setting axes or force directions",
+          "correction": "Draw the FBD and define positive axes first."
+        },
+        {
+          "mistake": "Treating i,j,k and a vector column as different physics",
+          "correction": "Both encode the same components; columns are convenient for systems of equations."
+        },
+        {
+          "mistake": "Ignoring units or using a nonperpendicular moment arm",
+          "correction": "Check units at every step; use r×F or a perpendicular lever arm for moments."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "If a force points downward while +y points upward, what is the sign of Fy?",
+          "hint": "Use the defined axis, not the page position.",
+          "solution": [
+            "Down is opposite to +y.",
+            "Therefore Fy is negative."
+          ],
+          "answer": "Fy<0"
+        },
+        {
+          "level": "Calculate",
+          "question": "Use the example x(t)=2t²+3t m ที่ t=2 s to calculate/check x=14 m, v=11 m/s, a=4 m/s².",
+          "hint": "Start with the FBD and use the model equation.",
+          "solution": [
+            "Set up v=dx/dt; a=dv/dt",
+            "Substitute the example data to obtain x=14 m, v=11 m/s, a=4 m/s²"
+          ],
+          "answer": "x=14 m, v=11 m/s, a=4 m/s²"
+        },
+        {
+          "level": "Apply",
+          "question": "Could the data be insufficient to find every support reaction? What should be checked first?",
+          "hint": "Count unknowns and independent equations after drawing the FBD.",
+          "solution": [
+            "Count unknown reactions and independent equilibrium equations.",
+            "If equations are insufficient, more constraints/data are needed or the system is statically indeterminate."
+          ],
+          "answer": "Compare unknowns with independent equations; do not claim a unique answer from insufficient data."
+        }
+      ],
+      "recap": [
+        "Read the system and axes before drawing an FBD",
+        "i,j,k and vector columns encode the same components",
+        "Substitute back and check units, signs, and data sufficiency"
+      ],
+      "exitCheck": [
+        {
+          "question": "What comes first, before writing equations?",
+          "hint": "Show the body and external forces.",
+          "solution": "Isolate the system, draw its FBD, and define axes.",
+          "review": "Start with the diagram and system boundary.",
+          "outcome": "Draw an FBD with axes"
+        },
+        {
+          "question": "How does i,j,k notation differ from a column vector?",
+          "hint": "Compare components axis by axis.",
+          "solution": "The physical component values are the same; only the representation differs.",
+          "review": "Check each component and sign.",
+          "outcome": "Convert vector representations"
+        },
+        {
+          "question": "Name two checks for a final answer.",
+          "hint": "Units and the original equation.",
+          "solution": "Check units/dimensions and substitute into the original equation; also verify direction and plausibility.",
+          "review": "Perform dimensional and substitution checks.",
+          "outcome": "Verify a result"
+        }
+      ],
+      "verification": [
+        {
+          "item": "Independently recompute the example by substitution and check units/signs.",
+          "method": "Cross-check components in i,j,k notation against the vector-column form."
+        }
+      ]
+    },
+    "sourceReview": {
+      "syllabusChecked": false,
+      "weeklyMaterialChecked": false,
+      "officialDocsReferenced": false,
+      "officialDocsVerified": false,
+      "keepDraft": true,
+      "webReviewPending": false,
+      "verifiedSources": [
+        "Local Engineering Mechanics chapter PDFs (TH and EN), supplied in Shared/Transfers/generated; syllabus/week-by-week alignment remains to be confirmed."
+      ],
+      "notes": "Keep Draft until Henry verifies import/render and checks the source PDFs against chapter-specific details; calculations are worked examples and independently checked by substitution. Controls are specification-only."
+    }
+  },
+  {
+    "id": "rigid-body-kinematics",
+    "subjectId": "engineering-mechanics",
+    "group": "dynamics",
+    "number": 9,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Engineering Mechanics: Statics and Dynamics — course chapter handouts (TH/EN)",
+        "url": "",
+        "scope": "จลนศาสตร์วัตถุแข็งเกร็ง; vector/FBD model and worked calculation."
+      }
+    ],
+    "visualSpec": {
+      "type": "fbd-vector-model",
+      "controls": [
+        {
+          "symbol": "F",
+          "label": "force magnitude (N)",
+          "min": 10,
+          "max": 300,
+          "step": 10,
+          "initial": 100
+        },
+        {
+          "symbol": "theta",
+          "label": "force angle (deg)",
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "initial": 30
+        },
+        {
+          "symbol": "L",
+          "label": "length / lever arm (m)",
+          "min": 0.1,
+          "max": 2,
+          "step": 0.1,
+          "initial": 0.5
+        },
+        {
+          "symbol": "m",
+          "label": "mass (kg)",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "initial": 5
+        }
+      ],
+      "controlsMode": "specification-only",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"260\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"จลนศาสตร์วัตถุแข็งเกร็ง schematic\"><rect width=\"640\" height=\"260\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"24\" y=\"30\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">จลนศาสตร์วัตถุแข็งเกร็ง</text><line x1=\"70\" y1=\"210\" x2=\"580\" y2=\"210\" stroke=\"#94a3b8\"/><line x1=\"90\" y1=\"220\" x2=\"90\" y2=\"62\" stroke=\"#94a3b8\"/><text x=\"566\" y=\"229\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">x / process</text><text x=\"45\" y=\"70\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">y / value</text><circle cx=\"120\" cy=\"146\" r=\"13\" fill=\"#7c3aed\"/><line x1=\"120\" y1=\"146\" x2=\"195\" y2=\"146\" stroke=\"#7c3aed\" stroke-width=\"3\" marker-end=\"url(#a)\"/><line x1=\"120\" y1=\"146\" x2=\"120\" y2=\"88\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"200\" y=\"150\" font-family=\"monospace\" font-size=\"12\" fill=\"#7c3aed\">Fx / load</text><text x=\"128\" y=\"93\" font-family=\"monospace\" font-size=\"12\" fill=\"#b91c1c\">Fy</text><rect x=\"345\" y=\"96\" width=\"155\" height=\"92\" rx=\"9\" fill=\"#fff\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"357\" y=\"119\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Model / check</text><text x=\"357\" y=\"143\" font-family=\"monospace\" font-size=\"10\" fill=\"#334155\">v_B=v_A+ω×r_B/A</text><text x=\"357\" y=\"166\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">v_B/A=(0,1.2,0) m/s</text><rect x=\"24\" y=\"232\" width=\"592\" height=\"18\" rx=\"5\" fill=\"#eff6ff\"/><text x=\"35\" y=\"245\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#1e3a8a\">ω=4 rad/s, r_B/A=(0.3,0,0) m</text><defs><marker id=\"a\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0 0L7 3.5L0 7Z\" fill=\"#7c3aed\"/></marker></defs></svg>"
+    },
+    "th": {
+      "title": "จลนศาสตร์วัตถุแข็งเกร็ง",
+      "subtitle": "Statics / Dynamics · อ่านรูป → FBD → ตั้งสมการ → ตรวจหน่วย",
+      "hook": "การเคลื่อนที่ระนาบรวมการเลื่อนและหมุน; จุดบนวัตถุมีความเร็วสัมพันธ์กัน โจทย์นำร่อง: ω=4 rad/s, r_B/A=(0.3,0,0) m ต้องหา v_B/A=(0,1.2,0) m/s อย่างไร?",
+      "outcomes": [
+        "วาด FBD หรือแผนภาพการเคลื่อนที่พร้อมแกนและทิศบวกได้",
+        "แปลงรูปเป็นสมการเวกเตอร์และสมการองค์ประกอบได้",
+        "ตรวจคำตอบด้วยหน่วย เครื่องหมาย และสมดุล/กฎการเคลื่อนที่ได้"
+      ],
+      "prerequisites": [
+        {
+          "question": "แตกเวกเตอร์ขนาด 10 N ที่ทำมุม 30° จาก +x ได้ Fx,Fy เท่าไร?",
+          "explanation": "Fx=10cos30°≈8.66 N และ Fy=10sin30°=5 N; ถ้าทิศลง องค์ประกอบ y ต้องติดลบ."
+        },
+        {
+          "question": "เวกเตอร์ตำแหน่งต้องเริ่มจากจุดอ้างอิงใด?",
+          "explanation": "ระบุจุดเริ่มและจุดปลายชัดเจน เช่น r_B/A จาก A ไป B เพื่อให้ทิศเครื่องหมายไม่กำกวม."
+        }
+      ],
+      "intuition": [
+        "การเคลื่อนที่ระนาบรวมการเลื่อนและหมุน; จุดบนวัตถุมีความเร็วสัมพันธ์กัน",
+        "ภาพเป็นแผนผัง ไม่จำเป็นต้องวาดตามสัดส่วน; ใช้ค่าระยะและมุมที่โจทย์ระบุเท่านั้น."
+      ],
+      "glossary": [
+        {
+          "term": "FBD",
+          "meaning": "แผนภาพวัตถุอิสระ: วัตถุที่แยกแล้วพร้อมแรงภายนอก/แรงรองรับ"
+        },
+        {
+          "term": "i, j, k",
+          "meaning": "เวกเตอร์หน่วยตามแกน x,y,z; ไม่มีหน่วย"
+        },
+        {
+          "term": "Linear Algebra",
+          "meaning": "แทนองค์ประกอบเวกเตอร์ด้วยคอลัมน์และจัดสมการหลายตัวไม่ทราบค่าเป็น Ax=b"
+        },
+        {
+          "term": "ΣF, ΣM",
+          "meaning": "ผลรวมแรง หน่วย N; ผลรวมโมเมนต์ หน่วย N·m. ω: อัตราเร็วเชิงมุม; r: เวกเตอร์ระหว่างจุด"
+        }
+      ],
+      "model": [
+        {
+          "heading": "1) เลือกระบบและ FBD",
+          "body": "แยกวัตถุที่สนใจ วาดแรงภายนอกและแรงรองรับครบ พร้อมกำหนดแกน x,y และเครื่องหมายก่อนคำนวณ; อย่าเพิ่มแรงภายในที่ไม่กระทำบนวัตถุอิสระ."
+        },
+        {
+          "heading": "2) เขียนแบบองค์ประกอบและแบบ Linear Algebra",
+          "body": "วิธี i,j,k: F=Fx i+Fy j. วิธี Linear Algebra ใช้คอลัมน์ f=[Fx,Fy]ᵀ; นำแรงหลายแรงมาต่อเป็นเมทริกซ์สมการ Af=b เพื่อแก้พร้อมกัน. ทั้งสองวิธีเป็นข้อมูลเดียวกัน แต่รูปเมทริกซ์ช่วยจัดระบบหลายตัวไม่ทราบค่า. สมการหลัก: v_B=v_A+ω×r_B/A."
+        }
+      ],
+      "visual": {
+        "axes": "ภาพ FBD แสดงแกน x,y,z ตามบท; ลูกศรแรงมีทิศและหน่วยชัดเจน; กล่องข้างแสดงสมการและคำตอบตัวอย่าง.",
+        "controls": "ปรับขนาดแรง/มุม/ระยะที่กำหนด; สลับดูองค์ประกอบ i,j,k กับคอลัมน์เวกเตอร์และเมทริกซ์; controls เป็นสเปกเท่านั้น.",
+        "predict": "ก่อนแก้: แรงใดมีองค์ประกอบติดลบ และสมการใดใช้ตรวจคำตอบ?",
+        "observe": "ตัวอย่าง: ω=4 rad/s, r_B/A=(0.3,0,0) m; คำนวณได้ v_B/A=(0,1.2,0) m/s; ตรวจทิศ หน่วย และสมการ v_B=v_A+ω×r_B/A.",
+        "alt": "FBD สำรองมีแกน x,y, ลูกศรแรงที่กำกับองค์ประกอบ และกรอบสมการ v_B=v_A+ω×r_B/A."
+      },
+      "workedExamples": [
+        {
+          "question": "ω=4 rad/s, r_B/A=(0.3,0,0) m",
+          "steps": [
+            "กำหนดระบบ SI และแกน; แยกข้อมูลที่รู้: ω=4 rad/s, r_B/A=(0.3,0,0) m.",
+            "เลือกแบบจำลองและเขียนสมการ: v_B=v_A+ω×r_B/A.",
+            "แยกองค์ประกอบตามแกนและแทนเฉพาะข้อมูลที่โจทย์ให้; รักษาเครื่องหมายตามทิศลูกศร.",
+            "แก้ได้ v_B/A=(0,1.2,0) m/s.",
+            "ตรวจย้อนกลับ: ใส่คำตอบในสมการเดิม ตรวจหน่วยและความสมเหตุสมผล; ถ้าสมการไม่ครบให้ระบุข้อมูลที่ยังขาด ไม่เดาค่า."
+          ],
+          "answer": "v_B/A=(0,1.2,0) m/s",
+          "check": "หน่วยผลลัพธ์ rad/s, m/s; ตรวจสมการ v_B=v_A+ω×r_B/A และทิศแกนอีกครั้ง."
+        },
+        {
+          "question": "เปรียบเทียบการเขียน i,j,k กับ Linear Algebra สำหรับแรงตัวอย่างเดียวกัน",
+          "steps": [
+            "เขียน F=Fx i+Fy j(+Fz k) โดยกำหนดองค์ประกอบพร้อมเครื่องหมาย.",
+            "เขียนคอลัมน์ f=[Fx,Fy(,Fz)]ᵀ ด้วยตัวเลขชุดเดียวกัน.",
+            "เทียบสมาชิกทีละแถว: ค่าและเครื่องหมายต้องตรงกัน; ถ้ามีหลายแรงให้บวกคอลัมน์หรือจัดเป็นเมทริกซ์.",
+            "นำองค์ประกอบไปแทนในสมการสมดุล/จลนศาสตร์ของบท."
+          ],
+          "answer": "ได้องค์ประกอบเดียวกัน; ต่างกันที่รูปเขียนและความสะดวกในการจัดสมการหลายตัวแปร.",
+          "check": "ตรวจมิติของเวกเตอร์ให้ตรงจำนวนแกน และตรวจเครื่องหมายตาม FBD."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "เริ่มแทนค่าก่อนกำหนดแกนหรือทิศแรง",
+          "correction": "วาด FBD และกำหนดแกนบวกก่อน แล้วค่อยเขียนองค์ประกอบ."
+        },
+        {
+          "mistake": "คิดว่า i,j,k กับเวกเตอร์คอลัมน์เป็นคนละฟิสิกส์",
+          "correction": "ทั้งคู่บันทึกองค์ประกอบเดียวกัน; คอลัมน์เหมาะกับการประกอบเป็นระบบสมการ."
+        },
+        {
+          "mistake": "ละเลยหน่วยหรือใช้ระยะแขนไม่ตั้งฉาก",
+          "correction": "ตรวจหน่วยทุกบรรทัด และโมเมนต์ใช้ r×F หรือระยะตั้งฉากเท่านั้น."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "ถ้าแรงชี้ลงในแกน y ที่บวกชี้ขึ้น เครื่องหมายของ Fy คืออะไร?",
+          "hint": "ตามแกนที่กำหนด ไม่ใช่ตามตำแหน่งในภาพ",
+          "solution": [
+            "ทิศลงตรงข้ามกับ +y",
+            "ดังนั้น Fy มีเครื่องหมายลบ"
+          ],
+          "answer": "Fy<0"
+        },
+        {
+          "level": "Calculate",
+          "question": "ใช้ข้อมูลตัวอย่าง ω=4 rad/s, r_B/A=(0.3,0,0) m คำนวณ/ตรวจค่า v_B/A=(0,1.2,0) m/s",
+          "hint": "เริ่มจาก FBD แล้วใช้สมการใน model",
+          "solution": [
+            "จัดสมการ v_B=v_A+ω×r_B/A",
+            "แทนค่าตัวอย่างและได้ v_B/A=(0,1.2,0) m/s"
+          ],
+          "answer": "v_B/A=(0,1.2,0) m/s"
+        },
+        {
+          "level": "Apply",
+          "question": "มีข้อมูลไม่พอหาค่าปฏิกิริยาทุกตัวหรือไม่? บอกสิ่งที่ควรตรวจเป็นอันดับแรก",
+          "hint": "นับตัวไม่ทราบค่าและสมการอิสระหลังวาด FBD",
+          "solution": [
+            "นับแรงปฏิกิริยาที่ไม่ทราบและสมการสมดุลอิสระ",
+            "ถ้าสมการไม่พอ ต้องมีข้อจำกัด/ข้อมูลเพิ่ม หรือระบุว่าเป็นระบบสถิตเกินกำหนด"
+          ],
+          "answer": "เปรียบเทียบจำนวนตัวไม่ทราบค่ากับสมการอิสระ; อย่าอ้างคำตอบเอกลักษณ์เมื่อข้อมูลไม่พอ"
+        }
+      ],
+      "recap": [
+        "อ่านระบบและแกนก่อนวาด FBD",
+        "i,j,k และเวกเตอร์คอลัมน์เป็นการเขียนองค์ประกอบเดียวกัน",
+        "แทนกลับ ตรวจหน่วย เครื่องหมาย และความครบของข้อมูล"
+      ],
+      "exitCheck": [
+        {
+          "question": "ขั้นแรกก่อนเขียนสมการคืออะไร?",
+          "hint": "แสดงวัตถุและแรงภายนอก",
+          "solution": "แยกระบบ วาด FBD และกำหนดแกน",
+          "review": "เริ่มจากภาพและระบบก่อนคำนวณ",
+          "outcome": "วาด FBD พร้อมแกนได้"
+        },
+        {
+          "question": "เวกเตอร์แรงแบบ i,j,k ต่างจากคอลัมน์อย่างไร?",
+          "hint": "เทียบองค์ประกอบตามแถว",
+          "solution": "ค่าทางกายภาพเหมือนกัน; ต่างรูปแทน",
+          "review": "ตรวจองค์ประกอบและเครื่องหมายทีละแกน",
+          "outcome": "แปลงรูปแทนเวกเตอร์ได้"
+        },
+        {
+          "question": "ตรวจคำตอบสุดท้ายอย่างน้อยสองอย่างอะไร?",
+          "hint": "หน่วยและสมการเดิม",
+          "solution": "หน่วย/มิติและการแทนกลับในสมการ พร้อมตรวจทิศ/ความสมเหตุสมผล",
+          "review": "ทำ dimensional check และ substitution check",
+          "outcome": "ตรวจคำตอบย้อนกลับได้"
+        }
+      ],
+      "verification": [
+        {
+          "item": "คำนวณตัวอย่างซ้ำโดยแทนกลับในสมการ governing และตรวจหน่วย/เครื่องหมาย",
+          "method": "ตรวจเชิงอิสระด้วยองค์ประกอบและเวกเตอร์คอลัมน์; คำตอบต้องตรงกัน"
+        }
+      ]
+    },
+    "en": {
+      "title": "Rigid-Body Kinematics",
+      "subtitle": "Statics / Dynamics · Read the diagram → FBD → equations → unit check",
+      "hook": "Planar motion combines translation and rotation; velocities of points on a body are related. Example: ω=4 rad/s, r_B/A=(0.3,0,0) m. How do we obtain v_B/A=(0,1.2,0) m/s?",
+      "outcomes": [
+        "Draw an FBD or motion diagram with axes and positive directions",
+        "Translate the diagram into vector and component equations",
+        "Check units, signs, and equilibrium or motion laws"
+      ],
+      "prerequisites": [
+        {
+          "question": "Resolve a 10 N vector at 30° from +x into Fx,Fy.",
+          "explanation": "Fx=10cos30°≈8.66 N and Fy=10sin30°=5 N; a downward direction makes y negative."
+        },
+        {
+          "question": "From which reference point should a position vector start?",
+          "explanation": "Name its start and end, e.g. r_B/A from A to B, so direction and signs are unambiguous."
+        }
+      ],
+      "intuition": [
+        "Planar motion combines translation and rotation; velocities of points on a body are related.",
+        "A diagram is a model, not necessarily to scale; use only stated distances and angles."
+      ],
+      "glossary": [
+        {
+          "term": "FBD",
+          "meaning": "Free-body diagram: an isolated body with its external and support forces"
+        },
+        {
+          "term": "i, j, k",
+          "meaning": "Unit vectors along x,y,z; dimensionless"
+        },
+        {
+          "term": "Linear Algebra",
+          "meaning": "Represent vector components as columns and organize coupled unknowns as Ax=b"
+        },
+        {
+          "term": "ΣF, ΣM",
+          "meaning": "Resultant force in N; resultant moment in N·m. ω: อัตราเร็วเชิงมุม; r: เวกเตอร์ระหว่างจุด"
+        }
+      ],
+      "model": [
+        {
+          "heading": "1) System and FBD",
+          "body": "Isolate the body, draw every external and support force, and set x,y axes and signs before calculation; do not add internal forces that do not act on the free body."
+        },
+        {
+          "heading": "2) Components and Linear Algebra",
+          "body": "i,j,k form: F=Fx i+Fy j. Linear Algebra form: f=[Fx,Fy]ᵀ; stack forces into A x=b to solve several unknowns together. Both encode the same vector; the matrix form organizes coupled unknowns. Governing relation: v_B=v_A+ω×r_B/A."
+        }
+      ],
+      "visual": {
+        "axes": "FBD axes x,y,z as relevant; force arrows carry direction and units; adjacent panel shows the equation and example result.",
+        "controls": "Adjust stated force/angle/distance; switch between i,j,k components and vector-column/matrix form; controls are specification only.",
+        "predict": "Before solving: which component is negative, and which equation checks the result?",
+        "observe": "Example: ω=4 rad/s, r_B/A=(0.3,0,0) m; the result is v_B/A=(0,1.2,0) m/s; check direction, units, and v_B=v_A+ω×r_B/A.",
+        "alt": "Fallback FBD shows x,y axes, labeled force components, and the equation v_B=v_A+ω×r_B/A."
+      },
+      "workedExamples": [
+        {
+          "question": "ω=4 rad/s, r_B/A=(0.3,0,0) m",
+          "steps": [
+            "Set SI units and axes; list the known information: ω=4 rad/s, r_B/A=(0.3,0,0) m.",
+            "Choose the model and write v_B=v_A+ω×r_B/A.",
+            "Resolve components and substitute only given data; preserve signs from the arrows.",
+            "Solve to obtain v_B/A=(0,1.2,0) m/s.",
+            "Back-substitute into the original equation and check units and plausibility; state missing data instead of inventing values."
+          ],
+          "answer": "v_B/A=(0,1.2,0) m/s",
+          "check": "The result uses rad/s, m/s; recheck v_B=v_A+ω×r_B/A and axis directions."
+        },
+        {
+          "question": "Compare i,j,k notation with Linear Algebra for the same force example.",
+          "steps": [
+            "Write F=Fx i+Fy j(+Fz k), including component signs.",
+            "Write the column f=[Fx,Fy(,Fz)]ᵀ with the same values.",
+            "Compare entries row by row; stack columns or equations when several unknowns are coupled.",
+            "Substitute the components into the chapter’s equilibrium or kinematics equations."
+          ],
+          "answer": "The components are identical; only the notation and convenience for organizing multiple unknowns differ.",
+          "check": "Check vector dimension against the number of axes and verify signs against the FBD."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Substituting before setting axes or force directions",
+          "correction": "Draw the FBD and define positive axes first."
+        },
+        {
+          "mistake": "Treating i,j,k and a vector column as different physics",
+          "correction": "Both encode the same components; columns are convenient for systems of equations."
+        },
+        {
+          "mistake": "Ignoring units or using a nonperpendicular moment arm",
+          "correction": "Check units at every step; use r×F or a perpendicular lever arm for moments."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "If a force points downward while +y points upward, what is the sign of Fy?",
+          "hint": "Use the defined axis, not the page position.",
+          "solution": [
+            "Down is opposite to +y.",
+            "Therefore Fy is negative."
+          ],
+          "answer": "Fy<0"
+        },
+        {
+          "level": "Calculate",
+          "question": "Use the example ω=4 rad/s, r_B/A=(0.3,0,0) m to calculate/check v_B/A=(0,1.2,0) m/s.",
+          "hint": "Start with the FBD and use the model equation.",
+          "solution": [
+            "Set up v_B=v_A+ω×r_B/A",
+            "Substitute the example data to obtain v_B/A=(0,1.2,0) m/s"
+          ],
+          "answer": "v_B/A=(0,1.2,0) m/s"
+        },
+        {
+          "level": "Apply",
+          "question": "Could the data be insufficient to find every support reaction? What should be checked first?",
+          "hint": "Count unknowns and independent equations after drawing the FBD.",
+          "solution": [
+            "Count unknown reactions and independent equilibrium equations.",
+            "If equations are insufficient, more constraints/data are needed or the system is statically indeterminate."
+          ],
+          "answer": "Compare unknowns with independent equations; do not claim a unique answer from insufficient data."
+        }
+      ],
+      "recap": [
+        "Read the system and axes before drawing an FBD",
+        "i,j,k and vector columns encode the same components",
+        "Substitute back and check units, signs, and data sufficiency"
+      ],
+      "exitCheck": [
+        {
+          "question": "What comes first, before writing equations?",
+          "hint": "Show the body and external forces.",
+          "solution": "Isolate the system, draw its FBD, and define axes.",
+          "review": "Start with the diagram and system boundary.",
+          "outcome": "Draw an FBD with axes"
+        },
+        {
+          "question": "How does i,j,k notation differ from a column vector?",
+          "hint": "Compare components axis by axis.",
+          "solution": "The physical component values are the same; only the representation differs.",
+          "review": "Check each component and sign.",
+          "outcome": "Convert vector representations"
+        },
+        {
+          "question": "Name two checks for a final answer.",
+          "hint": "Units and the original equation.",
+          "solution": "Check units/dimensions and substitute into the original equation; also verify direction and plausibility.",
+          "review": "Perform dimensional and substitution checks.",
+          "outcome": "Verify a result"
+        }
+      ],
+      "verification": [
+        {
+          "item": "Independently recompute the example by substitution and check units/signs.",
+          "method": "Cross-check components in i,j,k notation against the vector-column form."
+        }
+      ]
+    },
+    "sourceReview": {
+      "syllabusChecked": false,
+      "weeklyMaterialChecked": false,
+      "officialDocsReferenced": false,
+      "officialDocsVerified": false,
+      "keepDraft": true,
+      "webReviewPending": false,
+      "verifiedSources": [
+        "Local Engineering Mechanics chapter PDFs (TH and EN), supplied in Shared/Transfers/generated; syllabus/week-by-week alignment remains to be confirmed."
+      ],
+      "notes": "Keep Draft until Henry verifies import/render and checks the source PDFs against chapter-specific details; calculations are worked examples and independently checked by substitution. Controls are specification-only."
+    }
+  },
+  {
+    "id": "particle-kinetics",
+    "subjectId": "engineering-mechanics",
+    "group": "dynamics",
+    "number": 10,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Engineering Mechanics: Statics and Dynamics — course chapter handouts (TH/EN)",
+        "url": "",
+        "scope": "จลนศาสตร์แรงของอนุภาค; vector/FBD model and worked calculation."
+      }
+    ],
+    "visualSpec": {
+      "type": "fbd-vector-model",
+      "controls": [
+        {
+          "symbol": "F",
+          "label": "force magnitude (N)",
+          "min": 10,
+          "max": 300,
+          "step": 10,
+          "initial": 100
+        },
+        {
+          "symbol": "theta",
+          "label": "force angle (deg)",
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "initial": 30
+        },
+        {
+          "symbol": "L",
+          "label": "length / lever arm (m)",
+          "min": 0.1,
+          "max": 2,
+          "step": 0.1,
+          "initial": 0.5
+        },
+        {
+          "symbol": "m",
+          "label": "mass (kg)",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "initial": 5
+        }
+      ],
+      "controlsMode": "specification-only",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"260\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"จลนศาสตร์แรงของอนุภาค schematic\"><rect width=\"640\" height=\"260\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"24\" y=\"30\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">จลนศาสตร์แรงของอนุภาค</text><line x1=\"70\" y1=\"210\" x2=\"580\" y2=\"210\" stroke=\"#94a3b8\"/><line x1=\"90\" y1=\"220\" x2=\"90\" y2=\"62\" stroke=\"#94a3b8\"/><text x=\"566\" y=\"229\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">x / process</text><text x=\"45\" y=\"70\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">y / value</text><circle cx=\"132\" cy=\"138\" r=\"13\" fill=\"#ea580c\"/><line x1=\"132\" y1=\"138\" x2=\"207\" y2=\"138\" stroke=\"#ea580c\" stroke-width=\"3\" marker-end=\"url(#a)\"/><line x1=\"132\" y1=\"138\" x2=\"132\" y2=\"80\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"212\" y=\"142\" font-family=\"monospace\" font-size=\"12\" fill=\"#ea580c\">Fx / load</text><text x=\"140\" y=\"85\" font-family=\"monospace\" font-size=\"12\" fill=\"#b91c1c\">Fy</text><rect x=\"365\" y=\"96\" width=\"155\" height=\"92\" rx=\"9\" fill=\"#fff\" stroke=\"#ea580c\" stroke-width=\"2\"/><text x=\"377\" y=\"119\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Model / check</text><text x=\"377\" y=\"143\" font-family=\"monospace\" font-size=\"10\" fill=\"#334155\">ΣF=ma; T1+ΣU1→2=T2</text><text x=\"377\" y=\"166\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">a=4 m/s², v=12 m/s</text><rect x=\"24\" y=\"232\" width=\"592\" height=\"18\" rx=\"5\" fill=\"#eff6ff\"/><text x=\"35\" y=\"245\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#1e3a8a\">m=5 kg, แรงลัพธ์ 20 N จากหยุดนิ่งนาน 3 s</text><defs><marker id=\"a\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0 0L7 3.5L0 7Z\" fill=\"#ea580c\"/></marker></defs></svg>"
+    },
+    "th": {
+      "title": "จลนศาสตร์แรงของอนุภาค",
+      "subtitle": "Statics / Dynamics · อ่านรูป → FBD → ตั้งสมการ → ตรวจหน่วย",
+      "hook": "เชื่อมแรงลัพธ์กับการเปลี่ยนความเร็วผ่านกฎข้อสองของนิวตัน โจทย์นำร่อง: m=5 kg, แรงลัพธ์ 20 N จากหยุดนิ่งนาน 3 s ต้องหา a=4 m/s², v=12 m/s อย่างไร?",
+      "outcomes": [
+        "วาด FBD หรือแผนภาพการเคลื่อนที่พร้อมแกนและทิศบวกได้",
+        "แปลงรูปเป็นสมการเวกเตอร์และสมการองค์ประกอบได้",
+        "ตรวจคำตอบด้วยหน่วย เครื่องหมาย และสมดุล/กฎการเคลื่อนที่ได้"
+      ],
+      "prerequisites": [
+        {
+          "question": "แตกเวกเตอร์ขนาด 10 N ที่ทำมุม 30° จาก +x ได้ Fx,Fy เท่าไร?",
+          "explanation": "Fx=10cos30°≈8.66 N และ Fy=10sin30°=5 N; ถ้าทิศลง องค์ประกอบ y ต้องติดลบ."
+        },
+        {
+          "question": "เวกเตอร์ตำแหน่งต้องเริ่มจากจุดอ้างอิงใด?",
+          "explanation": "ระบุจุดเริ่มและจุดปลายชัดเจน เช่น r_B/A จาก A ไป B เพื่อให้ทิศเครื่องหมายไม่กำกวม."
+        }
+      ],
+      "intuition": [
+        "เชื่อมแรงลัพธ์กับการเปลี่ยนความเร็วผ่านกฎข้อสองของนิวตัน",
+        "ภาพเป็นแผนผัง ไม่จำเป็นต้องวาดตามสัดส่วน; ใช้ค่าระยะและมุมที่โจทย์ระบุเท่านั้น."
+      ],
+      "glossary": [
+        {
+          "term": "FBD",
+          "meaning": "แผนภาพวัตถุอิสระ: วัตถุที่แยกแล้วพร้อมแรงภายนอก/แรงรองรับ"
+        },
+        {
+          "term": "i, j, k",
+          "meaning": "เวกเตอร์หน่วยตามแกน x,y,z; ไม่มีหน่วย"
+        },
+        {
+          "term": "Linear Algebra",
+          "meaning": "แทนองค์ประกอบเวกเตอร์ด้วยคอลัมน์และจัดสมการหลายตัวไม่ทราบค่าเป็น Ax=b"
+        },
+        {
+          "term": "ΣF, ΣM",
+          "meaning": "ผลรวมแรง หน่วย N; ผลรวมโมเมนต์ หน่วย N·m. มวล m; แรงลัพธ์ ΣF; ความเร่ง a"
+        }
+      ],
+      "model": [
+        {
+          "heading": "1) เลือกระบบและ FBD",
+          "body": "แยกวัตถุที่สนใจ วาดแรงภายนอกและแรงรองรับครบ พร้อมกำหนดแกน x,y และเครื่องหมายก่อนคำนวณ; อย่าเพิ่มแรงภายในที่ไม่กระทำบนวัตถุอิสระ."
+        },
+        {
+          "heading": "2) เขียนแบบองค์ประกอบและแบบ Linear Algebra",
+          "body": "วิธี i,j,k: F=Fx i+Fy j. วิธี Linear Algebra ใช้คอลัมน์ f=[Fx,Fy]ᵀ; นำแรงหลายแรงมาต่อเป็นเมทริกซ์สมการ Af=b เพื่อแก้พร้อมกัน. ทั้งสองวิธีเป็นข้อมูลเดียวกัน แต่รูปเมทริกซ์ช่วยจัดระบบหลายตัวไม่ทราบค่า. สมการหลัก: ΣF=ma; T1+ΣU1→2=T2."
+        }
+      ],
+      "visual": {
+        "axes": "ภาพ FBD แสดงแกน x,y,z ตามบท; ลูกศรแรงมีทิศและหน่วยชัดเจน; กล่องข้างแสดงสมการและคำตอบตัวอย่าง.",
+        "controls": "ปรับขนาดแรง/มุม/ระยะที่กำหนด; สลับดูองค์ประกอบ i,j,k กับคอลัมน์เวกเตอร์และเมทริกซ์; controls เป็นสเปกเท่านั้น.",
+        "predict": "ก่อนแก้: แรงใดมีองค์ประกอบติดลบ และสมการใดใช้ตรวจคำตอบ?",
+        "observe": "ตัวอย่าง: m=5 kg, แรงลัพธ์ 20 N จากหยุดนิ่งนาน 3 s; คำนวณได้ a=4 m/s², v=12 m/s; ตรวจทิศ หน่วย และสมการ ΣF=ma; T1+ΣU1→2=T2.",
+        "alt": "FBD สำรองมีแกน x,y, ลูกศรแรงที่กำกับองค์ประกอบ และกรอบสมการ ΣF=ma; T1+ΣU1→2=T2."
+      },
+      "workedExamples": [
+        {
+          "question": "m=5 kg, แรงลัพธ์ 20 N จากหยุดนิ่งนาน 3 s",
+          "steps": [
+            "กำหนดระบบ SI และแกน; แยกข้อมูลที่รู้: m=5 kg, แรงลัพธ์ 20 N จากหยุดนิ่งนาน 3 s.",
+            "เลือกแบบจำลองและเขียนสมการ: ΣF=ma; T1+ΣU1→2=T2.",
+            "แยกองค์ประกอบตามแกนและแทนเฉพาะข้อมูลที่โจทย์ให้; รักษาเครื่องหมายตามทิศลูกศร.",
+            "แก้ได้ a=4 m/s², v=12 m/s.",
+            "ตรวจย้อนกลับ: ใส่คำตอบในสมการเดิม ตรวจหน่วยและความสมเหตุสมผล; ถ้าสมการไม่ครบให้ระบุข้อมูลที่ยังขาด ไม่เดาค่า."
+          ],
+          "answer": "a=4 m/s², v=12 m/s",
+          "check": "หน่วยผลลัพธ์ kg, N, m/s²; ตรวจสมการ ΣF=ma; T1+ΣU1→2=T2 และทิศแกนอีกครั้ง."
+        },
+        {
+          "question": "เปรียบเทียบการเขียน i,j,k กับ Linear Algebra สำหรับแรงตัวอย่างเดียวกัน",
+          "steps": [
+            "เขียน F=Fx i+Fy j(+Fz k) โดยกำหนดองค์ประกอบพร้อมเครื่องหมาย.",
+            "เขียนคอลัมน์ f=[Fx,Fy(,Fz)]ᵀ ด้วยตัวเลขชุดเดียวกัน.",
+            "เทียบสมาชิกทีละแถว: ค่าและเครื่องหมายต้องตรงกัน; ถ้ามีหลายแรงให้บวกคอลัมน์หรือจัดเป็นเมทริกซ์.",
+            "นำองค์ประกอบไปแทนในสมการสมดุล/จลนศาสตร์ของบท."
+          ],
+          "answer": "ได้องค์ประกอบเดียวกัน; ต่างกันที่รูปเขียนและความสะดวกในการจัดสมการหลายตัวแปร.",
+          "check": "ตรวจมิติของเวกเตอร์ให้ตรงจำนวนแกน และตรวจเครื่องหมายตาม FBD."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "เริ่มแทนค่าก่อนกำหนดแกนหรือทิศแรง",
+          "correction": "วาด FBD และกำหนดแกนบวกก่อน แล้วค่อยเขียนองค์ประกอบ."
+        },
+        {
+          "mistake": "คิดว่า i,j,k กับเวกเตอร์คอลัมน์เป็นคนละฟิสิกส์",
+          "correction": "ทั้งคู่บันทึกองค์ประกอบเดียวกัน; คอลัมน์เหมาะกับการประกอบเป็นระบบสมการ."
+        },
+        {
+          "mistake": "ละเลยหน่วยหรือใช้ระยะแขนไม่ตั้งฉาก",
+          "correction": "ตรวจหน่วยทุกบรรทัด และโมเมนต์ใช้ r×F หรือระยะตั้งฉากเท่านั้น."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "ถ้าแรงชี้ลงในแกน y ที่บวกชี้ขึ้น เครื่องหมายของ Fy คืออะไร?",
+          "hint": "ตามแกนที่กำหนด ไม่ใช่ตามตำแหน่งในภาพ",
+          "solution": [
+            "ทิศลงตรงข้ามกับ +y",
+            "ดังนั้น Fy มีเครื่องหมายลบ"
+          ],
+          "answer": "Fy<0"
+        },
+        {
+          "level": "Calculate",
+          "question": "ใช้ข้อมูลตัวอย่าง m=5 kg, แรงลัพธ์ 20 N จากหยุดนิ่งนาน 3 s คำนวณ/ตรวจค่า a=4 m/s², v=12 m/s",
+          "hint": "เริ่มจาก FBD แล้วใช้สมการใน model",
+          "solution": [
+            "จัดสมการ ΣF=ma; T1+ΣU1→2=T2",
+            "แทนค่าตัวอย่างและได้ a=4 m/s², v=12 m/s"
+          ],
+          "answer": "a=4 m/s², v=12 m/s"
+        },
+        {
+          "level": "Apply",
+          "question": "มีข้อมูลไม่พอหาค่าปฏิกิริยาทุกตัวหรือไม่? บอกสิ่งที่ควรตรวจเป็นอันดับแรก",
+          "hint": "นับตัวไม่ทราบค่าและสมการอิสระหลังวาด FBD",
+          "solution": [
+            "นับแรงปฏิกิริยาที่ไม่ทราบและสมการสมดุลอิสระ",
+            "ถ้าสมการไม่พอ ต้องมีข้อจำกัด/ข้อมูลเพิ่ม หรือระบุว่าเป็นระบบสถิตเกินกำหนด"
+          ],
+          "answer": "เปรียบเทียบจำนวนตัวไม่ทราบค่ากับสมการอิสระ; อย่าอ้างคำตอบเอกลักษณ์เมื่อข้อมูลไม่พอ"
+        }
+      ],
+      "recap": [
+        "อ่านระบบและแกนก่อนวาด FBD",
+        "i,j,k และเวกเตอร์คอลัมน์เป็นการเขียนองค์ประกอบเดียวกัน",
+        "แทนกลับ ตรวจหน่วย เครื่องหมาย และความครบของข้อมูล"
+      ],
+      "exitCheck": [
+        {
+          "question": "ขั้นแรกก่อนเขียนสมการคืออะไร?",
+          "hint": "แสดงวัตถุและแรงภายนอก",
+          "solution": "แยกระบบ วาด FBD และกำหนดแกน",
+          "review": "เริ่มจากภาพและระบบก่อนคำนวณ",
+          "outcome": "วาด FBD พร้อมแกนได้"
+        },
+        {
+          "question": "เวกเตอร์แรงแบบ i,j,k ต่างจากคอลัมน์อย่างไร?",
+          "hint": "เทียบองค์ประกอบตามแถว",
+          "solution": "ค่าทางกายภาพเหมือนกัน; ต่างรูปแทน",
+          "review": "ตรวจองค์ประกอบและเครื่องหมายทีละแกน",
+          "outcome": "แปลงรูปแทนเวกเตอร์ได้"
+        },
+        {
+          "question": "ตรวจคำตอบสุดท้ายอย่างน้อยสองอย่างอะไร?",
+          "hint": "หน่วยและสมการเดิม",
+          "solution": "หน่วย/มิติและการแทนกลับในสมการ พร้อมตรวจทิศ/ความสมเหตุสมผล",
+          "review": "ทำ dimensional check และ substitution check",
+          "outcome": "ตรวจคำตอบย้อนกลับได้"
+        }
+      ],
+      "verification": [
+        {
+          "item": "คำนวณตัวอย่างซ้ำโดยแทนกลับในสมการ governing และตรวจหน่วย/เครื่องหมาย",
+          "method": "ตรวจเชิงอิสระด้วยองค์ประกอบและเวกเตอร์คอลัมน์; คำตอบต้องตรงกัน"
+        }
+      ]
+    },
+    "en": {
+      "title": "Particle Kinetics",
+      "subtitle": "Statics / Dynamics · Read the diagram → FBD → equations → unit check",
+      "hook": "Connect the net force to the rate of change of velocity through Newton’s second law. Example: m=5 kg, แรงลัพธ์ 20 N จากหยุดนิ่งนาน 3 s. How do we obtain a=4 m/s², v=12 m/s?",
+      "outcomes": [
+        "Draw an FBD or motion diagram with axes and positive directions",
+        "Translate the diagram into vector and component equations",
+        "Check units, signs, and equilibrium or motion laws"
+      ],
+      "prerequisites": [
+        {
+          "question": "Resolve a 10 N vector at 30° from +x into Fx,Fy.",
+          "explanation": "Fx=10cos30°≈8.66 N and Fy=10sin30°=5 N; a downward direction makes y negative."
+        },
+        {
+          "question": "From which reference point should a position vector start?",
+          "explanation": "Name its start and end, e.g. r_B/A from A to B, so direction and signs are unambiguous."
+        }
+      ],
+      "intuition": [
+        "Connect the net force to the rate of change of velocity through Newton’s second law.",
+        "A diagram is a model, not necessarily to scale; use only stated distances and angles."
+      ],
+      "glossary": [
+        {
+          "term": "FBD",
+          "meaning": "Free-body diagram: an isolated body with its external and support forces"
+        },
+        {
+          "term": "i, j, k",
+          "meaning": "Unit vectors along x,y,z; dimensionless"
+        },
+        {
+          "term": "Linear Algebra",
+          "meaning": "Represent vector components as columns and organize coupled unknowns as Ax=b"
+        },
+        {
+          "term": "ΣF, ΣM",
+          "meaning": "Resultant force in N; resultant moment in N·m. มวล m; แรงลัพธ์ ΣF; ความเร่ง a"
+        }
+      ],
+      "model": [
+        {
+          "heading": "1) System and FBD",
+          "body": "Isolate the body, draw every external and support force, and set x,y axes and signs before calculation; do not add internal forces that do not act on the free body."
+        },
+        {
+          "heading": "2) Components and Linear Algebra",
+          "body": "i,j,k form: F=Fx i+Fy j. Linear Algebra form: f=[Fx,Fy]ᵀ; stack forces into A x=b to solve several unknowns together. Both encode the same vector; the matrix form organizes coupled unknowns. Governing relation: ΣF=ma; T1+ΣU1→2=T2."
+        }
+      ],
+      "visual": {
+        "axes": "FBD axes x,y,z as relevant; force arrows carry direction and units; adjacent panel shows the equation and example result.",
+        "controls": "Adjust stated force/angle/distance; switch between i,j,k components and vector-column/matrix form; controls are specification only.",
+        "predict": "Before solving: which component is negative, and which equation checks the result?",
+        "observe": "Example: m=5 kg, แรงลัพธ์ 20 N จากหยุดนิ่งนาน 3 s; the result is a=4 m/s², v=12 m/s; check direction, units, and ΣF=ma; T1+ΣU1→2=T2.",
+        "alt": "Fallback FBD shows x,y axes, labeled force components, and the equation ΣF=ma; T1+ΣU1→2=T2."
+      },
+      "workedExamples": [
+        {
+          "question": "m=5 kg, แรงลัพธ์ 20 N จากหยุดนิ่งนาน 3 s",
+          "steps": [
+            "Set SI units and axes; list the known information: m=5 kg, แรงลัพธ์ 20 N จากหยุดนิ่งนาน 3 s.",
+            "Choose the model and write ΣF=ma; T1+ΣU1→2=T2.",
+            "Resolve components and substitute only given data; preserve signs from the arrows.",
+            "Solve to obtain a=4 m/s², v=12 m/s.",
+            "Back-substitute into the original equation and check units and plausibility; state missing data instead of inventing values."
+          ],
+          "answer": "a=4 m/s², v=12 m/s",
+          "check": "The result uses kg, N, m/s²; recheck ΣF=ma; T1+ΣU1→2=T2 and axis directions."
+        },
+        {
+          "question": "Compare i,j,k notation with Linear Algebra for the same force example.",
+          "steps": [
+            "Write F=Fx i+Fy j(+Fz k), including component signs.",
+            "Write the column f=[Fx,Fy(,Fz)]ᵀ with the same values.",
+            "Compare entries row by row; stack columns or equations when several unknowns are coupled.",
+            "Substitute the components into the chapter’s equilibrium or kinematics equations."
+          ],
+          "answer": "The components are identical; only the notation and convenience for organizing multiple unknowns differ.",
+          "check": "Check vector dimension against the number of axes and verify signs against the FBD."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Substituting before setting axes or force directions",
+          "correction": "Draw the FBD and define positive axes first."
+        },
+        {
+          "mistake": "Treating i,j,k and a vector column as different physics",
+          "correction": "Both encode the same components; columns are convenient for systems of equations."
+        },
+        {
+          "mistake": "Ignoring units or using a nonperpendicular moment arm",
+          "correction": "Check units at every step; use r×F or a perpendicular lever arm for moments."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "If a force points downward while +y points upward, what is the sign of Fy?",
+          "hint": "Use the defined axis, not the page position.",
+          "solution": [
+            "Down is opposite to +y.",
+            "Therefore Fy is negative."
+          ],
+          "answer": "Fy<0"
+        },
+        {
+          "level": "Calculate",
+          "question": "Use the example m=5 kg, แรงลัพธ์ 20 N จากหยุดนิ่งนาน 3 s to calculate/check a=4 m/s², v=12 m/s.",
+          "hint": "Start with the FBD and use the model equation.",
+          "solution": [
+            "Set up ΣF=ma; T1+ΣU1→2=T2",
+            "Substitute the example data to obtain a=4 m/s², v=12 m/s"
+          ],
+          "answer": "a=4 m/s², v=12 m/s"
+        },
+        {
+          "level": "Apply",
+          "question": "Could the data be insufficient to find every support reaction? What should be checked first?",
+          "hint": "Count unknowns and independent equations after drawing the FBD.",
+          "solution": [
+            "Count unknown reactions and independent equilibrium equations.",
+            "If equations are insufficient, more constraints/data are needed or the system is statically indeterminate."
+          ],
+          "answer": "Compare unknowns with independent equations; do not claim a unique answer from insufficient data."
+        }
+      ],
+      "recap": [
+        "Read the system and axes before drawing an FBD",
+        "i,j,k and vector columns encode the same components",
+        "Substitute back and check units, signs, and data sufficiency"
+      ],
+      "exitCheck": [
+        {
+          "question": "What comes first, before writing equations?",
+          "hint": "Show the body and external forces.",
+          "solution": "Isolate the system, draw its FBD, and define axes.",
+          "review": "Start with the diagram and system boundary.",
+          "outcome": "Draw an FBD with axes"
+        },
+        {
+          "question": "How does i,j,k notation differ from a column vector?",
+          "hint": "Compare components axis by axis.",
+          "solution": "The physical component values are the same; only the representation differs.",
+          "review": "Check each component and sign.",
+          "outcome": "Convert vector representations"
+        },
+        {
+          "question": "Name two checks for a final answer.",
+          "hint": "Units and the original equation.",
+          "solution": "Check units/dimensions and substitute into the original equation; also verify direction and plausibility.",
+          "review": "Perform dimensional and substitution checks.",
+          "outcome": "Verify a result"
+        }
+      ],
+      "verification": [
+        {
+          "item": "Independently recompute the example by substitution and check units/signs.",
+          "method": "Cross-check components in i,j,k notation against the vector-column form."
+        }
+      ]
+    },
+    "sourceReview": {
+      "syllabusChecked": false,
+      "weeklyMaterialChecked": false,
+      "officialDocsReferenced": false,
+      "officialDocsVerified": false,
+      "keepDraft": true,
+      "webReviewPending": false,
+      "verifiedSources": [
+        "Local Engineering Mechanics chapter PDFs (TH and EN), supplied in Shared/Transfers/generated; syllabus/week-by-week alignment remains to be confirmed."
+      ],
+      "notes": "Keep Draft until Henry verifies import/render and checks the source PDFs against chapter-specific details; calculations are worked examples and independently checked by substitution. Controls are specification-only."
+    }
+  },
+  {
+    "id": "planar-rigid-kinetics",
+    "subjectId": "engineering-mechanics",
+    "group": "dynamics",
+    "number": 11,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Engineering Mechanics: Statics and Dynamics — course chapter handouts (TH/EN)",
+        "url": "",
+        "scope": "พลศาสตร์วัตถุแข็งเกร็งระนาบ; vector/FBD model and worked calculation."
+      }
+    ],
+    "visualSpec": {
+      "type": "fbd-vector-model",
+      "controls": [
+        {
+          "symbol": "F",
+          "label": "force magnitude (N)",
+          "min": 10,
+          "max": 300,
+          "step": 10,
+          "initial": 100
+        },
+        {
+          "symbol": "theta",
+          "label": "force angle (deg)",
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "initial": 30
+        },
+        {
+          "symbol": "L",
+          "label": "length / lever arm (m)",
+          "min": 0.1,
+          "max": 2,
+          "step": 0.1,
+          "initial": 0.5
+        },
+        {
+          "symbol": "m",
+          "label": "mass (kg)",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "initial": 5
+        }
+      ],
+      "controlsMode": "specification-only",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"260\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"พลศาสตร์วัตถุแข็งเกร็งระนาบ schematic\"><rect width=\"640\" height=\"260\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"24\" y=\"30\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">พลศาสตร์วัตถุแข็งเกร็งระนาบ</text><line x1=\"70\" y1=\"210\" x2=\"580\" y2=\"210\" stroke=\"#94a3b8\"/><line x1=\"90\" y1=\"220\" x2=\"90\" y2=\"62\" stroke=\"#94a3b8\"/><text x=\"566\" y=\"229\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">x / process</text><text x=\"45\" y=\"70\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">y / value</text><circle cx=\"144\" cy=\"142\" r=\"13\" fill=\"#0891b2\"/><line x1=\"144\" y1=\"142\" x2=\"219\" y2=\"142\" stroke=\"#0891b2\" stroke-width=\"3\" marker-end=\"url(#a)\"/><line x1=\"144\" y1=\"142\" x2=\"144\" y2=\"84\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"224\" y=\"146\" font-family=\"monospace\" font-size=\"12\" fill=\"#0891b2\">Fx / load</text><text x=\"152\" y=\"89\" font-family=\"monospace\" font-size=\"12\" fill=\"#b91c1c\">Fy</text><rect x=\"355\" y=\"96\" width=\"155\" height=\"92\" rx=\"9\" fill=\"#fff\" stroke=\"#0891b2\" stroke-width=\"2\"/><text x=\"367\" y=\"119\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Model / check</text><text x=\"367\" y=\"143\" font-family=\"monospace\" font-size=\"10\" fill=\"#334155\">ΣF_G=ma_G; ΣM_G=I_G α</text><text x=\"367\" y=\"166\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">I_G=0.04 kg·m², α=2 </text><rect x=\"24\" y=\"232\" width=\"592\" height=\"18\" rx=\"5\" fill=\"#eff6ff\"/><text x=\"35\" y=\"245\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#1e3a8a\">จานตัน m=2 kg, R=0.2 m, τ=0.08 N·m</text><defs><marker id=\"a\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0 0L7 3.5L0 7Z\" fill=\"#0891b2\"/></marker></defs></svg>"
+    },
+    "th": {
+      "title": "พลศาสตร์วัตถุแข็งเกร็งระนาบ",
+      "subtitle": "Statics / Dynamics · อ่านรูป → FBD → ตั้งสมการ → ตรวจหน่วย",
+      "hook": "สมการการเลื่อนใช้มวลและความเร่งศูนย์กลางมวล ส่วนการหมุนใช้โมเมนต์ความเฉื่อย โจทย์นำร่อง: จานตัน m=2 kg, R=0.2 m, τ=0.08 N·m ต้องหา I_G=0.04 kg·m², α=2 rad/s² อย่างไร?",
+      "outcomes": [
+        "วาด FBD หรือแผนภาพการเคลื่อนที่พร้อมแกนและทิศบวกได้",
+        "แปลงรูปเป็นสมการเวกเตอร์และสมการองค์ประกอบได้",
+        "ตรวจคำตอบด้วยหน่วย เครื่องหมาย และสมดุล/กฎการเคลื่อนที่ได้"
+      ],
+      "prerequisites": [
+        {
+          "question": "แตกเวกเตอร์ขนาด 10 N ที่ทำมุม 30° จาก +x ได้ Fx,Fy เท่าไร?",
+          "explanation": "Fx=10cos30°≈8.66 N และ Fy=10sin30°=5 N; ถ้าทิศลง องค์ประกอบ y ต้องติดลบ."
+        },
+        {
+          "question": "เวกเตอร์ตำแหน่งต้องเริ่มจากจุดอ้างอิงใด?",
+          "explanation": "ระบุจุดเริ่มและจุดปลายชัดเจน เช่น r_B/A จาก A ไป B เพื่อให้ทิศเครื่องหมายไม่กำกวม."
+        }
+      ],
+      "intuition": [
+        "สมการการเลื่อนใช้มวลและความเร่งศูนย์กลางมวล ส่วนการหมุนใช้โมเมนต์ความเฉื่อย",
+        "ภาพเป็นแผนผัง ไม่จำเป็นต้องวาดตามสัดส่วน; ใช้ค่าระยะและมุมที่โจทย์ระบุเท่านั้น."
+      ],
+      "glossary": [
+        {
+          "term": "FBD",
+          "meaning": "แผนภาพวัตถุอิสระ: วัตถุที่แยกแล้วพร้อมแรงภายนอก/แรงรองรับ"
+        },
+        {
+          "term": "i, j, k",
+          "meaning": "เวกเตอร์หน่วยตามแกน x,y,z; ไม่มีหน่วย"
+        },
+        {
+          "term": "Linear Algebra",
+          "meaning": "แทนองค์ประกอบเวกเตอร์ด้วยคอลัมน์และจัดสมการหลายตัวไม่ทราบค่าเป็น Ax=b"
+        },
+        {
+          "term": "ΣF, ΣM",
+          "meaning": "ผลรวมแรง หน่วย N; ผลรวมโมเมนต์ หน่วย N·m. I_G: โมเมนต์ความเฉื่อย; α: ความเร่งเชิงมุม"
+        }
+      ],
+      "model": [
+        {
+          "heading": "1) เลือกระบบและ FBD",
+          "body": "แยกวัตถุที่สนใจ วาดแรงภายนอกและแรงรองรับครบ พร้อมกำหนดแกน x,y และเครื่องหมายก่อนคำนวณ; อย่าเพิ่มแรงภายในที่ไม่กระทำบนวัตถุอิสระ."
+        },
+        {
+          "heading": "2) เขียนแบบองค์ประกอบและแบบ Linear Algebra",
+          "body": "วิธี i,j,k: F=Fx i+Fy j. วิธี Linear Algebra ใช้คอลัมน์ f=[Fx,Fy]ᵀ; นำแรงหลายแรงมาต่อเป็นเมทริกซ์สมการ Af=b เพื่อแก้พร้อมกัน. ทั้งสองวิธีเป็นข้อมูลเดียวกัน แต่รูปเมทริกซ์ช่วยจัดระบบหลายตัวไม่ทราบค่า. สมการหลัก: ΣF_G=ma_G; ΣM_G=I_G α."
+        }
+      ],
+      "visual": {
+        "axes": "ภาพ FBD แสดงแกน x,y,z ตามบท; ลูกศรแรงมีทิศและหน่วยชัดเจน; กล่องข้างแสดงสมการและคำตอบตัวอย่าง.",
+        "controls": "ปรับขนาดแรง/มุม/ระยะที่กำหนด; สลับดูองค์ประกอบ i,j,k กับคอลัมน์เวกเตอร์และเมทริกซ์; controls เป็นสเปกเท่านั้น.",
+        "predict": "ก่อนแก้: แรงใดมีองค์ประกอบติดลบ และสมการใดใช้ตรวจคำตอบ?",
+        "observe": "ตัวอย่าง: จานตัน m=2 kg, R=0.2 m, τ=0.08 N·m; คำนวณได้ I_G=0.04 kg·m², α=2 rad/s²; ตรวจทิศ หน่วย และสมการ ΣF_G=ma_G; ΣM_G=I_G α.",
+        "alt": "FBD สำรองมีแกน x,y, ลูกศรแรงที่กำกับองค์ประกอบ และกรอบสมการ ΣF_G=ma_G; ΣM_G=I_G α."
+      },
+      "workedExamples": [
+        {
+          "question": "จานตัน m=2 kg, R=0.2 m, τ=0.08 N·m",
+          "steps": [
+            "กำหนดระบบ SI และแกน; แยกข้อมูลที่รู้: จานตัน m=2 kg, R=0.2 m, τ=0.08 N·m.",
+            "เลือกแบบจำลองและเขียนสมการ: ΣF_G=ma_G; ΣM_G=I_G α.",
+            "แยกองค์ประกอบตามแกนและแทนเฉพาะข้อมูลที่โจทย์ให้; รักษาเครื่องหมายตามทิศลูกศร.",
+            "แก้ได้ I_G=0.04 kg·m², α=2 rad/s².",
+            "ตรวจย้อนกลับ: ใส่คำตอบในสมการเดิม ตรวจหน่วยและความสมเหตุสมผล; ถ้าสมการไม่ครบให้ระบุข้อมูลที่ยังขาด ไม่เดาค่า."
+          ],
+          "answer": "I_G=0.04 kg·m², α=2 rad/s²",
+          "check": "หน่วยผลลัพธ์ kg·m²; ตรวจสมการ ΣF_G=ma_G; ΣM_G=I_G α และทิศแกนอีกครั้ง."
+        },
+        {
+          "question": "เปรียบเทียบการเขียน i,j,k กับ Linear Algebra สำหรับแรงตัวอย่างเดียวกัน",
+          "steps": [
+            "เขียน F=Fx i+Fy j(+Fz k) โดยกำหนดองค์ประกอบพร้อมเครื่องหมาย.",
+            "เขียนคอลัมน์ f=[Fx,Fy(,Fz)]ᵀ ด้วยตัวเลขชุดเดียวกัน.",
+            "เทียบสมาชิกทีละแถว: ค่าและเครื่องหมายต้องตรงกัน; ถ้ามีหลายแรงให้บวกคอลัมน์หรือจัดเป็นเมทริกซ์.",
+            "นำองค์ประกอบไปแทนในสมการสมดุล/จลนศาสตร์ของบท."
+          ],
+          "answer": "ได้องค์ประกอบเดียวกัน; ต่างกันที่รูปเขียนและความสะดวกในการจัดสมการหลายตัวแปร.",
+          "check": "ตรวจมิติของเวกเตอร์ให้ตรงจำนวนแกน และตรวจเครื่องหมายตาม FBD."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "เริ่มแทนค่าก่อนกำหนดแกนหรือทิศแรง",
+          "correction": "วาด FBD และกำหนดแกนบวกก่อน แล้วค่อยเขียนองค์ประกอบ."
+        },
+        {
+          "mistake": "คิดว่า i,j,k กับเวกเตอร์คอลัมน์เป็นคนละฟิสิกส์",
+          "correction": "ทั้งคู่บันทึกองค์ประกอบเดียวกัน; คอลัมน์เหมาะกับการประกอบเป็นระบบสมการ."
+        },
+        {
+          "mistake": "ละเลยหน่วยหรือใช้ระยะแขนไม่ตั้งฉาก",
+          "correction": "ตรวจหน่วยทุกบรรทัด และโมเมนต์ใช้ r×F หรือระยะตั้งฉากเท่านั้น."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "ถ้าแรงชี้ลงในแกน y ที่บวกชี้ขึ้น เครื่องหมายของ Fy คืออะไร?",
+          "hint": "ตามแกนที่กำหนด ไม่ใช่ตามตำแหน่งในภาพ",
+          "solution": [
+            "ทิศลงตรงข้ามกับ +y",
+            "ดังนั้น Fy มีเครื่องหมายลบ"
+          ],
+          "answer": "Fy<0"
+        },
+        {
+          "level": "Calculate",
+          "question": "ใช้ข้อมูลตัวอย่าง จานตัน m=2 kg, R=0.2 m, τ=0.08 N·m คำนวณ/ตรวจค่า I_G=0.04 kg·m², α=2 rad/s²",
+          "hint": "เริ่มจาก FBD แล้วใช้สมการใน model",
+          "solution": [
+            "จัดสมการ ΣF_G=ma_G; ΣM_G=I_G α",
+            "แทนค่าตัวอย่างและได้ I_G=0.04 kg·m², α=2 rad/s²"
+          ],
+          "answer": "I_G=0.04 kg·m², α=2 rad/s²"
+        },
+        {
+          "level": "Apply",
+          "question": "มีข้อมูลไม่พอหาค่าปฏิกิริยาทุกตัวหรือไม่? บอกสิ่งที่ควรตรวจเป็นอันดับแรก",
+          "hint": "นับตัวไม่ทราบค่าและสมการอิสระหลังวาด FBD",
+          "solution": [
+            "นับแรงปฏิกิริยาที่ไม่ทราบและสมการสมดุลอิสระ",
+            "ถ้าสมการไม่พอ ต้องมีข้อจำกัด/ข้อมูลเพิ่ม หรือระบุว่าเป็นระบบสถิตเกินกำหนด"
+          ],
+          "answer": "เปรียบเทียบจำนวนตัวไม่ทราบค่ากับสมการอิสระ; อย่าอ้างคำตอบเอกลักษณ์เมื่อข้อมูลไม่พอ"
+        }
+      ],
+      "recap": [
+        "อ่านระบบและแกนก่อนวาด FBD",
+        "i,j,k และเวกเตอร์คอลัมน์เป็นการเขียนองค์ประกอบเดียวกัน",
+        "แทนกลับ ตรวจหน่วย เครื่องหมาย และความครบของข้อมูล"
+      ],
+      "exitCheck": [
+        {
+          "question": "ขั้นแรกก่อนเขียนสมการคืออะไร?",
+          "hint": "แสดงวัตถุและแรงภายนอก",
+          "solution": "แยกระบบ วาด FBD และกำหนดแกน",
+          "review": "เริ่มจากภาพและระบบก่อนคำนวณ",
+          "outcome": "วาด FBD พร้อมแกนได้"
+        },
+        {
+          "question": "เวกเตอร์แรงแบบ i,j,k ต่างจากคอลัมน์อย่างไร?",
+          "hint": "เทียบองค์ประกอบตามแถว",
+          "solution": "ค่าทางกายภาพเหมือนกัน; ต่างรูปแทน",
+          "review": "ตรวจองค์ประกอบและเครื่องหมายทีละแกน",
+          "outcome": "แปลงรูปแทนเวกเตอร์ได้"
+        },
+        {
+          "question": "ตรวจคำตอบสุดท้ายอย่างน้อยสองอย่างอะไร?",
+          "hint": "หน่วยและสมการเดิม",
+          "solution": "หน่วย/มิติและการแทนกลับในสมการ พร้อมตรวจทิศ/ความสมเหตุสมผล",
+          "review": "ทำ dimensional check และ substitution check",
+          "outcome": "ตรวจคำตอบย้อนกลับได้"
+        }
+      ],
+      "verification": [
+        {
+          "item": "คำนวณตัวอย่างซ้ำโดยแทนกลับในสมการ governing และตรวจหน่วย/เครื่องหมาย",
+          "method": "ตรวจเชิงอิสระด้วยองค์ประกอบและเวกเตอร์คอลัมน์; คำตอบต้องตรงกัน"
+        }
+      ]
+    },
+    "en": {
+      "title": "Planar Rigid-Body Kinetics",
+      "subtitle": "Statics / Dynamics · Read the diagram → FBD → equations → unit check",
+      "hook": "Translation uses mass and center-of-mass acceleration; rotation uses mass moment of inertia. Example: จานตัน m=2 kg, R=0.2 m, τ=0.08 N·m. How do we obtain I_G=0.04 kg·m², α=2 rad/s²?",
+      "outcomes": [
+        "Draw an FBD or motion diagram with axes and positive directions",
+        "Translate the diagram into vector and component equations",
+        "Check units, signs, and equilibrium or motion laws"
+      ],
+      "prerequisites": [
+        {
+          "question": "Resolve a 10 N vector at 30° from +x into Fx,Fy.",
+          "explanation": "Fx=10cos30°≈8.66 N and Fy=10sin30°=5 N; a downward direction makes y negative."
+        },
+        {
+          "question": "From which reference point should a position vector start?",
+          "explanation": "Name its start and end, e.g. r_B/A from A to B, so direction and signs are unambiguous."
+        }
+      ],
+      "intuition": [
+        "Translation uses mass and center-of-mass acceleration; rotation uses mass moment of inertia.",
+        "A diagram is a model, not necessarily to scale; use only stated distances and angles."
+      ],
+      "glossary": [
+        {
+          "term": "FBD",
+          "meaning": "Free-body diagram: an isolated body with its external and support forces"
+        },
+        {
+          "term": "i, j, k",
+          "meaning": "Unit vectors along x,y,z; dimensionless"
+        },
+        {
+          "term": "Linear Algebra",
+          "meaning": "Represent vector components as columns and organize coupled unknowns as Ax=b"
+        },
+        {
+          "term": "ΣF, ΣM",
+          "meaning": "Resultant force in N; resultant moment in N·m. I_G: โมเมนต์ความเฉื่อย; α: ความเร่งเชิงมุม"
+        }
+      ],
+      "model": [
+        {
+          "heading": "1) System and FBD",
+          "body": "Isolate the body, draw every external and support force, and set x,y axes and signs before calculation; do not add internal forces that do not act on the free body."
+        },
+        {
+          "heading": "2) Components and Linear Algebra",
+          "body": "i,j,k form: F=Fx i+Fy j. Linear Algebra form: f=[Fx,Fy]ᵀ; stack forces into A x=b to solve several unknowns together. Both encode the same vector; the matrix form organizes coupled unknowns. Governing relation: ΣF_G=ma_G; ΣM_G=I_G α."
+        }
+      ],
+      "visual": {
+        "axes": "FBD axes x,y,z as relevant; force arrows carry direction and units; adjacent panel shows the equation and example result.",
+        "controls": "Adjust stated force/angle/distance; switch between i,j,k components and vector-column/matrix form; controls are specification only.",
+        "predict": "Before solving: which component is negative, and which equation checks the result?",
+        "observe": "Example: จานตัน m=2 kg, R=0.2 m, τ=0.08 N·m; the result is I_G=0.04 kg·m², α=2 rad/s²; check direction, units, and ΣF_G=ma_G; ΣM_G=I_G α.",
+        "alt": "Fallback FBD shows x,y axes, labeled force components, and the equation ΣF_G=ma_G; ΣM_G=I_G α."
+      },
+      "workedExamples": [
+        {
+          "question": "จานตัน m=2 kg, R=0.2 m, τ=0.08 N·m",
+          "steps": [
+            "Set SI units and axes; list the known information: จานตัน m=2 kg, R=0.2 m, τ=0.08 N·m.",
+            "Choose the model and write ΣF_G=ma_G; ΣM_G=I_G α.",
+            "Resolve components and substitute only given data; preserve signs from the arrows.",
+            "Solve to obtain I_G=0.04 kg·m², α=2 rad/s².",
+            "Back-substitute into the original equation and check units and plausibility; state missing data instead of inventing values."
+          ],
+          "answer": "I_G=0.04 kg·m², α=2 rad/s²",
+          "check": "The result uses kg·m²; recheck ΣF_G=ma_G; ΣM_G=I_G α and axis directions."
+        },
+        {
+          "question": "Compare i,j,k notation with Linear Algebra for the same force example.",
+          "steps": [
+            "Write F=Fx i+Fy j(+Fz k), including component signs.",
+            "Write the column f=[Fx,Fy(,Fz)]ᵀ with the same values.",
+            "Compare entries row by row; stack columns or equations when several unknowns are coupled.",
+            "Substitute the components into the chapter’s equilibrium or kinematics equations."
+          ],
+          "answer": "The components are identical; only the notation and convenience for organizing multiple unknowns differ.",
+          "check": "Check vector dimension against the number of axes and verify signs against the FBD."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Substituting before setting axes or force directions",
+          "correction": "Draw the FBD and define positive axes first."
+        },
+        {
+          "mistake": "Treating i,j,k and a vector column as different physics",
+          "correction": "Both encode the same components; columns are convenient for systems of equations."
+        },
+        {
+          "mistake": "Ignoring units or using a nonperpendicular moment arm",
+          "correction": "Check units at every step; use r×F or a perpendicular lever arm for moments."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "If a force points downward while +y points upward, what is the sign of Fy?",
+          "hint": "Use the defined axis, not the page position.",
+          "solution": [
+            "Down is opposite to +y.",
+            "Therefore Fy is negative."
+          ],
+          "answer": "Fy<0"
+        },
+        {
+          "level": "Calculate",
+          "question": "Use the example จานตัน m=2 kg, R=0.2 m, τ=0.08 N·m to calculate/check I_G=0.04 kg·m², α=2 rad/s².",
+          "hint": "Start with the FBD and use the model equation.",
+          "solution": [
+            "Set up ΣF_G=ma_G; ΣM_G=I_G α",
+            "Substitute the example data to obtain I_G=0.04 kg·m², α=2 rad/s²"
+          ],
+          "answer": "I_G=0.04 kg·m², α=2 rad/s²"
+        },
+        {
+          "level": "Apply",
+          "question": "Could the data be insufficient to find every support reaction? What should be checked first?",
+          "hint": "Count unknowns and independent equations after drawing the FBD.",
+          "solution": [
+            "Count unknown reactions and independent equilibrium equations.",
+            "If equations are insufficient, more constraints/data are needed or the system is statically indeterminate."
+          ],
+          "answer": "Compare unknowns with independent equations; do not claim a unique answer from insufficient data."
+        }
+      ],
+      "recap": [
+        "Read the system and axes before drawing an FBD",
+        "i,j,k and vector columns encode the same components",
+        "Substitute back and check units, signs, and data sufficiency"
+      ],
+      "exitCheck": [
+        {
+          "question": "What comes first, before writing equations?",
+          "hint": "Show the body and external forces.",
+          "solution": "Isolate the system, draw its FBD, and define axes.",
+          "review": "Start with the diagram and system boundary.",
+          "outcome": "Draw an FBD with axes"
+        },
+        {
+          "question": "How does i,j,k notation differ from a column vector?",
+          "hint": "Compare components axis by axis.",
+          "solution": "The physical component values are the same; only the representation differs.",
+          "review": "Check each component and sign.",
+          "outcome": "Convert vector representations"
+        },
+        {
+          "question": "Name two checks for a final answer.",
+          "hint": "Units and the original equation.",
+          "solution": "Check units/dimensions and substitute into the original equation; also verify direction and plausibility.",
+          "review": "Perform dimensional and substitution checks.",
+          "outcome": "Verify a result"
+        }
+      ],
+      "verification": [
+        {
+          "item": "Independently recompute the example by substitution and check units/signs.",
+          "method": "Cross-check components in i,j,k notation against the vector-column form."
+        }
+      ]
+    },
+    "sourceReview": {
+      "syllabusChecked": false,
+      "weeklyMaterialChecked": false,
+      "officialDocsReferenced": false,
+      "officialDocsVerified": false,
+      "keepDraft": true,
+      "webReviewPending": false,
+      "verifiedSources": [
+        "Local Engineering Mechanics chapter PDFs (TH and EN), supplied in Shared/Transfers/generated; syllabus/week-by-week alignment remains to be confirmed."
+      ],
+      "notes": "Keep Draft until Henry verifies import/render and checks the source PDFs against chapter-specific details; calculations are worked examples and independently checked by substitution. Controls are specification-only."
+    }
+  }
+]

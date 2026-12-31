@@ -1,0 +1,1562 @@
+[
+  {
+    "id": "metallurgy-crystal-structures",
+    "subjectId": "mechanics-of-materials",
+    "group": "materials-manufacturing",
+    "number": 2,
+    "scheduleNote": "Case study summary; no additional week.",
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Materials and Manufacturing Technology — course handouts (TH/EN)",
+        "url": "",
+        "scope": "โครงสร้างผลึกโลหะ; introductory model and worked calculation."
+      }
+    ],
+    "visualSpec": {
+      "type": "materials-process-model",
+      "controls": [
+        {
+          "symbol": "x",
+          "label": "input value (g/cm³)",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "initial": 5
+        },
+        {
+          "symbol": "factor",
+          "label": "change factor",
+          "min": 0.5,
+          "max": 1.5,
+          "step": 0.1,
+          "initial": 1.0
+        },
+        {
+          "symbol": "t",
+          "label": "time (s)",
+          "min": 1,
+          "max": 120,
+          "step": 1,
+          "initial": 30
+        },
+        {
+          "symbol": "A",
+          "label": "area / amount",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "initial": 20
+        }
+      ],
+      "controlsMode": "specification-only",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"260\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"โครงสร้างผลึกโลหะ schematic\"><rect width=\"640\" height=\"260\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"24\" y=\"30\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">โครงสร้างผลึกโลหะ</text><line x1=\"70\" y1=\"210\" x2=\"580\" y2=\"210\" stroke=\"#94a3b8\"/><line x1=\"90\" y1=\"220\" x2=\"90\" y2=\"62\" stroke=\"#94a3b8\"/><text x=\"566\" y=\"229\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">x / process</text><text x=\"45\" y=\"70\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">y / value</text><circle cx=\"156\" cy=\"146\" r=\"13\" fill=\"#be123c\"/><line x1=\"156\" y1=\"146\" x2=\"231\" y2=\"146\" stroke=\"#be123c\" stroke-width=\"3\" marker-end=\"url(#a)\"/><line x1=\"156\" y1=\"146\" x2=\"156\" y2=\"88\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"236\" y=\"150\" font-family=\"monospace\" font-size=\"12\" fill=\"#be123c\">Fx / load</text><text x=\"164\" y=\"93\" font-family=\"monospace\" font-size=\"12\" fill=\"#b91c1c\">Fy</text><rect x=\"345\" y=\"96\" width=\"155\" height=\"92\" rx=\"9\" fill=\"#fff\" stroke=\"#be123c\" stroke-width=\"2\"/><text x=\"357\" y=\"119\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Model / check</text><text x=\"357\" y=\"143\" font-family=\"monospace\" font-size=\"10\" fill=\"#334155\">ρ = nA/(N_A a³)</text><text x=\"357\" y=\"166\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">ρ≈8.96 g/cm³</text><rect x=\"24\" y=\"232\" width=\"592\" height=\"18\" rx=\"5\" fill=\"#eff6ff\"/><text x=\"35\" y=\"245\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#1e3a8a\">FCC: n=4, A=63.55 g/mol, a=0.3615 nm</text><defs><marker id=\"a\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0 0L7 3.5L0 7Z\" fill=\"#be123c\"/></marker></defs></svg>"
+    },
+    "th": {
+      "title": "โครงสร้างผลึกโลหะ",
+      "subtitle": "Materials and Manufacturing Technology · บท 02",
+      "hook": "โลหะเป็นผลึกที่อะตอมเรียงซ้ำ; โครงสร้างและตำหนิระดับอะตอมมีผลต่อการเสียรูปและสมบัติ ตัวอย่าง: FCC: n=4, A=63.55 g/mol, a=0.3615 nm จงหาค่าและอธิบายว่าค่านี้ช่วยตัดสินใจอย่างไร.",
+      "outcomes": [
+        "อธิบายความเชื่อมโยงระหว่างโครงสร้าง สมบัติ และกระบวนการผลิตได้",
+        "เลือกสมการ/ข้อมูลให้ตรงกับโจทย์และคำนวณพร้อมหน่วยได้",
+        "ระบุข้อจำกัดและตรวจคำตอบก่อนนำไปใช้ตัดสินใจได้"
+      ],
+      "prerequisites": [
+        {
+          "question": "การแปลงหน่วยหรือสัดส่วนในตัวอย่างนี้ต้องรักษาปริมาณใดให้สอดคล้องกัน?",
+          "explanation": "เขียนหน่วยกำกับทุกตัวแปรและแปลงให้อยู่ในระบบเดียวก่อนแทนค่า; ร้อยละต้องระบุว่าเป็น wt% หรือ vol%."
+        },
+        {
+          "question": "ค่าคำนวณหนึ่งค่าเพียงพอรับรองชิ้นงานจริงหรือไม่?",
+          "explanation": "ไม่พอ ต้องพิจารณาสมมติฐาน ความแปรปรวน กระบวนการ มาตรฐาน และการทดสอบของชิ้นงานจริงด้วย."
+        }
+      ],
+      "intuition": [
+        "โลหะเป็นผลึกที่อะตอมเรียงซ้ำ; โครงสร้างและตำหนิระดับอะตอมมีผลต่อการเสียรูปและสมบัติ",
+        "สมการช่วยจัดข้อมูล แต่การเลือกกระบวนการยังต้องดูรูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และความเสี่ยงร่วมกัน."
+      ],
+      "glossary": [
+        {
+          "term": "ตัวแปรและหน่วย",
+          "meaning": "n: จำนวนอะตอมต่อยูนิตเซลล์; A: มวลอะตอม; N_A: ค่าคงที่อาโวกาโดร; a: ความยาวด้าน; หน่วยผลลัพธ์ที่คาดหมาย: g/cm³."
+        },
+        {
+          "term": "สมมติฐาน",
+          "meaning": "เงื่อนไขที่ทำให้แบบจำลองใช้ได้; ต้องบอกเมื่อคำตอบนำไปใช้ตัดสินใจจริง"
+        },
+        {
+          "term": "verification",
+          "meaning": "ตรวจคำตอบด้วยการแทนกลับ หน่วย ขอบเขต และข้อมูลต้นทาง"
+        }
+      ],
+      "model": [
+        {
+          "heading": "แบบจำลองและสมมติฐาน",
+          "body": "อ่านนิยามตัวแปรและหน่วยก่อนแทนค่า; สมการ ρ = nA/(N_A a³) ใช้ได้ภายใต้สมมติฐานของบท เช่น องค์ประกอบสม่ำเสมอและข้อมูลเป็นค่าตัวแทนที่กำหนด ไม่ใช่ค่ารับรองวัสดุจริง."
+        },
+        {
+          "heading": "ขั้นเลือกและตรวจ",
+          "body": "เชื่อมโครงสร้าง–สมบัติ–กระบวนการ–สมรรถนะ; เปรียบเทียบตัวเลือกภายใต้ข้อกำหนดเดียวกัน และตรวจหน่วย/ขอบเขต/ความเสี่ยงก่อนสรุป."
+        }
+      ],
+      "visual": {
+        "axes": "แผนภาพบทเฉพาะแสดงข้อมูลเข้า → กระบวนการ/แบบจำลอง → ผลลัพธ์ พร้อมแกน/หน่วยที่ระบุในกรอบ.",
+        "controls": "ปรับค่าตัวแปรที่ระบุใน visualSpec.controls และดูผลคำนวณแบบสัดส่วน; เป็น specification-only.",
+        "predict": "ก่อนคำนวณ ระบุหน่วยผลลัพธ์และสมมติฐานสำคัญหนึ่งข้อ.",
+        "observe": "แทนข้อมูล FCC: n=4, A=63.55 g/mol, a=0.3615 nm ใน ρ = nA/(N_A a³) ได้ ρ≈8.96 g/cm³; ตรวจหน่วยเป็น g/cm³.",
+        "alt": "แผนภาพสำรองแสดง โครงสร้างผลึกโลหะ: ρ = nA/(N_A a³) → ρ≈8.96 g/cm³ (g/cm³) พร้อมป้ายตัวแปรและหน่วย."
+      },
+      "workedExamples": [
+        {
+          "question": "FCC: n=4, A=63.55 g/mol, a=0.3615 nm",
+          "steps": [
+            "กำหนดข้อมูลและหน่วย: FCC: n=4, A=63.55 g/mol, a=0.3615 nm.",
+            "เลือกความสัมพันธ์ ρ = nA/(N_A a³); ระบุความหมายตัวแปรจาก glossary.",
+            "แปลงหน่วยให้อยู่ในระบบเดียวและแทนค่าทีละขั้น.",
+            "คำนวณได้ ρ≈8.96 g/cm³.",
+            "ตรวจย้อนกลับโดยแทนคำตอบในสมการ ตรวจหน่วยและขนาด; ใช้เป็นผลแบบจำลอง ไม่ใช่การรับรองชิ้นงาน."
+          ],
+          "answer": "ρ≈8.96 g/cm³",
+          "check": "ผลลัพธ์ควรมีหน่วย g/cm³; แทนกลับและตรวจความสมเหตุสมผล."
+        },
+        {
+          "question": "เปรียบเทียบผลลัพธ์เดียวกันเมื่อเปลี่ยนตัวแปรหลัก 10% (โดยคงสมมติฐานเดิม)",
+          "steps": [
+            "ระบุว่าตัวแปรใดอยู่ในตัวเศษ/ตัวส่วนหรือมีความสัมพันธ์ไม่เชิงเส้น.",
+            "คำนวณค่าฐานจากตัวอย่างก่อน.",
+            "ปรับตัวแปรที่กำหนดเป็น 1.10 เท่า แล้วคำนวณใหม่โดยไม่เปลี่ยนตัวแปรอื่น.",
+            "เทียบผลต่างสัมพัทธ์และอธิบายข้อจำกัดของการเปลี่ยนทีละตัว."
+          ],
+          "answer": "ค่าที่เปลี่ยนตามสัดส่วนตรงจะเพิ่ม 10%; ความสัมพันธ์อื่นให้คำนวณจากสมการจริง.",
+          "check": "ตรวจว่าได้เปลี่ยนเพียงตัวแปรเดียวและใช้หน่วยเดียวกัน."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้หน่วยปนกันหรือสับสน wt% กับ vol%",
+          "correction": "แปลงหน่วยให้สอดคล้อง และเขียนชนิดร้อยละกำกับเสมอ."
+        },
+        {
+          "mistake": "ถือว่าคำตอบสมการรับรองวัสดุ/กระบวนการได้ทันที",
+          "correction": "แยกแบบจำลองเบื้องต้นจากการทดสอบและมาตรฐานจริง."
+        },
+        {
+          "mistake": "เลือกกระบวนการจากต้นทุนอย่างเดียว",
+          "correction": "พิจารณาคุณภาพ ความปลอดภัย รูปทรง ปริมาณผลิต และความเสี่ยงด้วย."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "เพราะเหตุใดต้องระบุหน่วยและสมมติฐานก่อนแทนค่า?",
+          "hint": "ดูว่าความหมายตัวแปรและผลลัพธ์ขึ้นกับสิ่งใด",
+          "solution": [
+            "หน่วยผิดทำให้ผลคำนวณผิดสเกล",
+            "สมมติฐานกำหนดขอบเขตที่แบบจำลองใช้ได้"
+          ],
+          "answer": "เพื่อให้การคำนวณสอดคล้องและไม่ขยายผลเกินขอบเขตแบบจำลอง"
+        },
+        {
+          "level": "Calculate",
+          "question": "คำนวณตัวอย่าง FCC: n=4, A=63.55 g/mol, a=0.3615 nm โดยใช้ ρ = nA/(N_A a³).",
+          "hint": "แปลงหน่วยให้อยู่ระบบเดียวก่อน",
+          "solution": [
+            "จัดสมการ ρ = nA/(N_A a³)",
+            "แทนค่าและได้ ρ≈8.96 g/cm³",
+            "ตรวจหน่วย g/cm³"
+          ],
+          "answer": "ρ≈8.96 g/cm³"
+        },
+        {
+          "level": "Apply",
+          "question": "ต้องเลือกวัสดุหรือกระบวนการให้ชิ้นงานจริง ควรเก็บข้อมูลเพิ่มอะไรบ้าง?",
+          "hint": "คิดถึงโหลด สภาพแวดล้อม รูปทรง ปริมาณ และการตรวจสอบ",
+          "solution": [
+            "กำหนดแรง/อุณหภูมิ/สภาพแวดล้อมและอายุใช้งาน",
+            "ระบุรูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และข้อกำหนดมาตรฐาน",
+            "ทำชิ้นทดสอบหรือยืนยันกระบวนการก่อนใช้จริง"
+          ],
+          "answer": "ต้องมีข้อกำหนดโหลด/สภาพแวดล้อม รูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และแผนตรวจสอบ"
+        }
+      ],
+      "recap": [
+        "โยงโครงสร้าง สมบัติ กระบวนการ และสมรรถนะ",
+        "ใช้สมการพร้อมหน่วยและสมมติฐาน",
+        "ตรวจผลแบบจำลองและรวบรวมหลักฐานก่อนตัดสินใจจริง"
+      ],
+      "exitCheck": [
+        {
+          "question": "อะไรคือขั้นก่อนแทนค่าในสมการ?",
+          "hint": "ชื่อตัวแปรและหน่วย",
+          "solution": "นิยามข้อมูล หน่วย และสมมติฐาน",
+          "review": "จัดระบบข้อมูลก่อนคำนวณ",
+          "outcome": "กำหนดตัวแปรและหน่วยได้"
+        },
+        {
+          "question": "ผลคำนวณเพียงพอเป็นหลักฐานรับรองหรือไม่?",
+          "hint": "แยกแบบจำลองกับการทดสอบจริง",
+          "solution": "ไม่พอ ต้องตรวจข้อกำหนด มาตรฐาน และผลทดสอบ",
+          "review": "ระบุข้อจำกัดการใช้แบบจำลอง",
+          "outcome": "บอกข้อจำกัดได้"
+        },
+        {
+          "question": "ตรวจคำตอบอย่างไร?",
+          "hint": "ลองแทนกลับ",
+          "solution": "แทนกลับ ตรวจหน่วย ขนาด และสมมติฐาน",
+          "review": "ใช้ substitution และ unit check",
+          "outcome": "ตรวจผลลัพธ์ได้"
+        }
+      ],
+      "verification": [
+        {
+          "item": "ทำเลขซ้ำด้วยการแทนกลับและตรวจหน่วย/สมมติฐาน",
+          "method": "คำนวณอิสระจากข้อมูลตัวอย่าง; ตรวจผลตอบและขอบเขตการใช้แบบจำลอง"
+        }
+      ]
+    },
+    "en": {
+      "title": "โครงสร้างผลึกโลหะ",
+      "subtitle": "Materials and Manufacturing Technology · Chapter 02",
+      "hook": "Metals are crystals with repeating atomic arrangements; structure and defects affect deformation and properties. Example: FCC: n=4, A=63.55 g/mol, a=0.3615 nm. Find the result and explain how it informs a decision.",
+      "outcomes": [
+        "Explain links among structure, properties, and manufacturing process",
+        "Choose a suitable relation and data, then calculate with units",
+        "State limitations and verify a result before using it for a decision"
+      ],
+      "prerequisites": [
+        {
+          "question": "What must remain consistent when converting units or fractions in this example?",
+          "explanation": "Label each variable with units and convert to one system before substitution; distinguish wt% from vol%."
+        },
+        {
+          "question": "Does one computed value certify a real part?",
+          "explanation": "No. Real use also requires assumptions, variation, process controls, standards, and part testing."
+        }
+      ],
+      "intuition": [
+        "Metals are crystals with repeating atomic arrangements; structure and defects affect deformation and properties.",
+        "Equations organize data, but process selection also considers geometry, volume, quality, cost, and risk."
+      ],
+      "glossary": [
+        {
+          "term": "Variables and units",
+          "meaning": "n: จำนวนอะตอมต่อยูนิตเซลล์; A: มวลอะตอม; N_A: ค่าคงที่อาโวกาโดร; a: ความยาวด้าน; expected output unit: g/cm³."
+        },
+        {
+          "term": "Assumption",
+          "meaning": "A condition under which a model applies; state it when using results for decisions."
+        },
+        {
+          "term": "Verification",
+          "meaning": "Check by substitution, units, bounds, and source data"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Model and assumptions",
+          "body": "Read variable definitions and units before substitution; ρ = nA/(N_A a³) applies under the chapter assumptions, such as uniform composition and representative inputs, not as a certified property of a real part."
+        },
+        {
+          "heading": "Selection and checks",
+          "body": "Connect structure, properties, process, and performance; compare candidates against the same requirements and check units, bounds, and risk before concluding."
+        }
+      ],
+      "visual": {
+        "axes": "A chapter-specific diagram shows input → process/model → output, with axes and units identified in callouts.",
+        "controls": "Adjust the variables listed in visualSpec.controls and inspect proportional effects; specification only.",
+        "predict": "Before calculating, name the output unit and one important assumption.",
+        "observe": "Substitute FCC: n=4, A=63.55 g/mol, a=0.3615 nm into ρ = nA/(N_A a³) to get ρ≈8.96 g/cm³; check units of g/cm³.",
+        "alt": "Fallback diagram for โครงสร้างผลึกโลหะ: ρ = nA/(N_A a³) → ρ≈8.96 g/cm³ (g/cm³), with labeled variables and units."
+      },
+      "workedExamples": [
+        {
+          "question": "FCC: n=4, A=63.55 g/mol, a=0.3615 nm",
+          "steps": [
+            "List the data and units: FCC: n=4, A=63.55 g/mol, a=0.3615 nm.",
+            "Choose ρ = nA/(N_A a³) and identify each variable from the glossary.",
+            "Convert to consistent units and substitute step by step.",
+            "Calculate ρ≈8.96 g/cm³.",
+            "Back-substitute, check units and magnitude; treat this as a model result, not part certification."
+          ],
+          "answer": "ρ≈8.96 g/cm³",
+          "check": "Expected output unit is g/cm³; back-substitute and check plausibility."
+        },
+        {
+          "question": "Compare the result when the main variable changes by 10%, holding other assumptions fixed.",
+          "steps": [
+            "Identify whether the variable is in the numerator, denominator, or a nonlinear relation.",
+            "Calculate the baseline from the example.",
+            "Change only the selected variable to 1.10 times its value and recalculate.",
+            "Compare relative change and state the limits of a one-factor comparison."
+          ],
+          "answer": "A directly proportional output rises by 10%; otherwise calculate from the actual relation.",
+          "check": "Change only one variable and keep units consistent."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Mixing units or confusing wt% and vol%",
+          "correction": "Convert consistently and label the kind of percentage."
+        },
+        {
+          "mistake": "Treating an equation result as immediate certification",
+          "correction": "Separate a preliminary model from real testing and standards."
+        },
+        {
+          "mistake": "Selecting a process by cost alone",
+          "correction": "Also consider quality, safety, geometry, volume, and risk."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Why state units and assumptions before substitution?",
+          "hint": "Consider variable meaning and output validity.",
+          "solution": [
+            "Wrong units distort the result.",
+            "Assumptions define where the model applies."
+          ],
+          "answer": "To keep calculations consistent and within the model’s scope."
+        },
+        {
+          "level": "Calculate",
+          "question": "Calculate FCC: n=4, A=63.55 g/mol, a=0.3615 nm with ρ = nA/(N_A a³).",
+          "hint": "Convert to a consistent unit system first.",
+          "solution": [
+            "Set up ρ = nA/(N_A a³)",
+            "Substitute and obtain ρ≈8.96 g/cm³",
+            "Check units: g/cm³"
+          ],
+          "answer": "ρ≈8.96 g/cm³"
+        },
+        {
+          "level": "Apply",
+          "question": "What additional information is needed to select a real material or process?",
+          "hint": "Consider load, environment, geometry, volume, and verification.",
+          "solution": [
+            "Specify loads, temperature/environment, and service life.",
+            "State geometry, production volume, quality, cost, and standards.",
+            "Test samples or validate the process before deployment."
+          ],
+          "answer": "Requirements for loading/environment, geometry, volume, quality, cost, and verification"
+        }
+      ],
+      "recap": [
+        "Connect structure, properties, process, and performance",
+        "Use equations with units and assumptions",
+        "Verify model results and gather evidence before real decisions"
+      ],
+      "exitCheck": [
+        {
+          "question": "What comes before substituting into an equation?",
+          "hint": "Variable names and units.",
+          "solution": "Define data, units, and assumptions.",
+          "review": "Organize the inputs before calculation.",
+          "outcome": "Define variables and units"
+        },
+        {
+          "question": "Does a computed result certify a part?",
+          "hint": "Separate a model from a real test.",
+          "solution": "No; check requirements, standards, and test evidence.",
+          "review": "State model limitations.",
+          "outcome": "Describe limitations"
+        },
+        {
+          "question": "How do you check the result?",
+          "hint": "Try substitution back.",
+          "solution": "Back-substitute and check units, magnitude, and assumptions.",
+          "review": "Use substitution and unit checks.",
+          "outcome": "Verify a result"
+        }
+      ],
+      "verification": [
+        {
+          "item": "Recompute by substitution and check units/assumptions.",
+          "method": "Independently calculate from the example data; check output and model bounds."
+        }
+      ]
+    },
+    "sourceReview": {
+      "syllabusChecked": false,
+      "weeklyMaterialChecked": false,
+      "officialDocsReferenced": false,
+      "officialDocsVerified": false,
+      "keepDraft": true,
+      "webReviewPending": false,
+      "verifiedSources": [
+        "Local Materials and Manufacturing Technology course handouts (TH/EN), supplied in Shared/Transfers/generated; syllabus/week-by-week alignment remains to be confirmed."
+      ],
+      "notes": "Keep Draft until Henry verifies import/render and chapter-specific source alignment. General course PDFs are locally available; numeric examples are illustrative and must not be used as certified material/process data. Controls are specification-only."
+    }
+  },
+  {
+    "id": "equilibrium-fe-c-diagrams",
+    "subjectId": "mechanics-of-materials",
+    "group": "materials-manufacturing",
+    "number": 3,
+    "scheduleNote": "Case study summary; no additional week.",
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Materials and Manufacturing Technology — course handouts (TH/EN)",
+        "url": "",
+        "scope": "แผนภาพสมดุลเหล็ก–คาร์บอน; introductory model and worked calculation."
+      }
+    ],
+    "visualSpec": {
+      "type": "materials-process-model",
+      "controls": [
+        {
+          "symbol": "y",
+          "label": "second value (wt%)",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "initial": 8
+        },
+        {
+          "symbol": "factor",
+          "label": "change factor",
+          "min": 0.5,
+          "max": 1.5,
+          "step": 0.1,
+          "initial": 1.0
+        },
+        {
+          "symbol": "t",
+          "label": "time (s)",
+          "min": 1,
+          "max": 120,
+          "step": 1,
+          "initial": 30
+        },
+        {
+          "symbol": "A",
+          "label": "area / amount",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "initial": 20
+        }
+      ],
+      "controlsMode": "specification-only",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"260\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"แผนภาพสมดุลเหล็ก–คาร์บอน schematic\"><rect width=\"640\" height=\"260\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"24\" y=\"30\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">แผนภาพสมดุลเหล็ก–คาร์บอน</text><line x1=\"70\" y1=\"210\" x2=\"580\" y2=\"210\" stroke=\"#94a3b8\"/><line x1=\"90\" y1=\"220\" x2=\"90\" y2=\"62\" stroke=\"#94a3b8\"/><text x=\"566\" y=\"229\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">x / process</text><text x=\"45\" y=\"70\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">y / value</text><circle cx=\"120\" cy=\"138\" r=\"13\" fill=\"#2563eb\"/><line x1=\"120\" y1=\"138\" x2=\"195\" y2=\"138\" stroke=\"#2563eb\" stroke-width=\"3\" marker-end=\"url(#a)\"/><line x1=\"120\" y1=\"138\" x2=\"120\" y2=\"80\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"200\" y=\"142\" font-family=\"monospace\" font-size=\"12\" fill=\"#2563eb\">Fx / load</text><text x=\"128\" y=\"85\" font-family=\"monospace\" font-size=\"12\" fill=\"#b91c1c\">Fy</text><rect x=\"365\" y=\"96\" width=\"155\" height=\"92\" rx=\"9\" fill=\"#fff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"377\" y=\"119\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Model / check</text><text x=\"377\" y=\"143\" font-family=\"monospace\" font-size=\"10\" fill=\"#334155\">W_α=(C_β−C₀)/(C_β−C_α)</text><text x=\"377\" y=\"166\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Wα≈0.486 (48.6%)</text><rect x=\"24\" y=\"232\" width=\"592\" height=\"18\" rx=\"5\" fill=\"#eff6ff\"/><text x=\"35\" y=\"245\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#1e3a8a\">C₀=0.40 wt%C, Cα=0.02, Cβ=0.76</text><defs><marker id=\"a\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0 0L7 3.5L0 7Z\" fill=\"#2563eb\"/></marker></defs></svg>"
+    },
+    "th": {
+      "title": "แผนภาพสมดุลเหล็ก–คาร์บอน",
+      "subtitle": "Materials and Manufacturing Technology · บท 03",
+      "hook": "อ่านเฟสจากอุณหภูมิและองค์ประกอบรวม; ใช้กฎคานในบริเวณสองเฟส ตัวอย่าง: C₀=0.40 wt%C, Cα=0.02, Cβ=0.76 จงหาค่าและอธิบายว่าค่านี้ช่วยตัดสินใจอย่างไร.",
+      "outcomes": [
+        "อธิบายความเชื่อมโยงระหว่างโครงสร้าง สมบัติ และกระบวนการผลิตได้",
+        "เลือกสมการ/ข้อมูลให้ตรงกับโจทย์และคำนวณพร้อมหน่วยได้",
+        "ระบุข้อจำกัดและตรวจคำตอบก่อนนำไปใช้ตัดสินใจได้"
+      ],
+      "prerequisites": [
+        {
+          "question": "การแปลงหน่วยหรือสัดส่วนในตัวอย่างนี้ต้องรักษาปริมาณใดให้สอดคล้องกัน?",
+          "explanation": "เขียนหน่วยกำกับทุกตัวแปรและแปลงให้อยู่ในระบบเดียวก่อนแทนค่า; ร้อยละต้องระบุว่าเป็น wt% หรือ vol%."
+        },
+        {
+          "question": "ค่าคำนวณหนึ่งค่าเพียงพอรับรองชิ้นงานจริงหรือไม่?",
+          "explanation": "ไม่พอ ต้องพิจารณาสมมติฐาน ความแปรปรวน กระบวนการ มาตรฐาน และการทดสอบของชิ้นงานจริงด้วย."
+        }
+      ],
+      "intuition": [
+        "อ่านเฟสจากอุณหภูมิและองค์ประกอบรวม; ใช้กฎคานในบริเวณสองเฟส",
+        "สมการช่วยจัดข้อมูล แต่การเลือกกระบวนการยังต้องดูรูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และความเสี่ยงร่วมกัน."
+      ],
+      "glossary": [
+        {
+          "term": "ตัวแปรและหน่วย",
+          "meaning": "C₀: องค์ประกอบรวม; Cα,Cβ: ขอบเขตเฟส; W: สัดส่วนมวล; หน่วยผลลัพธ์ที่คาดหมาย: wt%."
+        },
+        {
+          "term": "สมมติฐาน",
+          "meaning": "เงื่อนไขที่ทำให้แบบจำลองใช้ได้; ต้องบอกเมื่อคำตอบนำไปใช้ตัดสินใจจริง"
+        },
+        {
+          "term": "verification",
+          "meaning": "ตรวจคำตอบด้วยการแทนกลับ หน่วย ขอบเขต และข้อมูลต้นทาง"
+        }
+      ],
+      "model": [
+        {
+          "heading": "แบบจำลองและสมมติฐาน",
+          "body": "อ่านนิยามตัวแปรและหน่วยก่อนแทนค่า; สมการ W_α=(C_β−C₀)/(C_β−C_α) ใช้ได้ภายใต้สมมติฐานของบท เช่น องค์ประกอบสม่ำเสมอและข้อมูลเป็นค่าตัวแทนที่กำหนด ไม่ใช่ค่ารับรองวัสดุจริง."
+        },
+        {
+          "heading": "ขั้นเลือกและตรวจ",
+          "body": "เชื่อมโครงสร้าง–สมบัติ–กระบวนการ–สมรรถนะ; เปรียบเทียบตัวเลือกภายใต้ข้อกำหนดเดียวกัน และตรวจหน่วย/ขอบเขต/ความเสี่ยงก่อนสรุป."
+        }
+      ],
+      "visual": {
+        "axes": "แผนภาพบทเฉพาะแสดงข้อมูลเข้า → กระบวนการ/แบบจำลอง → ผลลัพธ์ พร้อมแกน/หน่วยที่ระบุในกรอบ.",
+        "controls": "ปรับค่าตัวแปรที่ระบุใน visualSpec.controls และดูผลคำนวณแบบสัดส่วน; เป็น specification-only.",
+        "predict": "ก่อนคำนวณ ระบุหน่วยผลลัพธ์และสมมติฐานสำคัญหนึ่งข้อ.",
+        "observe": "แทนข้อมูล C₀=0.40 wt%C, Cα=0.02, Cβ=0.76 ใน W_α=(C_β−C₀)/(C_β−C_α) ได้ Wα≈0.486 (48.6%); ตรวจหน่วยเป็น wt%.",
+        "alt": "แผนภาพสำรองแสดง แผนภาพสมดุลเหล็ก–คาร์บอน: W_α=(C_β−C₀)/(C_β−C_α) → Wα≈0.486 (48.6%) (wt%) พร้อมป้ายตัวแปรและหน่วย."
+      },
+      "workedExamples": [
+        {
+          "question": "C₀=0.40 wt%C, Cα=0.02, Cβ=0.76",
+          "steps": [
+            "กำหนดข้อมูลและหน่วย: C₀=0.40 wt%C, Cα=0.02, Cβ=0.76.",
+            "เลือกความสัมพันธ์ W_α=(C_β−C₀)/(C_β−C_α); ระบุความหมายตัวแปรจาก glossary.",
+            "แปลงหน่วยให้อยู่ในระบบเดียวและแทนค่าทีละขั้น.",
+            "คำนวณได้ Wα≈0.486 (48.6%).",
+            "ตรวจย้อนกลับโดยแทนคำตอบในสมการ ตรวจหน่วยและขนาด; ใช้เป็นผลแบบจำลอง ไม่ใช่การรับรองชิ้นงาน."
+          ],
+          "answer": "Wα≈0.486 (48.6%)",
+          "check": "ผลลัพธ์ควรมีหน่วย wt%; แทนกลับและตรวจความสมเหตุสมผล."
+        },
+        {
+          "question": "เปรียบเทียบผลลัพธ์เดียวกันเมื่อเปลี่ยนตัวแปรหลัก 10% (โดยคงสมมติฐานเดิม)",
+          "steps": [
+            "ระบุว่าตัวแปรใดอยู่ในตัวเศษ/ตัวส่วนหรือมีความสัมพันธ์ไม่เชิงเส้น.",
+            "คำนวณค่าฐานจากตัวอย่างก่อน.",
+            "ปรับตัวแปรที่กำหนดเป็น 1.10 เท่า แล้วคำนวณใหม่โดยไม่เปลี่ยนตัวแปรอื่น.",
+            "เทียบผลต่างสัมพัทธ์และอธิบายข้อจำกัดของการเปลี่ยนทีละตัว."
+          ],
+          "answer": "ค่าที่เปลี่ยนตามสัดส่วนตรงจะเพิ่ม 10%; ความสัมพันธ์อื่นให้คำนวณจากสมการจริง.",
+          "check": "ตรวจว่าได้เปลี่ยนเพียงตัวแปรเดียวและใช้หน่วยเดียวกัน."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้หน่วยปนกันหรือสับสน wt% กับ vol%",
+          "correction": "แปลงหน่วยให้สอดคล้อง และเขียนชนิดร้อยละกำกับเสมอ."
+        },
+        {
+          "mistake": "ถือว่าคำตอบสมการรับรองวัสดุ/กระบวนการได้ทันที",
+          "correction": "แยกแบบจำลองเบื้องต้นจากการทดสอบและมาตรฐานจริง."
+        },
+        {
+          "mistake": "เลือกกระบวนการจากต้นทุนอย่างเดียว",
+          "correction": "พิจารณาคุณภาพ ความปลอดภัย รูปทรง ปริมาณผลิต และความเสี่ยงด้วย."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "เพราะเหตุใดต้องระบุหน่วยและสมมติฐานก่อนแทนค่า?",
+          "hint": "ดูว่าความหมายตัวแปรและผลลัพธ์ขึ้นกับสิ่งใด",
+          "solution": [
+            "หน่วยผิดทำให้ผลคำนวณผิดสเกล",
+            "สมมติฐานกำหนดขอบเขตที่แบบจำลองใช้ได้"
+          ],
+          "answer": "เพื่อให้การคำนวณสอดคล้องและไม่ขยายผลเกินขอบเขตแบบจำลอง"
+        },
+        {
+          "level": "Calculate",
+          "question": "คำนวณตัวอย่าง C₀=0.40 wt%C, Cα=0.02, Cβ=0.76 โดยใช้ W_α=(C_β−C₀)/(C_β−C_α).",
+          "hint": "แปลงหน่วยให้อยู่ระบบเดียวก่อน",
+          "solution": [
+            "จัดสมการ W_α=(C_β−C₀)/(C_β−C_α)",
+            "แทนค่าและได้ Wα≈0.486 (48.6%)",
+            "ตรวจหน่วย wt%"
+          ],
+          "answer": "Wα≈0.486 (48.6%)"
+        },
+        {
+          "level": "Apply",
+          "question": "ต้องเลือกวัสดุหรือกระบวนการให้ชิ้นงานจริง ควรเก็บข้อมูลเพิ่มอะไรบ้าง?",
+          "hint": "คิดถึงโหลด สภาพแวดล้อม รูปทรง ปริมาณ และการตรวจสอบ",
+          "solution": [
+            "กำหนดแรง/อุณหภูมิ/สภาพแวดล้อมและอายุใช้งาน",
+            "ระบุรูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และข้อกำหนดมาตรฐาน",
+            "ทำชิ้นทดสอบหรือยืนยันกระบวนการก่อนใช้จริง"
+          ],
+          "answer": "ต้องมีข้อกำหนดโหลด/สภาพแวดล้อม รูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และแผนตรวจสอบ"
+        }
+      ],
+      "recap": [
+        "โยงโครงสร้าง สมบัติ กระบวนการ และสมรรถนะ",
+        "ใช้สมการพร้อมหน่วยและสมมติฐาน",
+        "ตรวจผลแบบจำลองและรวบรวมหลักฐานก่อนตัดสินใจจริง"
+      ],
+      "exitCheck": [
+        {
+          "question": "อะไรคือขั้นก่อนแทนค่าในสมการ?",
+          "hint": "ชื่อตัวแปรและหน่วย",
+          "solution": "นิยามข้อมูล หน่วย และสมมติฐาน",
+          "review": "จัดระบบข้อมูลก่อนคำนวณ",
+          "outcome": "กำหนดตัวแปรและหน่วยได้"
+        },
+        {
+          "question": "ผลคำนวณเพียงพอเป็นหลักฐานรับรองหรือไม่?",
+          "hint": "แยกแบบจำลองกับการทดสอบจริง",
+          "solution": "ไม่พอ ต้องตรวจข้อกำหนด มาตรฐาน และผลทดสอบ",
+          "review": "ระบุข้อจำกัดการใช้แบบจำลอง",
+          "outcome": "บอกข้อจำกัดได้"
+        },
+        {
+          "question": "ตรวจคำตอบอย่างไร?",
+          "hint": "ลองแทนกลับ",
+          "solution": "แทนกลับ ตรวจหน่วย ขนาด และสมมติฐาน",
+          "review": "ใช้ substitution และ unit check",
+          "outcome": "ตรวจผลลัพธ์ได้"
+        }
+      ],
+      "verification": [
+        {
+          "item": "ทำเลขซ้ำด้วยการแทนกลับและตรวจหน่วย/สมมติฐาน",
+          "method": "คำนวณอิสระจากข้อมูลตัวอย่าง; ตรวจผลตอบและขอบเขตการใช้แบบจำลอง"
+        }
+      ]
+    },
+    "en": {
+      "title": "แผนภาพสมดุลเหล็ก–คาร์บอน",
+      "subtitle": "Materials and Manufacturing Technology · Chapter 03",
+      "hook": "Read phases from temperature and overall composition; use the lever rule in a two-phase region. Example: C₀=0.40 wt%C, Cα=0.02, Cβ=0.76. Find the result and explain how it informs a decision.",
+      "outcomes": [
+        "Explain links among structure, properties, and manufacturing process",
+        "Choose a suitable relation and data, then calculate with units",
+        "State limitations and verify a result before using it for a decision"
+      ],
+      "prerequisites": [
+        {
+          "question": "What must remain consistent when converting units or fractions in this example?",
+          "explanation": "Label each variable with units and convert to one system before substitution; distinguish wt% from vol%."
+        },
+        {
+          "question": "Does one computed value certify a real part?",
+          "explanation": "No. Real use also requires assumptions, variation, process controls, standards, and part testing."
+        }
+      ],
+      "intuition": [
+        "Read phases from temperature and overall composition; use the lever rule in a two-phase region.",
+        "Equations organize data, but process selection also considers geometry, volume, quality, cost, and risk."
+      ],
+      "glossary": [
+        {
+          "term": "Variables and units",
+          "meaning": "C₀: องค์ประกอบรวม; Cα,Cβ: ขอบเขตเฟส; W: สัดส่วนมวล; expected output unit: wt%."
+        },
+        {
+          "term": "Assumption",
+          "meaning": "A condition under which a model applies; state it when using results for decisions."
+        },
+        {
+          "term": "Verification",
+          "meaning": "Check by substitution, units, bounds, and source data"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Model and assumptions",
+          "body": "Read variable definitions and units before substitution; W_α=(C_β−C₀)/(C_β−C_α) applies under the chapter assumptions, such as uniform composition and representative inputs, not as a certified property of a real part."
+        },
+        {
+          "heading": "Selection and checks",
+          "body": "Connect structure, properties, process, and performance; compare candidates against the same requirements and check units, bounds, and risk before concluding."
+        }
+      ],
+      "visual": {
+        "axes": "A chapter-specific diagram shows input → process/model → output, with axes and units identified in callouts.",
+        "controls": "Adjust the variables listed in visualSpec.controls and inspect proportional effects; specification only.",
+        "predict": "Before calculating, name the output unit and one important assumption.",
+        "observe": "Substitute C₀=0.40 wt%C, Cα=0.02, Cβ=0.76 into W_α=(C_β−C₀)/(C_β−C_α) to get Wα≈0.486 (48.6%); check units of wt%.",
+        "alt": "Fallback diagram for แผนภาพสมดุลเหล็ก–คาร์บอน: W_α=(C_β−C₀)/(C_β−C_α) → Wα≈0.486 (48.6%) (wt%), with labeled variables and units."
+      },
+      "workedExamples": [
+        {
+          "question": "C₀=0.40 wt%C, Cα=0.02, Cβ=0.76",
+          "steps": [
+            "List the data and units: C₀=0.40 wt%C, Cα=0.02, Cβ=0.76.",
+            "Choose W_α=(C_β−C₀)/(C_β−C_α) and identify each variable from the glossary.",
+            "Convert to consistent units and substitute step by step.",
+            "Calculate Wα≈0.486 (48.6%).",
+            "Back-substitute, check units and magnitude; treat this as a model result, not part certification."
+          ],
+          "answer": "Wα≈0.486 (48.6%)",
+          "check": "Expected output unit is wt%; back-substitute and check plausibility."
+        },
+        {
+          "question": "Compare the result when the main variable changes by 10%, holding other assumptions fixed.",
+          "steps": [
+            "Identify whether the variable is in the numerator, denominator, or a nonlinear relation.",
+            "Calculate the baseline from the example.",
+            "Change only the selected variable to 1.10 times its value and recalculate.",
+            "Compare relative change and state the limits of a one-factor comparison."
+          ],
+          "answer": "A directly proportional output rises by 10%; otherwise calculate from the actual relation.",
+          "check": "Change only one variable and keep units consistent."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Mixing units or confusing wt% and vol%",
+          "correction": "Convert consistently and label the kind of percentage."
+        },
+        {
+          "mistake": "Treating an equation result as immediate certification",
+          "correction": "Separate a preliminary model from real testing and standards."
+        },
+        {
+          "mistake": "Selecting a process by cost alone",
+          "correction": "Also consider quality, safety, geometry, volume, and risk."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Why state units and assumptions before substitution?",
+          "hint": "Consider variable meaning and output validity.",
+          "solution": [
+            "Wrong units distort the result.",
+            "Assumptions define where the model applies."
+          ],
+          "answer": "To keep calculations consistent and within the model’s scope."
+        },
+        {
+          "level": "Calculate",
+          "question": "Calculate C₀=0.40 wt%C, Cα=0.02, Cβ=0.76 with W_α=(C_β−C₀)/(C_β−C_α).",
+          "hint": "Convert to a consistent unit system first.",
+          "solution": [
+            "Set up W_α=(C_β−C₀)/(C_β−C_α)",
+            "Substitute and obtain Wα≈0.486 (48.6%)",
+            "Check units: wt%"
+          ],
+          "answer": "Wα≈0.486 (48.6%)"
+        },
+        {
+          "level": "Apply",
+          "question": "What additional information is needed to select a real material or process?",
+          "hint": "Consider load, environment, geometry, volume, and verification.",
+          "solution": [
+            "Specify loads, temperature/environment, and service life.",
+            "State geometry, production volume, quality, cost, and standards.",
+            "Test samples or validate the process before deployment."
+          ],
+          "answer": "Requirements for loading/environment, geometry, volume, quality, cost, and verification"
+        }
+      ],
+      "recap": [
+        "Connect structure, properties, process, and performance",
+        "Use equations with units and assumptions",
+        "Verify model results and gather evidence before real decisions"
+      ],
+      "exitCheck": [
+        {
+          "question": "What comes before substituting into an equation?",
+          "hint": "Variable names and units.",
+          "solution": "Define data, units, and assumptions.",
+          "review": "Organize the inputs before calculation.",
+          "outcome": "Define variables and units"
+        },
+        {
+          "question": "Does a computed result certify a part?",
+          "hint": "Separate a model from a real test.",
+          "solution": "No; check requirements, standards, and test evidence.",
+          "review": "State model limitations.",
+          "outcome": "Describe limitations"
+        },
+        {
+          "question": "How do you check the result?",
+          "hint": "Try substitution back.",
+          "solution": "Back-substitute and check units, magnitude, and assumptions.",
+          "review": "Use substitution and unit checks.",
+          "outcome": "Verify a result"
+        }
+      ],
+      "verification": [
+        {
+          "item": "Recompute by substitution and check units/assumptions.",
+          "method": "Independently calculate from the example data; check output and model bounds."
+        }
+      ]
+    },
+    "sourceReview": {
+      "syllabusChecked": false,
+      "weeklyMaterialChecked": false,
+      "officialDocsReferenced": false,
+      "officialDocsVerified": false,
+      "keepDraft": true,
+      "webReviewPending": false,
+      "verifiedSources": [
+        "Local Materials and Manufacturing Technology course handouts (TH/EN), supplied in Shared/Transfers/generated; syllabus/week-by-week alignment remains to be confirmed."
+      ],
+      "notes": "Keep Draft until Henry verifies import/render and chapter-specific source alignment. General course PDFs are locally available; numeric examples are illustrative and must not be used as certified material/process data. Controls are specification-only."
+    }
+  },
+  {
+    "id": "steel-making-and-steels",
+    "subjectId": "mechanics-of-materials",
+    "group": "materials-manufacturing",
+    "number": 4,
+    "scheduleNote": "Case study summary; no additional week.",
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Materials and Manufacturing Technology — course handouts (TH/EN)",
+        "url": "",
+        "scope": "การผลิตเหล็กกล้าและชนิดเหล็ก; introductory model and worked calculation."
+      }
+    ],
+    "visualSpec": {
+      "type": "materials-process-model",
+      "controls": [
+        {
+          "symbol": "t",
+          "label": "time / length (wt%)",
+          "min": 1,
+          "max": 60,
+          "step": 1,
+          "initial": 10
+        },
+        {
+          "symbol": "factor",
+          "label": "change factor",
+          "min": 0.5,
+          "max": 1.5,
+          "step": 0.1,
+          "initial": 1.0
+        },
+        {
+          "symbol": "t",
+          "label": "time (s)",
+          "min": 1,
+          "max": 120,
+          "step": 1,
+          "initial": 30
+        },
+        {
+          "symbol": "A",
+          "label": "area / amount",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "initial": 20
+        }
+      ],
+      "controlsMode": "specification-only",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"260\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"การผลิตเหล็กกล้าและชนิดเหล็ก schematic\"><rect width=\"640\" height=\"260\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"24\" y=\"30\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">การผลิตเหล็กกล้าและชนิดเหล็ก</text><line x1=\"70\" y1=\"210\" x2=\"580\" y2=\"210\" stroke=\"#94a3b8\"/><line x1=\"90\" y1=\"220\" x2=\"90\" y2=\"62\" stroke=\"#94a3b8\"/><text x=\"566\" y=\"229\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">x / process</text><text x=\"45\" y=\"70\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">y / value</text><circle cx=\"132\" cy=\"142\" r=\"13\" fill=\"#059669\"/><line x1=\"132\" y1=\"142\" x2=\"207\" y2=\"142\" stroke=\"#059669\" stroke-width=\"3\" marker-end=\"url(#a)\"/><line x1=\"132\" y1=\"142\" x2=\"132\" y2=\"84\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"212\" y=\"146\" font-family=\"monospace\" font-size=\"12\" fill=\"#059669\">Fx / load</text><text x=\"140\" y=\"89\" font-family=\"monospace\" font-size=\"12\" fill=\"#b91c1c\">Fy</text><rect x=\"355\" y=\"96\" width=\"155\" height=\"92\" rx=\"9\" fill=\"#fff\" stroke=\"#059669\" stroke-width=\"2\"/><text x=\"367\" y=\"119\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Model / check</text><text x=\"367\" y=\"143\" font-family=\"monospace\" font-size=\"10\" fill=\"#334155\">C_mass fraction = m_C/</text><text x=\"367\" y=\"166\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">0.80 wt%C</text><rect x=\"24\" y=\"232\" width=\"592\" height=\"18\" rx=\"5\" fill=\"#eff6ff\"/><text x=\"35\" y=\"245\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#1e3a8a\">เหล็ก 2.0 kg มี C 16 g</text><defs><marker id=\"a\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0 0L7 3.5L0 7Z\" fill=\"#059669\"/></marker></defs></svg>"
+    },
+    "th": {
+      "title": "การผลิตเหล็กกล้าและชนิดเหล็ก",
+      "subtitle": "Materials and Manufacturing Technology · บท 04",
+      "hook": "องค์ประกอบคาร์บอนและธาตุผสมกำหนดความแข็งแรง ความเหนียว และการใช้งาน ตัวอย่าง: เหล็ก 2.0 kg มี C 16 g จงหาค่าและอธิบายว่าค่านี้ช่วยตัดสินใจอย่างไร.",
+      "outcomes": [
+        "อธิบายความเชื่อมโยงระหว่างโครงสร้าง สมบัติ และกระบวนการผลิตได้",
+        "เลือกสมการ/ข้อมูลให้ตรงกับโจทย์และคำนวณพร้อมหน่วยได้",
+        "ระบุข้อจำกัดและตรวจคำตอบก่อนนำไปใช้ตัดสินใจได้"
+      ],
+      "prerequisites": [
+        {
+          "question": "การแปลงหน่วยหรือสัดส่วนในตัวอย่างนี้ต้องรักษาปริมาณใดให้สอดคล้องกัน?",
+          "explanation": "เขียนหน่วยกำกับทุกตัวแปรและแปลงให้อยู่ในระบบเดียวก่อนแทนค่า; ร้อยละต้องระบุว่าเป็น wt% หรือ vol%."
+        },
+        {
+          "question": "ค่าคำนวณหนึ่งค่าเพียงพอรับรองชิ้นงานจริงหรือไม่?",
+          "explanation": "ไม่พอ ต้องพิจารณาสมมติฐาน ความแปรปรวน กระบวนการ มาตรฐาน และการทดสอบของชิ้นงานจริงด้วย."
+        }
+      ],
+      "intuition": [
+        "องค์ประกอบคาร์บอนและธาตุผสมกำหนดความแข็งแรง ความเหนียว และการใช้งาน",
+        "สมการช่วยจัดข้อมูล แต่การเลือกกระบวนการยังต้องดูรูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และความเสี่ยงร่วมกัน."
+      ],
+      "glossary": [
+        {
+          "term": "ตัวแปรและหน่วย",
+          "meaning": "m_C: มวลคาร์บอน; m_total: มวลรวม; หน่วยผลลัพธ์ที่คาดหมาย: wt%."
+        },
+        {
+          "term": "สมมติฐาน",
+          "meaning": "เงื่อนไขที่ทำให้แบบจำลองใช้ได้; ต้องบอกเมื่อคำตอบนำไปใช้ตัดสินใจจริง"
+        },
+        {
+          "term": "verification",
+          "meaning": "ตรวจคำตอบด้วยการแทนกลับ หน่วย ขอบเขต และข้อมูลต้นทาง"
+        }
+      ],
+      "model": [
+        {
+          "heading": "แบบจำลองและสมมติฐาน",
+          "body": "อ่านนิยามตัวแปรและหน่วยก่อนแทนค่า; สมการ C_mass fraction = m_C/m_total ×100% ใช้ได้ภายใต้สมมติฐานของบท เช่น องค์ประกอบสม่ำเสมอและข้อมูลเป็นค่าตัวแทนที่กำหนด ไม่ใช่ค่ารับรองวัสดุจริง."
+        },
+        {
+          "heading": "ขั้นเลือกและตรวจ",
+          "body": "เชื่อมโครงสร้าง–สมบัติ–กระบวนการ–สมรรถนะ; เปรียบเทียบตัวเลือกภายใต้ข้อกำหนดเดียวกัน และตรวจหน่วย/ขอบเขต/ความเสี่ยงก่อนสรุป."
+        }
+      ],
+      "visual": {
+        "axes": "แผนภาพบทเฉพาะแสดงข้อมูลเข้า → กระบวนการ/แบบจำลอง → ผลลัพธ์ พร้อมแกน/หน่วยที่ระบุในกรอบ.",
+        "controls": "ปรับค่าตัวแปรที่ระบุใน visualSpec.controls และดูผลคำนวณแบบสัดส่วน; เป็น specification-only.",
+        "predict": "ก่อนคำนวณ ระบุหน่วยผลลัพธ์และสมมติฐานสำคัญหนึ่งข้อ.",
+        "observe": "แทนข้อมูล เหล็ก 2.0 kg มี C 16 g ใน C_mass fraction = m_C/m_total ×100% ได้ 0.80 wt%C; ตรวจหน่วยเป็น wt%.",
+        "alt": "แผนภาพสำรองแสดง การผลิตเหล็กกล้าและชนิดเหล็ก: C_mass fraction = m_C/m_total ×100% → 0.80 wt%C (wt%) พร้อมป้ายตัวแปรและหน่วย."
+      },
+      "workedExamples": [
+        {
+          "question": "เหล็ก 2.0 kg มี C 16 g",
+          "steps": [
+            "กำหนดข้อมูลและหน่วย: เหล็ก 2.0 kg มี C 16 g.",
+            "เลือกความสัมพันธ์ C_mass fraction = m_C/m_total ×100%; ระบุความหมายตัวแปรจาก glossary.",
+            "แปลงหน่วยให้อยู่ในระบบเดียวและแทนค่าทีละขั้น.",
+            "คำนวณได้ 0.80 wt%C.",
+            "ตรวจย้อนกลับโดยแทนคำตอบในสมการ ตรวจหน่วยและขนาด; ใช้เป็นผลแบบจำลอง ไม่ใช่การรับรองชิ้นงาน."
+          ],
+          "answer": "0.80 wt%C",
+          "check": "ผลลัพธ์ควรมีหน่วย wt%; แทนกลับและตรวจความสมเหตุสมผล."
+        },
+        {
+          "question": "เปรียบเทียบผลลัพธ์เดียวกันเมื่อเปลี่ยนตัวแปรหลัก 10% (โดยคงสมมติฐานเดิม)",
+          "steps": [
+            "ระบุว่าตัวแปรใดอยู่ในตัวเศษ/ตัวส่วนหรือมีความสัมพันธ์ไม่เชิงเส้น.",
+            "คำนวณค่าฐานจากตัวอย่างก่อน.",
+            "ปรับตัวแปรที่กำหนดเป็น 1.10 เท่า แล้วคำนวณใหม่โดยไม่เปลี่ยนตัวแปรอื่น.",
+            "เทียบผลต่างสัมพัทธ์และอธิบายข้อจำกัดของการเปลี่ยนทีละตัว."
+          ],
+          "answer": "ค่าที่เปลี่ยนตามสัดส่วนตรงจะเพิ่ม 10%; ความสัมพันธ์อื่นให้คำนวณจากสมการจริง.",
+          "check": "ตรวจว่าได้เปลี่ยนเพียงตัวแปรเดียวและใช้หน่วยเดียวกัน."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้หน่วยปนกันหรือสับสน wt% กับ vol%",
+          "correction": "แปลงหน่วยให้สอดคล้อง และเขียนชนิดร้อยละกำกับเสมอ."
+        },
+        {
+          "mistake": "ถือว่าคำตอบสมการรับรองวัสดุ/กระบวนการได้ทันที",
+          "correction": "แยกแบบจำลองเบื้องต้นจากการทดสอบและมาตรฐานจริง."
+        },
+        {
+          "mistake": "เลือกกระบวนการจากต้นทุนอย่างเดียว",
+          "correction": "พิจารณาคุณภาพ ความปลอดภัย รูปทรง ปริมาณผลิต และความเสี่ยงด้วย."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "เพราะเหตุใดต้องระบุหน่วยและสมมติฐานก่อนแทนค่า?",
+          "hint": "ดูว่าความหมายตัวแปรและผลลัพธ์ขึ้นกับสิ่งใด",
+          "solution": [
+            "หน่วยผิดทำให้ผลคำนวณผิดสเกล",
+            "สมมติฐานกำหนดขอบเขตที่แบบจำลองใช้ได้"
+          ],
+          "answer": "เพื่อให้การคำนวณสอดคล้องและไม่ขยายผลเกินขอบเขตแบบจำลอง"
+        },
+        {
+          "level": "Calculate",
+          "question": "คำนวณตัวอย่าง เหล็ก 2.0 kg มี C 16 g โดยใช้ C_mass fraction = m_C/m_total ×100%.",
+          "hint": "แปลงหน่วยให้อยู่ระบบเดียวก่อน",
+          "solution": [
+            "จัดสมการ C_mass fraction = m_C/m_total ×100%",
+            "แทนค่าและได้ 0.80 wt%C",
+            "ตรวจหน่วย wt%"
+          ],
+          "answer": "0.80 wt%C"
+        },
+        {
+          "level": "Apply",
+          "question": "ต้องเลือกวัสดุหรือกระบวนการให้ชิ้นงานจริง ควรเก็บข้อมูลเพิ่มอะไรบ้าง?",
+          "hint": "คิดถึงโหลด สภาพแวดล้อม รูปทรง ปริมาณ และการตรวจสอบ",
+          "solution": [
+            "กำหนดแรง/อุณหภูมิ/สภาพแวดล้อมและอายุใช้งาน",
+            "ระบุรูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และข้อกำหนดมาตรฐาน",
+            "ทำชิ้นทดสอบหรือยืนยันกระบวนการก่อนใช้จริง"
+          ],
+          "answer": "ต้องมีข้อกำหนดโหลด/สภาพแวดล้อม รูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และแผนตรวจสอบ"
+        }
+      ],
+      "recap": [
+        "โยงโครงสร้าง สมบัติ กระบวนการ และสมรรถนะ",
+        "ใช้สมการพร้อมหน่วยและสมมติฐาน",
+        "ตรวจผลแบบจำลองและรวบรวมหลักฐานก่อนตัดสินใจจริง"
+      ],
+      "exitCheck": [
+        {
+          "question": "อะไรคือขั้นก่อนแทนค่าในสมการ?",
+          "hint": "ชื่อตัวแปรและหน่วย",
+          "solution": "นิยามข้อมูล หน่วย และสมมติฐาน",
+          "review": "จัดระบบข้อมูลก่อนคำนวณ",
+          "outcome": "กำหนดตัวแปรและหน่วยได้"
+        },
+        {
+          "question": "ผลคำนวณเพียงพอเป็นหลักฐานรับรองหรือไม่?",
+          "hint": "แยกแบบจำลองกับการทดสอบจริง",
+          "solution": "ไม่พอ ต้องตรวจข้อกำหนด มาตรฐาน และผลทดสอบ",
+          "review": "ระบุข้อจำกัดการใช้แบบจำลอง",
+          "outcome": "บอกข้อจำกัดได้"
+        },
+        {
+          "question": "ตรวจคำตอบอย่างไร?",
+          "hint": "ลองแทนกลับ",
+          "solution": "แทนกลับ ตรวจหน่วย ขนาด และสมมติฐาน",
+          "review": "ใช้ substitution และ unit check",
+          "outcome": "ตรวจผลลัพธ์ได้"
+        }
+      ],
+      "verification": [
+        {
+          "item": "ทำเลขซ้ำด้วยการแทนกลับและตรวจหน่วย/สมมติฐาน",
+          "method": "คำนวณอิสระจากข้อมูลตัวอย่าง; ตรวจผลตอบและขอบเขตการใช้แบบจำลอง"
+        }
+      ]
+    },
+    "en": {
+      "title": "การผลิตเหล็กกล้าและชนิดเหล็ก",
+      "subtitle": "Materials and Manufacturing Technology · Chapter 04",
+      "hook": "Carbon and alloying elements shape strength, ductility, and use. Example: เหล็ก 2.0 kg มี C 16 g. Find the result and explain how it informs a decision.",
+      "outcomes": [
+        "Explain links among structure, properties, and manufacturing process",
+        "Choose a suitable relation and data, then calculate with units",
+        "State limitations and verify a result before using it for a decision"
+      ],
+      "prerequisites": [
+        {
+          "question": "What must remain consistent when converting units or fractions in this example?",
+          "explanation": "Label each variable with units and convert to one system before substitution; distinguish wt% from vol%."
+        },
+        {
+          "question": "Does one computed value certify a real part?",
+          "explanation": "No. Real use also requires assumptions, variation, process controls, standards, and part testing."
+        }
+      ],
+      "intuition": [
+        "Carbon and alloying elements shape strength, ductility, and use.",
+        "Equations organize data, but process selection also considers geometry, volume, quality, cost, and risk."
+      ],
+      "glossary": [
+        {
+          "term": "Variables and units",
+          "meaning": "m_C: มวลคาร์บอน; m_total: มวลรวม; expected output unit: wt%."
+        },
+        {
+          "term": "Assumption",
+          "meaning": "A condition under which a model applies; state it when using results for decisions."
+        },
+        {
+          "term": "Verification",
+          "meaning": "Check by substitution, units, bounds, and source data"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Model and assumptions",
+          "body": "Read variable definitions and units before substitution; C_mass fraction = m_C/m_total ×100% applies under the chapter assumptions, such as uniform composition and representative inputs, not as a certified property of a real part."
+        },
+        {
+          "heading": "Selection and checks",
+          "body": "Connect structure, properties, process, and performance; compare candidates against the same requirements and check units, bounds, and risk before concluding."
+        }
+      ],
+      "visual": {
+        "axes": "A chapter-specific diagram shows input → process/model → output, with axes and units identified in callouts.",
+        "controls": "Adjust the variables listed in visualSpec.controls and inspect proportional effects; specification only.",
+        "predict": "Before calculating, name the output unit and one important assumption.",
+        "observe": "Substitute เหล็ก 2.0 kg มี C 16 g into C_mass fraction = m_C/m_total ×100% to get 0.80 wt%C; check units of wt%.",
+        "alt": "Fallback diagram for การผลิตเหล็กกล้าและชนิดเหล็ก: C_mass fraction = m_C/m_total ×100% → 0.80 wt%C (wt%), with labeled variables and units."
+      },
+      "workedExamples": [
+        {
+          "question": "เหล็ก 2.0 kg มี C 16 g",
+          "steps": [
+            "List the data and units: เหล็ก 2.0 kg มี C 16 g.",
+            "Choose C_mass fraction = m_C/m_total ×100% and identify each variable from the glossary.",
+            "Convert to consistent units and substitute step by step.",
+            "Calculate 0.80 wt%C.",
+            "Back-substitute, check units and magnitude; treat this as a model result, not part certification."
+          ],
+          "answer": "0.80 wt%C",
+          "check": "Expected output unit is wt%; back-substitute and check plausibility."
+        },
+        {
+          "question": "Compare the result when the main variable changes by 10%, holding other assumptions fixed.",
+          "steps": [
+            "Identify whether the variable is in the numerator, denominator, or a nonlinear relation.",
+            "Calculate the baseline from the example.",
+            "Change only the selected variable to 1.10 times its value and recalculate.",
+            "Compare relative change and state the limits of a one-factor comparison."
+          ],
+          "answer": "A directly proportional output rises by 10%; otherwise calculate from the actual relation.",
+          "check": "Change only one variable and keep units consistent."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Mixing units or confusing wt% and vol%",
+          "correction": "Convert consistently and label the kind of percentage."
+        },
+        {
+          "mistake": "Treating an equation result as immediate certification",
+          "correction": "Separate a preliminary model from real testing and standards."
+        },
+        {
+          "mistake": "Selecting a process by cost alone",
+          "correction": "Also consider quality, safety, geometry, volume, and risk."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Why state units and assumptions before substitution?",
+          "hint": "Consider variable meaning and output validity.",
+          "solution": [
+            "Wrong units distort the result.",
+            "Assumptions define where the model applies."
+          ],
+          "answer": "To keep calculations consistent and within the model’s scope."
+        },
+        {
+          "level": "Calculate",
+          "question": "Calculate เหล็ก 2.0 kg มี C 16 g with C_mass fraction = m_C/m_total ×100%.",
+          "hint": "Convert to a consistent unit system first.",
+          "solution": [
+            "Set up C_mass fraction = m_C/m_total ×100%",
+            "Substitute and obtain 0.80 wt%C",
+            "Check units: wt%"
+          ],
+          "answer": "0.80 wt%C"
+        },
+        {
+          "level": "Apply",
+          "question": "What additional information is needed to select a real material or process?",
+          "hint": "Consider load, environment, geometry, volume, and verification.",
+          "solution": [
+            "Specify loads, temperature/environment, and service life.",
+            "State geometry, production volume, quality, cost, and standards.",
+            "Test samples or validate the process before deployment."
+          ],
+          "answer": "Requirements for loading/environment, geometry, volume, quality, cost, and verification"
+        }
+      ],
+      "recap": [
+        "Connect structure, properties, process, and performance",
+        "Use equations with units and assumptions",
+        "Verify model results and gather evidence before real decisions"
+      ],
+      "exitCheck": [
+        {
+          "question": "What comes before substituting into an equation?",
+          "hint": "Variable names and units.",
+          "solution": "Define data, units, and assumptions.",
+          "review": "Organize the inputs before calculation.",
+          "outcome": "Define variables and units"
+        },
+        {
+          "question": "Does a computed result certify a part?",
+          "hint": "Separate a model from a real test.",
+          "solution": "No; check requirements, standards, and test evidence.",
+          "review": "State model limitations.",
+          "outcome": "Describe limitations"
+        },
+        {
+          "question": "How do you check the result?",
+          "hint": "Try substitution back.",
+          "solution": "Back-substitute and check units, magnitude, and assumptions.",
+          "review": "Use substitution and unit checks.",
+          "outcome": "Verify a result"
+        }
+      ],
+      "verification": [
+        {
+          "item": "Recompute by substitution and check units/assumptions.",
+          "method": "Independently calculate from the example data; check output and model bounds."
+        }
+      ]
+    },
+    "sourceReview": {
+      "syllabusChecked": false,
+      "weeklyMaterialChecked": false,
+      "officialDocsReferenced": false,
+      "officialDocsVerified": false,
+      "keepDraft": true,
+      "webReviewPending": false,
+      "verifiedSources": [
+        "Local Materials and Manufacturing Technology course handouts (TH/EN), supplied in Shared/Transfers/generated; syllabus/week-by-week alignment remains to be confirmed."
+      ],
+      "notes": "Keep Draft until Henry verifies import/render and chapter-specific source alignment. General course PDFs are locally available; numeric examples are illustrative and must not be used as certified material/process data. Controls are specification-only."
+    }
+  },
+  {
+    "id": "heat-treatment-nonferrous",
+    "subjectId": "mechanics-of-materials",
+    "group": "materials-manufacturing",
+    "number": 5,
+    "scheduleNote": "Case study summary; no additional week.",
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Materials and Manufacturing Technology — course handouts (TH/EN)",
+        "url": "",
+        "scope": "อบชุบความร้อนและโลหะนอกกลุ่มเหล็ก; introductory model and worked calculation."
+      }
+    ],
+    "visualSpec": {
+      "type": "materials-process-model",
+      "controls": [
+        {
+          "symbol": "r",
+          "label": "ratio / radius (min)",
+          "min": 0.1,
+          "max": 2,
+          "step": 0.1,
+          "initial": 0.5
+        },
+        {
+          "symbol": "factor",
+          "label": "change factor",
+          "min": 0.5,
+          "max": 1.5,
+          "step": 0.1,
+          "initial": 1.0
+        },
+        {
+          "symbol": "t",
+          "label": "time (s)",
+          "min": 1,
+          "max": 120,
+          "step": 1,
+          "initial": 30
+        },
+        {
+          "symbol": "A",
+          "label": "area / amount",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "initial": 20
+        }
+      ],
+      "controlsMode": "specification-only",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"260\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"อบชุบความร้อนและโลหะนอกกลุ่มเหล็ก schematic\"><rect width=\"640\" height=\"260\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"24\" y=\"30\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">อบชุบความร้อนและโลหะนอกกลุ่มเหล็ก</text><line x1=\"70\" y1=\"210\" x2=\"580\" y2=\"210\" stroke=\"#94a3b8\"/><line x1=\"90\" y1=\"220\" x2=\"90\" y2=\"62\" stroke=\"#94a3b8\"/><text x=\"566\" y=\"229\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">x / process</text><text x=\"45\" y=\"70\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">y / value</text><circle cx=\"144\" cy=\"146\" r=\"13\" fill=\"#7c3aed\"/><line x1=\"144\" y1=\"146\" x2=\"219\" y2=\"146\" stroke=\"#7c3aed\" stroke-width=\"3\" marker-end=\"url(#a)\"/><line x1=\"144\" y1=\"146\" x2=\"144\" y2=\"88\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"224\" y=\"150\" font-family=\"monospace\" font-size=\"12\" fill=\"#7c3aed\">Fx / load</text><text x=\"152\" y=\"93\" font-family=\"monospace\" font-size=\"12\" fill=\"#b91c1c\">Fy</text><rect x=\"345\" y=\"96\" width=\"155\" height=\"92\" rx=\"9\" fill=\"#fff\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"357\" y=\"119\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Model / check</text><text x=\"357\" y=\"143\" font-family=\"monospace\" font-size=\"10\" fill=\"#334155\">t_total = t_heat+t_hol</text><text x=\"357\" y=\"166\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">120 min</text><rect x=\"24\" y=\"232\" width=\"592\" height=\"18\" rx=\"5\" fill=\"#eff6ff\"/><text x=\"35\" y=\"245\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#1e3a8a\">ให้ความร้อน 35 min, คง 60 min, เย็น 25 min</text><defs><marker id=\"a\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0 0L7 3.5L0 7Z\" fill=\"#7c3aed\"/></marker></defs></svg>"
+    },
+    "th": {
+      "title": "อบชุบความร้อนและโลหะนอกกลุ่มเหล็ก",
+      "subtitle": "Materials and Manufacturing Technology · บท 05",
+      "hook": "เส้นทางเวลา–อุณหภูมิควบคุมจุลภาค; โลหะผสมบางชนิดเพิ่มความแข็งด้วยการอบละลายและบ่ม ตัวอย่าง: ให้ความร้อน 35 min, คง 60 min, เย็น 25 min จงหาค่าและอธิบายว่าค่านี้ช่วยตัดสินใจอย่างไร.",
+      "outcomes": [
+        "อธิบายความเชื่อมโยงระหว่างโครงสร้าง สมบัติ และกระบวนการผลิตได้",
+        "เลือกสมการ/ข้อมูลให้ตรงกับโจทย์และคำนวณพร้อมหน่วยได้",
+        "ระบุข้อจำกัดและตรวจคำตอบก่อนนำไปใช้ตัดสินใจได้"
+      ],
+      "prerequisites": [
+        {
+          "question": "การแปลงหน่วยหรือสัดส่วนในตัวอย่างนี้ต้องรักษาปริมาณใดให้สอดคล้องกัน?",
+          "explanation": "เขียนหน่วยกำกับทุกตัวแปรและแปลงให้อยู่ในระบบเดียวก่อนแทนค่า; ร้อยละต้องระบุว่าเป็น wt% หรือ vol%."
+        },
+        {
+          "question": "ค่าคำนวณหนึ่งค่าเพียงพอรับรองชิ้นงานจริงหรือไม่?",
+          "explanation": "ไม่พอ ต้องพิจารณาสมมติฐาน ความแปรปรวน กระบวนการ มาตรฐาน และการทดสอบของชิ้นงานจริงด้วย."
+        }
+      ],
+      "intuition": [
+        "เส้นทางเวลา–อุณหภูมิควบคุมจุลภาค; โลหะผสมบางชนิดเพิ่มความแข็งด้วยการอบละลายและบ่ม",
+        "สมการช่วยจัดข้อมูล แต่การเลือกกระบวนการยังต้องดูรูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และความเสี่ยงร่วมกัน."
+      ],
+      "glossary": [
+        {
+          "term": "ตัวแปรและหน่วย",
+          "meaning": "t_heat: เวลาให้ความร้อน; t_hold: เวลาคงอุณหภูมิ; t_cool: เวลาเย็น; หน่วยผลลัพธ์ที่คาดหมาย: min."
+        },
+        {
+          "term": "สมมติฐาน",
+          "meaning": "เงื่อนไขที่ทำให้แบบจำลองใช้ได้; ต้องบอกเมื่อคำตอบนำไปใช้ตัดสินใจจริง"
+        },
+        {
+          "term": "verification",
+          "meaning": "ตรวจคำตอบด้วยการแทนกลับ หน่วย ขอบเขต และข้อมูลต้นทาง"
+        }
+      ],
+      "model": [
+        {
+          "heading": "แบบจำลองและสมมติฐาน",
+          "body": "อ่านนิยามตัวแปรและหน่วยก่อนแทนค่า; สมการ t_total = t_heat+t_hold+t_cool ใช้ได้ภายใต้สมมติฐานของบท เช่น องค์ประกอบสม่ำเสมอและข้อมูลเป็นค่าตัวแทนที่กำหนด ไม่ใช่ค่ารับรองวัสดุจริง."
+        },
+        {
+          "heading": "ขั้นเลือกและตรวจ",
+          "body": "เชื่อมโครงสร้าง–สมบัติ–กระบวนการ–สมรรถนะ; เปรียบเทียบตัวเลือกภายใต้ข้อกำหนดเดียวกัน และตรวจหน่วย/ขอบเขต/ความเสี่ยงก่อนสรุป."
+        }
+      ],
+      "visual": {
+        "axes": "แผนภาพบทเฉพาะแสดงข้อมูลเข้า → กระบวนการ/แบบจำลอง → ผลลัพธ์ พร้อมแกน/หน่วยที่ระบุในกรอบ.",
+        "controls": "ปรับค่าตัวแปรที่ระบุใน visualSpec.controls และดูผลคำนวณแบบสัดส่วน; เป็น specification-only.",
+        "predict": "ก่อนคำนวณ ระบุหน่วยผลลัพธ์และสมมติฐานสำคัญหนึ่งข้อ.",
+        "observe": "แทนข้อมูล ให้ความร้อน 35 min, คง 60 min, เย็น 25 min ใน t_total = t_heat+t_hold+t_cool ได้ 120 min; ตรวจหน่วยเป็น min.",
+        "alt": "แผนภาพสำรองแสดง อบชุบความร้อนและโลหะนอกกลุ่มเหล็ก: t_total = t_heat+t_hold+t_cool → 120 min (min) พร้อมป้ายตัวแปรและหน่วย."
+      },
+      "workedExamples": [
+        {
+          "question": "ให้ความร้อน 35 min, คง 60 min, เย็น 25 min",
+          "steps": [
+            "กำหนดข้อมูลและหน่วย: ให้ความร้อน 35 min, คง 60 min, เย็น 25 min.",
+            "เลือกความสัมพันธ์ t_total = t_heat+t_hold+t_cool; ระบุความหมายตัวแปรจาก glossary.",
+            "แปลงหน่วยให้อยู่ในระบบเดียวและแทนค่าทีละขั้น.",
+            "คำนวณได้ 120 min.",
+            "ตรวจย้อนกลับโดยแทนคำตอบในสมการ ตรวจหน่วยและขนาด; ใช้เป็นผลแบบจำลอง ไม่ใช่การรับรองชิ้นงาน."
+          ],
+          "answer": "120 min",
+          "check": "ผลลัพธ์ควรมีหน่วย min; แทนกลับและตรวจความสมเหตุสมผล."
+        },
+        {
+          "question": "เปรียบเทียบผลลัพธ์เดียวกันเมื่อเปลี่ยนตัวแปรหลัก 10% (โดยคงสมมติฐานเดิม)",
+          "steps": [
+            "ระบุว่าตัวแปรใดอยู่ในตัวเศษ/ตัวส่วนหรือมีความสัมพันธ์ไม่เชิงเส้น.",
+            "คำนวณค่าฐานจากตัวอย่างก่อน.",
+            "ปรับตัวแปรที่กำหนดเป็น 1.10 เท่า แล้วคำนวณใหม่โดยไม่เปลี่ยนตัวแปรอื่น.",
+            "เทียบผลต่างสัมพัทธ์และอธิบายข้อจำกัดของการเปลี่ยนทีละตัว."
+          ],
+          "answer": "ค่าที่เปลี่ยนตามสัดส่วนตรงจะเพิ่ม 10%; ความสัมพันธ์อื่นให้คำนวณจากสมการจริง.",
+          "check": "ตรวจว่าได้เปลี่ยนเพียงตัวแปรเดียวและใช้หน่วยเดียวกัน."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้หน่วยปนกันหรือสับสน wt% กับ vol%",
+          "correction": "แปลงหน่วยให้สอดคล้อง และเขียนชนิดร้อยละกำกับเสมอ."
+        },
+        {
+          "mistake": "ถือว่าคำตอบสมการรับรองวัสดุ/กระบวนการได้ทันที",
+          "correction": "แยกแบบจำลองเบื้องต้นจากการทดสอบและมาตรฐานจริง."
+        },
+        {
+          "mistake": "เลือกกระบวนการจากต้นทุนอย่างเดียว",
+          "correction": "พิจารณาคุณภาพ ความปลอดภัย รูปทรง ปริมาณผลิต และความเสี่ยงด้วย."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "เพราะเหตุใดต้องระบุหน่วยและสมมติฐานก่อนแทนค่า?",
+          "hint": "ดูว่าความหมายตัวแปรและผลลัพธ์ขึ้นกับสิ่งใด",
+          "solution": [
+            "หน่วยผิดทำให้ผลคำนวณผิดสเกล",
+            "สมมติฐานกำหนดขอบเขตที่แบบจำลองใช้ได้"
+          ],
+          "answer": "เพื่อให้การคำนวณสอดคล้องและไม่ขยายผลเกินขอบเขตแบบจำลอง"
+        },
+        {
+          "level": "Calculate",
+          "question": "คำนวณตัวอย่าง ให้ความร้อน 35 min, คง 60 min, เย็น 25 min โดยใช้ t_total = t_heat+t_hold+t_cool.",
+          "hint": "แปลงหน่วยให้อยู่ระบบเดียวก่อน",
+          "solution": [
+            "จัดสมการ t_total = t_heat+t_hold+t_cool",
+            "แทนค่าและได้ 120 min",
+            "ตรวจหน่วย min"
+          ],
+          "answer": "120 min"
+        },
+        {
+          "level": "Apply",
+          "question": "ต้องเลือกวัสดุหรือกระบวนการให้ชิ้นงานจริง ควรเก็บข้อมูลเพิ่มอะไรบ้าง?",
+          "hint": "คิดถึงโหลด สภาพแวดล้อม รูปทรง ปริมาณ และการตรวจสอบ",
+          "solution": [
+            "กำหนดแรง/อุณหภูมิ/สภาพแวดล้อมและอายุใช้งาน",
+            "ระบุรูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และข้อกำหนดมาตรฐาน",
+            "ทำชิ้นทดสอบหรือยืนยันกระบวนการก่อนใช้จริง"
+          ],
+          "answer": "ต้องมีข้อกำหนดโหลด/สภาพแวดล้อม รูปทรง ปริมาณผลิต คุณภาพ ต้นทุน และแผนตรวจสอบ"
+        }
+      ],
+      "recap": [
+        "โยงโครงสร้าง สมบัติ กระบวนการ และสมรรถนะ",
+        "ใช้สมการพร้อมหน่วยและสมมติฐาน",
+        "ตรวจผลแบบจำลองและรวบรวมหลักฐานก่อนตัดสินใจจริง"
+      ],
+      "exitCheck": [
+        {
+          "question": "อะไรคือขั้นก่อนแทนค่าในสมการ?",
+          "hint": "ชื่อตัวแปรและหน่วย",
+          "solution": "นิยามข้อมูล หน่วย และสมมติฐาน",
+          "review": "จัดระบบข้อมูลก่อนคำนวณ",
+          "outcome": "กำหนดตัวแปรและหน่วยได้"
+        },
+        {
+          "question": "ผลคำนวณเพียงพอเป็นหลักฐานรับรองหรือไม่?",
+          "hint": "แยกแบบจำลองกับการทดสอบจริง",
+          "solution": "ไม่พอ ต้องตรวจข้อกำหนด มาตรฐาน และผลทดสอบ",
+          "review": "ระบุข้อจำกัดการใช้แบบจำลอง",
+          "outcome": "บอกข้อจำกัดได้"
+        },
+        {
+          "question": "ตรวจคำตอบอย่างไร?",
+          "hint": "ลองแทนกลับ",
+          "solution": "แทนกลับ ตรวจหน่วย ขนาด และสมมติฐาน",
+          "review": "ใช้ substitution และ unit check",
+          "outcome": "ตรวจผลลัพธ์ได้"
+        }
+      ],
+      "verification": [
+        {
+          "item": "ทำเลขซ้ำด้วยการแทนกลับและตรวจหน่วย/สมมติฐาน",
+          "method": "คำนวณอิสระจากข้อมูลตัวอย่าง; ตรวจผลตอบและขอบเขตการใช้แบบจำลอง"
+        }
+      ]
+    },
+    "en": {
+      "title": "อบชุบความร้อนและโลหะนอกกลุ่มเหล็ก",
+      "subtitle": "Materials and Manufacturing Technology · Chapter 05",
+      "hook": "Time–temperature paths control microstructure; some alloys strengthen by solution treatment and aging. Example: ให้ความร้อน 35 min, คง 60 min, เย็น 25 min. Find the result and explain how it informs a decision.",
+      "outcomes": [
+        "Explain links among structure, properties, and manufacturing process",
+        "Choose a suitable relation and data, then calculate with units",
+        "State limitations and verify a result before using it for a decision"
+      ],
+      "prerequisites": [
+        {
+          "question": "What must remain consistent when converting units or fractions in this example?",
+          "explanation": "Label each variable with units and convert to one system before substitution; distinguish wt% from vol%."
+        },
+        {
+          "question": "Does one computed value certify a real part?",
+          "explanation": "No. Real use also requires assumptions, variation, process controls, standards, and part testing."
+        }
+      ],
+      "intuition": [
+        "Time–temperature paths control microstructure; some alloys strengthen by solution treatment and aging.",
+        "Equations organize data, but process selection also considers geometry, volume, quality, cost, and risk."
+      ],
+      "glossary": [
+        {
+          "term": "Variables and units",
+          "meaning": "t_heat: เวลาให้ความร้อน; t_hold: เวลาคงอุณหภูมิ; t_cool: เวลาเย็น; expected output unit: min."
+        },
+        {
+          "term": "Assumption",
+          "meaning": "A condition under which a model applies; state it when using results for decisions."
+        },
+        {
+          "term": "Verification",
+          "meaning": "Check by substitution, units, bounds, and source data"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Model and assumptions",
+          "body": "Read variable definitions and units before substitution; t_total = t_heat+t_hold+t_cool applies under the chapter assumptions, such as uniform composition and representative inputs, not as a certified property of a real part."
+        },
+        {
+          "heading": "Selection and checks",
+          "body": "Connect structure, properties, process, and performance; compare candidates against the same requirements and check units, bounds, and risk before concluding."
+        }
+      ],
+      "visual": {
+        "axes": "A chapter-specific diagram shows input → process/model → output, with axes and units identified in callouts.",
+        "controls": "Adjust the variables listed in visualSpec.controls and inspect proportional effects; specification only.",
+        "predict": "Before calculating, name the output unit and one important assumption.",
+        "observe": "Substitute ให้ความร้อน 35 min, คง 60 min, เย็น 25 min into t_total = t_heat+t_hold+t_cool to get 120 min; check units of min.",
+        "alt": "Fallback diagram for อบชุบความร้อนและโลหะนอกกลุ่มเหล็ก: t_total = t_heat+t_hold+t_cool → 120 min (min), with labeled variables and units."
+      },
+      "workedExamples": [
+        {
+          "question": "ให้ความร้อน 35 min, คง 60 min, เย็น 25 min",
+          "steps": [
+            "List the data and units: ให้ความร้อน 35 min, คง 60 min, เย็น 25 min.",
+            "Choose t_total = t_heat+t_hold+t_cool and identify each variable from the glossary.",
+            "Convert to consistent units and substitute step by step.",
+            "Calculate 120 min.",
+            "Back-substitute, check units and magnitude; treat this as a model result, not part certification."
+          ],
+          "answer": "120 min",
+          "check": "Expected output unit is min; back-substitute and check plausibility."
+        },
+        {
+          "question": "Compare the result when the main variable changes by 10%, holding other assumptions fixed.",
+          "steps": [
+            "Identify whether the variable is in the numerator, denominator, or a nonlinear relation.",
+            "Calculate the baseline from the example.",
+            "Change only the selected variable to 1.10 times its value and recalculate.",
+            "Compare relative change and state the limits of a one-factor comparison."
+          ],
+          "answer": "A directly proportional output rises by 10%; otherwise calculate from the actual relation.",
+          "check": "Change only one variable and keep units consistent."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Mixing units or confusing wt% and vol%",
+          "correction": "Convert consistently and label the kind of percentage."
+        },
+        {
+          "mistake": "Treating an equation result as immediate certification",
+          "correction": "Separate a preliminary model from real testing and standards."
+        },
+        {
+          "mistake": "Selecting a process by cost alone",
+          "correction": "Also consider quality, safety, geometry, volume, and risk."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Why state units and assumptions before substitution?",
+          "hint": "Consider variable meaning and output validity.",
+          "solution": [
+            "Wrong units distort the result.",
+            "Assumptions define where the model applies."
+          ],
+          "answer": "To keep calculations consistent and within the model’s scope."
+        },
+        {
+          "level": "Calculate",
+          "question": "Calculate ให้ความร้อน 35 min, คง 60 min, เย็น 25 min with t_total = t_heat+t_hold+t_cool.",
+          "hint": "Convert to a consistent unit system first.",
+          "solution": [
+            "Set up t_total = t_heat+t_hold+t_cool",
+            "Substitute and obtain 120 min",
+            "Check units: min"
+          ],
+          "answer": "120 min"
+        },
+        {
+          "level": "Apply",
+          "question": "What additional information is needed to select a real material or process?",
+          "hint": "Consider load, environment, geometry, volume, and verification.",
+          "solution": [
+            "Specify loads, temperature/environment, and service life.",
+            "State geometry, production volume, quality, cost, and standards.",
+            "Test samples or validate the process before deployment."
+          ],
+          "answer": "Requirements for loading/environment, geometry, volume, quality, cost, and verification"
+        }
+      ],
+      "recap": [
+        "Connect structure, properties, process, and performance",
+        "Use equations with units and assumptions",
+        "Verify model results and gather evidence before real decisions"
+      ],
+      "exitCheck": [
+        {
+          "question": "What comes before substituting into an equation?",
+          "hint": "Variable names and units.",
+          "solution": "Define data, units, and assumptions.",
+          "review": "Organize the inputs before calculation.",
+          "outcome": "Define variables and units"
+        },
+        {
+          "question": "Does a computed result certify a part?",
+          "hint": "Separate a model from a real test.",
+          "solution": "No; check requirements, standards, and test evidence.",
+          "review": "State model limitations.",
+          "outcome": "Describe limitations"
+        },
+        {
+          "question": "How do you check the result?",
+          "hint": "Try substitution back.",
+          "solution": "Back-substitute and check units, magnitude, and assumptions.",
+          "review": "Use substitution and unit checks.",
+          "outcome": "Verify a result"
+        }
+      ],
+      "verification": [
+        {
+          "item": "Recompute by substitution and check units/assumptions.",
+          "method": "Independently calculate from the example data; check output and model bounds."
+        }
+      ]
+    },
+    "sourceReview": {
+      "syllabusChecked": false,
+      "weeklyMaterialChecked": false,
+      "officialDocsReferenced": false,
+      "officialDocsVerified": false,
+      "keepDraft": true,
+      "webReviewPending": false,
+      "verifiedSources": [
+        "Local Materials and Manufacturing Technology course handouts (TH/EN), supplied in Shared/Transfers/generated; syllabus/week-by-week alignment remains to be confirmed."
+      ],
+      "notes": "Keep Draft until Henry verifies import/render and chapter-specific source alignment. General course PDFs are locally available; numeric examples are illustrative and must not be used as certified material/process data. Controls are specification-only."
+    }
+  }
+]

@@ -1,0 +1,1991 @@
+[
+  {
+    "id": "elasticity",
+    "subjectId": "physics",
+    "group": "physics-1",
+    "number": 7,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Physics - 05 Elasticity & Modulus of Materials.pdf",
+        "url": "https://drive.google.com/file/d/1UUN_IW1mU0S4YE08MaWbTuhzwAacT0na/view",
+        "scope": "Physics I · elasticity"
+      },
+      {
+        "title": "OpenStax · University Physics Volume 1 · Chapter 12",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/12-summary",
+        "scope": "Simple harmonic motion, pendulums, springs, and resonance."
+      }
+    ],
+    "visualSpec": {
+      "type": "curve",
+      "formula": "σ = 700ε",
+      "x": [
+        0,
+        0.2
+      ],
+      "y": [
+        0,
+        140
+      ],
+      "controls": [
+        {
+          "symbol": "ε",
+          "min": 0,
+          "max": 0.2,
+          "step": 0.001,
+          "initial": 0.05
+        }
+      ],
+      "points": [
+        [
+          0.05,
+          35
+        ],
+        [
+          0.1,
+          70
+        ],
+        [
+          0.15,
+          105
+        ]
+      ],
+      "xLabel": "ε (%)",
+      "yLabel": "σ (MPa)",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"61\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"start\">σ (MPa)</text><text x=\"367\" y=\"351\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">ε (%)</text><text x=\"365\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"19\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"end\">σ = 700ε</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"62\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"138.25\" y1=\"70\" x2=\"138.25\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"138.25\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0.05</text><line x1=\"214.5\" y1=\"70\" x2=\"214.5\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"214.5\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0.1</text><line x1=\"290.75\" y1=\"70\" x2=\"290.75\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"290.75\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0.15</text><line x1=\"367\" y1=\"70\" x2=\"367\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"367\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0.2</text><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"51\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"252.4\" x2=\"367\" y2=\"252.4\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"256.4\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">28</text><line x1=\"62\" y1=\"206.8\" x2=\"367\" y2=\"206.8\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"210.8\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">56</text><line x1=\"62\" y1=\"161.2\" x2=\"367\" y2=\"161.2\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"165.2\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">84</text><line x1=\"62\" y1=\"115.6\" x2=\"367\" y2=\"115.6\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"119.6\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">112</text><line x1=\"62\" y1=\"70\" x2=\"367\" y2=\"70\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"74\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">140</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><polyline points=\"62,298 63.02,297.24 64.03,296.48 65.05,295.72 66.07,294.96 67.08,294.2 68.1,293.44 69.12,292.68 70.13,291.92 71.15,291.16 72.17,290.4 73.18,289.64 74.2,288.88 75.22,288.12 76.23,287.36 77.25,286.6 78.27,285.84 79.28,285.08 80.3,284.32 81.32,283.56 82.33,282.8 83.35,282.04 84.37,281.28 85.38,280.52 86.4,279.76 87.42,279 88.43,278.24 89.45,277.48 90.47,276.72 91.48,275.96 92.5,275.2 93.52,274.44 94.53,273.68 95.55,272.92 96.57,272.16 97.58,271.4 98.6,270.64 99.62,269.88 100.63,269.12 101.65,268.36 102.67,267.6 103.68,266.84 104.7,266.08 105.72,265.32 106.73,264.56 107.75,263.8 108.77,263.04 109.78,262.28 110.8,261.52 111.82,260.76 112.83,260 113.85,259.24 114.87,258.48 115.88,257.72 116.9,256.96 117.92,256.2 118.93,255.44 119.95,254.68 120.97,253.92 121.98,253.16 123,252.4 124.02,251.64 125.03,250.88 126.05,250.12 127.07,249.36 128.08,248.6 129.1,247.84 130.12,247.08 131.13,246.32 132.15,245.56 133.17,244.8 134.18,244.04 135.2,243.28 136.22,242.52 137.23,241.76 138.25,241 139.27,240.24 140.28,239.48 141.3,238.72 142.32,237.96 143.33,237.2 144.35,236.44 145.37,235.68 146.38,234.92 147.4,234.16 148.42,233.4 149.43,232.64 150.45,231.88 151.47,231.12 152.48,230.36 153.5,229.6 154.52,228.84 155.53,228.08 156.55,227.32 157.57,226.56 158.58,225.8 159.6,225.04 160.62,224.28 161.63,223.52 162.65,222.76 163.67,222 164.68,221.24 165.7,220.48 166.72,219.72 167.73,218.96 168.75,218.2 169.77,217.44 170.78,216.68 171.8,215.92 172.82,215.16 173.83,214.4 174.85,213.64 175.87,212.88 176.88,212.12 177.9,211.36 178.92,210.6 179.93,209.84 180.95,209.08 181.97,208.32 182.98,207.56 184,206.8 185.02,206.04 186.03,205.28 187.05,204.52 188.07,203.76 189.08,203 190.1,202.24 191.12,201.48 192.13,200.72 193.15,199.96 194.17,199.2 195.18,198.44 196.2,197.68 197.22,196.92 198.23,196.16 199.25,195.4 200.27,194.64 201.28,193.88 202.3,193.12 203.32,192.36 204.33,191.6 205.35,190.84 206.37,190.08 207.38,189.32 208.4,188.56 209.42,187.8 210.43,187.04 211.45,186.28 212.47,185.52 213.48,184.76 214.5,184 215.52,183.24 216.53,182.48 217.55,181.72 218.57,180.96 219.58,180.2 220.6,179.44 221.62,178.68 222.63,177.92 223.65,177.16 224.67,176.4 225.68,175.64 226.7,174.88 227.72,174.12 228.73,173.36 229.75,172.6 230.77,171.84 231.78,171.08 232.8,170.32 233.82,169.56 234.83,168.8 235.85,168.04 236.87,167.28 237.88,166.52 238.9,165.76 239.92,165 240.93,164.24 241.95,163.48 242.97,162.72 243.98,161.96 245,161.2 246.02,160.44 247.03,159.68 248.05,158.92 249.07,158.16 250.08,157.4 251.1,156.64 252.12,155.88 253.13,155.12 254.15,154.36 255.17,153.6 256.18,152.84 257.2,152.08 258.22,151.32 259.23,150.56 260.25,149.8 261.27,149.04 262.28,148.28 263.3,147.52 264.32,146.76 265.33,146 266.35,145.24 267.37,144.48 268.38,143.72 269.4,142.96 270.42,142.2 271.43,141.44 272.45,140.68 273.47,139.92 274.48,139.16 275.5,138.4 276.52,137.64 277.53,136.88 278.55,136.12 279.57,135.36 280.58,134.6 281.6,133.84 282.62,133.08 283.63,132.32 284.65,131.56 285.67,130.8 286.68,130.04 287.7,129.28 288.72,128.52 289.73,127.76 290.75,127 291.77,126.24 292.78,125.48 293.8,124.72 294.82,123.96 295.83,123.2 296.85,122.44 297.87,121.68 298.88,120.92 299.9,120.16 300.92,119.4 301.93,118.64 302.95,117.88 303.97,117.12 304.98,116.36 306,115.6 307.02,114.84 308.03,114.08 309.05,113.32 310.07,112.56 311.08,111.8 312.1,111.04 313.12,110.28 314.13,109.52 315.15,108.76 316.17,108 317.18,107.24 318.2,106.48 319.22,105.72 320.23,104.96 321.25,104.2 322.27,103.44 323.28,102.68 324.3,101.92 325.32,101.16 326.33,100.4 327.35,99.64 328.37,98.88 329.38,98.12 330.4,97.36 331.42,96.6 332.43,95.84 333.45,95.08 334.47,94.32 335.48,93.56 336.5,92.8 337.52,92.04 338.53,91.28 339.55,90.52 340.57,89.76 341.58,89 342.6,88.24 343.62,87.48 344.63,86.72 345.65,85.96 346.67,85.2 347.68,84.44 348.7,83.68 349.72,82.92 350.73,82.16 351.75,81.4 352.77,80.64 353.78,79.88 354.8,79.12 355.82,78.36 356.83,77.6 357.85,76.84 358.87,76.08 359.88,75.32 360.9,74.56 361.92,73.8 362.93,73.04 363.95,72.28 364.97,71.52 365.98,70.76 367,70\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"392\" y1=\"33\" x2=\"392\" y2=\"338\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"466\" y=\"50\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">ε (%)</text><text x=\"466\" y=\"71\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">↓</text><text x=\"466\" y=\"94\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">σ (MPa)</text><line x1=\"138.25\" y1=\"298\" x2=\"138.25\" y2=\"241\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"241\" x2=\"138.25\" y2=\"241\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"138.25\" cy=\"241\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><circle cx=\"411\" cy=\"139\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><text x=\"468\" y=\"132\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0.05</text><text x=\"468\" y=\"155\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">35</text><line x1=\"407\" y1=\"167\" x2=\"520\" y2=\"167\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"214.5\" y1=\"298\" x2=\"214.5\" y2=\"184\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"184\" x2=\"214.5\" y2=\"184\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"214.5\" cy=\"184\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"411\" cy=\"211\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"468\" y=\"204\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0.1</text><text x=\"468\" y=\"227\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">70</text><line x1=\"407\" y1=\"239\" x2=\"520\" y2=\"239\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"290.75\" y1=\"298\" x2=\"290.75\" y2=\"127\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"127\" x2=\"290.75\" y2=\"127\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"290.75\" cy=\"127\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><circle cx=\"411\" cy=\"283\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><text x=\"468\" y=\"276\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0.15</text><text x=\"468\" y=\"299\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#7141aa\" text-anchor=\"middle\">105</text><line x1=\"407\" y1=\"311\" x2=\"520\" y2=\"311\" stroke=\"#dbe6ed\" stroke-width=\"1\" /></svg>"
+    },
+    "th": {
+      "title": "ความยืดหยุ่นและมอดุลัส",
+      "subtitle": "จากแรงดึงสู่การเปลี่ยนรูป",
+      "hook": "เหตุใดแท่งยาวยืดมากกว่าเมื่อวัสดุ พื้นที่ และแรงเท่ากัน",
+      "outcomes": [
+        "แยกความเค้นกับความเครียด",
+        "ใช้กฎของฮุก",
+        "เลือกมอดุลัสตามโหลด"
+      ],
+      "prerequisites": [
+        {
+          "question": "1 mm² กี่ m²",
+          "explanation": "(10⁻³)² = 10⁻⁶ m²"
+        },
+        {
+          "question": "0.1% เป็นทศนิยมเท่าไร",
+          "explanation": "0.1/100 = 0.001"
+        }
+      ],
+      "intuition": [
+        "ทุกช่วงยืดเป็นสัดส่วนเดียวกัน ยิ่งมีหลายช่วง ระยะยืดรวมยิ่งมาก",
+        "ตรวจหน่วยพื้นที่และแปลงเปอร์เซ็นต์ก่อนใช้มอดุลัส"
+      ],
+      "glossary": [
+        {
+          "term": "F, A, σ, ε",
+          "meaning": "แรง N พื้นที่เดิม m² ความเค้น Pa ความเครียดไร้หน่วย"
+        },
+        {
+          "term": "E, k",
+          "meaning": "มอดุลัสของยัง Pa ค่าคงตัวสปริง N/m"
+        },
+        {
+          "term": "G, B, ν, α",
+          "meaning": "มอดุลัสเฉือนและปริมาตร Pa อัตราส่วนปัวซงไร้หน่วย การขยายตัวต่อ K"
+        },
+        {
+          "term": "τ, γ, Δp, ΔV/V, ΔT",
+          "meaning": "ความเค้นเฉือน Pa ความเครียดเฉือนไร้หน่วย ความดันที่เปลี่ยน Pa สัดส่วนปริมาตรที่เปลี่ยน และอุณหภูมิที่เปลี่ยน K"
+        }
+      ],
+      "model": [
+        {
+          "heading": "แยกความเค้นกับความเครียด",
+          "body": [
+            "หารแรงตามแกนด้วยพื้นที่และหารระยะยืดด้วยความยาวเดิม L₀ ดึงเป็นบวก",
+            "σ = F/A, ε = ΔL/L₀"
+          ]
+        },
+        {
+          "heading": "ใช้กฎของฮุก",
+          "body": [
+            "ช่วงยืดหยุ่นเชิงเส้นใช้ความชันกราฟเมื่อ ε เป็นทศนิยม ภาพใช้ E = 70 GPa และป้อน ε เป็นเปอร์เซ็นต์",
+            "σ = Eε, ΔL = FL₀/(AE), k = AE/L₀",
+            "กราฟมีความชัน 700 MPa ต่อหนึ่งจุดเปอร์เซ็นต์ เพราะต้องหารค่าบนแกนนอนด้วย 100 ก่อนคูณ 70000 MPa"
+          ]
+        },
+        {
+          "heading": "เลือกมอดุลัสตามโหลด",
+          "body": [
+            "เฉือนใช้ความเครียดมุม γ ความดันเพิ่มทำให้ปริมาตรลด แท่งถูกตรึงเต็มที่ตามยาวเมื่อร้อนเกิดความเค้นอัด",
+            "G = τ/γ, B = −Δp/(ΔV/V), ν = −ε_lat/ε, σ_th = −EαΔT"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกนนอน ε (%) และแกนตั้ง σ (MPa)",
+        "controls": "เลื่อนค่า ε โดยคงค่าอื่นตามสมการ σ = 700ε",
+        "predict": "จาก ε = 0.05 % ไป ε = 0.1 % ค่า σ เปลี่ยนอย่างไร",
+        "observe": "σ = 35 MPa → σ = 70 MPa · กราฟเพิ่มเชิงเส้นในช่วงที่สมมติ",
+        "alt": "แกนนอน ε (%) และแกนตั้ง σ (MPa) · σ = 700ε · 0.05 % → 35 MPa, 0.1 % → 70 MPa, 0.15 % → 105 MPa. กราฟเพิ่มเชิงเส้นในช่วงที่สมมติ"
+      },
+      "workedExamples": [
+        {
+          "question": "ดึง 700 N บน 10 mm² ยาว 2 m ที่ E = 70 GPa หาระยะยืด",
+          "steps": [
+            "σ = 700/10 = 70 MPa",
+            "ε = 70/70000 = 0.001, ΔL = 0.001×2 m"
+          ],
+          "answer": "2 mm",
+          "check": "k = 350000 N/m ⇒ kΔL = 700 N"
+        },
+        {
+          "question": "แท่งตรึง E = 200 GPa, α = 10⁻⁵/K ร้อนขึ้น 20 K หา σ",
+          "steps": [
+            "αΔT = 0.0002",
+            "σ = −200000×0.0002 MPa"
+          ],
+          "answer": "−40 MPa",
+          "check": "−40/200000+0.0002 = 0"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "สับสน E กับ k",
+          "correction": "k ขึ้นกับรูปร่างด้วย"
+        },
+        {
+          "mistake": "ใช้เส้นตรงหลังคราก",
+          "correction": "ตรวจขีดจำกัดสัดส่วน"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "เพิ่มพื้นที่สองเท่า แรงเดิม σ เป็นอย่างไร",
+          "hint": "F/A",
+          "solution": [
+            "F/(2A) = σ/2"
+          ],
+          "answer": "ลดครึ่งหนึ่ง"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ใช้สมการกราฟหา σ เมื่อ ε = 0.1 %",
+          "hint": "σ = 700ε",
+          "solution": [
+            "แทนค่าในหน่วยตามแกน ε = 0.1 %",
+            "σ = 70000×0.1/100 = 70 MPa"
+          ],
+          "answer": "σ = 70 MPa"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ถ้า ε = 0.002 และ ν = 0.3 หา ε_lat",
+          "hint": "−νε",
+          "solution": [
+            "−0.3×0.002"
+          ],
+          "answer": "−0.0006"
+        }
+      ],
+      "recap": [
+        "ตรวจหน่วยพื้นที่และแปลงเปอร์เซ็นต์ก่อนใช้มอดุลัส",
+        "σ = Eε, ΔL = FL₀/(AE), k = AE/L₀",
+        "กราฟเพิ่มเชิงเส้นในช่วงที่สมมติ"
+      ],
+      "exitCheck": [
+        {
+          "question": "1 N/mm² เท่าไร",
+          "hint": "1 mm² = 10⁻⁶ m²",
+          "solution": "10⁶ Pa",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "จากแบบจำลองในภาพ เมื่อ ε = 0.15 % จะได้ σ เท่าไร",
+          "hint": "σ = 700ε",
+          "solution": "σ = 70000×0.15/100 = 105 MPa",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ขยายได้อิสระเมื่อร้อนสม่ำเสมอมีความเค้นไหม",
+          "hint": "ไม่มีแรงยึด",
+          "solution": "0 Pa",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างที่ 1",
+          "method": "k = 350000 N/m ⇒ kΔL = 700 N"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่ 2",
+          "method": "−40/200000+0.0002 = 0"
+        }
+      ]
+    },
+    "en": {
+      "title": "Elasticity and moduli",
+      "subtitle": "From tensile load to deformation",
+      "hook": "Why does a longer rod extend more for equal material, area and load?",
+      "outcomes": [
+        "Distinguish stress and strain",
+        "Apply Hooke’s law",
+        "Select the modulus by loading"
+      ],
+      "prerequisites": [
+        {
+          "question": "Convert 1 mm² to m².",
+          "explanation": "(10⁻³)² = 10⁻⁶ m²"
+        },
+        {
+          "question": "Write 0.1% as a decimal.",
+          "explanation": "0.1/100 = 0.001"
+        }
+      ],
+      "intuition": [
+        "Equal segments stretch by the same fraction. More segments give greater total extension.",
+        "Check area units and convert percent before using a modulus."
+      ],
+      "glossary": [
+        {
+          "term": "F, A, σ, ε",
+          "meaning": "Force in N, initial area in m², stress in Pa and dimensionless strain"
+        },
+        {
+          "term": "E, k",
+          "meaning": "Young’s modulus in Pa and stiffness in N/m"
+        },
+        {
+          "term": "G, B, ν, α",
+          "meaning": "Shear and bulk moduli in Pa, dimensionless Poisson ratio and expansion coefficient per K"
+        },
+        {
+          "term": "τ, γ, Δp, ΔV/V, ΔT",
+          "meaning": "Shear stress Pa, dimensionless shear strain, pressure change Pa, fractional volume change and temperature change K"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Distinguish stress and strain",
+          "body": [
+            "Divide axial force by area and extension by original length L₀. Tension is positive.",
+            "σ = F/A, ε = ΔL/L₀"
+          ]
+        },
+        {
+          "heading": "Apply Hooke’s law",
+          "body": [
+            "In the linear elastic range use the slope with fractional strain. The plot uses E = 70 GPa and percentage input.",
+            "σ = Eε, ΔL = FL₀/(AE), k = AE/L₀",
+            "The graph rises by 700 MPa per percentage point because the horizontal reading must be divided by 100 before multiplying by 70000 MPa."
+          ]
+        },
+        {
+          "heading": "Select the modulus by loading",
+          "body": [
+            "Shear uses angular strain γ. Pressure reduces volume. Heating a fully axially restrained bar produces compression.",
+            "G = τ/γ, B = −Δp/(ΔV/V), ν = −ε_lat/ε, σ_th = −EαΔT"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal ε (%) and vertical σ (MPa)",
+        "controls": "Adjust ε with the other parameters fixed by σ = 700ε",
+        "predict": "From ε = 0.05 % to ε = 0.1 % how does σ change?",
+        "observe": "σ = 35 MPa → σ = 70 MPa · The assumed range is linear.",
+        "alt": "Horizontal ε (%) and vertical σ (MPa) · σ = 700ε · 0.05 % → 35 MPa, 0.1 % → 70 MPa, 0.15 % → 105 MPa. The assumed range is linear."
+      },
+      "workedExamples": [
+        {
+          "question": "Pull a 2 m rod of area 10 mm² with 700 N at E = 70 GPa. Extension?",
+          "steps": [
+            "σ = 700/10 = 70 MPa",
+            "ε = 70/70000 = 0.001, ΔL = 0.001×2 m"
+          ],
+          "answer": "2 mm",
+          "check": "k = 350000 N/m ⇒ kΔL = 700 N"
+        },
+        {
+          "question": "Restrained rod with E = 200 GPa, α = 10⁻⁵/K warms by 20 K. Stress?",
+          "steps": [
+            "αΔT = 0.0002",
+            "σ = −200000×0.0002 MPa"
+          ],
+          "answer": "−40 MPa",
+          "check": "−40/200000+0.0002 = 0"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Confusing E and k",
+          "correction": "Geometry also affects k."
+        },
+        {
+          "mistake": "Extrapolating beyond yield",
+          "correction": "Check the proportional limit."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Double area at fixed force. Effect on σ?",
+          "hint": "F/A",
+          "solution": [
+            "F/(2A) = σ/2"
+          ],
+          "answer": "Halved"
+        },
+        {
+          "level": "Calculate",
+          "question": "Use the plotted model to find σ at ε = 0.1 %",
+          "hint": "σ = 700ε",
+          "solution": [
+            "Use the axis units and substitute ε = 0.1 %",
+            "σ = 70000×0.1/100 = 70 MPa"
+          ],
+          "answer": "σ = 70 MPa"
+        },
+        {
+          "level": "Apply",
+          "question": "Find ε_lat for ε = 0.002 and ν = 0.3.",
+          "hint": "−νε",
+          "solution": [
+            "−0.3×0.002"
+          ],
+          "answer": "−0.0006"
+        }
+      ],
+      "recap": [
+        "Check area units and convert percent before using a modulus.",
+        "σ = Eε, ΔL = FL₀/(AE), k = AE/L₀",
+        "The assumed range is linear."
+      ],
+      "exitCheck": [
+        {
+          "question": "Convert 1 N/mm² to Pa.",
+          "hint": "1 mm² = 10⁻⁶ m²",
+          "solution": "10⁶ Pa",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "In the plotted model, at ε = 0.15 % what is σ?",
+          "hint": "σ = 700ε",
+          "solution": "σ = 70000×0.15/100 = 105 MPa",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Stress under free uniform thermal expansion?",
+          "hint": "No restraint.",
+          "solution": "0 Pa",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Check example 1",
+          "method": "k = 350000 N/m ⇒ kΔL = 700 N"
+        },
+        {
+          "item": "Check example 2",
+          "method": "−40/200000+0.0002 = 0"
+        }
+      ]
+    }
+  },
+  {
+    "id": "oscillations",
+    "subjectId": "physics",
+    "group": "physics-1",
+    "number": 8,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Physics - 07 Oscillations & Simple Harmonic Motion.pdf",
+        "url": "https://drive.google.com/file/d/1cP7PUQhpRR0O-esy-caneSs9ID-y7j8N/view",
+        "scope": "Physics I · oscillations"
+      },
+      {
+        "title": "OpenStax · University Physics Volume 1 · Chapter 15",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/15-summary",
+        "scope": "Simple harmonic motion, pendulums, springs, and resonance."
+      }
+    ],
+    "visualSpec": {
+      "type": "curve",
+      "formula": "x = 4 cos(πt)",
+      "x": [
+        0,
+        4
+      ],
+      "y": [
+        -4,
+        4
+      ],
+      "controls": [
+        {
+          "symbol": "t",
+          "min": 0,
+          "max": 4,
+          "step": 0.02,
+          "initial": 0
+        }
+      ],
+      "points": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          -4
+        ],
+        [
+          1.5,
+          0
+        ]
+      ],
+      "xLabel": "t (s)",
+      "yLabel": "x (cm)",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"61\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"start\">x (cm)</text><text x=\"367\" y=\"351\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">t (s)</text><text x=\"365\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"19\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"end\">x = 4 cos(πt)</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"62\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"138.25\" y1=\"70\" x2=\"138.25\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"138.25\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"214.5\" y1=\"70\" x2=\"214.5\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"214.5\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"290.75\" y1=\"70\" x2=\"290.75\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"290.75\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"367\" y1=\"70\" x2=\"367\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"367\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-4</text><line x1=\"62\" y1=\"241\" x2=\"367\" y2=\"241\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"245\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-2</text><line x1=\"62\" y1=\"184\" x2=\"367\" y2=\"184\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"51\" y=\"188\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"127\" x2=\"367\" y2=\"127\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"131\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"62\" y1=\"70\" x2=\"367\" y2=\"70\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"74\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">4</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><polyline points=\"62,70 63.02,70.1 64.03,70.4 65.05,70.9 66.07,71.6 67.08,72.49 68.1,73.58 69.12,74.87 70.13,76.34 71.15,78.01 72.17,79.86 73.18,81.89 74.2,84.1 75.22,86.49 76.23,89.05 77.25,91.77 78.27,94.66 79.28,97.7 80.3,100.9 81.32,104.24 82.33,107.72 83.35,111.33 84.37,115.08 85.38,118.94 86.4,122.92 87.42,127 88.43,131.18 89.45,135.46 90.47,139.82 91.48,144.26 92.5,148.77 93.52,153.34 94.53,157.97 95.55,162.64 96.57,167.35 97.58,172.08 98.6,176.84 99.62,181.61 100.63,186.39 101.65,191.16 102.67,195.92 103.68,200.65 104.7,205.36 105.72,210.03 106.73,214.66 107.75,219.23 108.77,223.74 109.78,228.18 110.8,232.54 111.82,236.82 112.83,241 113.85,245.08 114.87,249.06 115.88,252.92 116.9,256.67 117.92,260.28 118.93,263.76 119.95,267.1 120.97,270.3 121.98,273.34 123,276.23 124.02,278.95 125.03,281.51 126.05,283.9 127.07,286.11 128.08,288.14 129.1,289.99 130.12,291.66 131.13,293.13 132.15,294.42 133.17,295.51 134.18,296.4 135.2,297.1 136.22,297.6 137.23,297.9 138.25,298 139.27,297.9 140.28,297.6 141.3,297.1 142.32,296.4 143.33,295.51 144.35,294.42 145.37,293.13 146.38,291.66 147.4,289.99 148.42,288.14 149.43,286.11 150.45,283.9 151.47,281.51 152.48,278.95 153.5,276.23 154.52,273.34 155.53,270.3 156.55,267.1 157.57,263.76 158.58,260.28 159.6,256.67 160.62,252.92 161.63,249.06 162.65,245.08 163.67,241 164.68,236.82 165.7,232.54 166.72,228.18 167.73,223.74 168.75,219.23 169.77,214.66 170.78,210.03 171.8,205.36 172.82,200.65 173.83,195.92 174.85,191.16 175.87,186.39 176.88,181.61 177.9,176.84 178.92,172.08 179.93,167.35 180.95,162.64 181.97,157.97 182.98,153.34 184,148.77 185.02,144.26 186.03,139.82 187.05,135.46 188.07,131.18 189.08,127 190.1,122.92 191.12,118.94 192.13,115.08 193.15,111.33 194.17,107.72 195.18,104.24 196.2,100.9 197.22,97.7 198.23,94.66 199.25,91.77 200.27,89.05 201.28,86.49 202.3,84.1 203.32,81.89 204.33,79.86 205.35,78.01 206.37,76.34 207.38,74.87 208.4,73.58 209.42,72.49 210.43,71.6 211.45,70.9 212.47,70.4 213.48,70.1 214.5,70 215.52,70.1 216.53,70.4 217.55,70.9 218.57,71.6 219.58,72.49 220.6,73.58 221.62,74.87 222.63,76.34 223.65,78.01 224.67,79.86 225.68,81.89 226.7,84.1 227.72,86.49 228.73,89.05 229.75,91.77 230.77,94.66 231.78,97.7 232.8,100.9 233.82,104.24 234.83,107.72 235.85,111.33 236.87,115.08 237.88,118.94 238.9,122.92 239.92,127 240.93,131.18 241.95,135.46 242.97,139.82 243.98,144.26 245,148.77 246.02,153.34 247.03,157.97 248.05,162.64 249.07,167.35 250.08,172.08 251.1,176.84 252.12,181.61 253.13,186.39 254.15,191.16 255.17,195.92 256.18,200.65 257.2,205.36 258.22,210.03 259.23,214.66 260.25,219.23 261.27,223.74 262.28,228.18 263.3,232.54 264.32,236.82 265.33,241 266.35,245.08 267.37,249.06 268.38,252.92 269.4,256.67 270.42,260.28 271.43,263.76 272.45,267.1 273.47,270.3 274.48,273.34 275.5,276.23 276.52,278.95 277.53,281.51 278.55,283.9 279.57,286.11 280.58,288.14 281.6,289.99 282.62,291.66 283.63,293.13 284.65,294.42 285.67,295.51 286.68,296.4 287.7,297.1 288.72,297.6 289.73,297.9 290.75,298 291.77,297.9 292.78,297.6 293.8,297.1 294.82,296.4 295.83,295.51 296.85,294.42 297.87,293.13 298.88,291.66 299.9,289.99 300.92,288.14 301.93,286.11 302.95,283.9 303.97,281.51 304.98,278.95 306,276.23 307.02,273.34 308.03,270.3 309.05,267.1 310.07,263.76 311.08,260.28 312.1,256.67 313.12,252.92 314.13,249.06 315.15,245.08 316.17,241 317.18,236.82 318.2,232.54 319.22,228.18 320.23,223.74 321.25,219.23 322.27,214.66 323.28,210.03 324.3,205.36 325.32,200.65 326.33,195.92 327.35,191.16 328.37,186.39 329.38,181.61 330.4,176.84 331.42,172.08 332.43,167.35 333.45,162.64 334.47,157.97 335.48,153.34 336.5,148.77 337.52,144.26 338.53,139.82 339.55,135.46 340.57,131.18 341.58,127 342.6,122.92 343.62,118.94 344.63,115.08 345.65,111.33 346.67,107.72 347.68,104.24 348.7,100.9 349.72,97.7 350.73,94.66 351.75,91.77 352.77,89.05 353.78,86.49 354.8,84.1 355.82,81.89 356.83,79.86 357.85,78.01 358.87,76.34 359.88,74.87 360.9,73.58 361.92,72.49 362.93,71.6 363.95,70.9 364.97,70.4 365.98,70.1 367,70\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"392\" y1=\"33\" x2=\"392\" y2=\"338\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"466\" y=\"50\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">t (s)</text><text x=\"466\" y=\"71\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">↓</text><text x=\"466\" y=\"94\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x (cm)</text><line x1=\"62\" y1=\"298\" x2=\"62\" y2=\"70\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"70\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"62\" cy=\"70\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><circle cx=\"411\" cy=\"139\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><text x=\"468\" y=\"132\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><text x=\"468\" y=\"155\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">4</text><line x1=\"407\" y1=\"167\" x2=\"520\" y2=\"167\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"138.25\" y1=\"298\" x2=\"138.25\" y2=\"298\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"298\" x2=\"138.25\" y2=\"298\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"138.25\" cy=\"298\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"411\" cy=\"211\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"468\" y=\"204\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><text x=\"468\" y=\"227\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">-4</text><line x1=\"407\" y1=\"239\" x2=\"520\" y2=\"239\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"176.375\" y1=\"298\" x2=\"176.375\" y2=\"184\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"184\" x2=\"176.375\" y2=\"184\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"176.375\" cy=\"184\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><circle cx=\"411\" cy=\"283\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><text x=\"468\" y=\"276\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1.5</text><text x=\"468\" y=\"299\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#7141aa\" text-anchor=\"middle\">0</text><line x1=\"407\" y1=\"311\" x2=\"520\" y2=\"311\" stroke=\"#dbe6ed\" stroke-width=\"1\" /></svg>"
+    },
+    "th": {
+      "title": "การสั่น",
+      "subtitle": "จากแรงคืนรูปสู่การสั่นพ้อง",
+      "hook": "ทำไมมวลบนสปริงผ่านจุดสมดุลเร็วที่สุด",
+      "outcomes": [
+        "หาแรงคืนรูป",
+        "อ่านเฟสและคาบ",
+        "เทียบลูกตุ้มและการขับ"
+      ],
+      "prerequisites": [
+        {
+          "question": "1 Hz คืออะไร",
+          "explanation": "1 รอบต่อวินาที"
+        },
+        {
+          "question": "cos π = ?",
+          "explanation": "−1"
+        }
+      ],
+      "intuition": [
+        "เมื่อเข้าใกล้สมดุล พลังงานสปริงเปลี่ยนเป็นพลังงานจลน์ ที่ปลายทางมวลหยุดชั่วขณะแล้วกลับทิศ",
+        "จุดที่แรงมากที่สุดคือจุดที่ความเร็วเป็นศูนย์ในการสั่นอิสระอุดมคติ"
+      ],
+      "glossary": [
+        {
+          "term": "k, m, x",
+          "meaning": "ความแข็ง N/m มวล kg ระยะมีเครื่องหมายจากสมดุล m"
+        },
+        {
+          "term": "A, ω, φ, T, f",
+          "meaning": "แอมพลิจูด m ความถี่เชิงมุม rad/s เฟสต้น rad คาบ s ความถี่ Hz"
+        },
+        {
+          "term": "ℓ, g",
+          "meaning": "ความยาวลูกตุ้ม m ความเร่งโน้มถ่วง m/s²"
+        }
+      ],
+      "model": [
+        {
+          "heading": "หาแรงคืนรูป",
+          "body": [
+            "แรงคืนรูปของระบบสปริงอุดมคติสวนทางกับการกระจัดจากสมดุล ขนาดแรงแปรตามระยะจึงเกิดการเคลื่อนที่ฮาร์มอนิกอย่างง่าย",
+            "F = −kx, a = −(k/m)x"
+          ]
+        },
+        {
+          "heading": "อ่านเฟสและคาบ",
+          "body": [
+            "ปล่อยจากปลายบวกใช้ φ = 0 เมื่อเฟสเพิ่มครบหนึ่งรอบ ตำแหน่งกับความเร็วกลับค่าเดิม กราฟใช้เซนติเมตร",
+            "x = A cos(ωt+φ), ω = √(k/m), T = 2π/ω = 1/f",
+            "ในกราฟ A = 4 cm และ ω = π rad/s จึงใช้เวลา 2 s ต่อรอบ สังเกตว่าจุดตัดแกนเวลากับยอดกราฟห่างกันเพียงหนึ่งในสี่คาบ",
+            "จากพลังงานคงตัวในระบบไม่หน่วง kA²/2 = kx²/2 + mv²/2 ที่ x = 0 จึงได้ vmax = A√(k/m)"
+          ]
+        },
+        {
+          "heading": "เทียบลูกตุ้มและการขับ",
+          "body": [
+            "ลูกตุ้มมุมเล็กมีแรงคืนรูปตามระยะโดยประมาณ แรงหน่วงลดแอมพลิจูดอิสระ การขับใกล้ความถี่ธรรมชาติเมื่อหน่วงน้อยทำให้สั่นแรง",
+            "T ≈ 2π√(ℓ/g)"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกนนอน t (s) และแกนตั้ง x (cm)",
+        "controls": "เลื่อนค่า t โดยคงค่าอื่นตามสมการ x = 4 cos(πt)",
+        "predict": "จาก t = 0 s ไป t = 1 s ค่า x เปลี่ยนอย่างไร",
+        "observe": "x = 4 cm → x = -4 cm · ผ่านครึ่งคาบ ตำแหน่งกลับเครื่องหมาย",
+        "alt": "แกนนอน t (s) และแกนตั้ง x (cm) · x = 4 cos(πt) · 0 s → 4 cm, 1 s → -4 cm, 1.5 s → 0 cm. ผ่านครึ่งคาบ ตำแหน่งกลับเครื่องหมาย"
+      },
+      "workedExamples": [
+        {
+          "question": "สปริง 100 N/m มวล 1 kg แอมพลิจูด 0.05 m ไม่หน่วง หาอัตราเร็วสูงสุด",
+          "steps": [
+            "ω = √(100/1) = 10 rad/s",
+            "vmax = ωA = 10×0.05"
+          ],
+          "answer": "0.5 m/s",
+          "check": "kA²/2 = mvmax²/2 = 0.125 J"
+        },
+        {
+          "question": "ลูกตุ้มยาว 1 m มุมเล็ก g = 9.81 m/s² หาคาบ",
+          "steps": [
+            "√(1/9.81) ≈ 0.3193 s",
+            "T ≈ 2π×0.3193 s"
+          ],
+          "answer": "≈ 2.01 s",
+          "check": "9.81(2.01/2π)² ≈ 1.004 m"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "สลับ f กับ ω",
+          "correction": "ω = 2πf"
+        },
+        {
+          "mistake": "ใช้ลูกตุ้มมุมใหญ่",
+          "correction": "ตรวจว่ามุมเล็กในเรเดียน"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "ที่จุดกลับตัว a เป็นศูนย์ไหม",
+          "hint": "a = −ω²x",
+          "solution": [
+            "∣x∣ = A"
+          ],
+          "answer": "ขนาดสูงสุด"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ใช้สมการกราฟหา x เมื่อ t = 1 s",
+          "hint": "x = 4 cos(πt)",
+          "solution": [
+            "แทนค่าในหน่วยตามแกน t = 1 s",
+            "x = 4 cos π = -4 cm"
+          ],
+          "answer": "x = -4 cm"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "เพิ่มมวลที่ติดกับสปริงเป็น 4 เท่าโดยคง k คาบเปลี่ยนอย่างไร",
+          "hint": "T ∝ √m",
+          "solution": [
+            "√4 = 2"
+          ],
+          "answer": "2T"
+        }
+      ],
+      "recap": [
+        "จุดที่แรงมากที่สุดคือจุดที่ความเร็วเป็นศูนย์ในการสั่นอิสระอุดมคติ",
+        "x = A cos(ωt+φ), ω = √(k/m), T = 2π/ω = 1/f",
+        "ผ่านครึ่งคาบ ตำแหน่งกลับเครื่องหมาย"
+      ],
+      "exitCheck": [
+        {
+          "question": "x บวก แรงมีทิศใด",
+          "hint": "−kx",
+          "solution": "ลบ",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "จากแบบจำลองในภาพ เมื่อ t = 1.5 s จะได้ x เท่าไร",
+          "hint": "x = 4 cos(πt)",
+          "solution": "x = 4 cos(3π/2) = 0 cm",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "เพิ่มความยาวลูกตุ้ม 4 เท่า คาบมุมเล็กเป็นเท่าไร",
+          "hint": "√ℓ",
+          "solution": "2T",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างที่ 1",
+          "method": "kA²/2 = mvmax²/2 = 0.125 J"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่ 2",
+          "method": "9.81(2.01/2π)² ≈ 1.004 m"
+        }
+      ]
+    },
+    "en": {
+      "title": "Oscillations",
+      "subtitle": "From restoring force to resonance",
+      "hook": "Why is a spring mass fastest at equilibrium?",
+      "outcomes": [
+        "Find the restoring force",
+        "Read phase and period",
+        "Compare pendulums and driving"
+      ],
+      "prerequisites": [
+        {
+          "question": "What is 1 Hz?",
+          "explanation": "1 cycle per second"
+        },
+        {
+          "question": "cos π = ?",
+          "explanation": "−1"
+        }
+      ],
+      "intuition": [
+        "Approaching equilibrium converts spring energy to kinetic energy. At a turning point the mass pauses and reverses.",
+        "In ideal free oscillation the greatest force occurs at zero speed."
+      ],
+      "glossary": [
+        {
+          "term": "k, m, x",
+          "meaning": "Stiffness in N/m, mass in kg and signed offset from equilibrium in m"
+        },
+        {
+          "term": "A, ω, φ, T, f",
+          "meaning": "Amplitude in m, angular frequency in rad/s, initial phase in rad, period in s and frequency in Hz"
+        },
+        {
+          "term": "ℓ, g",
+          "meaning": "Pendulum length in m and gravity in m/s²"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Find the restoring force",
+          "body": [
+            "An ideal spring pulls against displacement with proportional magnitude, producing simple harmonic motion.",
+            "F = −kx, a = −(k/m)x"
+          ]
+        },
+        {
+          "heading": "Read phase and period",
+          "body": [
+            "Release at the positive extreme for φ = 0. One full phase turn restores both position and velocity. The graph uses centimetres.",
+            "x = A cos(ωt+φ), ω = √(k/m), T = 2π/ω = 1/f",
+            "Here A = 4 cm and ω = π rad/s, giving a 2 s period. A zero crossing lies just a quarter cycle from the neighbouring peak.",
+            "In an undamped system conservation gives kA²/2 = kx²/2 + mv²/2. At x = 0 this yields vmax = A√(k/m)."
+          ]
+        },
+        {
+          "heading": "Compare pendulums and driving",
+          "body": [
+            "A small-angle pendulum has approximately linear restoring force. Damping reduces free amplitude. Near-natural driving with weak damping produces a large response.",
+            "T ≈ 2π√(ℓ/g)"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal t (s) and vertical x (cm)",
+        "controls": "Adjust t with the other parameters fixed by x = 4 cos(πt)",
+        "predict": "From t = 0 s to t = 1 s how does x change?",
+        "observe": "x = 4 cm → x = -4 cm · After half a period the displacement changes sign.",
+        "alt": "Horizontal t (s) and vertical x (cm) · x = 4 cos(πt) · 0 s → 4 cm, 1 s → -4 cm, 1.5 s → 0 cm. After half a period the displacement changes sign."
+      },
+      "workedExamples": [
+        {
+          "question": "Undamped 100 N/m spring, 1 kg mass and 0.05 m amplitude. Maximum speed?",
+          "steps": [
+            "ω = √(100/1) = 10 rad/s",
+            "vmax = ωA = 10×0.05"
+          ],
+          "answer": "0.5 m/s",
+          "check": "kA²/2 = mvmax²/2 = 0.125 J"
+        },
+        {
+          "question": "Small swings at 1 m length and g = 9.81 m/s². Period?",
+          "steps": [
+            "√(1/9.81) ≈ 0.3193 s",
+            "T ≈ 2π×0.3193 s"
+          ],
+          "answer": "≈ 2.01 s",
+          "check": "9.81(2.01/2π)² ≈ 1.004 m"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Mixing f with ω",
+          "correction": "ω = 2πf"
+        },
+        {
+          "mistake": "Applying the approximation at large angles",
+          "correction": "Check for small angles in radians."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Is a zero at a turning point?",
+          "hint": "a = −ω²x",
+          "solution": [
+            "∣x∣ = A"
+          ],
+          "answer": "Maximum magnitude"
+        },
+        {
+          "level": "Calculate",
+          "question": "Use the plotted model to find x at t = 1 s",
+          "hint": "x = 4 cos(πt)",
+          "solution": [
+            "Use the axis units and substitute t = 1 s",
+            "x = 4 cos π = -4 cm"
+          ],
+          "answer": "x = -4 cm"
+        },
+        {
+          "level": "Apply",
+          "question": "Multiply the attached mass by 4 at fixed k. New period?",
+          "hint": "T ∝ √m",
+          "solution": [
+            "√4 = 2"
+          ],
+          "answer": "2T"
+        }
+      ],
+      "recap": [
+        "In ideal free oscillation the greatest force occurs at zero speed.",
+        "x = A cos(ωt+φ), ω = √(k/m), T = 2π/ω = 1/f",
+        "After half a period the displacement changes sign."
+      ],
+      "exitCheck": [
+        {
+          "question": "Force direction at positive x?",
+          "hint": "−kx",
+          "solution": "Negative",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "In the plotted model, at t = 1.5 s what is x?",
+          "hint": "x = 4 cos(πt)",
+          "solution": "x = 4 cos(3π/2) = 0 cm",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Multiply pendulum length by 4. Small-angle period?",
+          "hint": "√ℓ",
+          "solution": "2T",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Check example 1",
+          "method": "kA²/2 = mvmax²/2 = 0.125 J"
+        },
+        {
+          "item": "Check example 2",
+          "method": "9.81(2.01/2π)² ≈ 1.004 m"
+        }
+      ]
+    }
+  },
+  {
+    "id": "waves",
+    "subjectId": "physics",
+    "group": "physics-1",
+    "number": 9,
+    "level": "Advanced",
+    "sources": [
+      {
+        "title": "Physics - 08 Waves & Sound.pdf",
+        "url": "https://drive.google.com/file/d/1EWquRHkw4l7tPqbzEWp6UYjw_CXMib9a/view",
+        "scope": "Physics I · waves"
+      },
+      {
+        "title": "OpenStax · University Physics Volume 1 · Chapter 16",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/16-summary",
+        "scope": "Wave properties, superposition, interference, and sound."
+      },
+      {
+        "title": "OpenStax · University Physics Volume 1 · Chapter 17",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/17-summary",
+        "scope": "Wave properties, superposition, interference, and sound."
+      }
+    ],
+    "visualSpec": {
+      "type": "curve",
+      "formula": "y = 2 sin(πx)",
+      "x": [
+        0,
+        4
+      ],
+      "y": [
+        -2,
+        2
+      ],
+      "controls": [
+        {
+          "symbol": "x",
+          "min": 0,
+          "max": 4,
+          "step": 0.02,
+          "initial": 0.5
+        }
+      ],
+      "points": [
+        [
+          0.5,
+          2
+        ],
+        [
+          1.5,
+          -2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "xLabel": "x (m)",
+      "yLabel": "y (cm)",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"61\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"start\">y (cm)</text><text x=\"367\" y=\"351\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">x (m)</text><text x=\"365\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"19\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"end\">y = 2 sin(πx)</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"62\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"138.25\" y1=\"70\" x2=\"138.25\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"138.25\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"214.5\" y1=\"70\" x2=\"214.5\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"214.5\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"290.75\" y1=\"70\" x2=\"290.75\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"290.75\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"367\" y1=\"70\" x2=\"367\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"367\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-2</text><line x1=\"62\" y1=\"241\" x2=\"367\" y2=\"241\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"245\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-1</text><line x1=\"62\" y1=\"184\" x2=\"367\" y2=\"184\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"51\" y=\"188\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"127\" x2=\"367\" y2=\"127\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"131\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"62\" y1=\"70\" x2=\"367\" y2=\"70\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"74\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><polyline points=\"62,184 63.02,179.23 64.03,174.46 65.05,169.71 66.07,164.99 67.08,160.3 68.1,155.65 69.12,151.05 70.13,146.51 71.15,142.03 72.17,137.63 73.18,133.31 74.2,129.08 75.22,124.94 76.23,120.91 77.25,116.99 78.27,113.19 79.28,109.51 80.3,105.96 81.32,102.55 82.33,99.28 83.35,96.16 84.37,93.2 85.38,90.39 86.4,87.75 87.42,85.27 88.43,82.97 89.45,80.85 90.47,78.91 91.48,77.15 92.5,75.58 93.52,74.2 94.53,73.01 95.55,72.02 96.57,71.22 97.58,70.62 98.6,70.22 99.62,70.03 100.63,70.03 101.65,70.22 102.67,70.62 103.68,71.22 104.7,72.02 105.72,73.01 106.73,74.2 107.75,75.58 108.77,77.15 109.78,78.91 110.8,80.85 111.82,82.97 112.83,85.27 113.85,87.75 114.87,90.39 115.88,93.2 116.9,96.16 117.92,99.28 118.93,102.55 119.95,105.96 120.97,109.51 121.98,113.19 123,116.99 124.02,120.91 125.03,124.94 126.05,129.08 127.07,133.31 128.08,137.63 129.1,142.03 130.12,146.51 131.13,151.05 132.15,155.65 133.17,160.3 134.18,164.99 135.2,169.71 136.22,174.46 137.23,179.23 138.25,184 139.27,188.77 140.28,193.54 141.3,198.29 142.32,203.01 143.33,207.7 144.35,212.35 145.37,216.95 146.38,221.49 147.4,225.97 148.42,230.37 149.43,234.69 150.45,238.92 151.47,243.06 152.48,247.09 153.5,251.01 154.52,254.81 155.53,258.49 156.55,262.04 157.57,265.45 158.58,268.72 159.6,271.84 160.62,274.8 161.63,277.61 162.65,280.25 163.67,282.73 164.68,285.03 165.7,287.15 166.72,289.09 167.73,290.85 168.75,292.42 169.77,293.8 170.78,294.99 171.8,295.98 172.82,296.78 173.83,297.38 174.85,297.78 175.87,297.97 176.88,297.97 177.9,297.78 178.92,297.38 179.93,296.78 180.95,295.98 181.97,294.99 182.98,293.8 184,292.42 185.02,290.85 186.03,289.09 187.05,287.15 188.07,285.03 189.08,282.73 190.1,280.25 191.12,277.61 192.13,274.8 193.15,271.84 194.17,268.72 195.18,265.45 196.2,262.04 197.22,258.49 198.23,254.81 199.25,251.01 200.27,247.09 201.28,243.06 202.3,238.92 203.32,234.69 204.33,230.37 205.35,225.97 206.37,221.49 207.38,216.95 208.4,212.35 209.42,207.7 210.43,203.01 211.45,198.29 212.47,193.54 213.48,188.77 214.5,184 215.52,179.23 216.53,174.46 217.55,169.71 218.57,164.99 219.58,160.3 220.6,155.65 221.62,151.05 222.63,146.51 223.65,142.03 224.67,137.63 225.68,133.31 226.7,129.08 227.72,124.94 228.73,120.91 229.75,116.99 230.77,113.19 231.78,109.51 232.8,105.96 233.82,102.55 234.83,99.28 235.85,96.16 236.87,93.2 237.88,90.39 238.9,87.75 239.92,85.27 240.93,82.97 241.95,80.85 242.97,78.91 243.98,77.15 245,75.58 246.02,74.2 247.03,73.01 248.05,72.02 249.07,71.22 250.08,70.62 251.1,70.22 252.12,70.03 253.13,70.03 254.15,70.22 255.17,70.62 256.18,71.22 257.2,72.02 258.22,73.01 259.23,74.2 260.25,75.58 261.27,77.15 262.28,78.91 263.3,80.85 264.32,82.97 265.33,85.27 266.35,87.75 267.37,90.39 268.38,93.2 269.4,96.16 270.42,99.28 271.43,102.55 272.45,105.96 273.47,109.51 274.48,113.19 275.5,116.99 276.52,120.91 277.53,124.94 278.55,129.08 279.57,133.31 280.58,137.63 281.6,142.03 282.62,146.51 283.63,151.05 284.65,155.65 285.67,160.3 286.68,164.99 287.7,169.71 288.72,174.46 289.73,179.23 290.75,184 291.77,188.77 292.78,193.54 293.8,198.29 294.82,203.01 295.83,207.7 296.85,212.35 297.87,216.95 298.88,221.49 299.9,225.97 300.92,230.37 301.93,234.69 302.95,238.92 303.97,243.06 304.98,247.09 306,251.01 307.02,254.81 308.03,258.49 309.05,262.04 310.07,265.45 311.08,268.72 312.1,271.84 313.12,274.8 314.13,277.61 315.15,280.25 316.17,282.73 317.18,285.03 318.2,287.15 319.22,289.09 320.23,290.85 321.25,292.42 322.27,293.8 323.28,294.99 324.3,295.98 325.32,296.78 326.33,297.38 327.35,297.78 328.37,297.97 329.38,297.97 330.4,297.78 331.42,297.38 332.43,296.78 333.45,295.98 334.47,294.99 335.48,293.8 336.5,292.42 337.52,290.85 338.53,289.09 339.55,287.15 340.57,285.03 341.58,282.73 342.6,280.25 343.62,277.61 344.63,274.8 345.65,271.84 346.67,268.72 347.68,265.45 348.7,262.04 349.72,258.49 350.73,254.81 351.75,251.01 352.77,247.09 353.78,243.06 354.8,238.92 355.82,234.69 356.83,230.37 357.85,225.97 358.87,221.49 359.88,216.95 360.9,212.35 361.92,207.7 362.93,203.01 363.95,198.29 364.97,193.54 365.98,188.77 367,184\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"392\" y1=\"33\" x2=\"392\" y2=\"338\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"466\" y=\"50\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x (m)</text><text x=\"466\" y=\"71\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">↓</text><text x=\"466\" y=\"94\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y (cm)</text><line x1=\"100.125\" y1=\"298\" x2=\"100.125\" y2=\"70\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"70\" x2=\"100.125\" y2=\"70\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"100.125\" cy=\"70\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><circle cx=\"411\" cy=\"139\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><text x=\"468\" y=\"132\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0.5</text><text x=\"468\" y=\"155\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">2</text><line x1=\"407\" y1=\"167\" x2=\"520\" y2=\"167\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"176.375\" y1=\"298\" x2=\"176.375\" y2=\"298\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"298\" x2=\"176.375\" y2=\"298\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"176.375\" cy=\"298\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"411\" cy=\"211\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"468\" y=\"204\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1.5</text><text x=\"468\" y=\"227\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">-2</text><line x1=\"407\" y1=\"239\" x2=\"520\" y2=\"239\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"214.5\" y1=\"298\" x2=\"214.5\" y2=\"184\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"184\" x2=\"214.5\" y2=\"184\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"214.5\" cy=\"184\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><circle cx=\"411\" cy=\"283\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><text x=\"468\" y=\"276\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><text x=\"468\" y=\"299\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#7141aa\" text-anchor=\"middle\">0</text><line x1=\"407\" y1=\"311\" x2=\"520\" y2=\"311\" stroke=\"#dbe6ed\" stroke-width=\"1\" /></svg>"
+    },
+    "th": {
+      "title": "คลื่นและเสียง",
+      "subtitle": "อ่านรูปคลื่นแล้วรวมการกระจัด",
+      "hook": "ทำไมปมบนเชือกสั่นขึ้นลงแต่ยอดคลื่นเดินไปข้างหน้า",
+      "outcomes": [
+        "หาอัตราเร็วคลื่น",
+        "อ่านภาพ ณ เวลาหนึ่ง",
+        "รวมคลื่นและหาโหมด"
+      ],
+      "prerequisites": [
+        {
+          "question": "5 รอบใน 1 s มีความถี่เท่าไร",
+          "explanation": "5 Hz"
+        },
+        {
+          "question": "sin(π/2) = ?",
+          "explanation": "1"
+        }
+      ],
+      "intuition": [
+        "ยอดคลื่นเป็นรูปแบบที่เคลื่อนผ่านเชือก แต่ละจุดรับแล้วส่งพลังงานไปยังจุดข้างเคียง",
+        "ตรวจแกนนอนว่าเป็นตำแหน่งหรือเวลา"
+      ],
+      "glossary": [
+        {
+          "term": "λ, f, T, v",
+          "meaning": "ความยาวคลื่น m ความถี่ Hz คาบ s อัตราเร็ว m/s"
+        },
+        {
+          "term": "A, y, x, t",
+          "meaning": "แอมพลิจูดและการกระจัด cm ตำแหน่ง m เวลา s"
+        },
+        {
+          "term": "L, n",
+          "meaning": "ความยาวเชือก m ลำดับโหมดจำนวนเต็มบวก"
+        }
+      ],
+      "model": [
+        {
+          "heading": "หาอัตราเร็วคลื่น",
+          "body": [
+            "วัดยอดถึงยอดถัดไป หนึ่งคาบยอดเคลื่อนไปหนึ่งความยาวคลื่น เสียงในอากาศเป็นการอัดและขยายตามแนวเดินทาง",
+            "v = λ/T = fλ"
+          ]
+        },
+        {
+          "heading": "อ่านภาพ ณ เวลาหนึ่ง",
+          "body": [
+            "ตรึงเวลาเพื่อดูรูปร่าง ตรึงตำแหน่งเพื่อดูการสั่น เครื่องหมายลบหน้าเวลาทำให้เฟสคงที่เคลื่อนไปทางขวา",
+            "y = A sin[2π(x/λ−ft)]",
+            "ภาพเป็นคลื่นที่ t = 0 มี A = 2 cm และ λ = 2 m รูปเดียวบอกความยาวคลื่นได้ แต่ต้องทราบความถี่เพิ่มจึงหาอัตราเร็วได้"
+          ]
+        },
+        {
+          "heading": "รวมคลื่นและหาโหมด",
+          "body": [
+            "คลื่นเชิงเส้นซ้อนโดยบวกการกระจัด คลื่นสวนกันขนาดและความถี่เท่ากันสร้างคลื่นนิ่ง เชือกตรึงสองปลายต้องมีปมทั้งคู่",
+            "y = y₁+y₂, L = nλ/2, fₙ = nv/(2L)",
+            "ในตัวกลางเดียวกัน คลื่นเฟสตรงกันเสริมกัน ส่วนเฟสต่าง π rad หักล้างได้หมดเมื่อแอมพลิจูดเท่ากัน"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกนนอน x (m) และแกนตั้ง y (cm)",
+        "controls": "เลื่อนค่า x โดยคงค่าอื่นตามสมการ y = 2 sin(πx)",
+        "predict": "จาก x = 0.5 m ไป x = 1.5 m ค่า y เปลี่ยนอย่างไร",
+        "observe": "y = 2 cm → y = -2 cm · ห่างกันครึ่งความยาวคลื่น ยอดตรงกับท้อง",
+        "alt": "แกนนอน x (m) และแกนตั้ง y (cm) · y = 2 sin(πx) · 0.5 m → 2 cm, 1.5 m → -2 cm, 2 m → 0 cm. ห่างกันครึ่งความยาวคลื่น ยอดตรงกับท้อง"
+      },
+      "workedExamples": [
+        {
+          "question": "เสียง 680 Hz ในอากาศที่ 340 m/s หา λ",
+          "steps": [
+            "T = 1/680 s",
+            "λ = 340/680"
+          ],
+          "answer": "0.5 m",
+          "check": "680×0.5 = 340 m/s"
+        },
+        {
+          "question": "เชือกตรึงสองปลายยาว 2 m คลื่นเร็ว 80 m/s หาโหมดแรก",
+          "steps": [
+            "λ₁ = 2×2 = 4 m",
+            "f₁ = 80/4"
+          ],
+          "answer": "20 Hz",
+          "check": "เวลาไปกลับ 4/80 = 0.05 s"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "วัดยอดถึงท้องเป็น λ",
+          "correction": "สำหรับไซน์เป็น λ/2"
+        },
+        {
+          "mistake": "บวกขนาดเสมอ",
+          "correction": "รวมค่ามีเครื่องหมาย"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "คลื่นหักล้างกัน ณ จุดหนึ่งแล้วหายไปเลยไหม",
+          "hint": "พิจารณาคลื่นเชิงเส้น",
+          "solution": [
+            "ผลรวมเฉพาะจุดอาจเป็นศูนย์"
+          ],
+          "answer": "คลื่นยังเดินต่อ"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ใช้สมการกราฟหา y เมื่อ x = 1.5 m",
+          "hint": "y = 2 sin(πx)",
+          "solution": [
+            "แทนค่าในหน่วยตามแกน x = 1.5 m",
+            "y = 2 sin(3π/2) = -2 cm"
+          ],
+          "answer": "y = -2 cm"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "เสียงสะท้อนกลับใน 0.4 s อัตราเร็ว 340 m/s ผนังห่างเท่าไร",
+          "hint": "หารระยะไปกลับด้วยสอง",
+          "solution": [
+            "340×0.4/2"
+          ],
+          "answer": "68 m"
+        }
+      ],
+      "recap": [
+        "ตรวจแกนนอนว่าเป็นตำแหน่งหรือเวลา",
+        "y = A sin[2π(x/λ−ft)]",
+        "ห่างกันครึ่งความยาวคลื่น ยอดตรงกับท้อง"
+      ],
+      "exitCheck": [
+        {
+          "question": "λ = 3 m, f = 4 Hz, v = ?",
+          "hint": "fλ",
+          "solution": "12 m/s",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "จากแบบจำลองในภาพ เมื่อ x = 2 m จะได้ y เท่าไร",
+          "hint": "y = 2 sin(πx)",
+          "solution": "y = 2 sin(2π) = 0 cm",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "คลื่น +2 และ −2 cm ซ้อนกันได้เท่าไร",
+          "hint": "y₁+y₂",
+          "solution": "0 cm",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างที่ 1",
+          "method": "680×0.5 = 340 m/s"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่ 2",
+          "method": "เวลาไปกลับ 4/80 = 0.05 s"
+        }
+      ]
+    },
+    "en": {
+      "title": "Waves and sound",
+      "subtitle": "Read wave profiles and add displacements",
+      "hook": "Why does a knot move vertically as a crest travels forward?",
+      "outcomes": [
+        "Find wave speed",
+        "Read a snapshot",
+        "Superpose waves and find modes"
+      ],
+      "prerequisites": [
+        {
+          "question": "Frequency of 5 cycles in 1 s?",
+          "explanation": "5 Hz"
+        },
+        {
+          "question": "sin(π/2) = ?",
+          "explanation": "1"
+        }
+      ],
+      "intuition": [
+        "A crest is a travelling pattern. Each part of the string transfers energy to its neighbours.",
+        "Check whether the horizontal axis is position or time."
+      ],
+      "glossary": [
+        {
+          "term": "λ, f, T, v",
+          "meaning": "Wavelength in m, frequency in Hz, period in s and speed in m/s"
+        },
+        {
+          "term": "A, y, x, t",
+          "meaning": "Amplitude and displacement in cm, position in m and time in s"
+        },
+        {
+          "term": "L, n",
+          "meaning": "String length in m and positive integer mode"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Find wave speed",
+          "body": [
+            "Measure crest to next crest. One period advances the crest one wavelength. Sound in air is longitudinal compression and expansion.",
+            "v = λ/T = fλ"
+          ]
+        },
+        {
+          "heading": "Read a snapshot",
+          "body": [
+            "Freeze time for shape or position for oscillation. The minus sign makes constant phase move right.",
+            "y = A sin[2π(x/λ−ft)]",
+            "The snapshot at t = 0 has A = 2 cm and λ = 2 m. One frame reveals wavelength. To find speed you also need the frequency."
+          ]
+        },
+        {
+          "heading": "Superpose waves and find modes",
+          "body": [
+            "Linear waves add displacements. Equal opposing waves of equal frequency form standing waves. A fixed string needs a node at both ends.",
+            "y = y₁+y₂, L = nλ/2, fₙ = nv/(2L)",
+            "In one medium, in-phase waves reinforce. A phase difference of π rad gives full cancellation for equal amplitudes."
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal x (m) and vertical y (cm)",
+        "controls": "Adjust x with the other parameters fixed by y = 2 sin(πx)",
+        "predict": "From x = 0.5 m to x = 1.5 m how does y change?",
+        "observe": "y = 2 cm → y = -2 cm · Half a wavelength separates crest and trough.",
+        "alt": "Horizontal x (m) and vertical y (cm) · y = 2 sin(πx) · 0.5 m → 2 cm, 1.5 m → -2 cm, 2 m → 0 cm. Half a wavelength separates crest and trough."
+      },
+      "workedExamples": [
+        {
+          "question": "Sound at 680 Hz travels at 340 m/s. Find λ.",
+          "steps": [
+            "T = 1/680 s",
+            "λ = 340/680"
+          ],
+          "answer": "0.5 m",
+          "check": "680×0.5 = 340 m/s"
+        },
+        {
+          "question": "Fixed string of length 2 m and wave speed 80 m/s. Fundamental?",
+          "steps": [
+            "λ₁ = 2×2 = 4 m",
+            "f₁ = 80/4"
+          ],
+          "answer": "20 Hz",
+          "check": "Round trip 4/80 = 0.05 s"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Taking crest to trough as λ",
+          "correction": "For a sine it is λ/2."
+        },
+        {
+          "mistake": "Adding magnitudes",
+          "correction": "Sum signed values."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Does local cancellation destroy the waves?",
+          "hint": "Consider linear waves.",
+          "solution": [
+            "The local sum can vanish."
+          ],
+          "answer": "Waves continue"
+        },
+        {
+          "level": "Calculate",
+          "question": "Use the plotted model to find y at x = 1.5 m",
+          "hint": "y = 2 sin(πx)",
+          "solution": [
+            "Use the axis units and substitute x = 1.5 m",
+            "y = 2 sin(3π/2) = -2 cm"
+          ],
+          "answer": "y = -2 cm"
+        },
+        {
+          "level": "Apply",
+          "question": "Echo returns after 0.4 s at 340 m/s. Wall distance?",
+          "hint": "Halve round-trip distance.",
+          "solution": [
+            "340×0.4/2"
+          ],
+          "answer": "68 m"
+        }
+      ],
+      "recap": [
+        "Check whether the horizontal axis is position or time.",
+        "y = A sin[2π(x/λ−ft)]",
+        "Half a wavelength separates crest and trough."
+      ],
+      "exitCheck": [
+        {
+          "question": "λ = 3 m, f = 4 Hz, v = ?",
+          "hint": "fλ",
+          "solution": "12 m/s",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "In the plotted model, at x = 2 m what is y?",
+          "hint": "y = 2 sin(πx)",
+          "solution": "y = 2 sin(2π) = 0 cm",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Superpose +2 and −2 cm.",
+          "hint": "y₁+y₂",
+          "solution": "0 cm",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Check example 1",
+          "method": "680×0.5 = 340 m/s"
+        },
+        {
+          "item": "Check example 2",
+          "method": "Round trip 4/80 = 0.05 s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fluid-mechanics",
+    "subjectId": "physics",
+    "group": "physics-1",
+    "number": 10,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Physics - 06 Fluid Mechanics.pdf",
+        "url": "https://drive.google.com/file/d/1FEGZOddEOk3pNVR9qApGDffu4U6B-lRx/view",
+        "scope": "Physics I · fluid-mechanics"
+      },
+      {
+        "title": "OpenStax · University Physics Volume 1 · Chapter 14",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/14-summary",
+        "scope": "Hydrostatic pressure, Archimedes buoyant force, volumetric continuity, and Bernoulli principle."
+      }
+    ],
+    "visualSpec": {
+      "type": "curve",
+      "formula": "Δp = 9.81h",
+      "x": [
+        0,
+        5
+      ],
+      "y": [
+        0,
+        50
+      ],
+      "controls": [
+        {
+          "symbol": "h",
+          "min": 0,
+          "max": 5,
+          "step": 0.025,
+          "initial": 1
+        }
+      ],
+      "points": [
+        [
+          1,
+          9.81
+        ],
+        [
+          3,
+          29.43
+        ],
+        [
+          4,
+          39.24
+        ]
+      ],
+      "xLabel": "h (m)",
+      "yLabel": "Δp (kPa)",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"61\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"start\">Δp (kPa)</text><text x=\"367\" y=\"351\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">h (m)</text><text x=\"365\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"19\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"end\">Δp = 9.81h</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"62\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><line x1=\"123\" y1=\"70\" x2=\"123\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"123\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"184\" y1=\"70\" x2=\"184\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"184\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"245\" y1=\"70\" x2=\"245\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"245\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"306\" y1=\"70\" x2=\"306\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"306\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"367\" y1=\"70\" x2=\"367\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"367\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">5</text><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"51\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"252.4\" x2=\"367\" y2=\"252.4\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"256.4\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">10</text><line x1=\"62\" y1=\"206.8\" x2=\"367\" y2=\"206.8\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"210.8\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"161.2\" x2=\"367\" y2=\"161.2\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"165.2\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">30</text><line x1=\"62\" y1=\"115.6\" x2=\"367\" y2=\"115.6\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"119.6\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">40</text><line x1=\"62\" y1=\"70\" x2=\"367\" y2=\"70\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"74\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">50</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><polyline points=\"62,298 63.02,297.25 64.03,296.51 65.05,295.76 66.07,295.02 67.08,294.27 68.1,293.53 69.12,292.78 70.13,292.04 71.15,291.29 72.17,290.54 73.18,289.8 74.2,289.05 75.22,288.31 76.23,287.56 77.25,286.82 78.27,286.07 79.28,285.33 80.3,284.58 81.32,283.83 82.33,283.09 83.35,282.34 84.37,281.6 85.38,280.85 86.4,280.11 87.42,279.36 88.43,278.62 89.45,277.87 90.47,277.12 91.48,276.38 92.5,275.63 93.52,274.89 94.53,274.14 95.55,273.4 96.57,272.65 97.58,271.91 98.6,271.16 99.62,270.41 100.63,269.67 101.65,268.92 102.67,268.18 103.68,267.43 104.7,266.69 105.72,265.94 106.73,265.2 107.75,264.45 108.77,263.7 109.78,262.96 110.8,262.21 111.82,261.47 112.83,260.72 113.85,259.98 114.87,259.23 115.88,258.49 116.9,257.74 117.92,256.99 118.93,256.25 119.95,255.5 120.97,254.76 121.98,254.01 123,253.27 124.02,252.52 125.03,251.78 126.05,251.03 127.07,250.28 128.08,249.54 129.1,248.79 130.12,248.05 131.13,247.3 132.15,246.56 133.17,245.81 134.18,245.07 135.2,244.32 136.22,243.57 137.23,242.83 138.25,242.08 139.27,241.34 140.28,240.59 141.3,239.85 142.32,239.1 143.33,238.36 144.35,237.61 145.37,236.86 146.38,236.12 147.4,235.37 148.42,234.63 149.43,233.88 150.45,233.14 151.47,232.39 152.48,231.65 153.5,230.9 154.52,230.15 155.53,229.41 156.55,228.66 157.57,227.92 158.58,227.17 159.6,226.43 160.62,225.68 161.63,224.94 162.65,224.19 163.67,223.44 164.68,222.7 165.7,221.95 166.72,221.21 167.73,220.46 168.75,219.72 169.77,218.97 170.78,218.23 171.8,217.48 172.82,216.73 173.83,215.99 174.85,215.24 175.87,214.5 176.88,213.75 177.9,213.01 178.92,212.26 179.93,211.52 180.95,210.77 181.97,210.02 182.98,209.28 184,208.53 185.02,207.79 186.03,207.04 187.05,206.3 188.07,205.55 189.08,204.8 190.1,204.06 191.12,203.31 192.13,202.57 193.15,201.82 194.17,201.08 195.18,200.33 196.2,199.59 197.22,198.84 198.23,198.09 199.25,197.35 200.27,196.6 201.28,195.86 202.3,195.11 203.32,194.37 204.33,193.62 205.35,192.88 206.37,192.13 207.38,191.38 208.4,190.64 209.42,189.89 210.43,189.15 211.45,188.4 212.47,187.66 213.48,186.91 214.5,186.17 215.52,185.42 216.53,184.67 217.55,183.93 218.57,183.18 219.58,182.44 220.6,181.69 221.62,180.95 222.63,180.2 223.65,179.46 224.67,178.71 225.68,177.96 226.7,177.22 227.72,176.47 228.73,175.73 229.75,174.98 230.77,174.24 231.78,173.49 232.8,172.75 233.82,172 234.83,171.25 235.85,170.51 236.87,169.76 237.88,169.02 238.9,168.27 239.92,167.53 240.93,166.78 241.95,166.04 242.97,165.29 243.98,164.54 245,163.8 246.02,163.05 247.03,162.31 248.05,161.56 249.07,160.82 250.08,160.07 251.1,159.33 252.12,158.58 253.13,157.83 254.15,157.09 255.17,156.34 256.18,155.6 257.2,154.85 258.22,154.11 259.23,153.36 260.25,152.62 261.27,151.87 262.28,151.12 263.3,150.38 264.32,149.63 265.33,148.89 266.35,148.14 267.37,147.4 268.38,146.65 269.4,145.91 270.42,145.16 271.43,144.41 272.45,143.67 273.47,142.92 274.48,142.18 275.5,141.43 276.52,140.69 277.53,139.94 278.55,139.2 279.57,138.45 280.58,137.7 281.6,136.96 282.62,136.21 283.63,135.47 284.65,134.72 285.67,133.98 286.68,133.23 287.7,132.49 288.72,131.74 289.73,130.99 290.75,130.25 291.77,129.5 292.78,128.76 293.8,128.01 294.82,127.27 295.83,126.52 296.85,125.78 297.87,125.03 298.88,124.28 299.9,123.54 300.92,122.79 301.93,122.05 302.95,121.3 303.97,120.56 304.98,119.81 306,119.07 307.02,118.32 308.03,117.57 309.05,116.83 310.07,116.08 311.08,115.34 312.1,114.59 313.12,113.85 314.13,113.1 315.15,112.36 316.17,111.61 317.18,110.86 318.2,110.12 319.22,109.37 320.23,108.63 321.25,107.88 322.27,107.14 323.28,106.39 324.3,105.65 325.32,104.9 326.33,104.15 327.35,103.41 328.37,102.66 329.38,101.92 330.4,101.17 331.42,100.43 332.43,99.68 333.45,98.94 334.47,98.19 335.48,97.44 336.5,96.7 337.52,95.95 338.53,95.21 339.55,94.46 340.57,93.72 341.58,92.97 342.6,92.23 343.62,91.48 344.63,90.73 345.65,89.99 346.67,89.24 347.68,88.5 348.7,87.75 349.72,87.01 350.73,86.26 351.75,85.52 352.77,84.77 353.78,84.02 354.8,83.28 355.82,82.53 356.83,81.79 357.85,81.04 358.87,80.3 359.88,79.55 360.9,78.81 361.92,78.06 362.93,77.31 363.95,76.57 364.97,75.82 365.98,75.08 367,74.33\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"392\" y1=\"33\" x2=\"392\" y2=\"338\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"466\" y=\"50\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">h (m)</text><text x=\"466\" y=\"71\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">↓</text><text x=\"466\" y=\"94\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">Δp (kPa)</text><line x1=\"123\" y1=\"298\" x2=\"123\" y2=\"253.2664\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"253.2664\" x2=\"123\" y2=\"253.2664\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"123\" cy=\"253.2664\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><circle cx=\"411\" cy=\"139\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><text x=\"468\" y=\"132\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><text x=\"468\" y=\"155\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">9.81</text><line x1=\"407\" y1=\"167\" x2=\"520\" y2=\"167\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"245\" y1=\"298\" x2=\"245\" y2=\"163.7992\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"163.7992\" x2=\"245\" y2=\"163.7992\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"245\" cy=\"163.7992\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"411\" cy=\"211\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"468\" y=\"204\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><text x=\"468\" y=\"227\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">29.43</text><line x1=\"407\" y1=\"239\" x2=\"520\" y2=\"239\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"306\" y1=\"298\" x2=\"306\" y2=\"119.06559999999999\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"119.06559999999999\" x2=\"306\" y2=\"119.06559999999999\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"306\" cy=\"119.06559999999999\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><circle cx=\"411\" cy=\"283\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><text x=\"468\" y=\"276\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><text x=\"468\" y=\"299\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#7141aa\" text-anchor=\"middle\">39.24</text><line x1=\"407\" y1=\"311\" x2=\"520\" y2=\"311\" stroke=\"#dbe6ed\" stroke-width=\"1\" /></svg>"
+    },
+    "th": {
+      "title": "กลศาสตร์ของไหล",
+      "subtitle": "จากแรงดันน้ำสู่การไหลในท่อ",
+      "hook": "ทำไมรูที่ต่ำกว่าของถังน้ำจึงพ่นน้ำเร็วกว่า",
+      "outcomes": [
+        "หาความดันที่ความลึก",
+        "คำนวณแรงพยุง",
+        "เชื่อมความเร็วกับความดัน"
+      ],
+      "prerequisites": [
+        {
+          "question": "1 Pa = ?",
+          "explanation": "1 N/m²"
+        },
+        {
+          "question": "1 L กี่ m³",
+          "explanation": "0.001 m³"
+        }
+      ],
+      "intuition": [
+        "น้ำเหนือรูที่ลึกกว่ามีน้ำหนักต่อพื้นที่มากกว่า เมื่อเปิดรู ความต่างความดันเร่งน้ำออก",
+        "แยกความลึกในของไหลนิ่งกับระดับในสมการการไหล"
+      ],
+      "glossary": [
+        {
+          "term": "ρ, g, h, p",
+          "meaning": "ความหนาแน่น kg/m³ ความเร่งโน้มถ่วง m/s² ความลึก m ความดัน Pa"
+        },
+        {
+          "term": "V, Fᵦ",
+          "meaning": "ปริมาตรของเหลวที่ถูกแทนที่ m³ แรงพยุง N"
+        },
+        {
+          "term": "Q, A, v, z",
+          "meaning": "อัตราไหล m³/s พื้นที่ m² ความเร็ว m/s ระดับ m"
+        }
+      ],
+      "model": [
+        {
+          "heading": "หาความดันที่ความลึก",
+          "body": [
+            "ของเหลวนิ่งความหนาแน่นคงที่ คอลัมน์พื้นที่ A สูง h หนัก ρAhg หารด้วย A จึงได้ความดันเกจ",
+            "p = p_surface+ρgh"
+          ]
+        },
+        {
+          "heading": "คำนวณแรงพยุง",
+          "body": [
+            "แรงดันด้านล่างมากกว่าด้านบน ผลรวมขึ้นเท่ากับน้ำหนักของไหลที่ถูกแทนที่ กราฟใช้น้ำ 1000 kg/m³ และ g = 9.81 m/s²",
+            "Fᵦ = ρgV โดยเขียนเป็น Δp A ได้เมื่อวัตถุเป็นแท่งตั้งหน้าตัดคงที่จมทั้งแท่งและ Δp วัดระหว่างฐานกับยอด",
+            "อ่าน Δp ในกราฟเป็นความดันที่เพิ่มจากผิวน้ำ ใช้สูตร Δp = ρgh จะได้ Pa แล้วหารด้วย 1000 จึงได้ kPa ก่อนนำไปหาแรงต้องใช้หน่วยให้ตรงกับพื้นที่"
+          ]
+        },
+        {
+          "heading": "เชื่อมความเร็วกับความดัน",
+          "body": [
+            "ไหลคงตัวอัดไม่ได้ในท่อเดียวรักษา Q ถ้าละความหนืดและไม่มีปั๊ม ให้เทียบพลังงานต่อปริมาตรตามเส้นกระแส",
+            "Q = Av, p+ρv²/2+ρgz = constant"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกนนอน h (m) และแกนตั้ง Δp (kPa)",
+        "controls": "เลื่อนค่า h โดยคงค่าอื่นตามสมการ Δp = 9.81h",
+        "predict": "จาก h = 1 m ไป h = 3 m ค่า Δp เปลี่ยนอย่างไร",
+        "observe": "Δp = 9.81 kPa → Δp = 29.43 kPa · น้ำลึกเพิ่มทุกเมตร ความดันเพิ่ม 9.81 kPa",
+        "alt": "แกนนอน h (m) และแกนตั้ง Δp (kPa) · Δp = 9.81h · 1 m → 9.81 kPa, 3 m → 29.43 kPa, 4 m → 39.24 kPa. น้ำลึกเพิ่มทุกเมตร ความดันเพิ่ม 9.81 kPa"
+      },
+      "workedExamples": [
+        {
+          "question": "จมวัตถุปริมาตร 2 L ในน้ำทั้งชิ้น หาแรงพยุงโดยใช้ค่าจากกราฟ",
+          "steps": [
+            "V = 0.002 m³",
+            "Fᵦ = 1000×9.81×0.002"
+          ],
+          "answer": "19.62 N",
+          "check": "m = 2 kg ⇒ mg = 19.62 N"
+        },
+        {
+          "question": "ท่อน้ำแนวราบอุดมคติพื้นที่ลดครึ่ง จาก 2 m/s ความดันลดเท่าไร",
+          "steps": [
+            "v₂ = 2×2 = 4 m/s",
+            "p₁−p₂ = 1000(16−4)/2"
+          ],
+          "answer": "6000 Pa",
+          "check": "6000+2000 = 8000 Pa"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้ปริมาตรทั้งชิ้นเสมอ",
+          "correction": "ใช้เฉพาะส่วนจม"
+        },
+        {
+          "mistake": "ละความสูงทุกท่อ",
+          "correction": "คง ρgz ถ้าระดับต่าง"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "ถังต่างรูปเปิดสู่อากาศเดียวกัน น้ำลึกเท่ากันความดันต่างไหม",
+          "hint": "ρgh",
+          "solution": [
+            "พื้นที่ตัดกันออก"
+          ],
+          "answer": "เท่ากัน"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ใช้สมการกราฟหา Δp เมื่อ h = 3 m",
+          "hint": "Δp = 9.81h",
+          "solution": [
+            "แทนค่าในหน่วยตามแกน h = 3 m",
+            "Δp = 9.81×3 = 29.43 kPa"
+          ],
+          "answer": "Δp = 29.43 kPa"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ไม้ลอยนิ่ง ρไม้ = 600 ในน้ำ 1000 kg/m³ จมกี่ส่วน",
+          "hint": "Fᵦ = mg",
+          "solution": [
+            "Vsub/V = 600/1000"
+          ],
+          "answer": "60%"
+        }
+      ],
+      "recap": [
+        "แยกความลึกในของไหลนิ่งกับระดับในสมการการไหล",
+        "Fᵦ = ρgV = Δp A สำหรับแท่งตั้งหน้าตัดคงที่สูง h จมทั้งแท่ง",
+        "น้ำลึกเพิ่มทุกเมตร ความดันเพิ่ม 9.81 kPa"
+      ],
+      "exitCheck": [
+        {
+          "question": "ที่ผิวน้ำความดันเกจเท่าไร",
+          "hint": "h = 0",
+          "solution": "0 Pa",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "จากแบบจำลองในภาพ เมื่อ h = 4 m จะได้ Δp เท่าไร",
+          "hint": "Δp = 9.81h",
+          "solution": "Δp = 9.81×4 = 39.24 kPa",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ท่อพื้นที่ 0.02 m² ที่ 3 m/s มี Q เท่าไร",
+          "hint": "Av",
+          "solution": "0.06 m³/s",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างที่ 1",
+          "method": "m = 2 kg ⇒ mg = 19.62 N"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่ 2",
+          "method": "6000+2000 = 8000 Pa"
+        }
+      ]
+    },
+    "en": {
+      "title": "Fluid mechanics",
+      "subtitle": "From water pressure to pipe flow",
+      "hook": "Why does water exit faster through the lower hole?",
+      "outcomes": [
+        "Find pressure at depth",
+        "Calculate buoyancy",
+        "Link speed to pressure"
+      ],
+      "prerequisites": [
+        {
+          "question": "1 Pa = ?",
+          "explanation": "1 N/m²"
+        },
+        {
+          "question": "Convert 1 L to m³.",
+          "explanation": "0.001 m³"
+        }
+      ],
+      "intuition": [
+        "A deeper hole has more water weight per area above it. Opening the hole lets a pressure difference accelerate water.",
+        "Distinguish depth in statics from elevation in flow."
+      ],
+      "glossary": [
+        {
+          "term": "ρ, g, h, p",
+          "meaning": "Density kg/m³, gravity m/s², depth m and pressure Pa"
+        },
+        {
+          "term": "V, Fᵦ",
+          "meaning": "Displaced liquid volume in m³ and buoyant force in N"
+        },
+        {
+          "term": "Q, A, v, z",
+          "meaning": "Flow rate m³/s, area m², speed m/s and elevation m"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Find pressure at depth",
+          "body": [
+            "For static constant density a column of area A and height h weighs ρAhg. Divide by A for gauge pressure.",
+            "p = p_surface+ρgh"
+          ]
+        },
+        {
+          "heading": "Calculate buoyancy",
+          "body": [
+            "Greater bottom pressure yields an upward force equal to displaced fluid weight. The plot uses water at 1000 kg/m³ and g = 9.81 m/s².",
+            "Fᵦ = ρgV. For a fully submerged vertical prism this equals Δp A with Δp measured from top to bottom.",
+            "The plotted Δp is pressure above surface pressure. Evaluate ρgh in Pa and divide by 1000 for kPa. Match pressure and area units when finding force."
+          ]
+        },
+        {
+          "heading": "Link speed to pressure",
+          "body": [
+            "Steady incompressible flow conserves Q in a single pipe. Neglecting viscosity and pump work, compare energy per volume along a streamline.",
+            "Q = Av, p+ρv²/2+ρgz = constant"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal h (m) and vertical Δp (kPa)",
+        "controls": "Adjust h with the other parameters fixed by Δp = 9.81h",
+        "predict": "From h = 1 m to h = 3 m how does Δp change?",
+        "observe": "Δp = 9.81 kPa → Δp = 29.43 kPa · Each extra metre adds 9.81 kPa.",
+        "alt": "Horizontal h (m) and vertical Δp (kPa) · Δp = 9.81h · 1 m → 9.81 kPa, 3 m → 29.43 kPa, 4 m → 39.24 kPa. Each extra metre adds 9.81 kPa."
+      },
+      "workedExamples": [
+        {
+          "question": "Fully immerse 2 L in water. Use graph constants to find buoyancy.",
+          "steps": [
+            "V = 0.002 m³",
+            "Fᵦ = 1000×9.81×0.002"
+          ],
+          "answer": "19.62 N",
+          "check": "m = 2 kg ⇒ mg = 19.62 N"
+        },
+        {
+          "question": "Ideal horizontal water pipe halves area from an inlet speed of 2 m/s. Pressure drop?",
+          "steps": [
+            "v₂ = 2×2 = 4 m/s",
+            "p₁−p₂ = 1000(16−4)/2"
+          ],
+          "answer": "6000 Pa",
+          "check": "6000+2000 = 8000 Pa"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Using total volume always",
+          "correction": "Use the immersed part."
+        },
+        {
+          "mistake": "Ignoring pipe elevation",
+          "correction": "Keep ρgz when levels differ."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Different open tanks at equal water depth and air pressure. Different pressure?",
+          "hint": "ρgh",
+          "solution": [
+            "Area cancels."
+          ],
+          "answer": "Equal"
+        },
+        {
+          "level": "Calculate",
+          "question": "Use the plotted model to find Δp at h = 3 m",
+          "hint": "Δp = 9.81h",
+          "solution": [
+            "Use the axis units and substitute h = 3 m",
+            "Δp = 9.81×3 = 29.43 kPa"
+          ],
+          "answer": "Δp = 29.43 kPa"
+        },
+        {
+          "level": "Apply",
+          "question": "Floating wood at 600 in water at 1000 kg/m³. Submerged fraction?",
+          "hint": "Fᵦ = mg",
+          "solution": [
+            "Vsub/V = 600/1000"
+          ],
+          "answer": "60%"
+        }
+      ],
+      "recap": [
+        "Distinguish depth in statics from elevation in flow.",
+        "Fᵦ = ρgV = Δp A for a fully submerged vertical prism of height h",
+        "Each extra metre adds 9.81 kPa."
+      ],
+      "exitCheck": [
+        {
+          "question": "Gauge pressure at the free surface?",
+          "hint": "h = 0",
+          "solution": "0 Pa",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "In the plotted model, at h = 4 m what is Δp?",
+          "hint": "Δp = 9.81h",
+          "solution": "Δp = 9.81×4 = 39.24 kPa",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Flow at 0.02 m² and 3 m/s?",
+          "hint": "Av",
+          "solution": "0.06 m³/s",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Check example 1",
+          "method": "m = 2 kg ⇒ mg = 19.62 N"
+        },
+        {
+          "item": "Check example 2",
+          "method": "6000+2000 = 8000 Pa"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thermodynamics",
+    "subjectId": "physics",
+    "group": "physics-1",
+    "number": 11,
+    "level": "Beginner to Intermediate",
+    "sources": [
+      {
+        "title": "Physics - 09 Thermodynamics & Heat Transfer.pdf",
+        "url": "https://drive.google.com/file/d/11waWXOu0V6Ndub-DaPXmCTbOzcIcZriH/view",
+        "scope": "Physics I · thermodynamics"
+      },
+      {
+        "title": "OpenStax · University Physics Volume 2 · Chapter 1",
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/1-summary",
+        "scope": "Thermal physics, conduction, convection, radiation, ideal gas laws, and the four laws of thermodynamics."
+      },
+      {
+        "title": "OpenStax · University Physics Volume 2 · Chapter 2",
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/2-summary",
+        "scope": "Thermal physics, conduction, convection, radiation, ideal gas laws, and the four laws of thermodynamics."
+      },
+      {
+        "title": "OpenStax · University Physics Volume 2 · Chapter 3",
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/3-summary",
+        "scope": "Thermal physics, conduction, convection, radiation, ideal gas laws, and the four laws of thermodynamics."
+      },
+      {
+        "title": "OpenStax · University Physics Volume 2 · Chapter 4",
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/4-summary",
+        "scope": "Thermal physics, conduction, convection, radiation, ideal gas laws, and the four laws of thermodynamics."
+      }
+    ],
+    "visualSpec": {
+      "type": "curve",
+      "formula": "p = 120/V",
+      "x": [
+        1,
+        6
+      ],
+      "y": [
+        0,
+        120
+      ],
+      "controls": [
+        {
+          "symbol": "V",
+          "min": 1,
+          "max": 6,
+          "step": 0.025,
+          "initial": 2
+        }
+      ],
+      "points": [
+        [
+          2,
+          60
+        ],
+        [
+          4,
+          30
+        ],
+        [
+          5,
+          24
+        ]
+      ],
+      "xLabel": "V (L)",
+      "yLabel": "p (kPa)",
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"61\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"start\">p (kPa)</text><text x=\"367\" y=\"351\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">V (L)</text><text x=\"365\" y=\"36\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"19\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"end\">p = 120/V</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"62\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"123\" y1=\"70\" x2=\"123\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"123\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"184\" y1=\"70\" x2=\"184\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"184\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"245\" y1=\"70\" x2=\"245\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"245\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"306\" y1=\"70\" x2=\"306\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"306\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">5</text><line x1=\"367\" y1=\"70\" x2=\"367\" y2=\"298\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"367\" y=\"320\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">6</text><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><text x=\"51\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"252.4\" x2=\"367\" y2=\"252.4\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"256.4\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">24</text><line x1=\"62\" y1=\"206.8\" x2=\"367\" y2=\"206.8\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"210.8\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">48</text><line x1=\"62\" y1=\"161.2\" x2=\"367\" y2=\"161.2\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"165.2\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">72</text><line x1=\"62\" y1=\"115.6\" x2=\"367\" y2=\"115.6\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"119.6\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">96</text><line x1=\"62\" y1=\"70\" x2=\"367\" y2=\"70\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"51\" y=\"74\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">120</text><line x1=\"62\" y1=\"70\" x2=\"62\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><line x1=\"62\" y1=\"298\" x2=\"367\" y2=\"298\" stroke=\"#17334b\" stroke-width=\"1.6\" /><polygon fill=\"#d9edf5\" opacity=\".7\" points=\"62,298 62.00,70.00 63.02,73.74 64.03,77.35 65.05,80.86 66.07,84.25 67.08,87.54 68.10,90.73 69.12,93.82 70.13,96.82 71.15,99.74 72.17,102.57 73.18,105.32 74.20,108.00 75.22,110.60 76.23,113.14 77.25,115.60 78.27,118.00 79.28,120.34 80.30,122.62 81.32,124.84 82.33,127.00 83.35,129.11 84.37,131.17 85.38,133.18 86.40,135.14 87.42,137.06 88.43,138.93 89.45,140.76 90.47,142.55 91.48,144.29 92.50,146.00 93.52,147.67 94.53,149.30 95.55,150.90 96.57,152.47 97.58,154.00 98.60,155.50 99.62,156.97 100.63,158.41 101.65,159.82 102.67,161.20 103.68,162.55 104.70,163.88 105.72,165.18 106.73,166.46 107.75,167.71 108.77,168.94 109.78,170.15 110.80,171.33 111.82,172.50 112.83,173.64 113.85,174.76 114.87,175.86 115.88,176.94 116.90,178.00 117.92,179.04 118.93,180.07 119.95,181.08 120.97,182.07 121.98,183.04 123.00,184.00 124.02,184.94 125.03,185.87 126.05,186.78 127.07,187.68 128.08,188.56 129.10,189.43 130.12,190.28 131.13,191.13 132.15,191.95 133.17,192.77 134.18,193.57 135.20,194.36 136.22,195.14 137.23,195.91 138.25,196.67 139.27,197.41 140.28,198.15 141.30,198.87 142.32,199.58 143.33,200.29 144.35,200.98 145.37,201.66 146.38,202.34 147.40,203.00 148.42,203.66 149.43,204.30 150.45,204.94 151.47,205.57 152.48,206.19 153.50,206.80 154.52,207.40 155.53,208.00 156.55,208.59 157.57,209.17 158.58,209.74 159.60,210.31 160.62,210.87 161.63,211.42 162.65,211.96 163.67,212.50 164.68,213.03 165.70,213.56 166.72,214.07 167.73,214.59 168.75,215.09 169.77,215.59 170.78,216.08 171.80,216.57 172.82,217.05 173.83,217.53 174.85,218.00 175.87,218.47 176.88,218.92 177.90,219.38 178.92,219.83 179.93,220.27 180.95,220.71 181.97,221.15 182.98,221.58 184.00,222.00 185.02,222.42 186.03,222.84 187.05,223.25 188.07,223.65 189.08,224.05 190.10,224.45 191.12,224.84 192.13,225.23 193.15,225.62 194.17,226.00 195.18,226.38 196.20,226.75 197.22,227.12 198.23,227.48 199.25,227.85 200.27,228.20 201.28,228.56 202.30,228.91 203.32,229.26 204.33,229.60 205.35,229.94 206.37,230.28 207.38,230.61 208.40,230.94 209.42,231.27 210.43,231.59 211.45,231.91 212.47,232.23 213.48,232.55 214.50,232.86 215.52,233.17 216.53,233.47 217.55,233.77 218.57,234.07 219.58,234.37 220.60,234.67 221.62,234.96 222.63,235.25 223.65,235.53 224.67,235.82 225.68,236.10 226.70,236.38 227.72,236.65 228.73,236.93 229.75,237.20 230.77,237.47 231.78,237.74 232.80,238.00 233.82,238.26 234.83,238.52 235.85,238.78 236.87,239.03 237.88,239.29 238.90,239.54 239.92,239.79 240.93,240.03 241.95,240.28 242.97,240.52 243.98,240.76 245.00,241.00 246.02,241.24 247.03,241.47 248.05,241.70 249.07,241.93 250.08,242.16 251.10,242.39 252.12,242.62 253.13,242.84 254.15,243.06 255.17,243.28 256.18,243.50 257.20,243.71 258.22,243.93 259.23,244.14 260.25,244.35 261.27,244.56 262.28,244.77 263.30,244.98 264.32,245.18 265.33,245.38 266.35,245.59 267.37,245.79 268.38,245.98 269.40,246.18 270.42,246.38 271.43,246.57 272.45,246.76 273.47,246.96 274.48,247.14 275.50,247.33 276.52,247.52 277.53,247.71 278.55,247.89 279.57,248.07 280.58,248.25 281.60,248.43 282.62,248.61 283.63,248.79 284.65,248.97 285.67,249.14 286.68,249.32 287.70,249.49 288.72,249.66 289.73,249.83 290.75,250.00 291.77,250.17 292.78,250.33 293.80,250.50 294.82,250.66 295.83,250.83 296.85,250.99 297.87,251.15 298.88,251.31 299.90,251.47 300.92,251.63 301.93,251.78 302.95,251.94 303.97,252.09 304.98,252.25 306.00,252.40 307.02,252.55 308.03,252.70 309.05,252.85 310.07,253.00 311.08,253.15 312.10,253.29 313.12,253.44 314.13,253.58 315.15,253.73 316.17,253.87 317.18,254.01 318.20,254.15 319.22,254.29 320.23,254.43 321.25,254.57 322.27,254.71 323.28,254.85 324.30,254.98 325.32,255.12 326.33,255.25 327.35,255.38 328.37,255.52 329.38,255.65 330.40,255.78 331.42,255.91 332.43,256.04 333.45,256.17 334.47,256.29 335.48,256.42 336.50,256.55 337.52,256.67 338.53,256.80 339.55,256.92 340.57,257.04 341.58,257.16 342.60,257.29 343.62,257.41 344.63,257.53 345.65,257.65 346.67,257.76 347.68,257.88 348.70,258.00 349.72,258.12 350.73,258.23 351.75,258.35 352.77,258.46 353.78,258.58 354.80,258.69 355.82,258.80 356.83,258.91 357.85,259.03 358.87,259.14 359.88,259.25 360.90,259.36 361.92,259.46 362.93,259.57 363.95,259.68 364.97,259.79 365.98,259.89 367.00,260.00 367,298\"/><polyline points=\"62,70 63.02,73.74 64.03,77.35 65.05,80.86 66.07,84.25 67.08,87.54 68.1,90.73 69.12,93.82 70.13,96.82 71.15,99.74 72.17,102.57 73.18,105.32 74.2,108 75.22,110.6 76.23,113.14 77.25,115.6 78.27,118 79.28,120.34 80.3,122.62 81.32,124.84 82.33,127 83.35,129.11 84.37,131.17 85.38,133.18 86.4,135.14 87.42,137.06 88.43,138.93 89.45,140.76 90.47,142.55 91.48,144.29 92.5,146 93.52,147.67 94.53,149.3 95.55,150.9 96.57,152.47 97.58,154 98.6,155.5 99.62,156.97 100.63,158.41 101.65,159.82 102.67,161.2 103.68,162.55 104.7,163.88 105.72,165.18 106.73,166.46 107.75,167.71 108.77,168.94 109.78,170.15 110.8,171.33 111.82,172.5 112.83,173.64 113.85,174.76 114.87,175.86 115.88,176.94 116.9,178 117.92,179.04 118.93,180.07 119.95,181.08 120.97,182.07 121.98,183.04 123,184 124.02,184.94 125.03,185.87 126.05,186.78 127.07,187.68 128.08,188.56 129.1,189.43 130.12,190.28 131.13,191.13 132.15,191.95 133.17,192.77 134.18,193.57 135.2,194.36 136.22,195.14 137.23,195.91 138.25,196.67 139.27,197.41 140.28,198.15 141.3,198.87 142.32,199.58 143.33,200.29 144.35,200.98 145.37,201.66 146.38,202.34 147.4,203 148.42,203.66 149.43,204.3 150.45,204.94 151.47,205.57 152.48,206.19 153.5,206.8 154.52,207.4 155.53,208 156.55,208.59 157.57,209.17 158.58,209.74 159.6,210.31 160.62,210.87 161.63,211.42 162.65,211.96 163.67,212.5 164.68,213.03 165.7,213.56 166.72,214.07 167.73,214.59 168.75,215.09 169.77,215.59 170.78,216.08 171.8,216.57 172.82,217.05 173.83,217.53 174.85,218 175.87,218.47 176.88,218.92 177.9,219.38 178.92,219.83 179.93,220.27 180.95,220.71 181.97,221.15 182.98,221.58 184,222 185.02,222.42 186.03,222.84 187.05,223.25 188.07,223.65 189.08,224.05 190.1,224.45 191.12,224.84 192.13,225.23 193.15,225.62 194.17,226 195.18,226.38 196.2,226.75 197.22,227.12 198.23,227.48 199.25,227.85 200.27,228.2 201.28,228.56 202.3,228.91 203.32,229.26 204.33,229.6 205.35,229.94 206.37,230.28 207.38,230.61 208.4,230.94 209.42,231.27 210.43,231.59 211.45,231.91 212.47,232.23 213.48,232.55 214.5,232.86 215.52,233.17 216.53,233.47 217.55,233.77 218.57,234.07 219.58,234.37 220.6,234.67 221.62,234.96 222.63,235.25 223.65,235.53 224.67,235.82 225.68,236.1 226.7,236.38 227.72,236.65 228.73,236.93 229.75,237.2 230.77,237.47 231.78,237.74 232.8,238 233.82,238.26 234.83,238.52 235.85,238.78 236.87,239.03 237.88,239.29 238.9,239.54 239.92,239.79 240.93,240.03 241.95,240.28 242.97,240.52 243.98,240.76 245,241 246.02,241.24 247.03,241.47 248.05,241.7 249.07,241.93 250.08,242.16 251.1,242.39 252.12,242.62 253.13,242.84 254.15,243.06 255.17,243.28 256.18,243.5 257.2,243.71 258.22,243.93 259.23,244.14 260.25,244.35 261.27,244.56 262.28,244.77 263.3,244.98 264.32,245.18 265.33,245.38 266.35,245.59 267.37,245.79 268.38,245.98 269.4,246.18 270.42,246.38 271.43,246.57 272.45,246.76 273.47,246.96 274.48,247.14 275.5,247.33 276.52,247.52 277.53,247.71 278.55,247.89 279.57,248.07 280.58,248.25 281.6,248.43 282.62,248.61 283.63,248.79 284.65,248.97 285.67,249.14 286.68,249.32 287.7,249.49 288.72,249.66 289.73,249.83 290.75,250 291.77,250.17 292.78,250.33 293.8,250.5 294.82,250.66 295.83,250.83 296.85,250.99 297.87,251.15 298.88,251.31 299.9,251.47 300.92,251.63 301.93,251.78 302.95,251.94 303.97,252.09 304.98,252.25 306,252.4 307.02,252.55 308.03,252.7 309.05,252.85 310.07,253 311.08,253.15 312.1,253.29 313.12,253.44 314.13,253.58 315.15,253.73 316.17,253.87 317.18,254.01 318.2,254.15 319.22,254.29 320.23,254.43 321.25,254.57 322.27,254.71 323.28,254.85 324.3,254.98 325.32,255.12 326.33,255.25 327.35,255.38 328.37,255.52 329.38,255.65 330.4,255.78 331.42,255.91 332.43,256.04 333.45,256.17 334.47,256.29 335.48,256.42 336.5,256.55 337.52,256.67 338.53,256.8 339.55,256.92 340.57,257.04 341.58,257.16 342.6,257.29 343.62,257.41 344.63,257.53 345.65,257.65 346.67,257.76 347.68,257.88 348.7,258 349.72,258.12 350.73,258.23 351.75,258.35 352.77,258.46 353.78,258.58 354.8,258.69 355.82,258.8 356.83,258.91 357.85,259.03 358.87,259.14 359.88,259.25 360.9,259.36 361.92,259.46 362.93,259.57 363.95,259.68 364.97,259.79 365.98,259.89 367,260\" stroke=\"#1663ac\" stroke-width=\"3.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"392\" y1=\"33\" x2=\"392\" y2=\"338\" stroke=\"#dbe6ed\" stroke-width=\"2\" /><text x=\"466\" y=\"50\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">V (L)</text><text x=\"466\" y=\"71\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">↓</text><text x=\"466\" y=\"94\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">p (kPa)</text><line x1=\"123\" y1=\"298\" x2=\"123\" y2=\"184\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"184\" x2=\"123\" y2=\"184\" stroke=\"#007768\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"123\" cy=\"184\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><circle cx=\"411\" cy=\"139\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><text x=\"468\" y=\"132\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><text x=\"468\" y=\"155\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">60</text><line x1=\"407\" y1=\"167\" x2=\"520\" y2=\"167\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"245\" y1=\"298\" x2=\"245\" y2=\"241\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"241\" x2=\"245\" y2=\"241\" stroke=\"#b44518\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"245\" cy=\"241\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"411\" cy=\"211\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><text x=\"468\" y=\"204\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><text x=\"468\" y=\"227\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"middle\">30</text><line x1=\"407\" y1=\"239\" x2=\"520\" y2=\"239\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"306\" y1=\"298\" x2=\"306\" y2=\"252.4\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"62\" y1=\"252.4\" x2=\"306\" y2=\"252.4\" stroke=\"#7141aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><circle cx=\"306\" cy=\"252.4\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><circle cx=\"411\" cy=\"283\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#7141aa\"/><text x=\"468\" y=\"276\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">5</text><text x=\"468\" y=\"299\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#7141aa\" text-anchor=\"middle\">24</text><line x1=\"407\" y1=\"311\" x2=\"520\" y2=\"311\" stroke=\"#dbe6ed\" stroke-width=\"1\" /></svg>"
+    },
+    "th": {
+      "title": "ความร้อนและอุณหพลศาสตร์",
+      "subtitle": "ติดตามความร้อน งาน และพลังงานภายใน",
+      "hook": "ทำไมอัดแก๊สเร็วแล้วอุณหภูมิสูงได้",
+      "outcomes": [
+        "แยกอุณหภูมิกับความร้อน",
+        "อ่านกราฟแก๊สอุดมคติ",
+        "ใช้กฎข้อหนึ่งถึงสาม"
+      ],
+      "prerequisites": [
+        {
+          "question": "0 °C เท่ากับกี่ K",
+          "explanation": "273.15 K"
+        },
+        {
+          "question": "1 kPa·L = ?",
+          "explanation": "1000 Pa × 0.001 m³ = 1 J"
+        }
+      ],
+      "intuition": [
+        "ลูกสูบทำงานต่อแก๊สได้แม้ความร้อนผ่านผนังน้อย พลังงานภายในจึงเพิ่ม",
+        "วาดขอบเขตระบบก่อนใส่เครื่องหมายงาน"
+      ],
+      "glossary": [
+        {
+          "term": "Q, m, c, T",
+          "meaning": "ความร้อน J มวล kg ความร้อนจำเพาะ J/(kg·K) อุณหภูมิ K"
+        },
+        {
+          "term": "p, V, n, R",
+          "meaning": "ความดันสัมบูรณ์ Pa ปริมาตร m³ จำนวน mol ค่าคงตัว 8.314 J/(mol·K)"
+        },
+        {
+          "term": "U, W, S",
+          "meaning": "พลังงานภายใน J งานโดยระบบ J เอนโทรปี J/K"
+        }
+      ],
+      "model": [
+        {
+          "heading": "แยกอุณหภูมิกับความร้อน",
+          "body": [
+            "กฎข้อศูนย์ทำให้เทียบอุณหภูมิผ่านเทอร์มอมิเตอร์ได้ การนำส่งผ่านเนื้อสาร การพาใช้การไหล การแผ่รังสีผ่านสุญญากาศได้",
+            "Q = mcΔT เมื่อ c คงที่และไม่เปลี่ยนสถานะ",
+            "ผนังราบหนา d พื้นที่ A สภาพนำความร้อน k มีอัตราการนำคงตัว kAΔT/d ในหน่วย W เมื่ออุณหภูมิสองด้านต่างกัน ΔT และละการสูญเสียด้านข้าง"
+          ]
+        },
+        {
+          "heading": "อ่านกราฟแก๊สอุดมคติ",
+          "body": [
+            "เมื่อ n และ T คงที่ ผลคูณ pV คงที่ กราฟใช้ 120 J งานขยายช้าแบบสมดุลคือพื้นที่ใต้กราฟ p กับ V",
+            "pV = nRT, W = ∫p dV",
+            "บนเส้นอุณหภูมิคงที่นี้ pV = 120 kPa·L ทุกจุด เมื่อหาความดันให้หาร 120 ด้วยปริมาตรเป็นลิตร พื้นที่แรเงาอ่านเป็นงานเฉพาะช่วงที่แสดง"
+          ]
+        },
+        {
+          "heading": "ใช้กฎข้อหนึ่งถึงสาม",
+          "body": [
+            "รับความร้อนเป็นบวก ระบบทำงานออกเป็นบวก กฎข้อสองระบุว่าเอนโทรปีรวมของระบบโดดเดี่ยวไม่ลด ข้อสามให้เอนโทรปีผลึกสมบูรณ์ที่มีสถานะพื้นเดียวเข้าใกล้ศูนย์เมื่อเข้าใกล้ศูนย์สัมบูรณ์",
+            "ΔU = Q−W, ΔS_isolated ≥ 0"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "แกนนอน V (L) และแกนตั้ง p (kPa)",
+        "controls": "เลื่อนค่า V โดยคงค่าอื่นตามสมการ p = 120/V",
+        "predict": "จาก V = 2 L ไป V = 4 L ค่า p เปลี่ยนอย่างไร",
+        "observe": "p = 60 kPa → p = 30 kPa · เมื่อปริมาตรเพิ่มสองเท่าที่อุณหภูมิคงที่ ความดันลดครึ่ง",
+        "alt": "แกนนอน V (L) และแกนตั้ง p (kPa) · p = 120/V · 2 L → 60 kPa, 4 L → 30 kPa, 5 L → 24 kPa. เมื่อปริมาตรเพิ่มสองเท่าที่อุณหภูมิคงที่ ความดันลดครึ่ง พื้นที่สีฟ้าแสดงงานขยายตัว"
+      },
+      "workedExamples": [
+        {
+          "question": "แก๊สรับ 500 J ขยายช้าที่ 100 kPa คงที่จาก 1 เป็น 3 L หา ΔU",
+          "steps": [
+            "W = 100(3−1) = 200 J",
+            "ΔU = 500−200"
+          ],
+          "answer": "300 J",
+          "check": "300+200 = 500 J"
+        },
+        {
+          "question": "น้ำ 0.2 kg รับ 840 J ใช้ c = 4200 J/(kg·K) หา ΔT",
+          "steps": [
+            "mc = 840 J/K",
+            "ΔT = 840/840"
+          ],
+          "answer": "1 K",
+          "check": "0.2×4200×1 = 840 J"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้เซลเซียสในกฎแก๊ส",
+          "correction": "ใช้เคลวิน"
+        },
+        {
+          "mistake": "สลับงานเข้าออก",
+          "correction": "ตรวจว่าปริมาตรขยายหรือหด"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "แก๊สอุดมคติขยายคงอุณหภูมิ ΔU เท่าไร",
+          "hint": "ดู T",
+          "solution": [
+            "U ของแก๊สอุดมคติปริมาณคงที่ขึ้นกับ T เท่านั้น"
+          ],
+          "answer": "0 J"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ใช้สมการกราฟหา p เมื่อ V = 4 L",
+          "hint": "p = 120/V",
+          "solution": [
+            "แทนค่าในหน่วยตามแกน V = 4 L",
+            "p = 120/4 = 30 kPa"
+          ],
+          "answer": "p = 30 kPa"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "อัดโดยไม่มีความร้อนผ่าน ทำงานใส่ 80 J หา ΔU",
+          "hint": "Q = 0",
+          "solution": [
+            "W = −80 J"
+          ],
+          "answer": "+80 J"
+        }
+      ],
+      "recap": [
+        "วาดขอบเขตระบบก่อนใส่เครื่องหมายงาน",
+        "pV = nRT, W = ∫p dV",
+        "เมื่อปริมาตรเพิ่มสองเท่าที่อุณหภูมิคงที่ ความดันลดครึ่ง"
+      ],
+      "exitCheck": [
+        {
+          "question": "ความร้อนข้ามสุญญากาศอย่างไร",
+          "hint": "คลื่นแม่เหล็กไฟฟ้า",
+          "solution": "การแผ่รังสี",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "จากแบบจำลองในภาพ เมื่อ V = 5 L จะได้ p เท่าไร",
+          "hint": "p = 120/V",
+          "solution": "p = 120/5 = 24 kPa",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ครบวัฏจักรรับความร้อนสุทธิ 30 J งานสุทธิออกเท่าไร",
+          "hint": "ΔU = 0",
+          "solution": "30 J",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างที่ 1",
+          "method": "300+200 = 500 J"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่ 2",
+          "method": "0.2×4200×1 = 840 J"
+        }
+      ]
+    },
+    "en": {
+      "title": "Heat and thermodynamics",
+      "subtitle": "Track heat, work and internal energy",
+      "hook": "Why can rapid compression heat a gas?",
+      "outcomes": [
+        "Distinguish temperature and heat",
+        "Read ideal gas graphs",
+        "Apply laws one to three"
+      ],
+      "prerequisites": [
+        {
+          "question": "Convert 0 °C to K.",
+          "explanation": "273.15 K"
+        },
+        {
+          "question": "1 kPa·L = ?",
+          "explanation": "1000 Pa × 0.001 m³ = 1 J"
+        }
+      ],
+      "intuition": [
+        "A piston can do work on gas with little heat crossing the wall. Internal energy then rises.",
+        "Choose a system boundary before assigning work signs."
+      ],
+      "glossary": [
+        {
+          "term": "Q, m, c, T",
+          "meaning": "Heat in J, mass in kg, specific heat in J/(kg·K) and temperature in K"
+        },
+        {
+          "term": "p, V, n, R",
+          "meaning": "Absolute pressure Pa, volume m³, amount mol and gas constant 8.314 J/(mol·K)"
+        },
+        {
+          "term": "U, W, S",
+          "meaning": "Internal energy J, work by the system J and entropy J/K"
+        }
+      ],
+      "model": [
+        {
+          "heading": "Distinguish temperature and heat",
+          "body": [
+            "The zeroth law permits thermometer comparisons. Conduction transfers energy through matter, convection by flow and radiation even in vacuum.",
+            "Q = mcΔT for constant c without phase change",
+            "A flat wall of thickness d, area A and thermal conductivity k conducts at steady rate kAΔT/d in W for a face temperature difference ΔT with negligible side losses."
+          ]
+        },
+        {
+          "heading": "Read ideal gas graphs",
+          "body": [
+            "At fixed n and T the product pV is constant. Here it is 120 J. Quasistatic expansion work is the area under the pressure curve.",
+            "pV = nRT, W = ∫p dV",
+            "Along this isotherm pV = 120 kPa·L everywhere. Divide 120 by the volume in litres for pressure. The shaded area gives work over the displayed interval only."
+          ]
+        },
+        {
+          "heading": "Apply laws one to three",
+          "body": [
+            "Heat in and work out are positive. The second law forbids entropy decrease in an isolated system. By the third law a perfect crystal with a unique ground state approaches zero entropy at absolute zero.",
+            "ΔU = Q−W, ΔS_isolated ≥ 0"
+          ]
+        }
+      ],
+      "visual": {
+        "axes": "Horizontal V (L) and vertical p (kPa)",
+        "controls": "Adjust V with the other parameters fixed by p = 120/V",
+        "predict": "From V = 2 L to V = 4 L how does p change?",
+        "observe": "p = 60 kPa → p = 30 kPa · Doubling volume at fixed temperature halves pressure.",
+        "alt": "Horizontal V (L) and vertical p (kPa) · p = 120/V · 2 L → 60 kPa, 4 L → 30 kPa, 5 L → 24 kPa. Doubling volume at fixed temperature halves pressure. Shading shows expansion work."
+      },
+      "workedExamples": [
+        {
+          "question": "Gas takes in 500 J and expands quasistatically at constant 100 kPa from 1 to 3 L. Find ΔU.",
+          "steps": [
+            "W = 100(3−1) = 200 J",
+            "ΔU = 500−200"
+          ],
+          "answer": "300 J",
+          "check": "300+200 = 500 J"
+        },
+        {
+          "question": "Water of mass 0.2 kg absorbs 840 J at c = 4200 J/(kg·K). Find ΔT.",
+          "steps": [
+            "mc = 840 J/K",
+            "ΔT = 840/840"
+          ],
+          "answer": "1 K",
+          "check": "0.2×4200×1 = 840 J"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Using Celsius in gas laws",
+          "correction": "Use kelvin."
+        },
+        {
+          "mistake": "Reversing work signs",
+          "correction": "Check expansion versus compression."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Ideal gas expands isothermally. Find ΔU.",
+          "hint": "Inspect T.",
+          "solution": [
+            "For fixed ideal gas amount U depends only on T."
+          ],
+          "answer": "0 J"
+        },
+        {
+          "level": "Calculate",
+          "question": "Use the plotted model to find p at V = 4 L",
+          "hint": "p = 120/V",
+          "solution": [
+            "Use the axis units and substitute V = 4 L",
+            "p = 120/4 = 30 kPa"
+          ],
+          "answer": "p = 30 kPa"
+        },
+        {
+          "level": "Apply",
+          "question": "Adiabatic compression with 80 J input work. Find ΔU.",
+          "hint": "Q = 0",
+          "solution": [
+            "W = −80 J"
+          ],
+          "answer": "+80 J"
+        }
+      ],
+      "recap": [
+        "Choose a system boundary before assigning work signs.",
+        "pV = nRT, W = ∫p dV",
+        "Doubling volume at fixed temperature halves pressure."
+      ],
+      "exitCheck": [
+        {
+          "question": "How can heat cross a vacuum?",
+          "hint": "Electromagnetic waves",
+          "solution": "Radiation",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "In the plotted model, at V = 5 L what is p?",
+          "hint": "p = 120/V",
+          "solution": "p = 120/5 = 24 kPa",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Cycle with 30 J net heat in. Net work out?",
+          "hint": "ΔU = 0",
+          "solution": "30 J",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "Check example 1",
+          "method": "300+200 = 500 J"
+        },
+        {
+          "item": "Check example 2",
+          "method": "0.2×4200×1 = 840 J"
+        }
+      ]
+    }
+  }
+]

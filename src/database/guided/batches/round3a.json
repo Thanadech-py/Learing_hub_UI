@@ -1,0 +1,2029 @@
+[
+  {
+    "id": "vectors",
+    "subjectId": "linear-algebra",
+    "group": null,
+    "number": 1,
+    "level": "Beginner",
+    "sources": [
+      {
+        "title": "Interactive Linear Algebra · Vectors",
+        "url": "https://textbooks.math.gatech.edu/ila/vectors.html",
+        "scope": "Vectors"
+      },
+      {
+        "title": "Interactive Linear Algebra · Dot Products and Orthogonality",
+        "url": "https://textbooks.math.gatech.edu/ila/dot-product.html",
+        "scope": "Dot Products and Orthogonality"
+      },
+      {
+        "title": "OpenStax · Cross product",
+        "url": "https://openstax.org/books/calculus-volume-3/pages/2-4-the-cross-product",
+        "scope": "OpenStax · Cross product"
+      }
+    ],
+    "visualSpec": {
+      "type": "vector",
+      "formula": "d = B − A",
+      "x": [
+        -1,
+        6
+      ],
+      "y": [
+        -1,
+        6
+      ],
+      "controls": [
+        {
+          "symbol": "Bx",
+          "min": 0,
+          "max": 5,
+          "step": 1,
+          "initial": 4
+        },
+        {
+          "symbol": "By",
+          "min": 0,
+          "max": 5,
+          "step": 1,
+          "initial": 5
+        }
+      ],
+      "points": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"270\" y=\"32\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">d = B − A</text><line x1=\"39\" y1=\"327\" x2=\"39\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"39\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-1</text><line x1=\"77.57142857142858\" y1=\"327\" x2=\"77.57142857142858\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"116.14285714285714\" y1=\"327\" x2=\"116.14285714285714\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"116.14285714285714\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"154.71428571428572\" y1=\"327\" x2=\"154.71428571428572\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"154.71428571428572\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"193.28571428571428\" y1=\"327\" x2=\"193.28571428571428\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"193.28571428571428\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"231.85714285714286\" y1=\"327\" x2=\"231.85714285714286\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"231.85714285714286\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"270.42857142857144\" y1=\"327\" x2=\"270.42857142857144\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"270.42857142857144\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">5</text><line x1=\"309\" y1=\"327\" x2=\"309\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"309\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">6</text><line x1=\"39\" y1=\"327\" x2=\"309\" y2=\"327\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"331\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-1</text><line x1=\"39\" y1=\"288.42857142857144\" x2=\"309\" y2=\"288.42857142857144\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"39\" y1=\"249.85714285714286\" x2=\"309\" y2=\"249.85714285714286\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"253.85714285714286\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"39\" y1=\"211.28571428571428\" x2=\"309\" y2=\"211.28571428571428\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"215.28571428571428\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"39\" y1=\"172.71428571428572\" x2=\"309\" y2=\"172.71428571428572\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"176.71428571428572\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"39\" y1=\"134.14285714285714\" x2=\"309\" y2=\"134.14285714285714\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"138.14285714285714\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">4</text><line x1=\"39\" y1=\"95.57142857142858\" x2=\"309\" y2=\"95.57142857142858\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"99.57142857142858\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">5</text><line x1=\"39\" y1=\"57\" x2=\"309\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"61\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">6</text><line x1=\"39\" y1=\"288.42857142857144\" x2=\"309\" y2=\"288.42857142857144\" stroke=\"#738898\" stroke-width=\"1.6\" /><line x1=\"77.57142857142858\" y1=\"327\" x2=\"77.57142857142858\" y2=\"57\" stroke=\"#738898\" stroke-width=\"1.6\" /><text x=\"321\" y=\"293.42857142857144\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x</text><text x=\"77.57142857142858\" y=\"48\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y</text><text x=\"67.57142857142858\" y=\"302.42857142857144\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><rect x=\"339\" y=\"62\" width=\"192\" height=\"262\" rx=\"12\" fill=\"#edf3f8\"/><line x1=\"116.14285714285714\" y1=\"249.85714285714286\" x2=\"231.85714285714286\" y2=\"249.85714285714286\" stroke=\"#007768\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/><line x1=\"231.85714285714286\" y1=\"249.85714285714286\" x2=\"231.85714285714286\" y2=\"95.57142857142858\" stroke=\"#b44518\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/><line x1=\"116.14285714285714\" y1=\"249.85714285714286\" x2=\"231.85714285714286\" y2=\"95.57142857142858\" stroke=\"#1663ac\" stroke-width=\"3.3\" /><path fill=\"#1663ac\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(231.85714285714286 95.57142857142858) rotate(-53.13010235415598)\"/><circle cx=\"116.14285714285714\" cy=\"249.85714285714286\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#1663ac\"/><text x=\"104.14285714285714\" y=\"237.85714285714286\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">A</text><text x=\"245.85714285714286\" y=\"89.57142857142858\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">B</text><line x1=\"356\" y1=\"91\" x2=\"382\" y2=\"91\" stroke=\"#1663ac\" stroke-width=\"4\" /><text x=\"356\" y=\"112\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"start\">‖d‖ = 5 m</text><line x1=\"356\" y1=\"152\" x2=\"382\" y2=\"152\" stroke=\"#007768\" stroke-width=\"4\" /><text x=\"356\" y=\"173\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"start\">Δx = 3 m</text><line x1=\"356\" y1=\"213\" x2=\"382\" y2=\"213\" stroke=\"#b44518\" stroke-width=\"4\" /><text x=\"356\" y=\"234\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"start\">Δy = 4 m</text><text x=\"435\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">A + d = B</text></svg>"
+    },
+    "th": {
+      "title": "เวกเตอร์และการเคลื่อนที่",
+      "subtitle": "จากจุดสองจุดสู่ขนาด ทิศ และมุม",
+      "hook": "จาก A(1,1) ไป B(4,5) เมตร ถ้าเดินตามแกนกับเดินตรง ระยะทางเท่ากันไหม",
+      "intuition": [
+        "จุดบอกว่าอยู่ที่ไหน ลูกศรบอกว่าต้องเปลี่ยนตำแหน่งอย่างไร เลื่อนลูกศรทั้งแท่งโดยคงทิศและความยาวไว้ยังได้เวกเตอร์การกระจัดเดิม"
+      ],
+      "prerequisites": [
+        {
+          "question": "เดินซ้าย 2 แล้วขวา 5 จบที่ใดถ้าเริ่มที่ 0",
+          "explanation": "กำหนดขวาบวก จึงได้ −2 + 5 = 3"
+        },
+        {
+          "question": "สามเหลี่ยมมุมฉากมีขา 3 และ 4 ด้านยาวสุดเท่าไร",
+          "explanation": "พีทาโกรัสให้ √(3² + 4²) = 5"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "(x,y), ℝ²",
+          "meaning": "คู่จำนวนจริง แกนนอนก่อนแกนตั้ง ใช้แทนเวกเตอร์คอลัมน์ตามบริบท"
+        },
+        {
+          "term": "i, j, k",
+          "meaning": "เวกเตอร์หนึ่งหน่วยตามแกน x, y, z ตามลำดับ"
+        },
+        {
+          "term": "‖u‖, û",
+          "meaning": "ความยาวของ u และเวกเตอร์หนึ่งหน่วยทิศเดียวกันเมื่อ u ไม่เป็นศูนย์"
+        },
+        {
+          "term": "·, ×, θ",
+          "meaning": "ดอตให้จำนวน ครอสในสามมิติให้เวกเตอร์ θ คือมุมระหว่างเวกเตอร์ไม่เป็นศูนย์"
+        }
+      ],
+      "model": [
+        {
+          "heading": "ลบต้นออกจากปลาย",
+          "body": [
+            "d = B − A ลบพิกัดที่ตรงกัน เช่น (3,4) เขียนเป็น 3i + 4j ได้ การบวกเวกเตอร์คือวางหางลูกศรถัดไปที่หัวเดิม",
+            "คูณด้วยจำนวนจริงให้คูณทุกพิกัด ตัวคูณลบกลับทิศ ศูนย์ให้ลูกศรยาวศูนย์"
+          ]
+        },
+        {
+          "heading": "ตัดขนาดออก",
+          "body": [
+            "พีทาโกรัสให้ ‖u‖ = √(x² + y²) ในสามมิติเพิ่ม z² ใต้ราก แบ่งทุกพิกัดด้วยความยาวเพื่อได้ û = u/‖u‖ ซึ่งไร้หน่วย"
+          ]
+        },
+        {
+          "heading": "วัดแนวร่วมและแนวตั้งฉาก",
+          "body": [
+            "ดอต u·v คือผลรวมผลคูณพิกัดคู่กัน เท่ากับ ‖u‖‖v‖cos θ จากกฎโคไซน์ของสามเหลี่ยมด้าน u, v และ u − v ถ้าดอตศูนย์และทั้งคู่ไม่เป็นศูนย์ มุมคือ 90°",
+            "สำหรับ u = (a,b,c), v = (d,e,f) ขยายดีเทอร์มิแนนต์ตามแถว i,j,k ได้ u × v = (bf − ce, cd − af, ae − bd) ตั้งฉากกับทั้งคู่ ทิศตามมือขวาเมื่อไม่เป็นศูนย์ ขนาดคือพื้นที่สี่เหลี่ยมด้านขนาน",
+            "หามุมด้วย θ = arccos((u·v)/(‖u‖‖v‖)) โดย arccos ให้มุมตั้งแต่ 0° ถึง 180° เช่น (1,0) กับ (1,1) มีดอต 1 และผลคูณความยาว √2 จึงได้ 45° ดอตและครอสมีหน่วยเป็นผลคูณหน่วยของเวกเตอร์ต้นทาง"
+          ]
+        }
+      ],
+      "outcomes": [
+        "เขียนการกระจัดได้สองแบบ",
+        "หาขนาดและทิศหนึ่งหน่วย",
+        "แยกดอตจากครอส"
+      ],
+      "workedExamples": [
+        {
+          "question": "จากภาพหา d และทิศทาง",
+          "steps": [
+            "ลบ (4−1,5−1) = (3,4)",
+            "ความยาว 5 m หารแต่ละพิกัดด้วย 5"
+          ],
+          "answer": "d = (3,4) m, d̂ = (3/5,4/5)",
+          "check": "A + d = (4,5), (3/5)² + (4/5)² = 1"
+        },
+        {
+          "question": "ให้ u = (1,2,0), v = (2,−1,0) หาดอตและครอส",
+          "steps": [
+            "u·v = 2 − 2 = 0",
+            "สองพิกัดแรกของครอสเป็นศูนย์ พิกัดท้าย 1(−1) − 2(2) = −5"
+          ],
+          "answer": "0, (0,0,−5)",
+          "check": "ความยาวทั้งคู่ √5 ตั้งฉากกันจึงกวาดพื้นที่ 5"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้ A − B เพื่อไป B",
+          "correction": "ตรวจว่าบวกกลับจาก A แล้วถึง B"
+        },
+        {
+          "mistake": "หารเวกเตอร์ศูนย์ด้วยขนาด",
+          "correction": "ขนาดเป็นศูนย์จึงไม่มีทิศหนึ่งหน่วยเฉพาะ"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "ลูกศรต่างจุดเริ่มเป็นเวกเตอร์เท่ากันได้ไหม",
+          "hint": "ดูผลต่าง",
+          "solution": [
+            "(2,1) − (0,0) = (2,1)",
+            "(5,5) − (3,4) = (2,1)"
+          ],
+          "answer": "ได้"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "หาทิศของ (−6,8)",
+          "hint": "หารด้วยขนาด",
+          "solution": [
+            "√(36 + 64) = 10",
+            "(−6,8)/10 = (−0.6,0.8)"
+          ],
+          "answer": "(−0.6,0.8)"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ขยับ 10 m ตามทิศในรูปจากจุดกำเนิด ไปไหน",
+          "hint": "ใช้เวกเตอร์หนึ่งหน่วย",
+          "solution": [
+            "10/5 = 2",
+            "2(3,4) = (6,8)"
+          ],
+          "answer": "(6,8) m"
+        }
+      ],
+      "recap": [
+        "ระยะตามแกน 7 m และทางตรง 5 m ให้การกระจัดเดียวกัน",
+        "ดอตวัดแนวร่วม ครอสให้แนวตั้งฉากและพื้นที่"
+      ],
+      "exitCheck": [
+        {
+          "question": "จาก (2,3) ไป (1,5) เปลี่ยนเท่าไร",
+          "hint": "ปลายลบต้น",
+          "solution": "(−1,2) = −i + 2j",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "หา ‖(2,−3,6)‖",
+          "hint": "รวมกำลังสอง",
+          "solution": "√(4 + 9 + 36) = 7",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "j × i เท่าไร",
+          "hint": "กลับลำดับ",
+          "solution": "j × i = −(i × j) = −k",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "A + d = (4,5), (3/5)² + (4/5)² = 1"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "ความยาวทั้งคู่ √5 ตั้งฉากกันจึงกวาดพื้นที่ 5"
+        },
+        {
+          "item": "ตรวจแบบฝึกอีกทาง",
+          "method": "√(6² + 8²) = 10, (−0.6)² + 0.8² = 1"
+        }
+      ],
+      "visual": {
+        "axes": "แกน x,y เป็นเมตร m",
+        "controls": "เลื่อน B โดยตรึง A",
+        "predict": "ถ้า B อยู่เหนือ A ตรง ๆ พิกัดใดของ d หายไป",
+        "observe": "แนวนอนเป็นศูนย์เพราะค่า x เท่ากัน",
+        "alt": "ลูกศรจาก (1,1) ถึง (4,5) มีขาแนวนอน 3 แนวตั้ง 4"
+      }
+    },
+    "en": {
+      "title": "Vectors and motion",
+      "subtitle": "From two points to length, direction and angle",
+      "hook": "From A(1,1) to B(4,5) in metres, do an axis-aligned path and a straight path have equal length?",
+      "intuition": [
+        "A point tells where you are. An arrow tells how to move. Sliding the entire arrow without changing direction or length preserves displacement."
+      ],
+      "prerequisites": [
+        {
+          "question": "Start at 0, move 2 left and 5 right. Where do you end?",
+          "explanation": "Right is positive, so −2 + 5 = 3."
+        },
+        {
+          "question": "A right triangle has legs 3 and 4. Find its longest side.",
+          "explanation": "Pythagoras gives √(3² + 4²) = 5."
+        }
+      ],
+      "glossary": [
+        {
+          "term": "(x,y), ℝ²",
+          "meaning": "A real pair, horizontal then vertical. Here pairs also abbreviate column vectors."
+        },
+        {
+          "term": "i, j, k",
+          "meaning": "Unit vectors along x, y, z respectively."
+        },
+        {
+          "term": "‖u‖, û",
+          "meaning": "Length of u and its unit direction when u is nonzero."
+        },
+        {
+          "term": "·, ×, θ",
+          "meaning": "Dot gives a scalar. Cross in three dimensions gives a vector. θ is the angle between nonzero vectors."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Subtract start from finish",
+          "body": [
+            "In d = B − A subtract matching coordinates. For instance (3,4) equals 3i + 4j. Add vectors by placing the next tail at the previous tip.",
+            "Scalar multiplication scales every coordinate. A negative reverses direction and zero gives zero length."
+          ]
+        },
+        {
+          "heading": "Remove magnitude",
+          "body": [
+            "Pythagoras gives ‖u‖ = √(x² + y²). Add z² under the root in three dimensions. Divide each component by the length to get the dimensionless û = u/‖u‖."
+          ]
+        },
+        {
+          "heading": "Measure alignment and perpendicular direction",
+          "body": [
+            "The dot product sums matching coordinate products. The cosine rule on sides u, v and u − v gives u·v = ‖u‖‖v‖cos θ. A zero dot between nonzero vectors means 90°.",
+            "For u = (a,b,c), v = (d,e,f), expansion along i,j,k gives u × v = (bf − ce, cd − af, ae − bd). It is perpendicular to both. Its nonzero direction follows the right hand and its length equals parallelogram area.",
+            "Recover θ = arccos((u·v)/(‖u‖‖v‖)), where arccos returns an angle from 0° to 180°. For (1,0) and (1,1), the dot is 1 and the length product is √2, giving 45°. Dot and cross products carry the product of the input units."
+          ]
+        }
+      ],
+      "outcomes": [
+        "Write a displacement in two forms.",
+        "Compute magnitude and unit direction.",
+        "Distinguish dot and cross products."
+      ],
+      "workedExamples": [
+        {
+          "question": "Find d and its direction in the figure.",
+          "steps": [
+            "Subtract (4−1,5−1) = (3,4).",
+            "Length is 5 m. Divide both components by 5."
+          ],
+          "answer": "d = (3,4) m, d̂ = (3/5,4/5)",
+          "check": "A + d = (4,5), (3/5)² + (4/5)² = 1"
+        },
+        {
+          "question": "Find dot and cross for u = (1,2,0), v = (2,−1,0).",
+          "steps": [
+            "u·v = 2 − 2 = 0",
+            "First two cross components vanish. The last is 1(−1) − 2(2) = −5."
+          ],
+          "answer": "0, (0,0,−5)",
+          "check": "Both lengths are √5 and perpendicular, giving area 5."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Using A − B to reach B",
+          "correction": "Check that adding to A reaches B."
+        },
+        {
+          "mistake": "Normalizing zero",
+          "correction": "Zero length leaves no unique unit direction."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Can arrows with different starts represent the same vector?",
+          "hint": "Inspect differences.",
+          "solution": [
+            "(2,1) − (0,0) = (2,1)",
+            "(5,5) − (3,4) = (2,1)"
+          ],
+          "answer": "Yes."
+        },
+        {
+          "level": "Calculate",
+          "question": "Normalize (−6,8).",
+          "hint": "Divide by length.",
+          "solution": [
+            "√(36 + 64) = 10",
+            "(−6,8)/10 = (−0.6,0.8)"
+          ],
+          "answer": "(−0.6,0.8)"
+        },
+        {
+          "level": "Apply",
+          "question": "Move 10 m along the plotted direction from the origin. Where do you arrive?",
+          "hint": "Use the unit vector.",
+          "solution": [
+            "10/5 = 2",
+            "2(3,4) = (6,8)"
+          ],
+          "answer": "(6,8) m"
+        }
+      ],
+      "recap": [
+        "Axis travel of 7 m and a straight 5 m trip give the same displacement.",
+        "Dot measures alignment. Cross gives a normal and area."
+      ],
+      "exitCheck": [
+        {
+          "question": "What changes from (2,3) to (1,5)?",
+          "hint": "End minus start.",
+          "solution": "(−1,2) = −i + 2j",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Find ‖(2,−3,6)‖.",
+          "hint": "Sum squares.",
+          "solution": "√(4 + 9 + 36) = 7",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Find j × i.",
+          "hint": "Reverse order.",
+          "solution": "j × i = −(i × j) = −k",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "A + d = (4,5), (3/5)² + (4/5)² = 1"
+        },
+        {
+          "item": "Second example check",
+          "method": "Both lengths are √5 and perpendicular, giving area 5."
+        },
+        {
+          "item": "Independent practice check",
+          "method": "√(6² + 8²) = 10, (−0.6)² + 0.8² = 1"
+        }
+      ],
+      "visual": {
+        "axes": "Axes x,y in metres m.",
+        "controls": "Move B with A fixed.",
+        "predict": "If B is directly above A, which component of d vanishes?",
+        "observe": "Horizontal displacement vanishes because x agrees.",
+        "alt": "The arrow from (1,1) to (4,5) has horizontal leg 3 and vertical leg 4."
+      }
+    }
+  },
+  {
+    "id": "linear-combinations",
+    "subjectId": "linear-algebra",
+    "group": null,
+    "number": 2,
+    "level": "Beginner",
+    "sources": [
+      {
+        "title": "Interactive Linear Algebra · Vector Equations and Spans",
+        "url": "https://textbooks.math.gatech.edu/ila/spans.html",
+        "scope": "Vector Equations and Spans"
+      },
+      {
+        "title": "Interactive Linear Algebra · Matrix Equations",
+        "url": "https://textbooks.math.gatech.edu/ila/matrix-equations.html",
+        "scope": "Matrix Equations"
+      },
+      {
+        "title": "Interactive Linear Algebra · Linear Independence",
+        "url": "https://textbooks.math.gatech.edu/ila/linear-independence.html",
+        "scope": "Linear Independence"
+      }
+    ],
+    "visualSpec": {
+      "type": "span",
+      "formula": "b = su + tv",
+      "x": [
+        -1,
+        5
+      ],
+      "y": [
+        -1,
+        4
+      ],
+      "controls": [
+        {
+          "symbol": "s",
+          "min": -2,
+          "max": 2,
+          "step": 1,
+          "initial": 2
+        },
+        {
+          "symbol": "t",
+          "min": -2,
+          "max": 2,
+          "step": 1,
+          "initial": 1
+        }
+      ],
+      "points": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"270\" y=\"32\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">b = 2u + v</text><line x1=\"28\" y1=\"313.66666666666663\" x2=\"28\" y2=\"70.33333333333334\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"28\" y=\"331.66666666666663\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-1</text><line x1=\"76.66666666666667\" y1=\"313.66666666666663\" x2=\"76.66666666666667\" y2=\"70.33333333333334\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"125.33333333333334\" y1=\"313.66666666666663\" x2=\"125.33333333333334\" y2=\"70.33333333333334\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"125.33333333333334\" y=\"331.66666666666663\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"174\" y1=\"313.66666666666663\" x2=\"174\" y2=\"70.33333333333334\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"174\" y=\"331.66666666666663\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"222.66666666666666\" y1=\"313.66666666666663\" x2=\"222.66666666666666\" y2=\"70.33333333333334\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"222.66666666666666\" y=\"331.66666666666663\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"271.3333333333333\" y1=\"313.66666666666663\" x2=\"271.3333333333333\" y2=\"70.33333333333334\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"271.3333333333333\" y=\"331.66666666666663\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"320\" y1=\"313.66666666666663\" x2=\"320\" y2=\"70.33333333333334\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"320\" y=\"331.66666666666663\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">5</text><line x1=\"28\" y1=\"313.66666666666663\" x2=\"320\" y2=\"313.66666666666663\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"19\" y=\"317.66666666666663\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-1</text><line x1=\"28\" y1=\"265\" x2=\"320\" y2=\"265\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"28\" y1=\"216.33333333333334\" x2=\"320\" y2=\"216.33333333333334\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"19\" y=\"220.33333333333334\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"28\" y1=\"167.66666666666666\" x2=\"320\" y2=\"167.66666666666666\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"19\" y=\"171.66666666666666\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"28\" y1=\"119\" x2=\"320\" y2=\"119\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"19\" y=\"123\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"28\" y1=\"70.33333333333334\" x2=\"320\" y2=\"70.33333333333334\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"19\" y=\"74.33333333333334\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">4</text><line x1=\"28\" y1=\"265\" x2=\"320\" y2=\"265\" stroke=\"#738898\" stroke-width=\"1.6\" /><line x1=\"76.66666666666667\" y1=\"313.66666666666663\" x2=\"76.66666666666667\" y2=\"70.33333333333334\" stroke=\"#738898\" stroke-width=\"1.6\" /><text x=\"332\" y=\"270\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x</text><text x=\"76.66666666666667\" y=\"61.33333333333334\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y</text><text x=\"66.66666666666667\" y=\"279\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><rect x=\"339\" y=\"62\" width=\"192\" height=\"262\" rx=\"12\" fill=\"#edf3f8\"/><polygon points=\"76.66666666666667,265 174,167.66666666666666 271.3333333333333,167.66666666666666 174,265\" fill=\"#dbf3ec\" stroke=\"#007768\" stroke-width=\"2.5\"/><line x1=\"76.66666666666667\" y1=\"265\" x2=\"174\" y2=\"167.66666666666666\" stroke=\"#1663ac\" stroke-width=\"3.3\" /><path fill=\"#1663ac\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(174 167.66666666666666) rotate(-45)\"/><line x1=\"174\" y1=\"167.66666666666666\" x2=\"271.3333333333333\" y2=\"167.66666666666666\" stroke=\"#007768\" stroke-width=\"3.3\" /><path fill=\"#007768\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(271.3333333333333 167.66666666666666) rotate(0)\"/><line x1=\"76.66666666666667\" y1=\"265\" x2=\"271.3333333333333\" y2=\"167.66666666666666\" stroke=\"#b44518\" stroke-width=\"3.3\" /><path fill=\"#b44518\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(271.3333333333333 167.66666666666666) rotate(-26.56505117707799)\"/><line x1=\"356\" y1=\"91\" x2=\"382\" y2=\"91\" stroke=\"#1663ac\" stroke-width=\"4\" /><text x=\"356\" y=\"112\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"start\">2u = (2, 2)</text><line x1=\"356\" y1=\"152\" x2=\"382\" y2=\"152\" stroke=\"#007768\" stroke-width=\"4\" /><text x=\"356\" y=\"173\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"start\">v = (2, 0)</text><line x1=\"356\" y1=\"213\" x2=\"382\" y2=\"213\" stroke=\"#b44518\" stroke-width=\"4\" /><text x=\"356\" y=\"234\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"start\">b = (4, 2)</text><text x=\"435\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">s = 2,  t = 1</text></svg>"
+    },
+    "th": {
+      "title": "ผลรวมเชิงเส้น",
+      "subtitle": "แยกการเคลื่อนที่เป้าหมายเป็นส่วนผสมของทิศที่มี",
+      "hook": "มีคำสั่ง u = (1,1) กับ v = (2,0) ต้องใช้เท่าไรจึงถึง (4,2)",
+      "intuition": [
+        "ให้นึกถึงปุ่มปรับสองปุ่ม แต่ละปุ่มขยายหรือกลับทิศลูกศรได้อิสระ จุดปลายรวมจะกวาดเซตของตำแหน่งที่เข้าถึงได้"
+      ],
+      "prerequisites": [
+        {
+          "question": "−2(1,3) คืออะไร",
+          "explanation": "คูณทั้งคู่ได้ (−2,−6)"
+        },
+        {
+          "question": "เวกเตอร์เท่ากันเมื่อไร",
+          "explanation": "ทุกพิกัดที่ตรงกันต้องเท่ากัน เช่น (x,2) = (3,2) ให้ x = 3"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "s, t",
+          "meaning": "สัมประสิทธิ์จริงไร้หน่วย เป็นลบหรือศูนย์ได้"
+        },
+        {
+          "term": "span{u,v}",
+          "meaning": "เซตของ su + tv เมื่อเปลี่ยนน้ำหนักได้ทุกค่าจริง"
+        },
+        {
+          "term": "A, x, b",
+          "meaning": "A มีคอลัมน์ u และ v, x เก็บน้ำหนัก (s,t), b เป็นเป้าหมาย หน่วยพิกัดเดียวกับ u และ v"
+        }
+      ],
+      "model": [
+        {
+          "heading": "ขยายแล้วบวก",
+          "body": [
+            "ในตัวอย่าง su = (s,s) และ tv = (2t,0) ดังนั้น b = (s + 2t,s) ถ้าอนุญาตเฉพาะน้ำหนักบวกจะเข้าถึงเพียงบางส่วนของสแปน"
+          ]
+        },
+        {
+          "heading": "อ่านจากคอลัมน์",
+          "body": [
+            "เขียน Ax = b โดยวาง u และ v เป็นคอลัมน์เรียงตามน้ำหนัก ถ้ามีคำตอบอย่างน้อยหนึ่งชุด เป้าหมายอยู่ในสแปน ถ้าเงื่อนไขสองแกนขัดกันก็ไปไม่ถึง",
+            "ในรูป ถ้าต้องการ (p,q) เลือก s = q แล้ว t = (p − q)/2 ได้เสมอ จึงครอบคลุมระนาบเต็ม",
+            "ลองเขียนระบบแบบเมทริกซ์ A = [1 2 / 1 0] โดย / แบ่งแถว เมื่อคูณคอลัมน์ x = (s,t) จะได้พิกัดแรก 1s + 2t และพิกัดหลัง 1s + 0t ตรงกับการเดินตามลูกศร"
+          ]
+        },
+        {
+          "heading": "ลองกลับมาศูนย์",
+          "body": [
+            "ถ้า su + tv = 0 มีเพียง s = t = 0 เวกเตอร์เป็นอิสระเชิงเส้น ถ้ามีชุดไม่ศูนย์จะพึ่งพากัน เพราะเพิ่มชุดนั้นลงในคำตอบเดิมได้โดยไม่เปลี่ยนผลลัพธ์"
+          ]
+        }
+      ],
+      "outcomes": [
+        "สร้างผลรวมจากน้ำหนัก",
+        "ตรวจว่าเป้าหมายอยู่ในสแปนหรือไม่",
+        "ตรวจความเป็นอิสระ"
+      ],
+      "workedExamples": [
+        {
+          "question": "หาน้ำหนักในภาพ",
+          "steps": [
+            "แกนตั้งมาจาก u เท่านั้น จึงได้ s = 2",
+            "2 + 2t = 4 ⇒ t = 1"
+          ],
+          "answer": "s = 2, t = 1",
+          "check": "2(1,1) + (2,0) = (4,2)"
+        },
+        {
+          "question": "ถ้าเปลี่ยน v เป็น (2,2) จะถึง (4,2) หรือไม่",
+          "steps": [
+            "v = 2u ⇒ su + tv = (s + 2t)u",
+            "ต้องมีทั้ง s + 2t = 4 และ s + 2t = 2 ซึ่งขัดกัน"
+          ],
+          "answer": "ไม่ได้",
+          "check": "พิกัดต้องเท่ากันทุกผลรวม แต่ 4 ≠ 2"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "คิดว่ามีลูกศรต่างกันก็พอ",
+          "correction": "ลูกศรยาวต่างกันอาจอยู่แนวเดียวกัน"
+        },
+        {
+          "mistake": "บังคับน้ำหนักรวมเป็น 1",
+          "correction": "ผลรวมเชิงเส้นทั่วไปไม่มีเงื่อนไขนี้"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "ศูนย์อยู่ในทุกสแปนหรือไม่",
+          "hint": "ลองปิดทุกปุ่ม",
+          "solution": [
+            "s = t = 0",
+            "0u + 0v = 0"
+          ],
+          "answer": "อยู่"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ใช้คู่เดิมสร้าง (1,3)",
+          "hint": "เริ่มแกนตั้ง",
+          "solution": [
+            "s = 3",
+            "3 + 2t = 1 ⇒ t = −1"
+          ],
+          "answer": "s = 3, t = −1"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ถ้าปุ่มเดิมห้ามติดลบ จะไป (1,3) ได้ไหม",
+          "hint": "ตรวจพิกัดแนวนอนขั้นต่ำ",
+          "solution": [
+            "s = 3, t ≥ 0",
+            "s + 2t ≥ 3 > 1"
+          ],
+          "answer": "ไม่ได้"
+        }
+      ],
+      "recap": [
+        "คำสั่งเดิมใช้ 2u + v ส่วนลูกศรขนานให้ได้เพียงเส้นเดียว",
+        "การสร้างศูนย์ด้วยน้ำหนักไม่ศูนย์ชี้ว่ามีทิศซ้ำซ้อน"
+      ],
+      "exitCheck": [
+        {
+          "question": "u − v ของคู่เดิมคืออะไร",
+          "hint": "ใช้ t = −1",
+          "solution": "(1,1) − (2,0) = (−1,1)",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "(3,3) อยู่ในสแปนของ u ตัวเดียวไหม",
+          "hint": "ลองตัวคูณเดียว",
+          "solution": "อยู่ เพราะ 3u = (3,3)",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "u และ −u อิสระไหม",
+          "hint": "ลองบวกกัน",
+          "solution": "ไม่ เพราะ 1u + 1(−u) = 0",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "2(1,1) + (2,0) = (4,2)"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "พิกัดต้องเท่ากันทุกผลรวม แต่ 4 ≠ 2"
+        },
+        {
+          "item": "ตรวจแบบฝึกอีกทาง",
+          "method": "3(1,1) − (2,0) = (1,3)"
+        }
+      ],
+      "visual": {
+        "axes": "พิกัด x,y ไร้หน่วย",
+        "controls": "ปรับ s,t และขยายกรอบให้เห็นปลายเสมอ",
+        "predict": "ลด t เป็น 0 จะเปลี่ยนแกนใด",
+        "observe": "x ลดลง 2 ส่วน y คงเดิม",
+        "alt": "เดินตาม 2u ถึง (2,2) แล้วบวก v ถึง (4,2) ลูกศรตรงคือผลรวม"
+      }
+    },
+    "en": {
+      "title": "Linear combinations",
+      "subtitle": "Mix available directions to reach a target.",
+      "hook": "How much of u = (1,1) and v = (2,0) reaches (4,2)?",
+      "intuition": [
+        "Imagine two independent knobs that lengthen or reverse arrows. Their combined tip sweeps out the reachable set."
+      ],
+      "prerequisites": [
+        {
+          "question": "What is −2(1,3)?",
+          "explanation": "Scale both entries to obtain (−2,−6)."
+        },
+        {
+          "question": "When are two vectors equal?",
+          "explanation": "Each matching component must agree. For instance (x,2) = (3,2) gives x = 3."
+        }
+      ],
+      "glossary": [
+        {
+          "term": "s, t",
+          "meaning": "Unitless real weights that may be negative or zero."
+        },
+        {
+          "term": "span{u,v}",
+          "meaning": "Set of all su + tv for arbitrary real weights."
+        },
+        {
+          "term": "A, x, b",
+          "meaning": "A has columns u and v, x holds weights (s,t) and target b shares their coordinate units."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Scale then add",
+          "body": [
+            "Here su = (s,s) and tv = (2t,0), so b = (s + 2t,s). Positive weights alone reach only part of the span."
+          ]
+        },
+        {
+          "heading": "Read by columns",
+          "body": [
+            "Write Ax = b with columns u and v in weight order. A solution places b in the span. Conflicting coordinate requirements mean the target is unreachable.",
+            "In the figure any target (p,q) admits s = q and t = (p − q)/2, covering the plane.",
+            "In matrix form A = [1 2 / 1 0], with slash separating rows. Applying it to column x = (s,t) gives 1s + 2t and 1s + 0t, exactly the two coordinates obtained by following the arrows."
+          ]
+        },
+        {
+          "heading": "Try returning to zero",
+          "body": [
+            "If su + tv = 0 forces s = t = 0, the vectors are independent. A nonzero weight solution indicates dependence because it can be added to any solution without changing the result."
+          ]
+        }
+      ],
+      "outcomes": [
+        "Build a weighted sum.",
+        "Test span membership.",
+        "Test independence."
+      ],
+      "workedExamples": [
+        {
+          "question": "Find the plotted weights.",
+          "steps": [
+            "Only u contributes vertically, so s = 2.",
+            "2 + 2t = 4 ⇒ t = 1"
+          ],
+          "answer": "s = 2, t = 1",
+          "check": "2(1,1) + (2,0) = (4,2)"
+        },
+        {
+          "question": "Replace v by (2,2). Can we reach (4,2)?",
+          "steps": [
+            "v = 2u ⇒ su + tv = (s + 2t)u",
+            "This requires both s + 2t = 4 and s + 2t = 2, a contradiction."
+          ],
+          "answer": "No.",
+          "check": "Every sum has equal entries, but 4 ≠ 2."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Assuming different arrows suffice",
+          "correction": "Different lengths can share one line."
+        },
+        {
+          "mistake": "Forcing weights to sum to 1",
+          "correction": "General linear combinations impose no such condition."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Is zero in every span?",
+          "hint": "Turn all knobs off.",
+          "solution": [
+            "s = t = 0",
+            "0u + 0v = 0"
+          ],
+          "answer": "Yes."
+        },
+        {
+          "level": "Calculate",
+          "question": "Make (1,3) with the original pair.",
+          "hint": "Start vertically.",
+          "solution": [
+            "s = 3",
+            "3 + 2t = 1 ⇒ t = −1"
+          ],
+          "answer": "s = 3, t = −1"
+        },
+        {
+          "level": "Apply",
+          "question": "Can nonnegative knobs reach (1,3)?",
+          "hint": "Find the minimum horizontal coordinate.",
+          "solution": [
+            "s = 3, t ≥ 0",
+            "s + 2t ≥ 3 > 1"
+          ],
+          "answer": "No."
+        }
+      ],
+      "recap": [
+        "The original target needs 2u + v. Parallel nonzero arrows span only a line.",
+        "Nontrivial weights producing zero reveal redundancy."
+      ],
+      "exitCheck": [
+        {
+          "question": "Find u − v for the original pair.",
+          "hint": "Use t = −1.",
+          "solution": "(1,1) − (2,0) = (−1,1)",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Is (3,3) in the span of u alone?",
+          "hint": "Try one multiplier.",
+          "solution": "Yes, since 3u = (3,3).",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Are u and −u independent?",
+          "hint": "Try adding.",
+          "solution": "No, since 1u + 1(−u) = 0.",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "2(1,1) + (2,0) = (4,2)"
+        },
+        {
+          "item": "Second example check",
+          "method": "Every sum has equal entries, but 4 ≠ 2."
+        },
+        {
+          "item": "Independent practice check",
+          "method": "3(1,1) − (2,0) = (1,3)"
+        }
+      ],
+      "visual": {
+        "axes": "Unitless x,y.",
+        "controls": "Adjust s,t and fit the endpoints.",
+        "predict": "Which coordinate changes when t drops to 0?",
+        "observe": "x falls by 2 and y stays fixed.",
+        "alt": "Follow 2u to (2,2), then v to (4,2). The direct arrow is the sum."
+      }
+    }
+  },
+  {
+    "id": "matrices",
+    "subjectId": "linear-algebra",
+    "group": null,
+    "number": 3,
+    "level": "Beginner",
+    "sources": [
+      {
+        "title": "Interactive Linear Algebra · Matrix Equations",
+        "url": "https://textbooks.math.gatech.edu/ila/matrix-equations.html",
+        "scope": "Matrix Equations"
+      },
+      {
+        "title": "Interactive Linear Algebra · Matrix Transformations",
+        "url": "https://textbooks.math.gatech.edu/ila/matrix-transformations.html",
+        "scope": "Matrix Transformations"
+      },
+      {
+        "title": "Interactive Linear Algebra · Matrix Multiplication",
+        "url": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+        "scope": "Matrix Multiplication"
+      }
+    ],
+    "visualSpec": {
+      "type": "transpose",
+      "formula": "B = Aᵀ",
+      "x": [
+        1,
+        3
+      ],
+      "y": [
+        1,
+        3
+      ],
+      "controls": [
+        {
+          "symbol": "i",
+          "min": 1,
+          "max": 2,
+          "step": 1,
+          "initial": 2
+        },
+        {
+          "symbol": "j",
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "initial": 3
+        }
+      ],
+      "points": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"270\" y=\"32\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">aᵢⱼ → (Aᵀ)ⱼᵢ</text><text x=\"123.5\" y=\"106\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"18\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">A   2 × 3</text><rect x=\"35\" y=\"132\" width=\"54\" height=\"54\" rx=\"7\" fill=\"#e2edf6\"/><text x=\"62\" y=\"167\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"22\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">1</text><rect x=\"94\" y=\"132\" width=\"54\" height=\"54\" rx=\"7\" fill=\"#e2edf6\"/><text x=\"121\" y=\"167\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"22\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">2</text><rect x=\"153\" y=\"132\" width=\"54\" height=\"54\" rx=\"7\" fill=\"#e2edf6\"/><text x=\"180\" y=\"167\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"22\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">3</text><rect x=\"35\" y=\"191\" width=\"54\" height=\"54\" rx=\"7\" fill=\"#e2edf6\"/><text x=\"62\" y=\"226\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"22\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">4</text><rect x=\"94\" y=\"191\" width=\"54\" height=\"54\" rx=\"7\" fill=\"#e2edf6\"/><text x=\"121\" y=\"226\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"22\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">5</text><rect x=\"153\" y=\"191\" width=\"54\" height=\"54\" rx=\"7\" fill=\"#007768\"/><text x=\"180\" y=\"226\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"22\" font-weight=\"600\" fill=\"white\" text-anchor=\"middle\">6</text><text x=\"401\" y=\"76\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"18\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">Aᵀ   3 × 2</text><rect x=\"342\" y=\"102\" width=\"54\" height=\"54\" rx=\"7\" fill=\"#e2edf6\"/><text x=\"369\" y=\"137\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"22\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">1</text><rect x=\"401\" y=\"102\" width=\"54\" height=\"54\" rx=\"7\" fill=\"#e2edf6\"/><text x=\"428\" y=\"137\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"22\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">4</text><rect x=\"342\" y=\"161\" width=\"54\" height=\"54\" rx=\"7\" fill=\"#e2edf6\"/><text x=\"369\" y=\"196\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"22\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">2</text><rect x=\"401\" y=\"161\" width=\"54\" height=\"54\" rx=\"7\" fill=\"#e2edf6\"/><text x=\"428\" y=\"196\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"22\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">5</text><rect x=\"342\" y=\"220\" width=\"54\" height=\"54\" rx=\"7\" fill=\"#e2edf6\"/><text x=\"369\" y=\"255\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"22\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"middle\">3</text><rect x=\"401\" y=\"220\" width=\"54\" height=\"54\" rx=\"7\" fill=\"#007768\"/><text x=\"428\" y=\"255\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"22\" font-weight=\"600\" fill=\"white\" text-anchor=\"middle\">6</text><text x=\"273\" y=\"196\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">→</text><text x=\"270\" y=\"321\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"middle\">(2, 3)  →  (3, 2)</text></svg>"
+    },
+    "th": {
+      "title": "เมทริกซ์และทรานสโพส",
+      "subtitle": "จัดข้อมูลเป็นแถวและคอลัมน์โดยรักษาความหมาย",
+      "hook": "วัดเซนเซอร์ 3 ตัวที่เวลา 2 ช่วง ถ้าสลับให้เซนเซอร์เป็นแถว ข้อมูลแถว 2 คอลัมน์ 3 จะไปไหน",
+      "intuition": [
+        "แต่ละแถวแทนช่วงเวลา แต่ละคอลัมน์แทนเซนเซอร์ ก่อนคำนวณจึงต้องรู้ทั้งรูปทรงและความหมายของแต่ละตำแหน่ง"
+      ],
+      "prerequisites": [
+        {
+          "question": "(1,2) + (3,4) เท่าไร",
+          "explanation": "บวกตำแหน่งเดียวกันได้ (4,6)"
+        },
+        {
+          "question": "ตาราง 2 แถว แถวละ 3 ช่อง มีกี่ค่า",
+          "explanation": "2 × 3 = 6"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "A, aᵢⱼ",
+          "meaning": "เมทริกซ์ A มีสมาชิกแถว i คอลัมน์ j เริ่มนับจาก 1 เครื่องหมาย / ในวงเล็บเหลี่ยมแบ่งแถว"
+        },
+        {
+          "term": "m × n",
+          "meaning": "จำนวนแถว m ตามด้วยจำนวนคอลัมน์ n"
+        },
+        {
+          "term": "Aᵀ, tr(A), I",
+          "meaning": "ทรานสโพส ผลรวมแนวทแยงหลักของเมทริกซ์จัตุรัส และเมทริกซ์เอกลักษณ์ตามลำดับ"
+        }
+      ],
+      "model": [
+        {
+          "heading": "ระบุแถวก่อน",
+          "body": [
+            "A = [1 2 3 / 4 5 6] มีขนาด 2 × 3 และ a₂₁ = 4 ถ้าบวกตารางขนาดเท่ากันให้บวกตำแหน่งคู่กัน ส่วนการคูณด้วยจำนวนให้คูณทุกช่อง"
+          ]
+        },
+        {
+          "heading": "ติดตามตำแหน่งเดิม",
+          "body": [
+            "กฎ (Aᵀ)ⱼᵢ = aᵢⱼ ให้ขนาดใหม่ n × m ทำซ้ำอีกครั้งจะกลับเป็น A เปรียบเหมือนสะท้อนตามแนวทแยงหลัก"
+          ]
+        },
+        {
+          "heading": "ตรวจตารางจัตุรัส",
+          "body": [
+            "เมทริกซ์ทแยงมีศูนย์นอกแนวทแยง ถ้าบนแนวเป็น 1 ทุกตัวจะได้ I ซึ่งคูณแล้วคงค่าเดิม สำหรับเมทริกซ์จัตุรัส M ให้ tr(M) เป็นผลรวมแนวทแยง จึงไม่เปลี่ยนเมื่อทรานสโพส",
+            "สร้าง S = (M + Mᵀ)/2 และ K = (M − Mᵀ)/2 จะได้ Sᵀ = S และ Kᵀ = −K เพราะสลับพจน์แล้วผลบวกเท่าเดิมแต่ผลต่างเปลี่ยนเครื่องหมาย ดังนั้น M = S + K"
+          ]
+        }
+      ],
+      "outcomes": [
+        "อ่านขนาดและตำแหน่ง",
+        "สลับแถวและคอลัมน์",
+        "แยกส่วนสมมาตรและอ่านเทรซ"
+      ],
+      "workedExamples": [
+        {
+          "question": "ทรานสโพส A ในรูป",
+          "steps": [
+            "เขียนหัวตารางใหม่เป็น 3 × 2",
+            "คัดคอลัมน์เดิมเป็นแถว ค่า 6 ย้ายจาก (2,3) ไป (3,2)"
+          ],
+          "answer": "[1 4 / 2 5 / 3 6]",
+          "check": "อ่านคอลัมน์แรกของคำตอบได้แถวแรกเดิม 1,2,3"
+        },
+        {
+          "question": "แยก M = [2 4 / 0 6]",
+          "steps": [
+            "Mᵀ = [2 0 / 4 6]",
+            "เฉลี่ย 4 กับ 0 ได้ 2 หัก S ออกจาก M เพื่อหา K"
+          ],
+          "answer": "S = [2 2 / 2 6], K = [0 2 / −2 0]",
+          "check": "S + K = M, tr(S) = tr(M) = 8"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "คิดว่า 2 × 3 บวก 3 × 2 ได้",
+          "correction": "จำนวนช่องเท่ากันแต่ขนาดต่างกัน"
+        },
+        {
+          "mistake": "เอาเทรซทุกช่องมารวม",
+          "correction": "ใช้เฉพาะช่อง i = j ของเมทริกซ์จัตุรัส"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "ทรานสโพสสองครั้งเสียข้อมูลไหม",
+          "hint": "ตามดัชนี",
+          "solution": [
+            "(i,j) → (j,i)",
+            "(j,i) → (i,j)"
+          ],
+          "answer": "ไม่"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "หา 2I − [1 3 / 2 0] เมื่อ I มีขนาด 2 × 2",
+          "hint": "เติมศูนย์นอกทแยง",
+          "solution": [
+            "2I = [2 0 / 0 2]",
+            "2 − 1 = 1, 0 − 3 = −3, 0 − 2 = −2, 2 − 0 = 2"
+          ],
+          "answer": "[1 −3 / −2 2]"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ถ้าเซนเซอร์ทุกตัวอ่านสูงไป 1 หน่วย ต้องลบอะไรจาก A",
+          "hint": "แก้ทุกช่อง",
+          "solution": [
+            "ใช้ขนาด 2 × 3",
+            "หลังแก้ได้ [0 1 2 / 3 4 5]"
+          ],
+          "answer": "[1 1 1 / 1 1 1]"
+        }
+      ],
+      "recap": [
+        "ค่าเดิมอยู่ครบแต่แถว 2 คอลัมน์ 3 ย้ายไปแถว 3 คอลัมน์ 2",
+        "ค่าเฉลี่ยกับทรานสโพสแยกส่วนสมมาตรได้"
+      ],
+      "exitCheck": [
+        {
+          "question": "ใน A ค่า a₁₃ คืออะไร",
+          "hint": "แถวบน",
+          "solution": "นับไปช่อง 3 ได้ 3",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "ถ้า B เป็น 4 × 1 แล้ว Bᵀ ล่ะ",
+          "hint": "สลับขนาด",
+          "solution": "1 × 4",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "tr(3I) เมื่อ I ขนาด 2 × 2 คืออะไร",
+          "hint": "นับแนวทแยง",
+          "solution": "3 + 3 = 6",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "อ่านคอลัมน์แรกของคำตอบได้แถวแรกเดิม 1,2,3"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "S + K = M, tr(S) = tr(M) = 8"
+        },
+        {
+          "item": "ตรวจแบบฝึกอีกทาง",
+          "method": "บวกตารางเดิมกลับในโจทย์ 2I ได้ [2 0 / 0 2]"
+        }
+      ],
+      "visual": {
+        "axes": "แกนนอนคือคอลัมน์ แถวเรียงจากบนลงล่าง ค่าไร้หน่วย",
+        "controls": "เลือก i,j แล้วเน้นช่องคู่กัน",
+        "predict": "ค่า 5 ใน A ไปไหน",
+        "observe": "ยังอยู่ที่ (2,2) เพราะดัชนีเท่ากัน",
+        "alt": "ตาราง 2 × 3 กลายเป็น 3 × 2 โดยเน้นค่า 6 ทั้งสองฝั่ง"
+      }
+    },
+    "en": {
+      "title": "Matrices and transposes",
+      "subtitle": "Organize data by rows and columns without losing labels.",
+      "hook": "Record 3 sensors at 2 times. If sensors become rows, where does row 2 column 3 go?",
+      "intuition": [
+        "Rows represent times and columns represent sensors. Both shape and labels matter before calculation."
+      ],
+      "prerequisites": [
+        {
+          "question": "Add (1,2) and (3,4).",
+          "explanation": "Add matching entries to get (4,6)."
+        },
+        {
+          "question": "How many values fit in 2 rows of 3?",
+          "explanation": "2 × 3 = 6"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "A, aᵢⱼ",
+          "meaning": "Entry aᵢⱼ of A lies in row i, column j, indexed from 1. A slash inside square brackets separates rows."
+        },
+        {
+          "term": "m × n",
+          "meaning": "Row count m followed by column count n."
+        },
+        {
+          "term": "Aᵀ, tr(A), I",
+          "meaning": "Transpose, sum of main diagonal entries of a square matrix, and identity matrix respectively."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Row first",
+          "body": [
+            "A = [1 2 3 / 4 5 6] has shape 2 × 3 and a₂₁ = 4. Add equally shaped tables entry by entry. A scalar multiplies every entry."
+          ]
+        },
+        {
+          "heading": "Track each entry",
+          "body": [
+            "The rule (Aᵀ)ⱼᵢ = aᵢⱼ gives shape n × m. Repeating restores A, like reflecting across the main diagonal."
+          ]
+        },
+        {
+          "heading": "Inspect square arrays",
+          "body": [
+            "A diagonal matrix has zeros off the diagonal. With all diagonal entries 1 it becomes I, preserving values under multiplication. For square M, tr(M) sums the diagonal and is unchanged by transposition.",
+            "Set S = (M + Mᵀ)/2 and K = (M − Mᵀ)/2. Swapping terms preserves sums and negates differences, so Sᵀ = S and Kᵀ = −K. Thus M = S + K."
+          ]
+        }
+      ],
+      "outcomes": [
+        "Read shape and entries.",
+        "Transpose rows and columns.",
+        "Separate symmetry and compute trace."
+      ],
+      "workedExamples": [
+        {
+          "question": "Transpose the illustrated A.",
+          "steps": [
+            "Set the new shape to 3 × 2.",
+            "Copy old columns into rows. Entry 6 moves from (2,3) to (3,2)."
+          ],
+          "answer": "[1 4 / 2 5 / 3 6]",
+          "check": "The first output column restores input row 1,2,3."
+        },
+        {
+          "question": "Decompose M = [2 4 / 0 6].",
+          "steps": [
+            "Mᵀ = [2 0 / 4 6]",
+            "Average 4 and 0 to get 2. Subtract S from M for K."
+          ],
+          "answer": "S = [2 2 / 2 6], K = [0 2 / −2 0]",
+          "check": "S + K = M, tr(S) = tr(M) = 8"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Adding shapes 2 × 3 and 3 × 2",
+          "correction": "Equal entry counts do not guarantee matching shapes."
+        },
+        {
+          "mistake": "Summing every entry for trace",
+          "correction": "Use only i = j in a square matrix."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Does transposing twice lose data?",
+          "hint": "Track indices.",
+          "solution": [
+            "(i,j) → (j,i)",
+            "(j,i) → (i,j)"
+          ],
+          "answer": "No."
+        },
+        {
+          "level": "Calculate",
+          "question": "Compute 2I − [1 3 / 2 0] for a 2 × 2 identity.",
+          "hint": "Place zeros off diagonal.",
+          "solution": [
+            "2I = [2 0 / 0 2]",
+            "2 − 1 = 1, 0 − 3 = −3, 0 − 2 = −2, 2 − 0 = 2"
+          ],
+          "answer": "[1 −3 / −2 2]"
+        },
+        {
+          "level": "Apply",
+          "question": "Every sensor reads 1 unit high. What must be subtracted from A?",
+          "hint": "Correct every entry.",
+          "solution": [
+            "Use shape 2 × 3.",
+            "Corrected data are [0 1 2 / 3 4 5]."
+          ],
+          "answer": "[1 1 1 / 1 1 1]"
+        }
+      ],
+      "recap": [
+        "The data remain intact. Row 2 column 3 moves to row 3 column 2.",
+        "Averaging with the transpose extracts symmetry."
+      ],
+      "exitCheck": [
+        {
+          "question": "What is a₁₃ in A?",
+          "hint": "Top row.",
+          "solution": "Entry 3 is 3.",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "For B of shape 4 × 1, find the shape of Bᵀ.",
+          "hint": "Swap counts.",
+          "solution": "1 × 4",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Find tr(3I) for a 2 × 2 identity.",
+          "hint": "Count diagonal entries.",
+          "solution": "3 + 3 = 6",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "The first output column restores input row 1,2,3."
+        },
+        {
+          "item": "Second example check",
+          "method": "S + K = M, tr(S) = tr(M) = 8"
+        },
+        {
+          "item": "Independent practice check",
+          "method": "Adding the original table back in the 2I problem recovers [2 0 / 0 2]."
+        }
+      ],
+      "visual": {
+        "axes": "Columns run across and rows down. Values are unitless.",
+        "controls": "Select i,j to highlight matching entries.",
+        "predict": "Where does 5 move?",
+        "observe": "It stays at (2,2) because indices agree.",
+        "alt": "A 2 × 3 grid becomes 3 × 2 with entry 6 highlighted in both."
+      }
+    }
+  },
+  {
+    "id": "matrix-multiplication",
+    "subjectId": "linear-algebra",
+    "group": null,
+    "number": 4,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Interactive Linear Algebra · Matrix Multiplication",
+        "url": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+        "scope": "Matrix Multiplication"
+      },
+      {
+        "title": "Interactive Linear Algebra · Matrix Transformations",
+        "url": "https://textbooks.math.gatech.edu/ila/matrix-transformations.html",
+        "scope": "Matrix Transformations"
+      },
+      {
+        "title": "Interactive Linear Algebra · Matrix Inverses",
+        "url": "https://textbooks.math.gatech.edu/ila/matrix-inverses.html",
+        "scope": "Matrix Inverses"
+      }
+    ],
+    "visualSpec": {
+      "type": "composition",
+      "formula": "A = diag(2,1), B = R(90°)",
+      "x": [
+        -3,
+        3
+      ],
+      "y": [
+        -1,
+        4
+      ],
+      "controls": [
+        {
+          "symbol": "x",
+          "min": -2,
+          "max": 2,
+          "step": 1,
+          "initial": 1
+        },
+        {
+          "symbol": "y",
+          "min": -2,
+          "max": 2,
+          "step": 1,
+          "initial": 1
+        }
+      ],
+      "points": [
+        [
+          1,
+          1
+        ],
+        [
+          -2,
+          1
+        ],
+        [
+          -1,
+          2
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"270\" y=\"32\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">ABu ≠ BAu</text><line x1=\"28\" y1=\"313.66666666666663\" x2=\"28\" y2=\"70.33333333333334\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"28\" y=\"331.66666666666663\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-3</text><line x1=\"76.66666666666667\" y1=\"313.66666666666663\" x2=\"76.66666666666667\" y2=\"70.33333333333334\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"76.66666666666667\" y=\"331.66666666666663\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-2</text><line x1=\"125.33333333333334\" y1=\"313.66666666666663\" x2=\"125.33333333333334\" y2=\"70.33333333333334\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"125.33333333333334\" y=\"331.66666666666663\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-1</text><line x1=\"174\" y1=\"313.66666666666663\" x2=\"174\" y2=\"70.33333333333334\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"222.66666666666666\" y1=\"313.66666666666663\" x2=\"222.66666666666666\" y2=\"70.33333333333334\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"222.66666666666666\" y=\"331.66666666666663\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"271.3333333333333\" y1=\"313.66666666666663\" x2=\"271.3333333333333\" y2=\"70.33333333333334\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"271.3333333333333\" y=\"331.66666666666663\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"320\" y1=\"313.66666666666663\" x2=\"320\" y2=\"70.33333333333334\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"320\" y=\"331.66666666666663\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"28\" y1=\"313.66666666666663\" x2=\"320\" y2=\"313.66666666666663\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"19\" y=\"317.66666666666663\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-1</text><line x1=\"28\" y1=\"265\" x2=\"320\" y2=\"265\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"28\" y1=\"216.33333333333334\" x2=\"320\" y2=\"216.33333333333334\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"19\" y=\"220.33333333333334\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"28\" y1=\"167.66666666666666\" x2=\"320\" y2=\"167.66666666666666\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"19\" y=\"171.66666666666666\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"28\" y1=\"119\" x2=\"320\" y2=\"119\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"19\" y=\"123\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"28\" y1=\"70.33333333333334\" x2=\"320\" y2=\"70.33333333333334\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"19\" y=\"74.33333333333334\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">4</text><line x1=\"28\" y1=\"265\" x2=\"320\" y2=\"265\" stroke=\"#738898\" stroke-width=\"1.6\" /><line x1=\"174\" y1=\"313.66666666666663\" x2=\"174\" y2=\"70.33333333333334\" stroke=\"#738898\" stroke-width=\"1.6\" /><text x=\"332\" y=\"270\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x</text><text x=\"174\" y=\"61.33333333333334\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y</text><text x=\"164\" y=\"279\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><rect x=\"339\" y=\"62\" width=\"192\" height=\"262\" rx=\"12\" fill=\"#edf3f8\"/><line x1=\"174\" y1=\"265\" x2=\"222.66666666666666\" y2=\"216.33333333333334\" stroke=\"#1663ac\" stroke-width=\"3.3\" /><path fill=\"#1663ac\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(222.66666666666666 216.33333333333334) rotate(-45)\"/><line x1=\"174\" y1=\"265\" x2=\"76.66666666666667\" y2=\"216.33333333333334\" stroke=\"#007768\" stroke-width=\"3.3\" /><path fill=\"#007768\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(76.66666666666667 216.33333333333334) rotate(-153.43494882292202)\"/><line x1=\"174\" y1=\"265\" x2=\"125.33333333333334\" y2=\"167.66666666666666\" stroke=\"#b44518\" stroke-width=\"3.3\" /><path fill=\"#b44518\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(125.33333333333334 167.66666666666666) rotate(-116.56505117707799)\"/><line x1=\"356\" y1=\"91\" x2=\"382\" y2=\"91\" stroke=\"#1663ac\" stroke-width=\"4\" /><text x=\"356\" y=\"112\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"start\">u = (1, 1)</text><line x1=\"356\" y1=\"152\" x2=\"382\" y2=\"152\" stroke=\"#007768\" stroke-width=\"4\" /><text x=\"356\" y=\"173\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"start\">ABu = (−2, 1)</text><line x1=\"356\" y1=\"213\" x2=\"382\" y2=\"213\" stroke=\"#b44518\" stroke-width=\"4\" /><text x=\"356\" y=\"234\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"start\">BAu = (−1, 2)</text><text x=\"435\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">A = diag(2, 1)</text></svg>"
+    },
+    "th": {
+      "title": "การคูณเมทริกซ์",
+      "subtitle": "อ่านผลคูณเป็นการทำงานต่อเนื่อง",
+      "hook": "ถ้าขยายแนวนอนสองเท่าแล้วหมุนทวนเข็ม 90° จะได้เหมือนหมุนก่อนขยายหรือไม่",
+      "intuition": [
+        "มองคอลัมน์เป็นรายการข้อมูลเข้า เมทริกซ์ขวาแปลงก่อน ผลที่ได้กลายเป็นข้อมูลเข้าของเมทริกซ์ซ้าย"
+      ],
+      "prerequisites": [
+        {
+          "question": "(2,−1)·(3,4) ได้อะไร",
+          "explanation": "2 × 3 − 1 × 4 = 2"
+        },
+        {
+          "question": "ทรานสโพสทำอะไร",
+          "explanation": "สลับแถวกับคอลัมน์โดยคงสมาชิก"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "m,n,p",
+          "meaning": "จำนวนแถวและคอลัมน์ที่ใช้บอกขนาด"
+        },
+        {
+          "term": "Cᵢⱼ",
+          "meaning": "สมาชิกแถว i คอลัมน์ j ของผลคูณ C = AB"
+        },
+        {
+          "term": "diag, I, ᵀ",
+          "meaning": "diag เรียงค่าบนทแยงและเติมศูนย์ที่อื่น I คือเอกลักษณ์ ᵀ คือทรานสโพส"
+        }
+      ],
+      "model": [
+        {
+          "heading": "จับคู่มิติด้านใน",
+          "body": [
+            "A ขนาด m × n รับข้อมูล n ค่า ส่วน B ขนาด n × p ส่งออกคอลัมน์ละ n ค่า จึงทำ AB ได้ขนาด m × p ถ้าด้านในไม่ตรงจะจับคู่คูณไม่ครบ"
+          ]
+        },
+        {
+          "heading": "แถวคูณคอลัมน์",
+          "body": [
+            "หา Cᵢⱼ ด้วยดอตแถว i ของ A กับคอลัมน์ j ของ B เช่น [2 1] คูณ [3 / 4] ได้ 2×3 + 1×4 = 10",
+            "อีกทาง ถ้า bⱼ คือคอลัมน์ j ของ B ผลคูณคอลัมน์นั้นคือ Abⱼ ใช้สมาชิกของ bⱼ เป็นน้ำหนักรวมคอลัมน์ A ได้ทันที"
+          ]
+        },
+        {
+          "heading": "ทำจากขวาไปซ้าย",
+          "body": [
+            "สำหรับเวกเตอร์คอลัมน์ u จะได้ (AB)u = A(Bu) จัดวงเล็บใหม่ได้โดยคงลำดับ แต่ AB และ BA อาจต่างกัน แม้ทั้งสองผลคูณจะนิยามได้",
+            "เมื่อทรานสโพสผลคูณ แถวกลายเป็นคอลัมน์ จึงได้ (AB)ᵀ = BᵀAᵀ ถ้าทั้งคู่ผกผันได้ (AB)⁻¹ = B⁻¹A⁻¹ เพราะต้องย้อนขั้นสุดท้ายก่อน"
+          ]
+        }
+      ],
+      "outcomes": [
+        "ตรวจขนาดก่อนคูณ",
+        "หาผลคูณด้วยสองมุมมอง",
+        "ทำนายผลเมื่อสลับลำดับ"
+      ],
+      "workedExamples": [
+        {
+          "question": "ให้ A = [1 2 / 0 1], B = [3 1 / 2 4] หา AB",
+          "steps": [
+            "แถวแรกให้ 3 + 4 = 7 และ 1 + 8 = 9",
+            "แถวล่างคัดแถวที่สองของ B ได้ 2,4"
+          ],
+          "answer": "[7 9 / 2 4]",
+          "check": "คอลัมน์แรก 3(1,0) + 2(2,1) = (7,2)"
+        },
+        {
+          "question": "ในรูปใช้ A = diag(2,1), B = [0 −1 / 1 0], u = (1,1) เทียบ ABu และ BAu",
+          "steps": [
+            "หมุนก่อน Bu = (−1,1) แล้วคูณพิกัดแรกด้วย 2",
+            "ขยายก่อน Au = (2,1) แล้วหมุน (x,y) → (−y,x)"
+          ],
+          "answer": "ABu = (−2,1), BAu = (−1,2)",
+          "check": "คูณตรงได้ AB = [0 −2 / 1 0], BA = [0 −1 / 2 0]"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "คูณช่องตรงกัน",
+          "correction": "แต่ละช่องผลลัพธ์ต้องรวมผลคูณตลอดแถวกับคอลัมน์"
+        },
+        {
+          "mistake": "อ่าน AB ว่าทำ A ก่อน",
+          "correction": "สำหรับเวกเตอร์คอลัมน์เริ่มจาก B"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "(2 × 3)(3 × 4) ได้ขนาดใด",
+          "hint": "ดูด้านใน",
+          "solution": [
+            "3 = 3",
+            "เก็บขนาดนอก 2 และ 4"
+          ],
+          "answer": "2 × 4"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "หา [1 2 / 3 0](2,−1) แบบคอลัมน์",
+          "hint": "คำนวณทีละแถว",
+          "solution": [
+            "2 − 2 = 0",
+            "6 + 0 = 6"
+          ],
+          "answer": "(0,6)"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ใช้รูปกับ u = (1,0) ขยายก่อนหมุนได้อะไร",
+          "hint": "หา BAu",
+          "solution": [
+            "Au = (2,0)",
+            "B(2,0) = (0,2)"
+          ],
+          "answer": "(0,2)"
+        }
+      ],
+      "recap": [
+        "ผลคูณหนึ่งคอลัมน์คือการแปลงข้อมูลหนึ่งชุด",
+        "ลำดับในรูปให้คนละปลายทาง"
+      ],
+      "exitCheck": [
+        {
+          "question": "(3 × 2)(4 × 2) ทำได้ไหม",
+          "hint": "เทียบด้านใน",
+          "solution": "ไม่ได้ 2 ≠ 4",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "[0 1](5,8) แบบคอลัมน์เท่าไร",
+          "hint": "ดอต",
+          "solution": "0 + 8 = 8",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "(AB)ᵀ เริ่มเขียนด้วยอะไร",
+          "hint": "กลับลำดับ",
+          "solution": "BᵀAᵀ",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "คอลัมน์แรก 3(1,0) + 2(2,1) = (7,2)"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "คูณตรงได้ AB = [0 −2 / 1 0], BA = [0 −1 / 2 0]"
+        },
+        {
+          "item": "ตรวจแบบฝึกอีกทาง",
+          "method": "ตรวจแบบคอลัมน์ 2(1,3) − (2,0) = (0,6)"
+        }
+      ],
+      "visual": {
+        "axes": "แกน x,y ไร้หน่วย",
+        "controls": "เลื่อนจุดเริ่มแล้ววาดผลสองลำดับ",
+        "predict": "ถ้าเริ่มที่ศูนย์จะได้ผลต่างกันไหม",
+        "observe": "ทั้งคู่ส่งศูนย์ไปศูนย์ แต่จุดเดียวไม่พอพิสูจน์ว่าเมทริกซ์เท่ากัน",
+        "alt": "จุดเริ่ม (1,1) ส่งไป (−2,1) หรือ (−1,2) ตามลำดับที่ใช้"
+      }
+    },
+    "en": {
+      "title": "Matrix multiplication",
+      "subtitle": "Read products as successive actions.",
+      "hook": "Does doubling horizontally then rotating 90° counterclockwise match rotating first?",
+      "intuition": [
+        "Treat columns as input lists. The right matrix acts first and its output feeds the left matrix."
+      ],
+      "prerequisites": [
+        {
+          "question": "Evaluate (2,−1)·(3,4).",
+          "explanation": "2 × 3 − 1 × 4 = 2"
+        },
+        {
+          "question": "What does transpose do?",
+          "explanation": "It exchanges rows and columns, retaining entries."
+        }
+      ],
+      "glossary": [
+        {
+          "term": "m,n,p",
+          "meaning": "Counts used to describe matrix shapes."
+        },
+        {
+          "term": "Cᵢⱼ",
+          "meaning": "Row i column j entry of C = AB."
+        },
+        {
+          "term": "diag, I, ᵀ",
+          "meaning": "diag lists diagonal values with zeros elsewhere. I is identity and ᵀ is transpose."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Match inner dimensions",
+          "body": [
+            "An m × n matrix A consumes n entries. An n × p matrix B supplies n per column. Hence AB is m × p. Incompatible inner counts prevent pairing."
+          ]
+        },
+        {
+          "heading": "Rows meet columns",
+          "body": [
+            "Compute Cᵢⱼ by dotting row i of A with column j of B. For example [2 1] times [3 / 4] gives 2×3 + 1×4 = 10.",
+            "Equivalently, for column bⱼ of B, the output column is Abⱼ. Entries of bⱼ weight the columns of A."
+          ]
+        },
+        {
+          "heading": "Work right to left",
+          "body": [
+            "For column u, (AB)u = A(Bu). Regroup without reordering. AB and BA may differ even when both are defined.",
+            "Transposing exchanges rows and columns, so (AB)ᵀ = BᵀAᵀ. For invertible factors (AB)⁻¹ = B⁻¹A⁻¹ because the last step must be undone first."
+          ]
+        }
+      ],
+      "outcomes": [
+        "Check dimensions first.",
+        "Compute a product two ways.",
+        "Predict the effect of reversing order."
+      ],
+      "workedExamples": [
+        {
+          "question": "Find AB for A = [1 2 / 0 1], B = [3 1 / 2 4].",
+          "steps": [
+            "First row gives 3 + 4 = 7 and 1 + 8 = 9.",
+            "The bottom row copies row two of B, giving 2,4."
+          ],
+          "answer": "[7 9 / 2 4]",
+          "check": "First column 3(1,0) + 2(2,1) = (7,2)."
+        },
+        {
+          "question": "Compare ABu and BAu for the plotted A = diag(2,1), B = [0 −1 / 1 0], u = (1,1).",
+          "steps": [
+            "Rotate first. Bu = (−1,1). Double coordinate one by multiplying by 2.",
+            "Scale first. Au = (2,1). Rotate by (x,y) → (−y,x)."
+          ],
+          "answer": "ABu = (−2,1), BAu = (−1,2)",
+          "check": "Direct products give AB = [0 −2 / 1 0], BA = [0 −1 / 2 0]."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Multiplying matching entries",
+          "correction": "Each result sums products over a full row and column."
+        },
+        {
+          "mistake": "Applying A first in AB",
+          "correction": "Start with B on column vectors."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "What shape is (2 × 3)(3 × 4)?",
+          "hint": "Inspect inner counts.",
+          "solution": [
+            "3 = 3",
+            "Keep outer counts 2 and 4."
+          ],
+          "answer": "2 × 4"
+        },
+        {
+          "level": "Calculate",
+          "question": "Apply [1 2 / 3 0] to column (2,−1).",
+          "hint": "Compute each row.",
+          "solution": [
+            "2 − 2 = 0",
+            "6 + 0 = 6"
+          ],
+          "answer": "(0,6)"
+        },
+        {
+          "level": "Apply",
+          "question": "Use the figure with u = (1,0). Scale then rotate.",
+          "hint": "Compute BAu.",
+          "solution": [
+            "Au = (2,0)",
+            "B(2,0) = (0,2)"
+          ],
+          "answer": "(0,2)"
+        }
+      ],
+      "recap": [
+        "Each product column transforms one input list.",
+        "The two orders give different endpoints."
+      ],
+      "exitCheck": [
+        {
+          "question": "Is (3 × 2)(4 × 2) defined?",
+          "hint": "Compare inner sizes.",
+          "solution": "No, 2 ≠ 4.",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Apply [0 1] to column (5,8).",
+          "hint": "Take the dot product.",
+          "solution": "0 + 8 = 8",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Which factor starts (AB)ᵀ?",
+          "hint": "Reverse order.",
+          "solution": "BᵀAᵀ",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "First column 3(1,0) + 2(2,1) = (7,2)."
+        },
+        {
+          "item": "Second example check",
+          "method": "Direct products give AB = [0 −2 / 1 0], BA = [0 −1 / 2 0]."
+        },
+        {
+          "item": "Independent practice check",
+          "method": "Column check 2(1,3) − (2,0) = (0,6)."
+        }
+      ],
+      "visual": {
+        "axes": "Unitless x,y.",
+        "controls": "Move the input and plot both orders.",
+        "predict": "Do results differ at zero?",
+        "observe": "Both preserve zero. Agreement there alone does not prove equality.",
+        "alt": "Input (1,1) maps to (−2,1) or (−1,2) depending on order."
+      }
+    }
+  },
+  {
+    "id": "systems-of-equations",
+    "subjectId": "linear-algebra",
+    "group": null,
+    "number": 5,
+    "level": "Intermediate",
+    "sources": [
+      {
+        "title": "Interactive Linear Algebra · Systems of Linear Equations",
+        "url": "https://textbooks.math.gatech.edu/ila/systems-of-eqns.html",
+        "scope": "Systems of Linear Equations"
+      },
+      {
+        "title": "Interactive Linear Algebra · Row Reduction",
+        "url": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+        "scope": "Row Reduction"
+      },
+      {
+        "title": "Interactive Linear Algebra · Parametric Form",
+        "url": "https://textbooks.math.gatech.edu/ila/parametric-form.html",
+        "scope": "Parametric Form"
+      },
+      {
+        "title": "Interactive Linear Algebra · Matrix Inverses",
+        "url": "https://textbooks.math.gatech.edu/ila/matrix-inverses.html",
+        "scope": "Matrix Inverses"
+      }
+    ],
+    "visualSpec": {
+      "type": "systems",
+      "formula": "x + y = 5, 2x − y = c",
+      "x": [
+        0,
+        5
+      ],
+      "y": [
+        -1,
+        6
+      ],
+      "controls": [
+        {
+          "symbol": "c",
+          "min": -2,
+          "max": 7,
+          "step": 1,
+          "initial": 1
+        }
+      ],
+      "points": [
+        [
+          2,
+          3
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"270\" y=\"32\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x + y = 5,    2x − y = 1</text><line x1=\"77.57142857142858\" y1=\"327\" x2=\"77.57142857142858\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"116.14285714285714\" y1=\"327\" x2=\"116.14285714285714\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"116.14285714285714\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"154.71428571428572\" y1=\"327\" x2=\"154.71428571428572\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"154.71428571428572\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"193.28571428571428\" y1=\"327\" x2=\"193.28571428571428\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"193.28571428571428\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"231.85714285714286\" y1=\"327\" x2=\"231.85714285714286\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"231.85714285714286\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"270.42857142857144\" y1=\"327\" x2=\"270.42857142857144\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"270.42857142857144\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">5</text><line x1=\"77.57142857142858\" y1=\"327\" x2=\"270.42857142857144\" y2=\"327\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"68.57142857142858\" y=\"331\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-1</text><line x1=\"77.57142857142858\" y1=\"288.42857142857144\" x2=\"270.42857142857144\" y2=\"288.42857142857144\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"77.57142857142858\" y1=\"249.85714285714286\" x2=\"270.42857142857144\" y2=\"249.85714285714286\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"68.57142857142858\" y=\"253.85714285714286\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"77.57142857142858\" y1=\"211.28571428571428\" x2=\"270.42857142857144\" y2=\"211.28571428571428\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"68.57142857142858\" y=\"215.28571428571428\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"77.57142857142858\" y1=\"172.71428571428572\" x2=\"270.42857142857144\" y2=\"172.71428571428572\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"68.57142857142858\" y=\"176.71428571428572\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"77.57142857142858\" y1=\"134.14285714285714\" x2=\"270.42857142857144\" y2=\"134.14285714285714\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"68.57142857142858\" y=\"138.14285714285714\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">4</text><line x1=\"77.57142857142858\" y1=\"95.57142857142858\" x2=\"270.42857142857144\" y2=\"95.57142857142858\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"68.57142857142858\" y=\"99.57142857142858\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">5</text><line x1=\"77.57142857142858\" y1=\"57\" x2=\"270.42857142857144\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"68.57142857142858\" y=\"61\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">6</text><line x1=\"77.57142857142858\" y1=\"288.42857142857144\" x2=\"270.42857142857144\" y2=\"288.42857142857144\" stroke=\"#738898\" stroke-width=\"1.6\" /><line x1=\"77.57142857142858\" y1=\"327\" x2=\"77.57142857142858\" y2=\"57\" stroke=\"#738898\" stroke-width=\"1.6\" /><text x=\"282.42857142857144\" y=\"293.42857142857144\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x</text><text x=\"77.57142857142858\" y=\"48\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y</text><text x=\"67.57142857142858\" y=\"302.42857142857144\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><rect x=\"339\" y=\"62\" width=\"192\" height=\"262\" rx=\"12\" fill=\"#edf3f8\"/><line x1=\"77.57142857142858\" y1=\"95.57142857142858\" x2=\"270.42857142857144\" y2=\"288.42857142857144\" stroke=\"#1663ac\" stroke-width=\"3\" /><line x1=\"77.57142857142858\" y1=\"327\" x2=\"212.57142857142856\" y2=\"57\" stroke=\"#007768\" stroke-width=\"3\" /><line x1=\"77.57142857142858\" y1=\"172.71428571428572\" x2=\"154.71428571428572\" y2=\"172.71428571428572\" stroke=\"#b44518\" stroke-width=\"1.8\" stroke-dasharray=\"4 4\"/><line x1=\"154.71428571428572\" y1=\"288.42857142857144\" x2=\"154.71428571428572\" y2=\"172.71428571428572\" stroke=\"#b44518\" stroke-width=\"1.8\" stroke-dasharray=\"4 4\"/><circle cx=\"154.71428571428572\" cy=\"172.71428571428572\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><line x1=\"356\" y1=\"91\" x2=\"382\" y2=\"91\" stroke=\"#1663ac\" stroke-width=\"4\" /><text x=\"356\" y=\"112\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"start\">y = 5 − x</text><line x1=\"356\" y1=\"152\" x2=\"382\" y2=\"152\" stroke=\"#007768\" stroke-width=\"4\" /><text x=\"356\" y=\"173\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"start\">y = 2x − 1</text><line x1=\"356\" y1=\"213\" x2=\"382\" y2=\"213\" stroke=\"#b44518\" stroke-width=\"4\" /><text x=\"356\" y=\"234\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"start\">(2, 3)</text><text x=\"435\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x = 2,  y = 3</text></svg>"
+    },
+    "th": {
+      "title": "ระบบสมการเชิงเส้น",
+      "subtitle": "ตามหาค่าที่ทำให้ทุกสมการจริงพร้อมกัน",
+      "hook": "ถ้า x + y = 5 และ 2x − y = 1 เราหาคู่เดียวที่ใช้ได้กับทั้งสองเงื่อนไขได้อย่างไร",
+      "intuition": [
+        "แต่ละสมการในรูปเป็นเส้นตรง คำตอบต้องอยู่บนทั้งสองเส้น การกำจัดตัวแปรเปลี่ยนสมการแต่คงเซตจุดร่วม"
+      ],
+      "prerequisites": [
+        {
+          "question": "ถ้า x = 2 และ x + y = 5 แล้ว y เท่าไร",
+          "explanation": "y = 5 − 2 = 3"
+        },
+        {
+          "question": "บวกสมการสองข้างได้ไหม",
+          "explanation": "ได้ เพราะเพิ่มปริมาณเท่ากันทั้งสองด้าน"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "Au = b",
+          "meaning": "A เก็บสัมประสิทธิ์ u เก็บตัวแปรเป็นคอลัมน์ b เก็บค่าด้านขวา"
+        },
+        {
+          "term": "[A ∣ b], Rᵢ",
+          "meaning": "ตารางแต่งเติมคั่นค่าด้านขวาโดย ∣ ส่วน Rᵢ คือแถวที่ i ใช้ / แยกแถว"
+        },
+        {
+          "term": "pivot",
+          "meaning": "ตัวนำไม่เป็นศูนย์ของแถวหลังจัดเป็นขั้นบันได"
+        }
+      ],
+      "model": [
+        {
+          "heading": "ตรึงลำดับตัวแปร",
+          "body": [
+            "เรียง x แล้ว y ได้ [1 1 ∣ 5 / 2 −1 ∣ 1] ตัวแปรที่หายไปมีสัมประสิทธิ์ 0 มุมมองคอลัมน์คือ x(1,2) + y(1,−1) = (5,1)"
+          ]
+        },
+        {
+          "heading": "สร้างขั้นบันได",
+          "body": [
+            "สลับแถว คูณแถวด้วยจำนวนไม่เป็นศูนย์ หรือบวกพหุคูณของอีกแถวได้ ทุกวิธีย้อนกลับได้ จึงไม่ทำคำตอบหาย ทำทั้งแถวรวมด้านขวา",
+            "เลือกตัวนำแล้วทำช่องด้านล่างให้ศูนย์ ถ้าตัวนำเป็นศูนย์ให้สลับกับแถวที่ใช้ได้ หากไม่มีให้ข้ามคอลัมน์ เมื่อได้รูปขั้นบันไดแก้จากแถวล่างขึ้นบน",
+            "ถ้าต้องการรูปขั้นบันไดลดรูป ให้ทำตัวนำทุกตัวเป็น 1 แล้วกำจัดช่องเหนือและใต้ตัวนำให้หมด เช่นในโจทย์แรกหารแถวล่างด้วย −3 แล้วลบแถวนั้นจากแถวบน ได้ [1 0 ∣ 2 / 0 1 ∣ 3] จึงอ่านคำตอบได้โดยตรง"
+          ]
+        },
+        {
+          "heading": "ตรวจความขัดแย้งก่อน",
+          "body": [
+            "ถ้ามีแถว 0 = ค่าที่ไม่เป็นศูนย์ ระบบไม่มีคำตอบ ถ้าไม่ขัดแย้งและมีตัวนำครบทุกตัวแปรจะมีคำตอบเดียว ถ้ามีตัวแปรอิสระจะมีคำตอบจริงไม่จำกัด",
+            "ถ้า A จัตุรัสมีเมทริกซ์ผกผัน A⁻¹ ที่ A⁻¹A = AA⁻¹ = I โดย I คือเอกลักษณ์ คูณซ้ายได้ u = A⁻¹b การกำจัดแถวใช้ได้โดยไม่ต้องสร้างผกผันก่อน"
+          ]
+        }
+      ],
+      "outcomes": [
+        "แปลงสมการเป็นตาราง",
+        "กำจัดตัวแปรและแทนย้อน",
+        "จำแนกจำนวนคำตอบ"
+      ],
+      "workedExamples": [
+        {
+          "question": "หาจุดตัดในรูป",
+          "steps": [
+            "R₂ ← R₂ − 2R₁ ⇒ [1 1 ∣ 5 / 0 −3 ∣ −9]",
+            "−3y = −9 ⇒ y = 3 ⇒ x = 5 − 3 = 2"
+          ],
+          "answer": "(2,3)",
+          "check": "2 + 3 = 5, 2×2 − 3 = 1"
+        },
+        {
+          "question": "ถ้า x + y = 5 และ 2x + 2y = 10 จะเป็นอย่างไร",
+          "steps": [
+            "ลบสองเท่าแถวแรกได้ 0 = 0",
+            "เหลือสมการเดียว เลือก y = t แล้วแก้หา x"
+          ],
+          "answer": "(x,y) = (5 − t,t) ทุกจำนวนจริง t",
+          "check": "2(5 − t) + 2t = 10"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "เห็นแถวศูนย์แล้วสรุปว่าไม่มีคำตอบ",
+          "correction": "0 = 0 ไม่เพิ่มเงื่อนไข ส่วน 0 = 1 ขัดแย้ง"
+        },
+        {
+          "mistake": "ตัดเฉพาะช่องซ้าย",
+          "correction": "ใช้การดำเนินการกับด้านขวาด้วย"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "เขียน 3y = 6 เมื่อลำดับคือ x,y",
+          "hint": "เติมช่อง x",
+          "solution": [
+            "0x + 3y = 6",
+            "สัมประสิทธิ์คือ 0,3"
+          ],
+          "answer": "[0 3 ∣ 6]"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "แก้ x + y = 7 และ x − y = 1",
+          "hint": "บวกสองแถว",
+          "solution": [
+            "2x = 8 ⇒ x = 4",
+            "y = 7 − 4 = 3"
+          ],
+          "answer": "(4,3)"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ค่ารวม 5 แต่สองเท่าของยอดเดียวกันระบุ 11 เป็นไปได้ไหม",
+          "hint": "ลบสองเท่าสมการแรก",
+          "solution": [
+            "2 × 5 = 10",
+            "0 = 11 − 10 = 1 ขัดแย้ง"
+          ],
+          "answer": "ไม่มีคำตอบ"
+        }
+      ],
+      "recap": [
+        "จุด (2,3) ในรูปทำให้ทั้งสองสมการจริง",
+        "นับตัวแปรอิสระหลังตัดกรณีขัดแย้งแล้ว"
+      ],
+      "exitCheck": [
+        {
+          "question": "[2 0 ∣ 8] หมายความว่าอะไร",
+          "hint": "เรียง x,y",
+          "solution": "2x + 0y = 8",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "แถว [0 −2 ∣ 6] ให้ y เท่าไร",
+          "hint": "หารด้วย −2",
+          "solution": "y = 6/(−2) = −3",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ถ้ามีตัวแปร 3 ตัวและตัวนำในส่วนสัมประสิทธิ์ 2 ตัว ระบบสอดคล้องกัน มีกี่คำตอบ",
+          "hint": "นับตัวแปรอิสระ",
+          "solution": "3 − 2 = 1 ตัวแปรอิสระ จึงมีไม่จำกัด",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "2 + 3 = 5, 2×2 − 3 = 1"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "2(5 − t) + 2t = 10"
+        },
+        {
+          "item": "ตรวจแบบฝึกอีกทาง",
+          "method": "ตรวจ (4,3) ด้วย 4 + 3 = 7 และ 4 − 3 = 1"
+        }
+      ],
+      "visual": {
+        "axes": "แกน x,y เป็นค่าตัวแปรไร้หน่วย",
+        "controls": "ปรับ c ทางขวาของสมการที่สอง",
+        "predict": "ถ้า c เพิ่มจาก 1 เป็น 4 จุดตัดจะย้ายไปไหน",
+        "observe": "บวกสมการได้ 3x = 9 จุดใหม่คือ (3,2)",
+        "alt": "เส้นลาดลง x + y = 5 กับเส้นลาดขึ้น 2x − y = 1 ตัดกันที่ (2,3)"
+      }
+    },
+    "en": {
+      "title": "Systems of linear equations",
+      "subtitle": "Find values satisfying every equation at once.",
+      "hook": "If x + y = 5 and 2x − y = 1, how can we find a single pair satisfying both?",
+      "intuition": [
+        "Each plotted equation is a line. Solutions lie on both. Elimination changes equations while preserving their shared points."
+      ],
+      "prerequisites": [
+        {
+          "question": "If x = 2 and x + y = 5, find y.",
+          "explanation": "y = 5 − 2 = 3"
+        },
+        {
+          "question": "Can equalities be added?",
+          "explanation": "Yes. Equal amounts are added to each side."
+        }
+      ],
+      "glossary": [
+        {
+          "term": "Au = b",
+          "meaning": "A stores coefficients, column u the unknowns, and b the right sides."
+        },
+        {
+          "term": "[A ∣ b], Rᵢ",
+          "meaning": "The augmented array separates right sides with ∣. Rᵢ denotes row i and a slash separates rows."
+        },
+        {
+          "term": "pivot",
+          "meaning": "Leading nonzero entry of a row in echelon form."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Fix the variable order",
+          "body": [
+            "Ordering x then y gives [1 1 ∣ 5 / 2 −1 ∣ 1]. Missing variables take coefficient 0. By columns, x(1,2) + y(1,−1) = (5,1)."
+          ]
+        },
+        {
+          "heading": "Build a staircase",
+          "body": [
+            "Swap rows, multiply a row by a nonzero number, or add a multiple of another row. Each operation is reversible and preserves solutions. Include the right side.",
+            "Choose a pivot and zero out entries below it. For a zero candidate swap in a usable row or skip that column if none exists. Solve the staircase bottom up.",
+            "For reduced row echelon form make every pivot 1 and clear entries above and below it. In the first example divide the bottom echelon row by −3, then subtract it from the top. The result [1 0 ∣ 2 / 0 1 ∣ 3] displays the solution directly."
+          ]
+        },
+        {
+          "heading": "Check consistency first",
+          "body": [
+            "A row equating 0 to a nonzero number means no solution. A consistent system with every variable pivoted has one solution. Any free variable in a consistent real system gives infinitely many.",
+            "For square A with inverse A⁻¹ satisfying A⁻¹A = AA⁻¹ = I, the identity, left multiplication gives u = A⁻¹b. Elimination works without constructing that inverse."
+          ]
+        }
+      ],
+      "outcomes": [
+        "Translate equations into an array.",
+        "Eliminate and back-substitute.",
+        "Classify solution counts."
+      ],
+      "workedExamples": [
+        {
+          "question": "Find the intersection.",
+          "steps": [
+            "R₂ ← R₂ − 2R₁ ⇒ [1 1 ∣ 5 / 0 −3 ∣ −9]",
+            "−3y = −9 ⇒ y = 3 ⇒ x = 5 − 3 = 2"
+          ],
+          "answer": "(2,3)",
+          "check": "2 + 3 = 5, 2×2 − 3 = 1"
+        },
+        {
+          "question": "What if x + y = 5 and 2x + 2y = 10?",
+          "steps": [
+            "Subtract twice the first row to get 0 = 0.",
+            "One constraint remains. Choose y = t and solve for x."
+          ],
+          "answer": "All real t give (x,y) = (5 − t,t).",
+          "check": "2(5 − t) + 2t = 10"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Interpreting a zero row as impossible",
+          "correction": "0 = 0 adds no restriction. 0 = 1 is impossible."
+        },
+        {
+          "mistake": "Updating coefficients alone",
+          "correction": "Apply the operation to the right side as well."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Encode 3y = 6 in x,y order.",
+          "hint": "Fill the x slot.",
+          "solution": [
+            "0x + 3y = 6",
+            "Coefficients are 0,3."
+          ],
+          "answer": "[0 3 ∣ 6]"
+        },
+        {
+          "level": "Calculate",
+          "question": "Solve x + y = 7 and x − y = 1.",
+          "hint": "Add rows.",
+          "solution": [
+            "2x = 8 ⇒ x = 4",
+            "y = 7 − 4 = 3"
+          ],
+          "answer": "(4,3)"
+        },
+        {
+          "level": "Apply",
+          "question": "A total is 5 but twice that total is recorded as 11. Is this possible?",
+          "hint": "Subtract twice the first equation.",
+          "solution": [
+            "2 × 5 = 10",
+            "0 = 11 − 10 = 1 contradicts consistency."
+          ],
+          "answer": "No solution."
+        }
+      ],
+      "recap": [
+        "Point (2,3) satisfies both equations.",
+        "Count free variables after excluding contradictions."
+      ],
+      "exitCheck": [
+        {
+          "question": "Read [2 0 ∣ 8].",
+          "hint": "Use x,y order.",
+          "solution": "2x + 0y = 8",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Find y from [0 −2 ∣ 6].",
+          "hint": "Divide by −2.",
+          "solution": "y = 6/(−2) = −3",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "A consistent system has 3 variables and 2 coefficient pivots. How many solutions?",
+          "hint": "Count free variables.",
+          "solution": "3 − 2 = 1 free variable gives infinitely many.",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "2 + 3 = 5, 2×2 − 3 = 1"
+        },
+        {
+          "item": "Second example check",
+          "method": "2(5 − t) + 2t = 10"
+        },
+        {
+          "item": "Independent practice check",
+          "method": "Check (4,3) using 4 + 3 = 7 and 4 − 3 = 1."
+        }
+      ],
+      "visual": {
+        "axes": "Unitless x,y unknowns.",
+        "controls": "Vary right side c in the second equation.",
+        "predict": "Where does the intersection move as c rises from 1 to 4?",
+        "observe": "Addition gives 3x = 9. The new point is (3,2).",
+        "alt": "Descending x + y = 5 and rising 2x − y = 1 meet at (2,3)."
+      }
+    }
+  }
+]

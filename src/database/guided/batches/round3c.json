@@ -1,0 +1,1671 @@
+[
+  {
+    "id": "orthogonal",
+    "subjectId": "linear-algebra",
+    "group": null,
+    "number": 11,
+    "level": "Advanced",
+    "sources": [
+      {
+        "title": "Interactive Linear Algebra · Orthogonal Complements",
+        "url": "https://textbooks.math.gatech.edu/ila/orthogonal-complements.html",
+        "scope": "Orthogonal Complements"
+      },
+      {
+        "title": "Interactive Linear Algebra · Orthogonal Projection",
+        "url": "https://textbooks.math.gatech.edu/ila/projections.html",
+        "scope": "Orthogonal Projection"
+      },
+      {
+        "title": "Interactive Linear Algebra · Orthogonal Sets",
+        "url": "https://textbooks.math.gatech.edu/ila/orthogonal-sets.html",
+        "scope": "Orthogonal Sets"
+      },
+      {
+        "title": "Interactive Linear Algebra · The Method of Least Squares",
+        "url": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+        "scope": "The Method of Least Squares"
+      },
+      {
+        "title": "MIT 18.065 · Least squares",
+        "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/resources/lecture-9-four-ways-to-solve-least-squares-problems/",
+        "scope": "MIT 18.065 · Least squares"
+      }
+    ],
+    "visualSpec": {
+      "type": "projection",
+      "formula": "p = a(aᵀb)/(aᵀa)",
+      "x": [
+        -1,
+        5
+      ],
+      "y": [
+        -1,
+        5
+      ],
+      "controls": [
+        {
+          "symbol": "bx",
+          "min": 0,
+          "max": 4,
+          "step": 1,
+          "initial": 3
+        },
+        {
+          "symbol": "by",
+          "min": 0,
+          "max": 4,
+          "step": 1,
+          "initial": 1
+        }
+      ],
+      "points": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"270\" y=\"32\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">b = p + r</text><line x1=\"39\" y1=\"327\" x2=\"39\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"39\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-1</text><line x1=\"84\" y1=\"327\" x2=\"84\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"129\" y1=\"327\" x2=\"129\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"129\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"174\" y1=\"327\" x2=\"174\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"174\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"219\" y1=\"327\" x2=\"219\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"219\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"264\" y1=\"327\" x2=\"264\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"264\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">4</text><line x1=\"309\" y1=\"327\" x2=\"309\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"309\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">5</text><line x1=\"39\" y1=\"327\" x2=\"309\" y2=\"327\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"331\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-1</text><line x1=\"39\" y1=\"282\" x2=\"309\" y2=\"282\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"39\" y1=\"237\" x2=\"309\" y2=\"237\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"241\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"39\" y1=\"192\" x2=\"309\" y2=\"192\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"196\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"39\" y1=\"147\" x2=\"309\" y2=\"147\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"151\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"39\" y1=\"102\" x2=\"309\" y2=\"102\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"106\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">4</text><line x1=\"39\" y1=\"57\" x2=\"309\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"61\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">5</text><line x1=\"39\" y1=\"282\" x2=\"309\" y2=\"282\" stroke=\"#738898\" stroke-width=\"1.6\" /><line x1=\"84\" y1=\"327\" x2=\"84\" y2=\"57\" stroke=\"#738898\" stroke-width=\"1.6\" /><text x=\"321\" y=\"287\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x</text><text x=\"84\" y=\"48\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y</text><rect x=\"339\" y=\"62\" width=\"192\" height=\"262\" rx=\"12\" fill=\"#edf3f8\"/><line x1=\"39\" y1=\"327\" x2=\"309\" y2=\"57\" stroke=\"#1663ac\" stroke-width=\"2\" /><line x1=\"84\" y1=\"282\" x2=\"219\" y2=\"237\" stroke=\"#1663ac\" stroke-width=\"3.3\" /><path fill=\"#1663ac\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(219 237) rotate(-18.43494882292201)\"/><line x1=\"84\" y1=\"282\" x2=\"174\" y2=\"192\" stroke=\"#007768\" stroke-width=\"3.3\" /><path fill=\"#007768\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(174 192) rotate(-45)\"/><line x1=\"174\" y1=\"192\" x2=\"219\" y2=\"237\" stroke=\"#b44518\" stroke-width=\"3.3\" stroke-dasharray=\"6 3\"/><circle cx=\"219\" cy=\"237\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#1663ac\"/><line x1=\"163.65\" y1=\"202.35\" x2=\"174\" y2=\"212.7\" stroke=\"#b44518\" stroke-width=\"1.6\" /><line x1=\"174\" y1=\"212.7\" x2=\"184.35\" y2=\"202.35\" stroke=\"#b44518\" stroke-width=\"1.6\" /><line x1=\"356\" y1=\"91\" x2=\"382\" y2=\"91\" stroke=\"#1663ac\" stroke-width=\"4\" /><text x=\"356\" y=\"112\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"start\">b = (3, 1)</text><line x1=\"356\" y1=\"152\" x2=\"382\" y2=\"152\" stroke=\"#007768\" stroke-width=\"4\" /><text x=\"356\" y=\"173\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"start\">p = (2, 2)</text><line x1=\"356\" y1=\"213\" x2=\"382\" y2=\"213\" stroke=\"#b44518\" stroke-width=\"4\" /><text x=\"356\" y=\"234\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"start\">r = (1, −1)</text><text x=\"435\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">p · r = 0</text></svg>"
+    },
+    "th": {
+      "title": "การฉายตั้งฉากและกำลังสองน้อยที่สุด",
+      "subtitle": "หาคำตอบที่ใกล้ที่สุดเมื่อข้อมูลไม่ลงตัว",
+      "hook": "ถ้าระบบยอมให้ผลลัพธ์อยู่บนเส้น y = x แต่เซนเซอร์อ่านได้ b = (3,1) ควรเลือกจุดใดบนเส้น",
+      "intuition": [
+        "จากจุดนอกเส้น ทางที่สั้นที่สุดคือแนวตั้งฉาก หากเลื่อนเท้าฉากไปตามเส้นจะเพิ่มอีกขาหนึ่งของสามเหลี่ยมมุมฉาก ทำให้ระยะเพิ่ม"
+      ],
+      "prerequisites": [
+        {
+          "question": "ดอต (1,1) กับ (1,−1) เท่าไร",
+          "explanation": "1 − 1 = 0 จึงตั้งฉาก"
+        },
+        {
+          "question": "ทำไมใช้กำลังสองของระยะ",
+          "explanation": "ระยะไม่ติดลบ ยิ่งใกล้กำลังสองยิ่งน้อย และไม่มีรากให้จัดรูป"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "p, r, ⟂",
+          "meaning": "จุดฉาย p ค่าคลาดเคลื่อน r = b − p และเครื่องหมายตั้งฉาก"
+        },
+        {
+          "term": "Aᵀ, Col(A), N(A)",
+          "meaning": "ทรานสโพส ปริภูมิคอลัมน์ และนัลสเปซของ A"
+        },
+        {
+          "term": "Q, R, I",
+          "meaning": "Q มีคอลัมน์ตั้งฉากยาวหนึ่ง R เป็นเมทริกซ์สามเหลี่ยมบน I คือเอกลักษณ์"
+        }
+      ],
+      "model": [
+        {
+          "heading": "บังคับให้ส่วนที่เหลือตั้งฉาก",
+          "body": [
+            "บนเส้นผ่านศูนย์ทิศ a ≠ 0 ให้ p = ca เงื่อนไข aᵀ(b − ca) = 0 ให้ c = (aᵀb)/(aᵀa) ตัวส่วนคือความยาวกำลังสอง จึงใช้ได้แม้ a ไม่ใช่เวกเตอร์หนึ่งหน่วย",
+            "จุดอื่นบนเส้นเขียนเป็น p + da เมื่อ d เป็นจำนวนจริง ระยะกำลังสองจาก b เท่ากับ ‖r‖² + d²‖a‖² เพราะดอตไขว้เป็นศูนย์ จึงต่ำสุดเมื่อ d = 0"
+          ]
+        },
+        {
+          "heading": "ตั้งฉากทุกคอลัมน์",
+          "body": [
+            "โดยทั่วไปหา x̂ ที่ทำให้ ‖b − Ax̂‖² ต่ำสุด จุดฉายคือ Ax̂ และ Aᵀ(b − Ax̂) = 0 ย้ายข้างได้สมการปกติ AᵀAx̂ = Aᵀb ถ้าคอลัมน์อิสระคำตอบเดียว ถ้าพึ่งพากันจุดฉายยังคงเดียวแต่น้ำหนักอาจมีหลายชุด",
+            "จึงเห็นคู่ปริภูมิตั้งฉาก Col(A) กับ N(Aᵀ) ในฝั่งผลลัพธ์ และ Col(Aᵀ) กับ N(A) ในฝั่งข้อมูลเข้า"
+          ]
+        },
+        {
+          "heading": "หักส่วนที่ซ้ำออก",
+          "body": [
+            "แกรม–ชมิดต์เริ่ม q₁ = a₁/‖a₁‖ จากคอลัมน์แรก คอลัมน์ถัดมาลบภาพฉายบน q ทุกตัวก่อนหน้าแล้วหารด้วยขนาด ถ้าเหลือศูนย์แปลว่าไม่ได้ทิศใหม่",
+            "เมื่อคอลัมน์อิสระ เขียน A = QR โดย QᵀQ = I ได้ภาพฉาย QQᵀb แล้วแก้ Rx̂ = Qᵀb จากล่างขึ้นบน ช่วยหลีกเลี่ยงการสร้าง AᵀA ซึ่งอาจขยายผลความคลาดเคลื่อนเชิงตัวเลข",
+            "ตัวอย่างคอลัมน์ (1,0) กับ (2,3) ให้ q₁ = (1,0) หักภาพฉาย (2,0) ออกจากคอลัมน์หลังได้ (0,3) จึงได้ q₂ = (0,1) เก็บน้ำหนักตามคอลัมน์ได้ R = [1 2 / 0 3] โดย / แบ่งแถว"
+          ]
+        }
+      ],
+      "outcomes": [
+        "ฉายลงบนเส้น",
+        "สร้างสมการกำลังสองน้อยที่สุด",
+        "สร้างฐานตั้งฉากและใช้ QR"
+      ],
+      "workedExamples": [
+        {
+          "question": "ฉาย b = (3,1) ลงแนว a = (1,1)",
+          "steps": [
+            "c = (3 + 1)/(1 + 1) = 2",
+            "p = 2a, r = b − p"
+          ],
+          "answer": "p = (2,2), r = (1,−1)",
+          "check": "p + r = (3,1), aᵀr = 1 − 1 = 0"
+        },
+        {
+          "question": "ฟิตเส้น y = c + mx ให้ข้อมูล (−1,1), (0,2), (1,6)",
+          "steps": [
+            "คอลัมน์ค่าคงตัว (1,1,1) ตั้งฉากกับ (−1,0,1) เพราะค่า x รวมเป็นศูนย์",
+            "แต่ละน้ำหนักจึงหาแยกกัน c = (1 + 2 + 6)/3 = 3 และ m = (−1 + 6)/2 = 2.5"
+          ],
+          "answer": "y = 3 + 2.5x",
+          "check": "ค่าคลาดเคลื่อน (0.5,−1,0.5) รวมได้ 0 และดอตกับคอลัมน์ x ได้ 0"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้ดอตเป็นภาพฉายทันที",
+          "correction": "ดอตเป็นสเกลาร์ ต้องปรับขนาดและคูณทิศ"
+        },
+        {
+          "mistake": "ใช้สูตรผกผันกับคอลัมน์ซ้ำ",
+          "correction": "AᵀA อาจเอกฐาน ใช้ฐานอิสระหรือ SVD"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "ถ้า b ตั้งฉากกับ a ภาพฉายอยู่ไหน",
+          "hint": "ดูตัวเศษ",
+          "solution": [
+            "aᵀb = 0",
+            "c = 0 ⇒ p = 0"
+          ],
+          "answer": "จุดกำเนิด"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ฉาย (4,2) ลงแนว (2,0)",
+          "hint": "หารด้วยขนาดกำลังสอง",
+          "solution": [
+            "c = 8/4 = 2",
+            "2(2,0) = (4,0)"
+          ],
+          "answer": "(4,0)"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ค่าคงตัวใดฟิตข้อมูล 2,4,9 ได้ดีที่สุดแบบกำลังสอง",
+          "hint": "ใช้คอลัมน์หนึ่งล้วน",
+          "solution": [
+            "3c = 2 + 4 + 9",
+            "c = 15/3 = 5"
+          ],
+          "answer": "5"
+        }
+      ],
+      "recap": [
+        "เท้าฉาก (2,2) ทำให้ผลรวมกำลังสองต่ำสุด",
+        "การฉายลงหลายทิศต้องตรวจทุกคอลัมน์"
+      ],
+      "exitCheck": [
+        {
+          "question": "ฉาย (1,2) ลงแกน y",
+          "hint": "ตัดส่วนแนวนอน",
+          "solution": "(0,2)",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "เงื่อนไขของ r ที่ดีที่สุดคืออะไร",
+          "hint": "ดอตกับทุกคอลัมน์",
+          "solution": "Aᵀr = 0",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ถ้า q₁ = (1,0) และ a₂ = (2,3) หา q₂",
+          "hint": "หักภาพฉายก่อน",
+          "solution": "(2,3) − (2,0) = (0,3) ⇒ q₂ = (0,1)",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "p + r = (3,1), aᵀr = 1 − 1 = 0"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "ค่าคลาดเคลื่อน (0.5,−1,0.5) รวมได้ 0 และดอตกับคอลัมน์ x ได้ 0"
+        },
+        {
+          "item": "ตรวจแบบฝึกอีกทาง",
+          "method": "ผลต่างจาก 5 คือ −3,−1,4 รวมได้ 0"
+        }
+      ],
+      "visual": {
+        "axes": "พิกัด x,y ไร้หน่วย",
+        "controls": "ลาก b แล้วให้ p อยู่บนเส้น y = x",
+        "predict": "ถ้า b อยู่บนเส้นแล้วจะเหลืออะไร",
+        "observe": "r = 0 เพราะ p = b",
+        "alt": "เส้นประจาก (2,2) ถึง (3,1) ตั้งฉากกับเส้น y = x"
+      }
+    },
+    "en": {
+      "title": "Orthogonal projection and least squares",
+      "subtitle": "Find the nearest fit when the measurements disagree.",
+      "hook": "The model only permits outputs on y = x but the sensor reads b = (3,1). Which point on the line fits best?",
+      "intuition": [
+        "The shortest route from a point to a line is perpendicular. Sliding the foot along the line adds another leg to a right triangle and increases the distance."
+      ],
+      "prerequisites": [
+        {
+          "question": "Dot (1,1) with (1,−1).",
+          "explanation": "1 − 1 = 0, so they are perpendicular."
+        },
+        {
+          "question": "Why minimize squared distance?",
+          "explanation": "Distance is nonnegative, so the same point minimizes its square without a radical."
+        }
+      ],
+      "glossary": [
+        {
+          "term": "p, r, ⟂",
+          "meaning": "Projection p, residual r = b − p and perpendicular symbol."
+        },
+        {
+          "term": "Aᵀ, Col(A), N(A)",
+          "meaning": "Transpose, column space and null space of A."
+        },
+        {
+          "term": "Q, R, I",
+          "meaning": "Q has orthonormal columns. R is upper triangular and I is identity."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Make the remainder perpendicular",
+          "body": [
+            "For a line through zero along a ≠ 0 set p = ca. The condition aᵀ(b − ca) = 0 gives c = (aᵀb)/(aᵀa). The denominator is squared length, so a need not have unit length.",
+            "Any other line point is p + da for real d. Its squared distance from b is ‖r‖² + d²‖a‖² since the cross term vanishes. The minimum occurs at d = 0."
+          ]
+        },
+        {
+          "heading": "Be perpendicular to every column",
+          "body": [
+            "Minimize ‖b − Ax̂‖². The projection is Ax̂ and Aᵀ(b − Ax̂) = 0, giving normal equations AᵀAx̂ = Aᵀb. Independent columns give unique weights. Dependent columns may give multiple weights for the same unique projection.",
+            "This gives the orthogonal complement pairs Col(A) and N(Aᵀ) in output space, and Col(Aᵀ) and N(A) in input space."
+          ]
+        },
+        {
+          "heading": "Subtract shared components",
+          "body": [
+            "Gram–Schmidt starts with q₁ = a₁/‖a₁‖. For the next column subtract projections onto all earlier q vectors, then normalize. A zero remainder adds no direction.",
+            "For independent columns write A = QR with QᵀQ = I. Project by QQᵀb and solve Rx̂ = Qᵀb bottom up. This avoids forming AᵀA, which can amplify numerical conditioning problems.",
+            "For columns (1,0) and (2,3), take q₁ = (1,0). Subtract the projection (2,0) from the second column to obtain (0,3), hence q₂ = (0,1). Collect the weights in R = [1 2 / 0 3], with slash separating rows."
+          ]
+        }
+      ],
+      "outcomes": [
+        "Project onto a line.",
+        "Set up least squares.",
+        "Construct an orthonormal basis and use QR."
+      ],
+      "workedExamples": [
+        {
+          "question": "Project b = (3,1) onto a = (1,1).",
+          "steps": [
+            "c = (3 + 1)/(1 + 1) = 2",
+            "p = 2a, r = b − p"
+          ],
+          "answer": "p = (2,2), r = (1,−1)",
+          "check": "p + r = (3,1), aᵀr = 1 − 1 = 0"
+        },
+        {
+          "question": "Fit y = c + mx to (−1,1), (0,2), (1,6).",
+          "steps": [
+            "The constant column (1,1,1) is perpendicular to (−1,0,1) because x sums to zero.",
+            "Compute weights independently. c = (1 + 2 + 6)/3 = 3 and m = (−1 + 6)/2 = 2.5."
+          ],
+          "answer": "y = 3 + 2.5x",
+          "check": "Residuals (0.5,−1,0.5) sum to 0 and dot with column x to give 0."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Treating a dot product as a projected vector",
+          "correction": "The dot is scalar. Normalize the weight and multiply by the direction."
+        },
+        {
+          "mistake": "Inverting with duplicate columns",
+          "correction": "AᵀA can be singular. Use an independent basis or SVD."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Where does b project if perpendicular to a?",
+          "hint": "Inspect the numerator.",
+          "solution": [
+            "aᵀb = 0",
+            "c = 0 ⇒ p = 0"
+          ],
+          "answer": "The origin."
+        },
+        {
+          "level": "Calculate",
+          "question": "Project (4,2) onto (2,0).",
+          "hint": "Divide by squared length.",
+          "solution": [
+            "c = 8/4 = 2",
+            "2(2,0) = (4,0)"
+          ],
+          "answer": "(4,0)"
+        },
+        {
+          "level": "Apply",
+          "question": "Which constant best fits 2,4,9 by least squares?",
+          "hint": "Use a column of ones.",
+          "solution": [
+            "3c = 2 + 4 + 9",
+            "c = 15/3 = 5"
+          ],
+          "answer": "5"
+        }
+      ],
+      "recap": [
+        "The perpendicular foot (2,2) minimizes squared error.",
+        "For a subspace check the residual against every column."
+      ],
+      "exitCheck": [
+        {
+          "question": "Project (1,2) onto the y-axis.",
+          "hint": "Remove horizontal motion.",
+          "solution": "(0,2)",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "What must the optimal residual satisfy?",
+          "hint": "Dot with all columns.",
+          "solution": "Aᵀr = 0",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Given q₁ = (1,0) and a₂ = (2,3), find q₂.",
+          "hint": "Remove the projection.",
+          "solution": "(2,3) − (2,0) = (0,3) ⇒ q₂ = (0,1)",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "p + r = (3,1), aᵀr = 1 − 1 = 0"
+        },
+        {
+          "item": "Second example check",
+          "method": "Residuals (0.5,−1,0.5) sum to 0 and dot with column x to give 0."
+        },
+        {
+          "item": "Independent practice check",
+          "method": "Residuals from 5 are −3,−1,4 and sum to 0."
+        }
+      ],
+      "visual": {
+        "axes": "Unitless x,y.",
+        "controls": "Drag b with p constrained to y = x.",
+        "predict": "What remains when b lies on the line?",
+        "observe": "r = 0 because p = b.",
+        "alt": "A dashed line from (2,2) to (3,1) is perpendicular to y = x."
+      }
+    }
+  },
+  {
+    "id": "symmetric-matrices",
+    "subjectId": "linear-algebra",
+    "group": null,
+    "number": 12,
+    "level": "Advanced",
+    "sources": [
+      {
+        "title": "Interactive Linear Algebra · Eigenvalues and Eigenvectors",
+        "url": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+        "scope": "Eigenvalues and Eigenvectors"
+      },
+      {
+        "title": "Interactive Linear Algebra · Orthogonal Sets",
+        "url": "https://textbooks.math.gatech.edu/ila/orthogonal-sets.html",
+        "scope": "Orthogonal Sets"
+      },
+      {
+        "title": "MIT ES.1803 · Symmetric matrices",
+        "url": "https://live.ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/mites_1803_s24_symmetric_matrices.pdf#page=1",
+        "scope": "MIT ES.1803 · Symmetric matrices"
+      }
+    ],
+    "visualSpec": {
+      "type": "spectral",
+      "formula": "S = [2 1 / 1 2]",
+      "x": [
+        -2,
+        3
+      ],
+      "y": [
+        -2,
+        3
+      ],
+      "controls": [
+        {
+          "symbol": "x",
+          "min": -1,
+          "max": 1,
+          "step": 0.5,
+          "initial": 1
+        },
+        {
+          "symbol": "y",
+          "min": -1,
+          "max": 1,
+          "step": 0.5,
+          "initial": 0
+        }
+      ],
+      "points": [
+        [
+          1,
+          0
+        ],
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          -0.5
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"270\" y=\"32\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">Sx = 3p₁ + p₂</text><line x1=\"39\" y1=\"327\" x2=\"39\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"39\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-2</text><line x1=\"93\" y1=\"327\" x2=\"93\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"93\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-1</text><line x1=\"147\" y1=\"327\" x2=\"147\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"201\" y1=\"327\" x2=\"201\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"201\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"255\" y1=\"327\" x2=\"255\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"255\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"309\" y1=\"327\" x2=\"309\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"309\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"39\" y1=\"327\" x2=\"309\" y2=\"327\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"331\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-2</text><line x1=\"39\" y1=\"273\" x2=\"309\" y2=\"273\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"277\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-1</text><line x1=\"39\" y1=\"219\" x2=\"309\" y2=\"219\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"39\" y1=\"165\" x2=\"309\" y2=\"165\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"169\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"39\" y1=\"111\" x2=\"309\" y2=\"111\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"115\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"39\" y1=\"57\" x2=\"309\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"61\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"39\" y1=\"219\" x2=\"309\" y2=\"219\" stroke=\"#738898\" stroke-width=\"1.6\" /><line x1=\"147\" y1=\"327\" x2=\"147\" y2=\"57\" stroke=\"#738898\" stroke-width=\"1.6\" /><text x=\"321\" y=\"224\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x</text><text x=\"147\" y=\"48\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y</text><rect x=\"339\" y=\"62\" width=\"192\" height=\"262\" rx=\"12\" fill=\"#edf3f8\"/><line x1=\"39\" y1=\"327\" x2=\"309\" y2=\"57\" stroke=\"#007768\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><line x1=\"39\" y1=\"111\" x2=\"255\" y2=\"327\" stroke=\"#1663ac\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><line x1=\"147\" y1=\"219\" x2=\"174\" y2=\"246\" stroke=\"#1663ac\" stroke-width=\"3.3\" /><path fill=\"#1663ac\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(174 246) rotate(45)\"/><line x1=\"147\" y1=\"219\" x2=\"228\" y2=\"138\" stroke=\"#007768\" stroke-width=\"3.3\" /><path fill=\"#007768\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(228 138) rotate(-45)\"/><circle cx=\"174\" cy=\"192\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#007768\"/><line x1=\"228\" y1=\"138\" x2=\"255\" y2=\"165\" stroke=\"#1663ac\" stroke-width=\"3.3\" /><path fill=\"#1663ac\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(255 165) rotate(45)\"/><line x1=\"147\" y1=\"219\" x2=\"255\" y2=\"165\" stroke=\"#b44518\" stroke-width=\"3.3\" /><path fill=\"#b44518\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(255 165) rotate(-26.56505117707799)\"/><circle cx=\"201\" cy=\"219\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#17334b\"/><line x1=\"356\" y1=\"91\" x2=\"382\" y2=\"91\" stroke=\"#1663ac\" stroke-width=\"4\" /><text x=\"356\" y=\"112\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"start\">p₂ = (0.5, −0.5)</text><line x1=\"356\" y1=\"152\" x2=\"382\" y2=\"152\" stroke=\"#007768\" stroke-width=\"4\" /><text x=\"356\" y=\"173\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"start\">3p₁ = (1.5, 1.5)</text><line x1=\"356\" y1=\"213\" x2=\"382\" y2=\"213\" stroke=\"#b44518\" stroke-width=\"4\" /><text x=\"356\" y=\"234\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"start\">Sx = (2, 1)</text><text x=\"435\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x = (1, 0)</text></svg>"
+    },
+    "th": {
+      "title": "เมทริกซ์สมมาตรและทฤษฎีบทสเปกตรัม",
+      "subtitle": "แยกเวกเตอร์ตามแกนตั้งฉากแล้วคูณน้ำหนักแยกกัน",
+      "hook": "เหตุใดเราจึงย้อนการเปลี่ยนฐานของเมทริกซ์สมมาตรจริงด้วยทรานสโพสได้เมื่อเลือกฐานเหมาะสม",
+      "intuition": [
+        "ลองฉายเงาของลูกศรลงบนแกนตั้งฉากสองแนว ถ้าทั้งสองเป็นแนวเฉพาะ เมทริกซ์เปลี่ยนขนาดของเงาแต่ละส่วนได้โดยไม่ต้องผสมข้ามแกน"
+      ],
+      "prerequisites": [
+        {
+          "question": "[2 1 / 1 2] สมมาตรไหม เมื่อ / แบ่งแถว",
+          "explanation": "ใช่ สลับแถวกับคอลัมน์แล้วยังเท่าเดิม"
+        },
+        {
+          "question": "ทำให้ (1,1) ยาวหนึ่งอย่างไร",
+          "explanation": "หารด้วย √(1 + 1) = √2"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "Sᵀ = S",
+          "meaning": "เมทริกซ์จริงจัตุรัสที่สมาชิกสองฝั่งทแยงตรงกัน"
+        },
+        {
+          "term": "Q, qᵢ, Λ",
+          "meaning": "Q มีคอลัมน์ qᵢ เป็นฐานเฉพาะตั้งฉากหนึ่งหน่วย Λ เรียงค่าเฉพาะตามคอลัมน์นั้น"
+        },
+        {
+          "term": "qᵢqᵢᵀ",
+          "meaning": "เมทริกซ์ฉายลงบนแนว qᵢ ที่ยาวหนึ่ง"
+        }
+      ],
+      "model": [
+        {
+          "heading": "เทียบดอตสองทาง",
+          "body": [
+            "เมทริกซ์สมมาตรจริงมีค่าเฉพาะจริงทุกตัว ถ้า Su = λu และ Sv = μv จะได้ λuᵀv = (Su)ᵀv = uᵀSv = μuᵀv เพราะ Sᵀ = S เมื่อ λ ≠ μ จึงได้ uᵀv = 0",
+            "กรณีรากซ้ำ เวกเตอร์ในปริภูมิเฉพาะเดียวกันไม่จำเป็นต้องตั้งฉากเอง ให้เลือกฐานอิสระแล้วทำแกรม–ชมิดต์ในปริภูมินั้น"
+          ]
+        },
+        {
+          "heading": "ทำทุกคอลัมน์ให้ยาวหนึ่ง",
+          "body": [
+            "ทฤษฎีบทสเปกตรัมรับประกันฐานเฉพาะตั้งฉากหนึ่งหน่วยครบทุกมิติสำหรับ S จริงสมมาตร ดังนั้น QᵀQ = I เมื่อ I เป็นเอกลักษณ์ ทำให้ Q⁻¹ = Qᵀ และ S = QΛQᵀ",
+            "ตัวช่วยสำหรับ [a b / b d] ใช้จุดกึ่งกลาง m = (a + d)/2 แล้วค่าเฉพาะคือ m ± √(((a − d)/2)² + b²) ส่วนใต้รากไม่ติดลบ"
+          ]
+        },
+        {
+          "heading": "ฉาย ขยาย แล้วรวม",
+          "body": [
+            "สำหรับข้อมูลเข้า x ส่วนของ x บนแกน i คือ qᵢ(qᵢᵀx) ดังนั้น Sx คือผลรวมของ λᵢqᵢ(qᵢᵀx) ทุกแกน ถ้าต้องการ S ยกกำลังเต็มบวก k ให้เปลี่ยน λᵢ เป็น λᵢᵏ",
+            "ในจำนวนเชิงซ้อนใช้เมทริกซ์เฮอร์มิเชียน H = Hᴴ โดย ᴴ หมายถึงทรานสโพสพร้อมสังยุค ฐานยูนิทารี U ทำให้ H = UΛUᴴ",
+            "เมื่อเปลี่ยนตัวแปร x = Py โดย P ผกผันได้ รูปกำลังสอง xᵀSx กลายเป็น yᵀ(PᵀSP)y กฎความเฉื่อยของซิลเวสเตอร์รับประกันว่าจำนวนค่าเฉพาะบวก ลบ และศูนย์ยังเท่าเดิม แม้ค่าจริงของแต่ละตัวอาจเปลี่ยน"
+          ]
+        }
+      ],
+      "outcomes": [
+        "ตรวจความสมมาตรและความตั้งฉาก",
+        "สร้างการแยกสเปกตรัม",
+        "คำนวณผลจากภาพฉาย"
+      ],
+      "workedExamples": [
+        {
+          "question": "ให้ S = [2 1 / 1 2] สร้าง Q และ Λ",
+          "steps": [
+            "m = 2 จึงได้ 2 ± 1 คือ 3 และ 1",
+            "ตรวจ S(1,1) = (3,3) และ S(1,−1) = (1,−1) แล้วหารทั้งสองแนวด้วย √2"
+          ],
+          "answer": "Q = (1/√2)[1 1 / 1 −1], Λ = diag(3,1)",
+          "check": "ดอตคอลัมน์เป็น 0 แต่ละคอลัมน์ยาว 1 และ SQ = QΛ"
+        },
+        {
+          "question": "จากรูปหา Sx เมื่อ x = (1,0)",
+          "steps": [
+            "ภาพฉายสองส่วนคือ (0.5,0.5) และ (0.5,−0.5)",
+            "3(0.5,0.5) + 1(0.5,−0.5) = (2,1)"
+          ],
+          "answer": "(2,1)",
+          "check": "ตรงกับคอลัมน์แรกของ S เพราะ x เป็นเวกเตอร์ฐานแรก"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "คิดว่าสมมาตรต้องมีค่าเฉพาะบวก",
+          "correction": "diag(1,−1) สมมาตรแต่มีค่าลบ"
+        },
+        {
+          "mistake": "ใช้ทรานสโพสแทนผกผันกับฐานที่ยังไม่ปรับขนาด",
+          "correction": "ต้องตรวจ QᵀQ = I"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "[1 2 / 0 1] สมมาตรไหม",
+          "hint": "ดูคู่นอกทแยง",
+          "solution": [
+            "สมาชิกบนขวา 2 ล่างซ้าย 0",
+            "2 ≠ 0"
+          ],
+          "answer": "ไม่"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "หา λ ของ [4 1 / 1 4]",
+          "hint": "ใช้จุดกึ่งกลาง",
+          "solution": [
+            "m = 4, √(0² + 1²) = 1",
+            "4 ± 1 = 5, 3"
+          ],
+          "answer": "5, 3"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "ใช้ S ในรูปหา S²(1,0)",
+          "hint": "ยกกำลังน้ำหนัก",
+          "solution": [
+            "3² = 9, 1² = 1",
+            "9(0.5,0.5) + (0.5,−0.5) = (5,4)"
+          ],
+          "answer": "(5,4)"
+        }
+      ],
+      "recap": [
+        "ทรานสโพสย้อนฐานได้เพราะเลือกฐานตั้งฉากหนึ่งหน่วยครบ",
+        "แต่ละค่าเฉพาะปรับเฉพาะภาพฉายของตัวเอง"
+      ],
+      "exitCheck": [
+        {
+          "question": "ค่าเฉพาะต่างกันของ S สมมาตรจริงให้เวกเตอร์สัมพันธ์กันอย่างไร",
+          "hint": "พิจารณา (λ − μ)uᵀv",
+          "solution": "ดอตเป็น 0 จึงตั้งฉาก",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "ถ้า Q มีฐานตั้งฉากหนึ่งหน่วยครบ Q⁻¹ คืออะไร",
+          "hint": "ใช้ QᵀQ = I",
+          "solution": "Qᵀ",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ฉาย (1,−1) ลงบนแนว (1,1) ได้อะไร",
+          "hint": "หาดอต",
+          "solution": "1 − 1 = 0 ⇒ (0,0)",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "ดอตคอลัมน์เป็น 0 แต่ละคอลัมน์ยาว 1 และ SQ = QΛ"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "ตรงกับคอลัมน์แรกของ S เพราะ x เป็นเวกเตอร์ฐานแรก"
+        },
+        {
+          "item": "ตรวจแบบฝึกอีกทาง",
+          "method": "คูณตรง S(2,1) = (5,4)"
+        }
+      ],
+      "visual": {
+        "axes": "พิกัด x,y ไร้หน่วย",
+        "controls": "ปรับจุดเข้าแล้วแสดงภาพฉายและผลรวมหลังขยาย",
+        "predict": "ถ้าป้อนแนว (1,−1) ส่วนใดหายไป",
+        "observe": "ส่วนบนแนว (1,1) เป็นศูนย์",
+        "alt": "ลูกศรเข้า (1,0) แยกตามแนวทแยงแล้วรวมใหม่เป็น (2,1)"
+      }
+    },
+    "en": {
+      "title": "Symmetric matrices and the spectral theorem",
+      "subtitle": "Split a vector along perpendicular axes and scale the pieces independently.",
+      "hook": "Why can a transpose undo the basis change for a real symmetric matrix with the right basis?",
+      "intuition": [
+        "Project an arrow onto two perpendicular axes. When both are eigendirections, the matrix scales each shadow without mixing axes."
+      ],
+      "prerequisites": [
+        {
+          "question": "Is [2 1 / 1 2] symmetric, with slash separating rows?",
+          "explanation": "Yes. Exchanging rows and columns preserves it."
+        },
+        {
+          "question": "Normalize (1,1).",
+          "explanation": "Divide by √(1 + 1) = √2."
+        }
+      ],
+      "glossary": [
+        {
+          "term": "Sᵀ = S",
+          "meaning": "Real square matrix with mirrored entries across the diagonal."
+        },
+        {
+          "term": "Q, qᵢ, Λ",
+          "meaning": "Columns qᵢ of Q form an orthonormal eigenbasis. Λ orders eigenvalues accordingly."
+        },
+        {
+          "term": "qᵢqᵢᵀ",
+          "meaning": "Projection matrix onto unit direction qᵢ."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Compare two dot products",
+          "body": [
+            "Real symmetric matrices have real eigenvalues. Given Su = λu and Sv = μv, symmetry gives λuᵀv = (Su)ᵀv = uᵀSv = μuᵀv. Thus λ ≠ μ forces uᵀv = 0.",
+            "For repeated roots, vectors inside one eigenspace need not already be perpendicular. Choose a basis and apply Gram–Schmidt within that space."
+          ]
+        },
+        {
+          "heading": "Normalize every column",
+          "body": [
+            "The spectral theorem guarantees a complete orthonormal eigenbasis for real symmetric S. Then QᵀQ = I, the identity, so Q⁻¹ = Qᵀ and S = QΛQᵀ.",
+            "For [a b / b d] take midpoint m = (a + d)/2. Eigenvalues are m ± √(((a − d)/2)² + b²), with nonnegative radicand."
+          ]
+        },
+        {
+          "heading": "Project, scale and add",
+          "body": [
+            "For input x its component on axis i is qᵢ(qᵢᵀx). Add λᵢqᵢ(qᵢᵀx) across axes for Sx. For positive integer power k replace λᵢ by λᵢᵏ.",
+            "Over complex numbers use Hermitian H = Hᴴ, where ᴴ means conjugate transpose. A unitary basis U gives H = UΛUᴴ.",
+            "Under x = Py with invertible P, the quadratic form xᵀSx becomes yᵀ(PᵀSP)y. Sylvester’s law of inertia preserves counts of positive, negative and zero eigenvalues, though the individual values may change."
+          ]
+        }
+      ],
+      "outcomes": [
+        "Check symmetry and orthogonality.",
+        "Construct the spectral decomposition.",
+        "Compute outputs from projections."
+      ],
+      "workedExamples": [
+        {
+          "question": "Construct Q and Λ for S = [2 1 / 1 2].",
+          "steps": [
+            "m = 2 gives 2 ± 1, namely 3 and 1.",
+            "Check S(1,1) = (3,3) and S(1,−1) = (1,−1). Divide both directions by √2."
+          ],
+          "answer": "Q = (1/√2)[1 1 / 1 −1], Λ = diag(3,1)",
+          "check": "Column dot product is 0, each column has length 1 and SQ = QΛ."
+        },
+        {
+          "question": "Use the figure to find Sx for x = (1,0).",
+          "steps": [
+            "The projections are (0.5,0.5) and (0.5,−0.5).",
+            "3(0.5,0.5) + 1(0.5,−0.5) = (2,1)"
+          ],
+          "answer": "(2,1)",
+          "check": "This equals the first column of S because x is the first basis vector."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Assuming symmetry implies positive eigenvalues",
+          "correction": "diag(1,−1) is symmetric with a negative eigenvalue."
+        },
+        {
+          "mistake": "Using transpose as inverse before normalizing",
+          "correction": "Verify QᵀQ = I."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Is [1 2 / 0 1] symmetric?",
+          "hint": "Inspect mirrored entries.",
+          "solution": [
+            "Top right 2 and bottom left 0.",
+            "2 ≠ 0"
+          ],
+          "answer": "No."
+        },
+        {
+          "level": "Calculate",
+          "question": "Find λ for [4 1 / 1 4].",
+          "hint": "Use the midpoint.",
+          "solution": [
+            "m = 4, √(0² + 1²) = 1",
+            "4 ± 1 = 5, 3"
+          ],
+          "answer": "5, 3"
+        },
+        {
+          "level": "Apply",
+          "question": "Use the illustrated S to find S²(1,0).",
+          "hint": "Square the scales.",
+          "solution": [
+            "3² = 9, 1² = 1",
+            "9(0.5,0.5) + (0.5,−0.5) = (5,4)"
+          ],
+          "answer": "(5,4)"
+        }
+      ],
+      "recap": [
+        "A transpose reverses this change because the basis is complete and orthonormal.",
+        "Each eigenvalue scales its own projection."
+      ],
+      "exitCheck": [
+        {
+          "question": "How do eigenvectors at distinct eigenvalues of real symmetric S relate?",
+          "hint": "Consider (λ − μ)uᵀv.",
+          "solution": "The dot is 0, hence orthogonal.",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "For a full orthonormal basis Q, what is Q⁻¹?",
+          "hint": "Use QᵀQ = I.",
+          "solution": "Qᵀ",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Project (1,−1) onto (1,1).",
+          "hint": "Compute the dot.",
+          "solution": "1 − 1 = 0 ⇒ (0,0)",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "Column dot product is 0, each column has length 1 and SQ = QΛ."
+        },
+        {
+          "item": "Second example check",
+          "method": "This equals the first column of S because x is the first basis vector."
+        },
+        {
+          "item": "Independent practice check",
+          "method": "Direct multiplication S(2,1) = (5,4)."
+        }
+      ],
+      "visual": {
+        "axes": "Unitless x,y.",
+        "controls": "Vary input and show projections and the scaled sum.",
+        "predict": "Which component vanishes for input (1,−1)?",
+        "observe": "The component along (1,1) is zero.",
+        "alt": "Input (1,0) splits along diagonals and recombines to (2,1)."
+      }
+    }
+  },
+  {
+    "id": "positive-definite",
+    "subjectId": "linear-algebra",
+    "group": null,
+    "number": 13,
+    "level": "Advanced",
+    "sources": [
+      {
+        "title": "MIT 6.079 · Numerical linear algebra and Cholesky",
+        "url": "https://ocw.mit.edu/courses/6-079-introduction-to-convex-optimization-fall-2009/079e095540b2e0febfa924595b0d8cbd_MIT6_079F09_lec15.pdf#page=9",
+        "scope": "MIT 6.079 · Numerical linear algebra and Cholesky"
+      },
+      {
+        "title": "MIT 18.06 · Positive definiteness",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/4d876a9159e32543eb0d73b4d4382f4c_MIT18_06S10ZoomNotes.pdf#page=45",
+        "scope": "MIT 18.06 · Positive definiteness"
+      },
+      {
+        "title": "MIT ES.1803 · Symmetric matrices",
+        "url": "https://live.ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/mites_1803_s24_symmetric_matrices.pdf#page=1",
+        "scope": "MIT ES.1803 · Symmetric matrices"
+      }
+    ],
+    "visualSpec": {
+      "type": "quadratic",
+      "formula": "q = 2x² + 2xy + 2y²",
+      "x": [
+        -2,
+        2
+      ],
+      "y": [
+        -2,
+        2
+      ],
+      "controls": [
+        {
+          "symbol": "x",
+          "min": -2,
+          "max": 2,
+          "step": 0.1,
+          "initial": 1
+        },
+        {
+          "symbol": "y",
+          "min": -2,
+          "max": 2,
+          "step": 0.1,
+          "initial": 0
+        }
+      ],
+      "points": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          -1,
+          2
+        ],
+        [
+          1,
+          1,
+          6
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"270\" y=\"32\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">q = 2x² + 2xy + 2y²</text><line x1=\"39\" y1=\"327\" x2=\"39\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"39\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-2</text><line x1=\"106.5\" y1=\"327\" x2=\"106.5\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"106.5\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-1</text><line x1=\"174\" y1=\"327\" x2=\"174\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"241.5\" y1=\"327\" x2=\"241.5\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"241.5\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"309\" y1=\"327\" x2=\"309\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"309\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"39\" y1=\"327\" x2=\"309\" y2=\"327\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"331\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-2</text><line x1=\"39\" y1=\"259.5\" x2=\"309\" y2=\"259.5\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"263.5\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-1</text><line x1=\"39\" y1=\"192\" x2=\"309\" y2=\"192\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"39\" y1=\"124.5\" x2=\"309\" y2=\"124.5\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"128.5\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"39\" y1=\"57\" x2=\"309\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"61\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"39\" y1=\"192\" x2=\"309\" y2=\"192\" stroke=\"#738898\" stroke-width=\"1.6\" /><line x1=\"174\" y1=\"327\" x2=\"174\" y2=\"57\" stroke=\"#738898\" stroke-width=\"1.6\" /><text x=\"321\" y=\"197\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x</text><text x=\"174\" y=\"48\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y</text><text x=\"164\" y=\"206\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><rect x=\"339\" y=\"62\" width=\"192\" height=\"262\" rx=\"12\" fill=\"#edf3f8\"/><ellipse cx=\"174\" cy=\"192\" rx=\"95.45941546018392\" ry=\"55.113519212621505\" transform=\"rotate(45 174 192)\" stroke=\"#1663ac\" stroke-width=\"3\" fill=\"none\"/><ellipse cx=\"174\" cy=\"192\" rx=\"165.34055763786452\" ry=\"95.45941546018392\" transform=\"rotate(45 174 192)\" stroke=\"#007768\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"241.5\" cy=\"124.5\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><circle cx=\"241.5\" cy=\"259.5\" r=\"5.8\" stroke=\"white\" stroke-width=\"2\" fill=\"#b44518\"/><line x1=\"356\" y1=\"91\" x2=\"382\" y2=\"91\" stroke=\"#1663ac\" stroke-width=\"4\" /><text x=\"356\" y=\"112\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"start\">q = 2</text><line x1=\"356\" y1=\"152\" x2=\"382\" y2=\"152\" stroke=\"#007768\" stroke-width=\"4\" /><text x=\"356\" y=\"173\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"start\">q = 6</text><line x1=\"356\" y1=\"213\" x2=\"382\" y2=\"213\" stroke=\"#b44518\" stroke-width=\"4\" /><text x=\"356\" y=\"234\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"start\">(1, 1), (1, −1)</text><text x=\"435\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">q = zᵀSz</text></svg>"
+    },
+    "th": {
+      "title": "เมทริกซ์บวกแน่นอน",
+      "subtitle": "อ่านสมบัติของรูปกำลังสองจากจุดต่ำสุดและเส้นระดับ",
+      "hook": "ทำไมจุด (1,1) กับ (1,−1) ที่ไกลจากศูนย์เท่ากันอาจให้ค่าพลังงานต่างกัน",
+      "intuition": [
+        "นึกถึงชามที่ก้นอยู่ที่ศูนย์ หากทุกการขยับจากศูนย์ทำให้ค่าสูงขึ้นเป็นบวก ชามนี้แทนรูปกำลังสองบวกแน่นอน หากมีแนวราบที่ค่าเป็นศูนย์ต้องแยกออกอีกกรณี"
+      ],
+      "prerequisites": [
+        {
+          "question": "เมทริกซ์สมมาตรหมายความว่าอย่างไร",
+          "explanation": "Sᵀ = S โดย ᵀ คือทรานสโพส"
+        },
+        {
+          "question": "(2x + y)² กระจายได้อะไร",
+          "explanation": "4x² + 4xy + y²"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "z, q(z)",
+          "meaning": "z คือคอลัมน์ (x,y) ในตัวอย่าง q = zᵀSz เป็นจำนวนจริงหนึ่งค่า"
+        },
+        {
+          "term": "S ≻ 0, S ⪰ 0",
+          "meaning": "บวกแน่นอนและบวกกึ่งแน่นอนตามลำดับ พิจารณา S จริงสมมาตร"
+        },
+        {
+          "term": "L, λ",
+          "meaning": "L เป็นเมทริกซ์สามเหลี่ยมล่างของโชเลสกี λ คือค่าเฉพาะ"
+        }
+      ],
+      "model": [
+        {
+          "heading": "คูณจากขวา",
+          "body": [
+            "ให้ S = [a b / b d] โดย / แบ่งแถว หา Sz ก่อนแล้วดอตกับ z ได้ q = ax² + 2bxy + dy² พจน์ผสมมาจากช่องนอกทแยงทั้งสอง",
+            "S ≻ 0 ต้องมี q > 0 ทุก z ≠ 0 ส่วน S ⪰ 0 ต้องมี q ≥ 0 เสมอ ถ้าเจอทั้งค่าบวกและลบเรียกว่าไม่แน่นอน ตัวอย่างติดลบเพียงค่าเดียวตัดทั้งสองเงื่อนไขบวกได้"
+          ]
+        },
+        {
+          "heading": "ตรวจทุกแนวโดยไม่ต้องสุ่ม",
+          "body": [
+            "เมื่อ a > 0 จัด q = a(x + by/a)² + (d − b²/a)y² จึงได้เงื่อนไขบวกแน่นอนสำหรับ 2 × 2 คือ a > 0 และ ad − b² > 0",
+            "ในมิติทั่วไปเกณฑ์ที่สมมูลคือ รูปกำลังสองบวกทุกทิศที่ไม่ศูนย์ ค่าเฉพาะบวกทุกตัว ดีเทอร์มิแนนต์ของบล็อกมุมซ้ายบนทุกขนาดบวก ตัวนำการกำจัดแบบสมมาตรไม่สลับแถวเป็นบวกทุกตัว หรือมี S = LLᵀ โดยทแยง L บวก",
+            "หากทดสอบบวกกึ่งแน่นอนด้วยไมเนอร์ ต้องตรวจไมเนอร์หลักทุกชุดที่เลือกแถวและคอลัมน์ดัชนีเดียวกันว่าไม่ติดลบ ตรวจเฉพาะบล็อกนำไม่พอ",
+            "เกณฑ์เพียงพอที่ตรวจเร็วคือ ทุกช่องทแยงเป็นบวกและมากกว่าผลรวมค่าสัมบูรณ์ของช่องอื่นในแถวเดียวกันอย่างเคร่งครัด สำหรับ S จริงสมมาตร วิธีนี้รับประกันว่าค่าเฉพาะเป็นบวก ถ้าไม่ผ่านให้ตรวจด้วยวิธีอื่นก่อนสรุป"
+          ]
+        },
+        {
+          "heading": "ทำไมตัวประกอบใช้ได้",
+          "body": [
+            "เมื่อ S = LLᵀ จะได้ q = ‖Lᵀz‖² จึงบวกแน่นอนถ้า L ผกผันได้ สำหรับ L = [p 0 / r s] ให้ p = √a, r = b/p และ s = √(d − r²) จากการเทียบสมาชิก",
+            "ในฐานเฉพาะตั้งฉากหนึ่งหน่วย q เป็นผลรวมกำลังสองพิกัดคูณค่าเฉพาะแต่ละแกน สำหรับ S ≻ 0 เส้นระดับ q = 1 เป็นวงรีกึ่งแกนยาว 1/√λ ตามแนวเฉพาะนั้น ค่าเฉพาะใหญ่ทำให้กึ่งแกนสั้น"
+          ]
+        }
+      ],
+      "outcomes": [
+        "สร้างรูปกำลังสอง",
+        "เลือกเกณฑ์พิสูจน์",
+        "แยกโชเลสกีและอ่านรูปทรง"
+      ],
+      "workedExamples": [
+        {
+          "question": "ให้ S = [2 1 / 1 2] เปรียบเทียบจุดในคำถาม",
+          "steps": [
+            "q = 2x² + 2xy + 2y²",
+            "2 + 2 + 2 = 6, 2 − 2 + 2 = 2"
+          ],
+          "answer": "q(1,1) = 6, q(1,−1) = 2",
+          "check": "ทั้งคู่มีความยาวกำลังสอง 2 แต่ตัวคูณเฉพาะคือ 3 และ 1"
+        },
+        {
+          "question": "แยกโชเลสกีของ [4 2 / 2 5]",
+          "steps": [
+            "p = √4 = 2, r = 2/2 = 1",
+            "s = √(5 − 1) = 2"
+          ],
+          "answer": "L = [2 0 / 1 2]",
+          "check": "LLᵀ มีทแยง 4 และ 1 + 4 = 5 นอกทแยง 2"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ทแยงบวกก็พอ",
+          "correction": "[1 2 / 2 1] ให้ q(1,−1) = −2"
+        },
+        {
+          "mistake": "ใช้เฉพาะไมเนอร์นำตัดสินกึ่งแน่นอน",
+          "correction": "diag(0,−1) มีไมเนอร์นำ 0,0 แต่แกนสองให้ −1"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "diag(1,0) บวกแน่นอนไหม",
+          "hint": "ลองแกนที่สอง",
+          "solution": [
+            "q = x² ≥ 0",
+            "q(0,1) = 0"
+          ],
+          "answer": "เป็นบวกกึ่งแน่นอนเท่านั้น"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ตรวจ [3 1 / 1 2]",
+          "hint": "ดูไมเนอร์นำ",
+          "solution": [
+            "3 > 0",
+            "3×2 − 1 = 5 > 0"
+          ],
+          "answer": "บวกแน่นอน"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "q = 4x² + y² เส้นระดับ 1 ยาวกว่าตามแกนใด",
+          "hint": "ให้พิกัดอีกตัวเป็นศูนย์",
+          "solution": [
+            "4x² = 1 ⇒ ∣x∣ = 1/2",
+            "y² = 1 ⇒ ∣y∣ = 1"
+          ],
+          "answer": "แกน y"
+        }
+      ],
+      "recap": [
+        "ทิศทางเปลี่ยนพจน์ผสม จึงให้ระดับต่างกันแม้ระยะเท่ากัน",
+        "พิสูจน์ทุกทิศด้วยการจัดกำลังสองหรือทดสอบค่าเฉพาะ"
+      ],
+      "exitCheck": [
+        {
+          "question": "ถ้า b = 3 พจน์ผสมคืออะไร",
+          "hint": "นับนอกทแยงทั้งคู่",
+          "solution": "2×3xy = 6xy",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "ค่าเฉพาะ 2,−1 จัดประเภทใด",
+          "hint": "ดูเครื่องหมาย",
+          "solution": "ไม่แน่นอนเพราะมีทั้งบวกและลบ",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "S = diag(9,4) มี L อะไร",
+          "hint": "ถอดรากทแยง",
+          "solution": "L = diag(3,2)",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "ทั้งคู่มีความยาวกำลังสอง 2 แต่ตัวคูณเฉพาะคือ 3 และ 1"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "LLᵀ มีทแยง 4 และ 1 + 4 = 5 นอกทแยง 2"
+        },
+        {
+          "item": "ตรวจแบบฝึกอีกทาง",
+          "method": "3x² + 2xy + 2y² = 3(x + y/3)² + (5/3)y²"
+        }
+      ],
+      "visual": {
+        "axes": "แกน x,y ไร้หน่วย สีและป้ายตัวเลขบอก q",
+        "controls": "เลื่อนจุดบนเส้นระดับ",
+        "predict": "แนวใดมีค่าต่ำกว่าเมื่อห่างศูนย์เท่ากัน",
+        "observe": "แนว (1,−1) มีตัวคูณเพียง 1",
+        "alt": "วงรี q = 2 กับ q = 6 เอียงตามแนว (1,−1) จุด (1,1) อยู่บนวงนอก"
+      }
+    },
+    "en": {
+      "title": "Positive definite matrices",
+      "subtitle": "Read a quadratic form through its minimum and contours.",
+      "hook": "Why can (1,1) and (1,−1) give different energies at the same distance from zero?",
+      "intuition": [
+        "Imagine a bowl whose bottom is at zero. If every nonzero displacement has positive height, the form is positive definite. A flat direction at zero requires another classification."
+      ],
+      "prerequisites": [
+        {
+          "question": "What is symmetry?",
+          "explanation": "Sᵀ = S where ᵀ is transpose."
+        },
+        {
+          "question": "Expand (2x + y)².",
+          "explanation": "4x² + 4xy + y²"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "z, q(z)",
+          "meaning": "Here z is column (x,y) and q = zᵀSz is a real scalar."
+        },
+        {
+          "term": "S ≻ 0, S ⪰ 0",
+          "meaning": "Positive definite and positive semidefinite respectively for real symmetric S."
+        },
+        {
+          "term": "L, λ",
+          "meaning": "L is a lower triangular Cholesky factor and λ an eigenvalue."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Multiply from the right",
+          "body": [
+            "For S = [a b / b d] with slash separating rows, compute Sz then dot with z. This gives q = ax² + 2bxy + dy². Both off-diagonal entries contribute to the mixed term.",
+            "S ≻ 0 requires q > 0 for every z ≠ 0. For S ⪰ 0 require q ≥ 0 everywhere. Both signs indicate an indefinite form. One negative value rejects both positivity tests."
+          ]
+        },
+        {
+          "heading": "Check all directions without sampling",
+          "body": [
+            "For a > 0 complete the square as q = a(x + by/a)² + (d − b²/a)y². For 2 × 2 matrices positive definiteness is equivalent to a > 0 and ad − b² > 0.",
+            "Equivalent tests in general are positivity on every nonzero vector, all eigenvalues positive, positive determinants of every leading principal block, positive pivots under unpivoted symmetric elimination, or S = LLᵀ with positive diagonal in L.",
+            "For semidefiniteness by minors, every principal minor formed from matching row and column indices must be nonnegative. Leading blocks alone do not suffice.",
+            "A quick sufficient test for real symmetric S is that each diagonal entry is positive and strictly exceeds the sum of absolute off-diagonal entries in its row. This ensures positive eigenvalues. If the test fails, use another criterion before concluding."
+          ]
+        },
+        {
+          "heading": "Why the factor works",
+          "body": [
+            "When S = LLᵀ, q = ‖Lᵀz‖², strictly positive away from zero for invertible L. For L = [p 0 / r s], compare entries to get p = √a, r = b/p and s = √(d − r²).",
+            "In an orthonormal eigenbasis, q is a sum of squared coordinates weighted by eigenvalues. For S ≻ 0 the contour q = 1 is an ellipse with semiaxis 1/√λ along each eigendirection. A larger eigenvalue shortens that semiaxis."
+          ]
+        }
+      ],
+      "outcomes": [
+        "Construct a quadratic form.",
+        "Choose a proof of positivity.",
+        "Factor by Cholesky and interpret geometry."
+      ],
+      "workedExamples": [
+        {
+          "question": "For S = [2 1 / 1 2] compare the opening points.",
+          "steps": [
+            "q = 2x² + 2xy + 2y²",
+            "2 + 2 + 2 = 6, 2 − 2 + 2 = 2"
+          ],
+          "answer": "q(1,1) = 6, q(1,−1) = 2",
+          "check": "Both squared lengths equal 2 but eigenvalue weights are 3 and 1."
+        },
+        {
+          "question": "Find the Cholesky factor of [4 2 / 2 5].",
+          "steps": [
+            "p = √4 = 2, r = 2/2 = 1",
+            "s = √(5 − 1) = 2"
+          ],
+          "answer": "L = [2 0 / 1 2]",
+          "check": "LLᵀ has diagonal 4 and 1 + 4 = 5, with off-diagonal 2."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Positive diagonal is sufficient",
+          "correction": "[1 2 / 2 1] gives q(1,−1) = −2."
+        },
+        {
+          "mistake": "Testing semidefiniteness with leading minors alone",
+          "correction": "diag(0,−1) has leading minors 0,0 yet the second axis gives −1."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "Is diag(1,0) positive definite?",
+          "hint": "Test the second axis.",
+          "solution": [
+            "q = x² ≥ 0",
+            "q(0,1) = 0"
+          ],
+          "answer": "Positive semidefinite only."
+        },
+        {
+          "level": "Calculate",
+          "question": "Test [3 1 / 1 2].",
+          "hint": "Use leading minors.",
+          "solution": [
+            "3 > 0",
+            "3×2 − 1 = 5 > 0"
+          ],
+          "answer": "Positive definite."
+        },
+        {
+          "level": "Apply",
+          "question": "For q = 4x² + y² which axis is longer on level 1?",
+          "hint": "Zero the other coordinate.",
+          "solution": [
+            "4x² = 1 ⇒ ∣x∣ = 1/2",
+            "y² = 1 ⇒ ∣y∣ = 1"
+          ],
+          "answer": "The y-axis."
+        }
+      ],
+      "recap": [
+        "Direction changes the mixed term even at equal distances.",
+        "Use completed squares or eigenvalues to cover every direction."
+      ],
+      "exitCheck": [
+        {
+          "question": "For b = 3 what is the mixed term?",
+          "hint": "Count both off-diagonals.",
+          "solution": "2×3xy = 6xy",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "Classify eigenvalues 2,−1.",
+          "hint": "Inspect signs.",
+          "solution": "Indefinite because both signs occur.",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "Find L for S = diag(9,4).",
+          "hint": "Take diagonal roots.",
+          "solution": "L = diag(3,2)",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "Both squared lengths equal 2 but eigenvalue weights are 3 and 1."
+        },
+        {
+          "item": "Second example check",
+          "method": "LLᵀ has diagonal 4 and 1 + 4 = 5, with off-diagonal 2."
+        },
+        {
+          "item": "Independent practice check",
+          "method": "3x² + 2xy + 2y² = 3(x + y/3)² + (5/3)y²"
+        }
+      ],
+      "visual": {
+        "axes": "Unitless x,y. Colour and labels encode q.",
+        "controls": "Move a point across contours.",
+        "predict": "Which direction costs less at equal radius?",
+        "observe": "Direction (1,−1) carries weight only 1.",
+        "alt": "Contours q = 2 and q = 6 stretch along (1,−1). Point (1,1) lies on the outer contour."
+      }
+    }
+  },
+  {
+    "id": "svd",
+    "subjectId": "linear-algebra",
+    "group": null,
+    "number": 14,
+    "level": "Advanced",
+    "sources": [
+      {
+        "title": "Stanford CS205A · SVD and low-rank approximation",
+        "url": "https://graphics.stanford.edu/courses/cs205a-16-spring/assets/lecture_slides/svd.pdf#page=37",
+        "scope": "Stanford CS205A · SVD and low-rank approximation"
+      },
+      {
+        "title": "Stanford EE263 · Conditioning and the pseudoinverse",
+        "url": "https://web.stanford.edu/class/archive/ee/ee263/ee263.1082/lectures/svd2.pdf#page=9",
+        "scope": "Stanford EE263 · Conditioning and the pseudoinverse"
+      },
+      {
+        "title": "MIT 18.065 · Least squares",
+        "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/resources/lecture-9-four-ways-to-solve-least-squares-problems/",
+        "scope": "MIT 18.065 · Least squares"
+      }
+    ],
+    "visualSpec": {
+      "type": "svd",
+      "formula": "A = [0 −1 / 3 0]",
+      "x": [
+        -3.5,
+        3.5
+      ],
+      "y": [
+        -3.5,
+        3.5
+      ],
+      "controls": [
+        {
+          "symbol": "θ",
+          "min": 0,
+          "max": 360,
+          "step": 5,
+          "initial": 0
+        },
+        {
+          "symbol": "k",
+          "min": 1,
+          "max": 2,
+          "step": 1,
+          "initial": 2
+        }
+      ],
+      "points": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "fallbackSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"368\" viewBox=\"0 0 540 368\" role=\"img\"><rect width=\"100%\" height=\"100%\" fill=\"#f8fbfd\" rx=\"14\"/><text x=\"270\" y=\"32\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">Avᵢ = σᵢuᵢ</text><line x1=\"58.28571428571429\" y1=\"327\" x2=\"58.28571428571429\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"58.28571428571429\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-3</text><line x1=\"96.85714285714286\" y1=\"327\" x2=\"96.85714285714286\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"96.85714285714286\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-2</text><line x1=\"135.42857142857144\" y1=\"327\" x2=\"135.42857142857144\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"135.42857142857144\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">-1</text><line x1=\"174\" y1=\"327\" x2=\"174\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"212.57142857142856\" y1=\"327\" x2=\"212.57142857142856\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"212.57142857142856\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">1</text><line x1=\"251.14285714285714\" y1=\"327\" x2=\"251.14285714285714\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"251.14285714285714\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">2</text><line x1=\"289.7142857142857\" y1=\"327\" x2=\"289.7142857142857\" y2=\"57\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"289.7142857142857\" y=\"345\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">3</text><line x1=\"39\" y1=\"307.7142857142857\" x2=\"309\" y2=\"307.7142857142857\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"311.7142857142857\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-3</text><line x1=\"39\" y1=\"269.1428571428571\" x2=\"309\" y2=\"269.1428571428571\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"273.1428571428571\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-2</text><line x1=\"39\" y1=\"230.57142857142856\" x2=\"309\" y2=\"230.57142857142856\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"234.57142857142856\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">-1</text><line x1=\"39\" y1=\"192\" x2=\"309\" y2=\"192\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><line x1=\"39\" y1=\"153.42857142857144\" x2=\"309\" y2=\"153.42857142857144\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"157.42857142857144\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">1</text><line x1=\"39\" y1=\"114.85714285714286\" x2=\"309\" y2=\"114.85714285714286\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"118.85714285714286\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">2</text><line x1=\"39\" y1=\"76.28571428571429\" x2=\"309\" y2=\"76.28571428571429\" stroke=\"#dbe6ed\" stroke-width=\"1\" /><text x=\"30\" y=\"80.28571428571429\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"end\">3</text><line x1=\"39\" y1=\"192\" x2=\"309\" y2=\"192\" stroke=\"#738898\" stroke-width=\"1.6\" /><line x1=\"174\" y1=\"327\" x2=\"174\" y2=\"57\" stroke=\"#738898\" stroke-width=\"1.6\" /><text x=\"321\" y=\"197\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">x</text><text x=\"174\" y=\"48\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">y</text><text x=\"164\" y=\"206\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">0</text><rect x=\"339\" y=\"62\" width=\"192\" height=\"262\" rx=\"12\" fill=\"#edf3f8\"/><ellipse cx=\"174\" cy=\"192\" rx=\"38.57142857142857\" ry=\"38.57142857142857\" transform=\"rotate(0 174 192)\" stroke=\"#1663ac\" stroke-width=\"3\" fill=\"none\"/><ellipse cx=\"174\" cy=\"192\" rx=\"38.57142857142857\" ry=\"115.71428571428571\" transform=\"rotate(0 174 192)\" stroke=\"#007768\" stroke-width=\"3\" fill=\"none\"/><line x1=\"174\" y1=\"192\" x2=\"212.57142857142856\" y2=\"192\" stroke=\"#1663ac\" stroke-width=\"3.3\" /><path fill=\"#1663ac\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(212.57142857142856 192) rotate(0)\"/><line x1=\"174\" y1=\"192\" x2=\"174\" y2=\"76.28571428571429\" stroke=\"#007768\" stroke-width=\"3.3\" /><path fill=\"#007768\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(174 76.28571428571429) rotate(-90)\"/><line x1=\"174\" y1=\"192\" x2=\"135.42857142857144\" y2=\"192\" stroke=\"#b44518\" stroke-width=\"3.3\" /><path fill=\"#b44518\" d=\"M0 0 L-12 -5 L-12 5 Z\" transform=\"translate(135.42857142857144 192) rotate(180)\"/><line x1=\"356\" y1=\"91\" x2=\"382\" y2=\"91\" stroke=\"#1663ac\" stroke-width=\"4\" /><text x=\"356\" y=\"112\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1663ac\" text-anchor=\"start\">v₁ = (1, 0)</text><line x1=\"356\" y1=\"152\" x2=\"382\" y2=\"152\" stroke=\"#007768\" stroke-width=\"4\" /><text x=\"356\" y=\"173\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#007768\" text-anchor=\"start\">Av₁ = (0, 3)</text><line x1=\"356\" y1=\"213\" x2=\"382\" y2=\"213\" stroke=\"#b44518\" stroke-width=\"4\" /><text x=\"356\" y=\"234\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#b44518\" text-anchor=\"start\">Av₂ = (−1, 0)</text><text x=\"435\" y=\"302\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#17334b\" text-anchor=\"middle\">σ₁ = 3, σ₂ = 1</text></svg>"
+    },
+    "th": {
+      "title": "การแยกค่าเอกฐาน (SVD)",
+      "subtitle": "หาแกนอินพุตที่ถูกยืดมากที่สุดแล้วเก็บเฉพาะส่วนสำคัญ",
+      "hook": "ถ้าเมทริกซ์เปลี่ยนวงกลมหนึ่งหน่วยเป็นวงรี เราจะรู้ได้อย่างไรว่าอินพุตแนวไหนถูกยืดมากที่สุด",
+      "intuition": [
+        "จินตนาการว่าจัดแกนอินพุตใหม่ ยืดตามแกน แล้วจัดทิศทางผลลัพธ์อีกครั้ง แต่ละขั้นมีความหมายแยกกันและใช้กับเมทริกซ์ผืนผ้าได้ด้วย"
+      ],
+      "prerequisites": [
+        {
+          "question": "ถ้า A ขนาด 3 × 2 แล้ว AᵀA ขนาดใด",
+          "explanation": "(2 × 3)(3 × 2) ⇒ 2 × 2"
+        },
+        {
+          "question": "เวกเตอร์ตั้งฉากหนึ่งหน่วยมีดอตกับตัวเองเท่าไร",
+          "explanation": "1 เพราะเป็นความยาวกำลังสอง"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "A = UΣVᵀ",
+          "meaning": "สำหรับ A จริงขนาด m × n แบบเต็มมี U ขนาด m × m, Σ ขนาด m × n และ V ขนาด n × n โดย ᵀ คือทรานสโพส"
+        },
+        {
+          "term": "vᵢ, uᵢ, σᵢ",
+          "meaning": "คอลัมน์ฐานตั้งฉากหนึ่งหน่วยฝั่งเข้า ฝั่งออก และค่าเอกฐานที่ไม่ติดลบ เรียงจากมากไปน้อย"
+        },
+        {
+          "term": "r, k, A⁺",
+          "meaning": "อันดับ r นับค่าเอกฐานบวก k คือจำนวนพจน์ที่เก็บ A⁺ คือผกผันเทียมมัวร์–เพนโรส"
+        },
+        {
+          "term": "‖E‖F",
+          "meaning": "ขนาดโฟรเบเนียสของเมทริกซ์คลาดเคลื่อน E คือรากที่สองของผลรวมกำลังสองทุกช่อง"
+        }
+      ],
+      "model": [
+        {
+          "heading": "จัดแกน ยืด แล้วจัดแกนใหม่",
+          "body": [
+            "ใช้ Vᵀ อ่านพิกัดอินพุตในฐาน vᵢ แล้ว Σ คูณแต่ละพิกัดด้วย σᵢ ปรับจำนวนช่องตามขนาด จากนั้น U วางผลลัพธ์ในฐานเอาต์พุต สำหรับแกนที่จับคู่ได้ Avᵢ = σᵢuᵢ ฐานทั้งสองอาจต่างกัน",
+            "เมื่ออินพุตยาวหนึ่ง ผลรวมกำลังสองพิกัดคือ 1 ดังนั้นความยาวผลลัพธ์ไม่เกิน σ₁ และทำได้จริงเมื่อป้อน v₁"
+          ]
+        },
+        {
+          "heading": "พิจารณาความยาวกำลังสอง",
+          "body": [
+            "‖Ax‖² = xᵀAᵀAx ≥ 0 ดังนั้น AᵀA สมมาตรบวกกึ่งแน่นอน หาเวกเตอร์เฉพาะหนึ่งหน่วย vᵢ ที่ตั้งฉากกัน ค่าเฉพาะ λᵢ ให้ σᵢ = √λᵢ สำหรับ σᵢ > 0 ใช้ uᵢ = Avᵢ/σᵢ",
+            "ถ้า AAᵀ เล็กกว่า อาจเริ่มฝั่ง u แล้วหา v จาก Aᵀu/σ สำหรับค่าเอกฐานบวก เติมฐานที่เหลือด้วยเวกเตอร์ตั้งฉากหนึ่งหน่วย ห้ามหารศูนย์ สำหรับงานตัวเลขควรใช้ฟังก์ชัน SVD โดยตรงเพื่อลดปัญหาจากการยกกำลังสองของอัตราส่วนสภาพ"
+          ]
+        },
+        {
+          "heading": "เก็บหรือย้อนแต่ละแนว",
+          "body": [
+            "เขียน A เป็นผลรวม σᵢuᵢvᵢᵀ สำหรับ i ตั้งแต่ 1 ถึง r เก็บ k พจน์แรกได้เมทริกซ์อันดับไม่เกิน k ที่คลาดเคลื่อนต่ำสุดในนอร์มโฟรเบเนียส โดยความคลาดเคลื่อนกำลังสองเท่ากับผลรวม σᵢ² ของพจน์ที่ทิ้ง",
+            "A⁺ = VΣ⁺Uᵀ โดย Σ⁺ กลับขนาดแถวคอลัมน์ เปลี่ยนค่าบวกเป็นส่วนกลับและคงศูนย์ไว้ x = A⁺b ให้คำตอบกำลังสองน้อยที่สุดที่มีความยาวต่ำสุด ค่าเอกฐานเล็กอาจขยายสัญญาณรบกวนเมื่อย้อนกลับ",
+            "สำหรับเมทริกซ์อันดับเต็ม อัตราส่วนสภาพในนอร์มสองคือ κ₂ = σ ใหญ่สุดหารด้วย σ เล็กสุด ยิ่งสูงยิ่งอาจไวต่อความคลาดเคลื่อนในทิศที่เสียเปรียบ",
+            "ตัวอย่างข้อมูลขนาด 100 × 80 ถ้าเก็บ k = 5 จะใช้ตัวเลข 5(100 + 80 + 1) = 905 ค่า จากเดิม 8,000 ค่า เมื่อเก็บเฉพาะเวกเตอร์กับค่าเอกฐานที่เลือก ตัวเลขนี้บอกปริมาณจัดเก็บ ส่วนคุณภาพต้องดูพลังงานในพจน์ที่ทิ้ง"
+          ]
+        }
+      ],
+      "outcomes": [
+        "อ่านความหมายของตัวประกอบ",
+        "หาค่าเอกฐานจากเมทริกซ์แกรม",
+        "เลือกอันดับและใช้ผกผันเทียม"
+      ],
+      "workedExamples": [
+        {
+          "question": "ให้ A = [0 −1 / 3 0] โดย / แบ่งแถว หาแกนวงรี",
+          "steps": [
+            "คอลัมน์ตั้งฉาก จึงได้ AᵀA = diag(9,1) ⇒ σ₁ = 3, σ₂ = 1",
+            "ฐานเข้าเป็นแกนมาตรฐาน หารคอลัมน์ด้วยความยาวได้ u₁ = (0,1), u₂ = (−1,0)"
+          ],
+          "answer": "กึ่งแกนตั้ง 3 แนวนอน 1",
+          "check": "A(1,0) = (0,3), A(0,1) = (−1,0)"
+        },
+        {
+          "question": "เก็บอันดับ 1 ของ A ในรูปแล้วหาความคลาดเคลื่อน",
+          "steps": [
+            "เก็บ 3u₁v₁ᵀ ทำให้เหลือคอลัมน์แรก",
+            "ทิ้ง σ₂ = 1 จึงเสียผลรวมกำลังสอง 1 จากทั้งหมด 10"
+          ],
+          "answer": "A₁ = [0 0 / 3 0], ‖A − A₁‖F = 1",
+          "check": "ส่วนต่างเหลือเพียงช่อง −1 จึงมีขนาด √1 = 1"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "ใช้ λ ของ AᵀA เป็น σ โดยตรง",
+          "correction": "ต้องถอดรากที่ไม่ติดลบ"
+        },
+        {
+          "mistake": "คิดว่าตัดอันดับแล้วประหยัดพื้นที่เสมอ",
+          "correction": "ถ้าเก็บตัวประกอบแบบตรงใช้ k(m + n + 1) ค่า เทียบกับ mn ก่อน ตัวอย่าง 2 × 2 นี้ใช้สอนแนวคิด"
+        }
+      ],
+      "practice": [
+        {
+          "level": "เข้าใจ",
+          "question": "ถ้า Av = 0 และ v ยาวหนึ่ง ทิศนี้ถูกยืดเท่าไร",
+          "hint": "หาขนาดผลลัพธ์",
+          "solution": [
+            "‖v‖ = 1",
+            "‖Av‖/‖v‖ = 0/1 = 0"
+          ],
+          "answer": "0"
+        },
+        {
+          "level": "คำนวณ",
+          "question": "ถ้า AᵀA = diag(16,4) หา κ₂",
+          "hint": "ถอดราก",
+          "solution": [
+            "σ₁ = 4, σ₂ = 2",
+            "4/2 = 2"
+          ],
+          "answer": "2"
+        },
+        {
+          "level": "ประยุกต์",
+          "question": "สำหรับ D = diag(2,0), b = (6,4) หา D⁺b",
+          "hint": "กลับเฉพาะค่าบวก",
+          "solution": [
+            "D⁺ = diag(1/2,0)",
+            "(6/2,0×4) = (3,0)"
+          ],
+          "answer": "(3,0)"
+        }
+      ],
+      "recap": [
+        "แนวนอนของอินพุตถูกยืดมากที่สุดแล้วชี้ขึ้น",
+        "การตัดอันดับกับการหาผกผันเทียมทำคนละอย่างกับค่าเอกฐาน"
+      ],
+      "exitCheck": [
+        {
+          "question": "A ขนาด 2 × 3 มี V แบบเต็มขนาดใด",
+          "hint": "ดูฝั่งเข้า",
+          "solution": "มี 3 แกน จึงเป็น 3 × 3",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "λ = 25 ของ AᵀA ให้ σ เท่าไร",
+          "hint": "ใช้รากบวก",
+          "solution": "√25 = 5",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "ค่าเอกฐาน 5,4,3 เก็บตัวแรก ความคลาดเคลื่อนโฟรเบเนียสเท่าไร",
+          "hint": "รวมกำลังสองที่ทิ้ง",
+          "solution": "√(4² + 3²) = 5",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "ตรวจตัวอย่างแรก",
+          "method": "A(1,0) = (0,3), A(0,1) = (−1,0)"
+        },
+        {
+          "item": "ตรวจตัวอย่างที่สอง",
+          "method": "ส่วนต่างเหลือเพียงช่อง −1 จึงมีขนาด √1 = 1"
+        },
+        {
+          "item": "ตรวจแบบฝึกอีกทาง",
+          "method": "D(3,t) = (6,0) ทุก t ให้ระยะคลาดเคลื่อน 4 เท่ากัน ความยาวต่ำสุดเมื่อ t = 0"
+        }
+      ],
+      "visual": {
+        "axes": "แกน x,y สเกลเท่ากัน ไร้หน่วย",
+        "controls": "หมุนจุดมุม θ หน่วยองศาและเลือกอันดับ k",
+        "predict": "ถ้า k = 1 ภาพวงกลมจะเหลืออะไร",
+        "observe": "ส่วนของเส้นตรงตั้งแต่ (0,−3) ถึง (0,3)",
+        "alt": "วงกลมหนึ่งหน่วยถูกส่งเป็นวงรีกึ่งแกนตั้ง 3 แนวนอน 1 จุดขวาไปจุดบน"
+      }
+    },
+    "en": {
+      "title": "Singular value decomposition (SVD)",
+      "subtitle": "Find the most stretched input directions and keep the important components.",
+      "hook": "If a matrix maps the unit circle to an ellipse, which input direction stretches most?",
+      "intuition": [
+        "Reorient the input axes, stretch along them and reorient the output. The steps have separate roles and also work for rectangular matrices."
+      ],
+      "prerequisites": [
+        {
+          "question": "If A is 3 × 2, what shape is AᵀA?",
+          "explanation": "(2 × 3)(3 × 2) ⇒ 2 × 2"
+        },
+        {
+          "question": "What is a unit vector’s dot product with itself?",
+          "explanation": "1 because this is squared length."
+        }
+      ],
+      "glossary": [
+        {
+          "term": "A = UΣVᵀ",
+          "meaning": "For real m × n A the full factors are m × m U, m × n Σ and n × n V. Superscript ᵀ means transpose."
+        },
+        {
+          "term": "vᵢ, uᵢ, σᵢ",
+          "meaning": "Orthonormal input and output columns and nonnegative singular values in descending order."
+        },
+        {
+          "term": "r, k, A⁺",
+          "meaning": "Rank r counts positive singular values, k counts retained terms and A⁺ is the Moore–Penrose pseudoinverse."
+        },
+        {
+          "term": "‖E‖F",
+          "meaning": "The Frobenius norm of error matrix E is the square root of the sum of squared entries."
+        }
+      ],
+      "model": [
+        {
+          "heading": "Orient, stretch and reorient",
+          "body": [
+            "Vᵀ reads coordinates along vᵢ. Rectangular diagonal Σ scales by σᵢ and adjusts the number of coordinates. U maps into output space. For paired axes Avᵢ = σᵢuᵢ. Input and output bases may differ.",
+            "Unit input coordinates have squared sum 1. Output length is therefore at most σ₁, attained at v₁."
+          ]
+        },
+        {
+          "heading": "Study squared length",
+          "body": [
+            "Since ‖Ax‖² = xᵀAᵀAx ≥ 0, AᵀA is symmetric positive semidefinite. Choose orthonormal eigenvectors vᵢ. Eigenvalues λᵢ give σᵢ = √λᵢ. For σᵢ > 0 take uᵢ = Avᵢ/σᵢ.",
+            "If AAᵀ is smaller, start with u and recover v via Aᵀu/σ for positive values. Complete missing bases with orthonormal vectors. Never divide by zero. For numerical work use a direct SVD routine to avoid squaring the condition number."
+          ]
+        },
+        {
+          "heading": "Keep or reverse each mode",
+          "body": [
+            "Write A as the sum of σᵢuᵢvᵢᵀ for i from 1 to r. Keeping the first k terms gives a best approximation of rank at most k in Frobenius norm. Squared error is the sum of discarded σᵢ².",
+            "A⁺ = VΣ⁺Uᵀ. Reverse the shape of Σ, reciprocate positive values and retain zeros. Then x = A⁺b is the minimum-norm least-squares solution. Small singular values may amplify noise during inversion.",
+            "For full rank the condition number κ₂ is the largest singular value divided by the smallest. Large ratios permit high sensitivity in unfavourable directions.",
+            "For a 100 × 80 data array and k = 5, storing only selected vectors and singular values uses 5(100 + 80 + 1) = 905 numbers instead of 8,000. This measures storage. Quality also depends on the squared weight discarded."
+          ]
+        }
+      ],
+      "outcomes": [
+        "Interpret the factors.",
+        "Compute singular values from a Gram matrix.",
+        "Choose rank and use the pseudoinverse."
+      ],
+      "workedExamples": [
+        {
+          "question": "For A = [0 −1 / 3 0] with slash separating rows, find the ellipse axes.",
+          "steps": [
+            "Orthogonal columns give AᵀA = diag(9,1) ⇒ σ₁ = 3, σ₂ = 1.",
+            "Use standard input axes. Normalize columns for u₁ = (0,1), u₂ = (−1,0)."
+          ],
+          "answer": "Vertical semiaxis 3 and horizontal 1.",
+          "check": "A(1,0) = (0,3), A(0,1) = (−1,0)"
+        },
+        {
+          "question": "Keep rank 1 of the plotted A and measure error.",
+          "steps": [
+            "Keeping 3u₁v₁ᵀ retains only the first column.",
+            "Dropping σ₂ = 1 loses squared weight 1 out of 10."
+          ],
+          "answer": "A₁ = [0 0 / 3 0], ‖A − A₁‖F = 1",
+          "check": "Only the entry −1 remains in the difference, giving norm √1 = 1."
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "Taking Gram eigenvalues as σ",
+          "correction": "Take nonnegative square roots."
+        },
+        {
+          "mistake": "Assuming truncation always saves storage",
+          "correction": "Explicit factors use k(m + n + 1) values. Compare with mn first. The 2 × 2 example illustrates the concept."
+        }
+      ],
+      "practice": [
+        {
+          "level": "Understand",
+          "question": "If Av = 0 for a unit v, how much stretch remains?",
+          "hint": "Measure the output.",
+          "solution": [
+            "‖v‖ = 1",
+            "‖Av‖/‖v‖ = 0/1 = 0"
+          ],
+          "answer": "0"
+        },
+        {
+          "level": "Calculate",
+          "question": "If AᵀA = diag(16,4), find κ₂.",
+          "hint": "Take roots.",
+          "solution": [
+            "σ₁ = 4, σ₂ = 2",
+            "4/2 = 2"
+          ],
+          "answer": "2"
+        },
+        {
+          "level": "Apply",
+          "question": "For D = diag(2,0), b = (6,4) find D⁺b.",
+          "hint": "Invert only positive entries.",
+          "solution": [
+            "D⁺ = diag(1/2,0)",
+            "(6/2,0×4) = (3,0)"
+          ],
+          "answer": "(3,0)"
+        }
+      ],
+      "recap": [
+        "The horizontal input stretches most and points upward.",
+        "Truncation discards modes. The pseudoinverse reciprocates nonzero scales."
+      ],
+      "exitCheck": [
+        {
+          "question": "For 2 × 3 A what size is full V?",
+          "hint": "Look at input space.",
+          "solution": "With 3 input axes it is 3 × 3.",
+          "review": 1,
+          "outcome": 1
+        },
+        {
+          "question": "What σ corresponds to Gram eigenvalue 25?",
+          "hint": "Take the positive root.",
+          "solution": "√25 = 5",
+          "review": 2,
+          "outcome": 2
+        },
+        {
+          "question": "With singular values 5,4,3 keep only the first. Find the Frobenius error.",
+          "hint": "Sum discarded squares.",
+          "solution": "√(4² + 3²) = 5",
+          "review": 3,
+          "outcome": 3
+        }
+      ],
+      "verification": [
+        {
+          "item": "First example check",
+          "method": "A(1,0) = (0,3), A(0,1) = (−1,0)"
+        },
+        {
+          "item": "Second example check",
+          "method": "Only the entry −1 remains in the difference, giving norm √1 = 1."
+        },
+        {
+          "item": "Independent practice check",
+          "method": "D(3,t) = (6,0) gives residual length 4 for every t. The shortest solution has t = 0."
+        }
+      ],
+      "visual": {
+        "axes": "Unitless axes x,y with equal scales.",
+        "controls": "Rotate by θ degrees and choose retained rank k.",
+        "predict": "What remains of the circle image at k = 1?",
+        "observe": "The segment from (0,−3) to (0,3).",
+        "alt": "The unit circle maps to an ellipse with vertical semiaxis 3 and horizontal 1. The rightmost input moves to the top."
+      }
+    }
+  }
+]
