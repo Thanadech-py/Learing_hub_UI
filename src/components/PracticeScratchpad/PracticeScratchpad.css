@@ -1,0 +1,65 @@
+.practice-scratchpad {
+  margin-top: 0.75rem;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--read-border, var(--border));
+  background: var(--read-callout-bg, var(--surface));
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.practice-scratchpad__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.practice-scratchpad__label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--read-text, var(--text));
+}
+
+.practice-scratchpad__clear {
+  border: 1px solid var(--read-border-strong, var(--border-strong));
+  background: var(--surface);
+  color: var(--read-muted, var(--text-muted));
+  border-radius: var(--radius-sm);
+  padding: 3px 10px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.practice-scratchpad__clear:hover {
+  color: var(--read-text, var(--text));
+  border-color: var(--accent);
+}
+
+.practice-scratchpad__input {
+  width: 100%;
+  min-height: 92px;
+  resize: vertical;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--read-border-strong, var(--border-strong));
+  background: var(--surface);
+  color: var(--read-text, var(--text));
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+
+.practice-scratchpad__input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.practice-scratchpad__hint {
+  margin: 0;
+  font-size: 0.74rem;
+  color: var(--read-muted, var(--text-muted));
+}

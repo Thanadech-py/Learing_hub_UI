@@ -30,6 +30,29 @@ export default function SubjectPage() {
   }
 
   const { title, description, icon, accent, topics } = subject;
+  const hasGroups = topics.some((tp) => tp.group);
+  const groupedSections = hasGroups
+    ? (() => {
+        const sections = [];
+        let cursor = 0;
+        for (const tp of topics) {
+          const last = sections[sections.length - 1];
+          if (!last || last.group !== tp.group) {
+            sections.push({ group: tp.group || "other", startIndex: cursor, items: [tp] });
+          } else {
+            last.items.push(tp);
+          }
+          cursor += 1;
+        }
+        return sections;
+      })()
+    : null;
+  const formatGroupTitle = (group, startIndex, count) => {
+    const range = `${String(startIndex + 1).padStart(2, "0")}–${String(startIndex + count).padStart(2, "0")}`;
+    if (group === "statics") return t(`Part 1 · Statics (${range})`, `ส่วนที่ 1 · สถิตยศาสตร์ (Statics ${range})`);
+    if (group === "dynamics") return t(`Part 2 · Dynamics (${range})`, `ส่วนที่ 2 · พลศาสตร์ (Dynamics ${range})`);
+    return t(`Chapters (${range})`, `บทเรียน (${range})`);
+  };
 
   return (
     <div className="subject-page" style={{ '--accent': getSubjectAccent(subject.id, accent) }}>
@@ -64,13 +87,37 @@ export default function SubjectPage() {
         </div>
 
         {topics.length > 0 ? (
-          <ol className="subject-page__list">
-            {topics.map((topic, index) => (
-              <li key={topic.id}>
-                <TopicCard topic={topic} index={index} subjectId={subject.id} />
-              </li>
-            ))}
-          </ol>
+          groupedSections ? (
+            <div className="subject-page__groups">
+              {groupedSections.map((sec) => (
+                <div key={sec.group} className="subject-page__group">
+                  <div className="subject-page__group-head">
+                    <h3 className="subject-page__group-title">
+                      {formatGroupTitle(sec.group, sec.startIndex, sec.items.length)}
+                    </h3>
+                    <span className="subject-page__count">
+                      {sec.items.length} {t(sec.items.length === 1 ? "chapter" : "chapters", "บท")}
+                    </span>
+                  </div>
+                  <ol className="subject-page__list">
+                    {sec.items.map((topic, offset) => (
+                      <li key={topic.id}>
+                        <TopicCard topic={topic} index={sec.startIndex + offset} subjectId={subject.id} />
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              ))}
+            </div>
+          ) : (
+            <ol className="subject-page__list">
+              {topics.map((topic, index) => (
+                <li key={topic.id}>
+                  <TopicCard topic={topic} index={index} subjectId={subject.id} />
+                </li>
+              ))}
+            </ol>
+          )
         ) : (
           <p className="subject-page__empty">
             {t('No topics yet.', 'ยังไม่มีบทเรียนในขณะนี้')}

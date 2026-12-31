@@ -22,6 +22,7 @@ import MarkdownReader from '../../components/MarkdownReader/MarkdownReader.jsx';
 import IntegratedIDE from '../../components/visualizations/comProg/IntegratedIDE.jsx';
 import { getCodeSyntaxForTopic } from '../../data/comProgTopics/codeSyntaxRegistry.js';
 import TopicDownloadBtn from '../../components/TopicDownloadBtn/TopicDownloadBtn.jsx';
+import PracticeScratchpad from '../../components/PracticeScratchpad/PracticeScratchpad.jsx';
 import MathView from '../../components/MathView/MathView.jsx';
 import NotFound from '../NotFound/NotFound.jsx';
 import {
@@ -850,6 +851,11 @@ export default function TopicPage() {
                         <h3 className="concept-card__title">{cleanTitle}</h3>
                       </div>
                       <p className="concept-card__content">{concept.content}</p>
+                      {concept.scratchpad && (
+                        <PracticeScratchpad
+                          storageKey={`ls-scratch-${subjectId}-${topicId}-${i}`}
+                        />
+                      )}
                       {concept.solution && (
                         <details key={`${topicId}-${currentContent.id || i}-${i}`} className="concept-solution">
                           <summary>{t('Worked solution', 'เปิดดูวิธีทำและคำตอบ')}</summary>
